@@ -1,0 +1,76 @@
+
+°
+Cookie0520M1Initþ
+û{"commands":[{"ability":[{"antiResist":true,"duration":9998,"maxStack":"$Value2","resetOnStack":true,"tag":"IncreaseCriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3"1*421:0.075B0.1J2
+Á
+Cookie0520M1CheckDebuff¥
+¢{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0070TraceOfWind","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520M1AddKnockback"]}],"targetType":"Target","type":"Selector"}]}
+Ö
+Cookie0520M1AddKnockback­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Knockback","useEffect":true,"value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.15"0.25
+Ð
+Cookie0520M1CheckEnhanceDamage­
+ª{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"EnhanceDamage","tag":"Wind","targetType":"Target","type":"AbilityByType","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520M1AddAttack"]}],"targetType":"Target","type":"Selector"}]}
+À
+Cookie0520M1AddAttackŸ
+œ{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","element":"Wind","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"Attack"}]}0.355
+ˆ
+Cookie0520CheckWindð
+í{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Wind","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520AddBuff"]}],"targetType":"Target","type":"Selector"}]}
+õ
+Cookie0520AddBuffÒ
+Ï{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"type":"IncreaseCriticalChance","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}15"0.15*1
+ò
+Cookie0520BuffToMeÏ
+Ì{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"type":"IncreaseAttackSpeed","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}10"0.5*1
+¶	
+Cookie0520CheckAttackSpeedRateƒ	
+€	{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"IncreaseAttackSpeedRate","targetType":"Caster","type":"StatWithAbility","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520StackTrigger5"]},{"condition":{"actionId":"IncreaseAttackSpeedRate","targetType":"Caster","type":"StatWithAbility","valueGreater":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520StackTrigger4"]},{"condition":{"actionId":"IncreaseAttackSpeedRate","targetType":"Caster","type":"StatWithAbility","valueGreater":"$Value3"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520StackTrigger3"]},{"condition":{"actionId":"IncreaseAttackSpeedRate","targetType":"Caster","type":"StatWithAbility","valueGreater":"$Value4"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520StackTrigger2"]},{"condition":{"actionId":"Cookie0520StackTrigger2","targetType":"Caster","type":"Trigger","valueLess":0},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0520StackTrigger1"]}],"targetType":"Target","type":"Selector"}]}2"1.5*120.5
+ˆ
+Cookie0520StackTrigger1ã
+à{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"antiResist":true,"duration":"$Value1","isRemoveOnDie":true,"maxStack":"$Value2","resetOnStack":true,"tag":"Stack","type":"Stack"}],"type":"AddTrigger"}]}9999"1
+Ý
+Cookie0520StackTrigger2¸
+µ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"antiResist":true,"duration":"$Value1","isRemoveOnDie":true,"maxStack":"$Value2","resetOnStack":true,"tag":"Stack","type":"Stack"},{"duration":"$Value1","tag":"VisualEffect","type":"None","visualEffectId":[1052001]}],"type":"AddTrigger"}]}9999"1
+Ý
+Cookie0520StackTrigger3¸
+µ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"antiResist":true,"duration":"$Value1","isRemoveOnDie":true,"maxStack":"$Value2","resetOnStack":true,"tag":"Stack","type":"Stack"},{"duration":"$Value1","tag":"VisualEffect","type":"None","visualEffectId":[1052002]}],"type":"AddTrigger"}]}9999"1
+ç
+Cookie0520StackTrigger4¸
+µ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"antiResist":true,"duration":"$Value1","isRemoveOnDie":true,"maxStack":"$Value2","resetOnStack":true,"tag":"Stack","type":"Stack"},{"duration":"$Value1","tag":"VisualEffect","type":"None","visualEffectId":[1052003]}],"type":"AddTrigger"}]}9999"1211052003
+ç
+Cookie0520StackTrigger5¸
+µ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"antiResist":true,"duration":"$Value1","isRemoveOnDie":true,"maxStack":"$Value2","resetOnStack":true,"tag":"Stack","type":"Stack"},{"duration":"$Value1","tag":"VisualEffect","type":"None","visualEffectId":[1052004]}],"type":"AddTrigger"}]}9999"1211052004
+ƒ	
+Cookie0520CheckStack×
+Ô{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0520StackTrigger5","tag":"Stack","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0520OnStack5","Cookie0520Pray"]},{"condition":{"actionId":"Cookie0520StackTrigger4","tag":"Stack","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0520OnStack4","Cookie0520Pray"]},{"condition":{"actionId":"Cookie0520StackTrigger3","tag":"Stack","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0520OnStack3","Cookie0520Pray"]},{"condition":{"actionId":"Cookie0520StackTrigger2","tag":"Stack","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0520OnStack2","Cookie0520Pray"]},{"condition":{"actionId":"Cookie0520StackTrigger2","tag":"Stack","type":"Trigger","valueLess":0},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0520OnStack1","Cookie0520Pray"]}],"targetType":"Caster","type":"Selector"}]}3"0.75211052005
+¨
+Cookie0520OnStack1†
+ƒ{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	105200301
+¨
+Cookie0520OnStack2†
+ƒ{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	105200302
+¨
+Cookie0520OnStack3†
+ƒ{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	105200303
+¨
+Cookie0520OnStack4†
+ƒ{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	105200304
+¨
+Cookie0520OnStack5†
+ƒ{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	105200305
+Æ
+Cookie0520Pray³
+°{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"category":"Buff","duration":-1,"maxStack":1,"tag":"Cookie0520Pray","type":"None"}],"type":"AddTrigger"}]}
+á
+
+Cookie0520PrayRemoveÈ
+
+Å
+{"commands":[{"casterType":"Caster","count":1,"stringValue":"Cookie0520Pray.Cookie0520Pray","targetType":"Caster","type":"RemoveTrigger"},{"casterType":"Caster","count":-1,"stringValue":"Cookie0520StackTrigger1.Stack","targetType":"Caster","type":"RemoveTrigger"},{"casterType":"Caster","count":-1,"stringValue":"Cookie0520StackTrigger2.Stack","targetType":"Caster","type":"RemoveTrigger"},{"casterType":"Caster","count":-1,"stringValue":"Cookie0520StackTrigger3.Stack","targetType":"Caster","type":"RemoveTrigger"},{"casterType":"Caster","count":-1,"stringValue":"Cookie0520StackTrigger4.Stack","targetType":"Caster","type":"RemoveTrigger"},{"casterType":"Caster","count":-1,"stringValue":"Cookie0520StackTrigger5.Stack","targetType":"Caster","type":"RemoveTrigger"},{"casterType":"Caster","stringValue":"Cookie0520StackTrigger2.VisualEffect","targetType":"Caster","type":"RemoveVisualEffect","useEffect":false},{"casterType":"Caster","stringValue":"Cookie0520StackTrigger3.VisualEffect","targetType":"Caster","type":"RemoveVisualEffect","useEffect":false},{"casterType":"Caster","stringValue":"Cookie0520StackTrigger4.VisualEffect","targetType":"Caster","type":"RemoveVisualEffect","useEffect":false},{"casterType":"Caster","stringValue":"Cookie0520StackTrigger5.VisualEffect","targetType":"Caster","type":"RemoveVisualEffect","useEffect":false}]}
+²
+Cookie0520Skill1PlaySubSkill†
+ƒ{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	105200101
+„
+Cookie0520WindBreezeÙ
+Ö{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value4","resetOnStack":true,"type":"WindBreeze","value1":"$Value2","value2":"$Value3"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}10"0.1*0.0523

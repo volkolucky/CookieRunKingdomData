@@ -1,0 +1,70 @@
+
+Ü
+Cookie0075InitË
+Â{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"BuffIncreaseRatio","targetType":"Target","type":"Stat","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075SkillGrade3"]},{"condition":{"actionId":"BuffIncreaseRatio","targetType":"Target","type":"Stat","valueGreater":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075SkillGrade2"]}],"targetType":"Target","type":"Selector"}]}0.25"0.1
+∏
+Cookie0075SkillGrade3û
+õ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"maxStack":1,"resetOnStack":true,"type":"None"}],"type":"AddTrigger"}]}
+∏
+Cookie0075SkillGrade2û
+õ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"maxStack":1,"resetOnStack":true,"type":"None"}],"type":"AddTrigger"}]}
+ª
+Cookie0075SweetBunnyBuffå
+â{"commands":[{"ability":[{"antiResist":true,"duration":9999,"limit":"$Value3","maxStack":1,"resetOnStack":true,"type":"IncreaseAttackPointByBuffIncreaseRatio","value1":"$Value1","value2":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.01"0.01*0.35
+˘
+Cookie0075ReserveSkillsÀ
+»{"commands":[{"casterType":"Caster","count":1,"id":"$Value1","targetType":"Caster","type":"ReserveSkill"},{"casterType":"Caster","count":1,"id":"$Value2","targetType":"Caster","type":"ReserveSkill"}]}1007503"1007504
+Ô
+Cookie0075Skill2Heal¬
+ø{"commands":[{"ability":[{"duration":"$Value1","isRatio":false,"tag":"Heal","tick":"$Value2","type":"RecoveryOverTime","value1":"$Value3"},{"duration":"$Value1","isRatio":true,"tag":"Heal","tick":"$Value2","type":"RecoveryOverTime","value1":"$Value4"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}7"1*0.25520.006
+‹
+Cookie0075Skill2Shield∑
+¥{"commands":[{"ability":[{"duration":"$Value1","isRatio":true,"tag":"Shield","type":"Shield","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}7"0.165
+¨
+Cookie0075Skill3SetUseCountå
+â{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0075SkillGrade3","targetType":"Caster","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeCount":2,"invokeTarget":"Target","nextActionId":["Cookie0075Skill3UseCount"]},{"condition":{"actionId":"Cookie0075SkillGrade2","targetType":"Caster","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeCount":1,"invokeTarget":"Target","nextActionId":["Cookie0075Skill3UseCount"]}],"targetType":"Target","type":"Selector"}]}
+©
+Cookie0075Skill3UseCountå
+â{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"maxStack":-1,"type":"Stack"}],"type":"AddTrigger"}]}
+¨
+Cookie0075DeductSkill3UseCountâ
+Ü{"commands":[{"casterType":"Caster","count":1,"stringValue":"Cookie0075Skill3UseCount","targetType":"Target","type":"RemoveTrigger"}]}
+≠
+Cookie0075RemoveSkill3UseCountä
+á{"commands":[{"casterType":"Caster","count":-1,"stringValue":"Cookie0075Skill3UseCount","targetType":"Target","type":"RemoveTrigger"}]}
+ú
+Cookie0075IncrementSkill3Countˆ
+Û{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"maxStack":"$Value1","type":"Stack"}],"type":"AddTrigger"},{"casterType":"Caster","condition":{"actionId":"Cookie0075IncrementSkill3Count","type":"Trigger","valueGreater":"$Value1"},"count":-1,"stringValue":"Cookie0075IncrementSkill3Count","targetType":"Target","type":"RemoveTrigger"}]}3
+Œ
+#Cookie0075Skill3SelectFirstSubskill¶
+£{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0075SkillGrade3","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSoftEggBunny"]},{"condition":{"actionId":"Cookie0075IncrementSkill3Count","type":"Trigger","valueEquals":0},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSoftEggBunny"]},{"condition":{"actionId":"Cookie0075IncrementSkill3Count","type":"Trigger","valueEquals":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSweetEggBunny"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeFluffyEggBunny"]}],"targetType":"Target","type":"Selector"}]}
+Î
+"Cookie0075Skill3InvokeSoftEggBunny£
+†{"commands":[{"casterType":"Caster","subSkill":[{"isPlayOnCasterDead":false,"skillId":"$Value1","skillLevel":-1},{"isPlayOnCasterDead":false,"skillId":"$Value2","skillLevel":-1},{"isPlayOnCasterDead":false,"skillId":"$Value3","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	100750301"	100750302*	100750303
+Ï
+#Cookie0075Skill3InvokeSweetEggBunny£
+†{"commands":[{"casterType":"Caster","subSkill":[{"isPlayOnCasterDead":false,"skillId":"$Value1","skillLevel":-1},{"isPlayOnCasterDead":false,"skillId":"$Value2","skillLevel":-1},{"isPlayOnCasterDead":false,"skillId":"$Value3","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	100750304"	100750305*	100750306
+Ì
+$Cookie0075Skill3InvokeFluffyEggBunny£
+†{"commands":[{"casterType":"Caster","subSkill":[{"isPlayOnCasterDead":false,"skillId":"$Value1","skillLevel":-1},{"isPlayOnCasterDead":false,"skillId":"$Value2","skillLevel":-1},{"isPlayOnCasterDead":false,"skillId":"$Value3","skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}	100750307"	100750308*	100750309
+ç
+Cookie0075SoftEggBunnyBuff‹
+Ÿ{"commands":[{"abilityGroup":[{"ability":{"antiResist":true,"duration":"$Value1","maxStack":"$Value2","resetOnStack":true,"tag":"Main"},"group":[{"ability":[{"tag":"RDMG","type":"ReduceDamage","value1":"$Value3"},{"tag":"DDBUF","type":"DecreaseDebuff","value1":"$Value4"}]}]}],"casterType":"Caster","targetType":"Target","type":"AddBuffGroup"}]}15"1*0.2520.3
+™
+Cookie0075SweetEggBunnyBuff˜
+Ù{"commands":[{"abilityGroup":[{"ability":{"antiResist":true,"duration":"$Value1","maxStack":"$Value2","resetOnStack":true,"tag":"Main"},"group":[{"ability":[{"tag":"SPRD+","type":"IncreaseSkillPenetrateReduceDamage","value1":"$Value3"},{"tag":"ATK+","type":"IncreaseAttackPoint","value1":"$Value4"}]}]}],"casterType":"Caster","targetType":"Target","type":"AddBuffGroup"}]}15"1*0.1520.17
+º
+Cookie0075FluffyEggBunnyBuffâ
+Ü{"commands":[{"abilityGroup":[{"ability":{"antiResist":true,"duration":"$Value1","maxStack":"$Value2","resetOnStack":true,"tag":"Main"},"group":[{"ability":[{"tag":"CDMG+","targetElement":"All","type":"IncreaseCriticalDamage","value1":"$Value3"},{"tag":"Critical+","type":"IncreaseCriticalChance","value1":"$Value4"}]}]}],"casterType":"Caster","targetType":"Target","type":"AddBuffGroup"}]}15"1*0.220.15
+≈
+Cookie0075OnEndSoftEggBunnyBuff°
+û{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0075Skill3UseCount","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSweetEggBunny"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSetNextState"]}],"targetType":"Target","type":"Selector"}]}
+«
+ Cookie0075OnEndSweetEggBunnyBuff¢
+ü{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0075Skill3UseCount","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeFluffyEggBunny"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSetNextState"]}],"targetType":"Target","type":"Selector"}]}
+∆
+!Cookie0075OnEndFluffyEggBunnyBuff†
+ù{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0075Skill3UseCount","type":"Trigger","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSoftEggBunny"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0075Skill3InvokeSetNextState"]}],"targetType":"Target","type":"Selector"}]}
+∫
+"Cookie0075Skill3InvokeSetNextStateà
+Ö{"commands":[{"casterType":"Caster","subSkill":[{"skillId":"$Value1","skillLevel":-1}],"targetType":"Caster","type":"PlaySubSkill"}]}	100750310

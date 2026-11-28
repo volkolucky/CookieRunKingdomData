@@ -1,0 +1,65 @@
+
+œ
+Cookie0643FloorPolymorphù
+ö{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"Attack"},{"casterType":"Caster","stringValue":"Cookie0643TryPolymorph","targetType":"Target","type":"InvokeAction"}]}1.79
+Š
+Cookie0643TryPolymorphï
+ì{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Target","type":"CheckBoss"}},{"condition":{"targetType":"Target","type":"CheckCookieShape"}},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643CheckPolymorph","Cookie0643PolymorphAirborne"]}],"targetType":"Target","type":"Selector"}]}
+Ú	
+Cookie0643CheckPolymorph¸	
+µ	{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0643Cake1","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake2","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake3","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake4","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake1Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake2Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake3Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0643Cake4Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"targetType":"Target","type":"VolumeRadius","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643RandomCakeBig"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643RandomCake"]}],"targetType":"Target","type":"Selector"}]}0.6
+±
+Cookie0643PolymorphAirborneý
+ú{"commands":[{"ability":[{"duration":"$Value1","tag":"Airborne","type":"Airborne","useEffect":false,"useSoundEffect":"false","value1":"$Value2","value2":"$Value3","value3":"$Value4"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5"0.75*1.2520
+æ
+Cookie0643RandomCakeÍ
+Ê{"commands":[{"casterType":"Caster","singleValues":[1,1,1,1],"stringValues":["Cookie0643Cake1","Cookie0643Cake2","Cookie0643Cake3","Cookie0643Cake4"],"targetType":"Target","type":"InvokeRandomAction"}]}
+õ
+Cookie0643RandomCakeBigÙ
+Ö{"commands":[{"casterType":"Caster","singleValues":[1,1,1,1],"stringValues":["Cookie0643Cake1Big","Cookie0643Cake2Big","Cookie0643Cake3Big","Cookie0643Cake4Big"],"targetType":"Target","type":"InvokeRandomAction"}]}
+—
+ Cookie0643FriendShipDelayTriggerò
+ï{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":0.01,"invokeCaster":"Caster","invokeTarget":"Victim","isRemoveOnDie":true,"nextActionId":["Cookie0643FriendShipCheck"],"type":"Delay"}],"type":"AddTrigger"}]}
+Æ
+Cookie0643FriendShipCheckœ
+™{"commands":[{"casterType":"Target","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Target","invokeTarget":"Target","nextActionId":["Cookie0643FriendShip","Cookie0643FriendShipToCookie0644"]}],"targetType":"Target","type":"Selector"}]}
+1747597278
+‹
+Cookie0643FriendShipÞ
+Û{"commands":[{"ability":[{"duration":9999,"maxStack":1,"tag":"Cookie0598InitBuffIcon","type":"Buff"},{"duration":9999,"hideIcon":true,"maxStack":1,"tag":"IncreaseAttackPointAbsolute","type":"IncreaseAttackPointAbsolute","value1":"$Value1"},{"duration":9999,"hideIcon":true,"maxStack":1,"tag":"IncreaseDefencePointAbsolute","type":"IncreaseDefencePointAbsolute","value1":"$Value2"},{"duration":9999,"hideIcon":true,"hideText":true,"maxStack":1,"tag":"IncreaseHealthPointAbsolute","type":"IncreaseHealthPointAbsolute","value1":"$Value3"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}13200"8500*17200
+‘
+Cookie0643FriendShipTo0644Þ
+Û{"commands":[{"ability":[{"duration":9999,"maxStack":1,"tag":"Cookie0598InitBuffIcon","type":"Buff"},{"duration":9999,"hideIcon":true,"maxStack":1,"tag":"IncreaseAttackPointAbsolute","type":"IncreaseAttackPointAbsolute","value1":"$Value1"},{"duration":9999,"hideIcon":true,"maxStack":1,"tag":"IncreaseDefencePointAbsolute","type":"IncreaseDefencePointAbsolute","value1":"$Value2"},{"duration":9999,"hideIcon":true,"hideText":true,"maxStack":1,"tag":"IncreaseHealthPointAbsolute","type":"IncreaseHealthPointAbsolute","value1":"$Value3"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}13200"8500*17200
+š
+ Cookie0643FriendShipToCookie0644õ
+ò{"commands":[{"casterType":"Origin","search":[{"scopeType":"FriendsCookie","targetActionTag":"Cookie0644Init.Cookie0644","targetCounterType":"Trigger"}],"stringValue":"Cookie0643FriendShipTo0644","targetType":"Origin","type":"InvokeAction"}]}
+†
+Cookie0643FloorAttackæ
+ã{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","tag":"Attack","targetType":"Target","type":"Attack"},{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0643Cake1","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake2","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake3","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake4","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake1Big","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake2Big","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake3Big","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]},{"condition":{"actionId":"Cookie0643Cake4Big","targetType":"Target","type":"Ability","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0643ExtraAttack"]}],"targetType":"Target","type":"Selector"}]}3.59
+®
+Cookie0643ExtraAttackŒ
+‰{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"Attack"},{"ability":[{"duration":"$Value2","random":1,"type":"Stun"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}6"1.5
+ã
+Cookie0643Cake1­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430301*106430321064303
+ã
+Cookie0643Cake2­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430302*106430321064303
+ã
+Cookie0643Cake3­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430303*106430321064303
+ã
+Cookie0643Cake4­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430304*106430321064303
+æ
+Cookie0643Cake1Big­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430305*106430321064303
+æ
+Cookie0643Cake2Big­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430306*106430321064303
+æ
+Cookie0643Cake3Big­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430307*106430321064303
+æ
+Cookie0643Cake4Big­
+ª{"commands":[{"ability":[{"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":"$Value3","value2":"$Value4","value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"stringValue":"event:/se/battle/pc/cookie0643/skill2_polymorph","type":"PlayEventSound"}]}1.9"	106430308*106430321064303

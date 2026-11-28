@@ -1,0 +1,67 @@
+
+£
+Cookie0106Skill02Attack˜
+Ù{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","attackPointRateToCookie":1,"attackPointRateToNoneCookie":0,"type":"Attacker"}],"casterType":"Caster","stringValue":"event:/se/battle/pc/cookie0106/skill2_hit","targetType":"Target","type":"Attack"},{"attackInfo":[{"attackPointRate":"$Value2","attackPointRateToCookie":0,"attackPointRateToNoneCookie":1,"type":"Attacker"}],"casterType":"Caster","stringValue":"event:/se/battle/pc/cookie0106/skill2_hit","targetType":"Target","type":"Attack"}]}0.4787"0.4103
+£
+Cookie0106Skill03Attack˜
+Ù{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","attackPointRateToCookie":1,"attackPointRateToNoneCookie":0,"type":"Attacker"}],"casterType":"Caster","stringValue":"event:/se/battle/pc/cookie0106/skill3_hit","targetType":"Target","type":"Attack"},{"attackInfo":[{"attackPointRate":"$Value2","attackPointRateToCookie":0,"attackPointRateToNoneCookie":1,"type":"Attacker"}],"casterType":"Caster","stringValue":"event:/se/battle/pc/cookie0106/skill3_hit","targetType":"Target","type":"Attack"}]}1.8371"2.2963
+Ê
+#Cookie0106CheckDecreaseDefencePointæ
+ª{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"DecreaseDefencePoint","targetType":"Target","type":"AbilityByType","valueGreater":1},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0106AttackIfVictimDefenceDecreasePoint"]}],"targetType":"Target","type":"Selector"}]}
+∏
+,Cookie0106AttackIfVictimDefenceDecreasePoint˜
+Ù{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","attackPointRateToCookie":1,"attackPointRateToNoneCookie":0,"type":"Attacker"}],"casterType":"Caster","stringValue":"event:/se/battle/pc/cookie0106/skill2_hit","targetType":"Target","type":"Attack"},{"attackInfo":[{"attackPointRate":"$Value2","attackPointRateToCookie":0,"attackPointRateToNoneCookie":1,"type":"Attacker"}],"casterType":"Caster","stringValue":"event:/se/battle/pc/cookie0106/skill2_hit","targetType":"Target","type":"Attack"}]}0.4742"0.9484
+ê
+Cookie0106DecreaseDefencePoint·
+ﬁ{"commands":[{"ability":[{"duration":"$Value1","immediate":true,"maxStack":"$Value3","resetOnStack":true,"type":"DecreaseDefencePoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}10"0.4*1
+Ñ
+Cookie0106IncreaseDebuff€
+ÿ{"commands":[{"ability":[{"duration":"$Value1","immediate":true,"maxStack":"$Value3","resetOnStack":true,"type":"IncreaseDebuff","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}10"0.2*1
+Ì
+Cookie0106TryDonut÷
+”{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Target","type":"CheckBoss"}},{"condition":{"targetType":"Target","type":"CheckCookieShape"}},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0106CheckDonutPolymorph"]}],"targetType":"Target","type":"Selector"}]}
+ö
+Cookie0106CheckDonutPolymorphÛ
+{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"Cookie0106Donut1","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0106Donut2","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0106Donut3","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0106Donut1Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0106Donut2Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"actionId":"Cookie0106Donut3Big","targetType":"Target","type":"Ability","valueGreater":1}},{"condition":{"targetType":"Target","type":"VolumeRadius","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0106RandomDonutBig"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["Cookie0106RandomDonut"]}],"targetType":"Target","type":"Selector"}]}0.6
+÷
+Cookie0106RandomDonutº
+π{"commands":[{"casterType":"Caster","singleValues":[1,1,1],"stringValues":["Cookie0106Donut1","Cookie0106Donut2","Cookie0106Donut3"],"targetType":"Target","type":"InvokeRandomAction"}]}
+‚
+Cookie0106RandomDonutBig≈
+¬{"commands":[{"casterType":"Caster","singleValues":[1,1,1],"stringValues":["Cookie0106Donut1Big","Cookie0106Donut2Big","Cookie0106Donut3Big"],"targetType":"Target","type":"InvokeRandomAction"}]}
+ú
+Cookie0106Donut1˘
+ˆ{"commands":[{"ability":[{"addActionId":["Cookie0106TryDonutCount"],"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":1010601,"value2":1010602,"value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"	101060301
+ú
+Cookie0106Donut2˘
+ˆ{"commands":[{"ability":[{"addActionId":["Cookie0106TryDonutCount"],"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":1010601,"value2":1010602,"value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"	101060302
+ú
+Cookie0106Donut3˘
+ˆ{"commands":[{"ability":[{"addActionId":["Cookie0106TryDonutCount"],"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":1010601,"value2":1010602,"value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"	101060303
+ü
+Cookie0106Donut1Big˘
+ˆ{"commands":[{"ability":[{"addActionId":["Cookie0106TryDonutCount"],"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":1010601,"value2":1010602,"value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"	101060401
+ü
+Cookie0106Donut2Big˘
+ˆ{"commands":[{"ability":[{"addActionId":["Cookie0106TryDonutCount"],"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":1010601,"value2":1010602,"value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"	101060402
+ü
+Cookie0106Donut3Big˘
+ˆ{"commands":[{"ability":[{"addActionId":["Cookie0106TryDonutCount"],"duration":"$Value1","type":"Polymorph","useEffect":true,"value1":1010601,"value2":1010602,"value3":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"	101060403
+ü
+Cookie0106TryDonutCount¸
+˘{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Target","type":"CheckDead"},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0106ResetDonutCount"]},{"condition":{"actionId":"Cookie0106DonutCount","isEqualsCaster":true,"tag":"DonutCount","targetType":"Target","type":"Trigger","valueGreater":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0106ResetDonutCount","Cookie0106ReserveSkill3"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Caster","nextActionId":["Cookie0106DonutCount"]}],"targetType":"Caster","type":"Selector"}]}10"9
+˚
+Cookie0106DonutCountﬁ
+€{"commands":[{"casterType":"Caster","targetType":"Caster","trigger":[{"antiResist":true,"category":"Buff","duration":-1,"isRemoveOnDie":true,"maxStack":"$Value1","tag":"DonutCount","type":"None"}],"type":"AddTrigger"}]}10
+Ø
+Cookie0106ResetDonutCountë
+é{"commands":[{"casterType":"Caster","count":-1,"stringValue":"Cookie0106DonutCount.DonutCount","targetType":"Target","type":"RemoveTrigger"}]}
+|
+Cookie0106ReserveSkill3a
+_{"commands":[{"casterType":"Caster","id":1010603,"targetType":"Caster","type":"ReserveSkill"}]}
+‚
+Cookie0106Invincible…
+∆{"commands":[{"ability":[{"duration":"9998","immediate":true,"maxStack":1,"tag":"Invincible","type":"Invincible","useEffect":true}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}
+∞
+Cookie0106RemoveInvincibleë
+é{"commands":[{"casterType":"Caster","count":-1,"stringValue":"Cookie0106Invincible.Invincible","targetType":"Caster","type":"RemoveAbility"}]}

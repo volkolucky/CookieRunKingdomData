@@ -1,0 +1,1095 @@
+
+í
+CakeDungeonEnemyOnStunForAttackÓ
+Î{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"from":"Enemy","invokeCaster":"Attacker","invokeTarget":"Victim","nextActionId":["CakeDungeonEnemyAttackOnStun"],"type":"Stun"}],"type":"AddTrigger"}]}
+Œ
+CakeDungeonEnemyAttackOnStun®
+•{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"AttackIndirect","useEffect":false}]}0.5
+‚
+)CakeDungeonEnemyOnResistStunStunForAttack¥
+±{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"condition":[{"targets":["Stun"],"type":"AbilityType"}],"duration":-1,"from":"Enemy","invokeCaster":"Attacker","invokeTarget":"Victim","nextActionId":["CakeDungeonEnemyAttackOnResistStun"],"type":"ResistDebuff"}],"type":"AddTrigger"}]}
+‘
+"CakeDungeonEnemyAttackOnResistStun®
+•{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"AttackIndirect","useEffect":false}]}0.3
+ˇ
+"CakeDungeonTeamIncreaseAttackPoint”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ä
+#CakeDungeonTeamIncreaseAttackPoint2”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+Å
+#CakeDungeonTeamIncreaseDefencePoint‘
+—{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseDefencePoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+ˇ
+"CakeDungeonTeamIncreaseHealthPoint”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseHealthPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+Ö
+%CakeDungeonTeamIncreaseCriticalChance÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ü
+%CakeDungeonTeamIncreaseCriticalDamage÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.35
+á
+&CakeDungeonTeamIncreaseCriticalDamage2÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.75
+•
+#CakeDungeonTeamIncreaseDamageWeightx
+v{"commands":[{"casterType":"Caster","singleValue":"$Value1","targetType":"Target","type":"IncreaseTeamDamageWeight"}]}0.05
+•
+$CakeDungeonTeamIncreaseDamageWeight2x
+v{"commands":[{"casterType":"Caster","singleValue":"$Value1","targetType":"Target","type":"IncreaseTeamDamageWeight"}]}0.1
+è
++CakeDungeonTeamHealthRecoverAfterTimePeriod⁄
+◊{"commands":[{"ability":[{"antiResist":true,"hideIcon":true,"hideText":true,"isOmitText":false,"isRatio":true,"type":"Recovery","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+Å
+!CakeDungeonIncreaseSummonLifetime÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseSummonLifetime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1.2
+É
+"CakeDungeonIncreaseSummonLifetime2÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseSummonLifetime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.25
+É
+&CakeDungeonSummonedIncreaseAttackSpeed”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2.3
+Ü
+'CakeDungeonSummonedIncreaseAttackSpeed2”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.225
+Ñ
+&CakeDungeonSummonedIncreaseAttackPoint”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}7.77
+Ñ
+'CakeDungeonSummonedIncreaseAttackPoint2”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+ˇ
+"CakeDungeonTeamIncreaseAttackSpeed”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+˛
+#CakeDungeonTeamIncreaseAttackSpeed2”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2
+ú
+0CakeDungeonTeamExtraDamagePerAttackSpeedIncrease·
+ﬁ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"ExtraDamagePerAttackSpeedIncrease","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.03
+ù
+1CakeDungeonTeamExtraDamagePerAttackSpeedIncrease2·
+ﬁ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"ExtraDamagePerAttackSpeedIncrease","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.01
+ú
+1CakeDungeonTeamExtraDamagePerAttackSpeedIncrease3·
+ﬁ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"ExtraDamagePerAttackSpeedIncrease","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+¶
+/CakeDungeonTeamIncreaseAttackSpeedPerTimePeriodË
+Â{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"maxStack":"$Value2","type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.07"20
+¶
+0CakeDungeonTeamIncreaseAttackSpeedPerTimePeriod2Ë
+Â{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"maxStack":"$Value2","type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.4"20
+ 
+ CakeDungeonTeamOnAttackForAttack•
+¢{"commands":[{"casterType":"Caster","targetType":"Caster","trigger":[{"condition":[{"isNot":true,"type":"Indirect"}],"duration":-1,"from":"AllyCookie","invokeCaster":"Attacker","invokeTarget":"Victim","nextActionId":["CakeDungeonTeamAttackOnAttack"],"type":"Attack"}],"type":"AddTrigger"}]}
+–
+CakeDungeonTeamAttackOnAttack®
+•{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"AttackIndirect","useEffect":false}]}0.15
+Ü
+%CakeDungeonEnemyEnhanceDotDamageTaken◊
+‘{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"EnhanceDotDamageTaken","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+á
+&CakeDungeonEnemyEnhanceDotDamageTaken2◊
+‘{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"EnhanceDotDamageTaken","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.4
+›
+CakeDungeonTeamShield∫
+∑{"commands":[{"ability":[{"antiResist":true,"duration":"$Value2","isRatio":true,"type":"Shield","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5"10
+Ú
+CakeDungeonTeamReduceDamageÃ
+…{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"ReduceDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.06
+Ô
+2CakeDungeonRarityCommonAttackDefenceHealthIncrease¨
+©{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRarityType":"Common","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseDefencePoint","value1":"$Value2"}],"casterType":"Caster","targetRarityType":"Common","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetRarityType":"Common","targetType":"Target","type":"AddAbility"}]}30"10*10
+È
+0CakeDungeonRarityRareAttackDefenceHealthIncrease¶
+£{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRarityType":"Rare","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseDefencePoint","value1":"$Value2"}],"casterType":"Caster","targetRarityType":"Rare","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetRarityType":"Rare","targetType":"Target","type":"AddAbility"}]}16"4.2*4.2
+◊
+.CakeDungeonCheckDefenderForIncreaseAttackPoint°
+û{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleDefender","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonDefenderIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+¡
+&CakeDungeonDefenderIncreaseAttackPointê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Defender","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+Ÿ
+/CakeDungeonCheckDefenderForIncreaseAttackPoint2¢
+ü{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleDefender","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonDefenderIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+¬
+'CakeDungeonDefenderIncreaseAttackPoint2ê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Defender","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+◊
+.CakeDungeonCheckAttackerForIncreaseAttackPoint°
+û{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleAttacker","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonAttackerIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+¡
+&CakeDungeonAttackerIncreaseAttackPointê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Attacker","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+Ÿ
+/CakeDungeonCheckAttackerForIncreaseAttackPoint2¢
+ü{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleAttacker","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonAttackerIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+¬
+'CakeDungeonAttackerIncreaseAttackPoint2ê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Attacker","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+◊
+.CakeDungeonCheckMagicianForIncreaseAttackPoint°
+û{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleMagician","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonMagicianIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+¡
+&CakeDungeonMagicianIncreaseAttackPointê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Magician","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+Ÿ
+/CakeDungeonCheckMagicianForIncreaseAttackPoint2¢
+ü{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleMagician","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonMagicianIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+¬
+'CakeDungeonMagicianIncreaseAttackPoint2ê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Magician","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+‘
+-CakeDungeonCheckShooterForIncreaseAttackPointü
+ú{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleShooter","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonShooterIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+ø
+%CakeDungeonShooterIncreaseAttackPointè
+å{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Shooter","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+÷
+.CakeDungeonCheckShooterForIncreaseAttackPoint2†
+ù{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleShooter","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonShooterIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+¿
+&CakeDungeonShooterIncreaseAttackPoint2è
+å{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Shooter","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+◊
+.CakeDungeonCheckAssassinForIncreaseAttackPoint°
+û{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleAssassin","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonAssassinIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+¡
+&CakeDungeonAssassinIncreaseAttackPointê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Assassin","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+Ÿ
+/CakeDungeonCheckAssassinForIncreaseAttackPoint2¢
+ü{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleAssassin","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonAssassinIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+¬
+'CakeDungeonAssassinIncreaseAttackPoint2ê
+ç{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Assassin","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+—
+,CakeDungeonCheckBomberForIncreaseAttackPointù
+ö{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleBomber","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonBomberIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+Ω
+$CakeDungeonBomberIncreaseAttackPointé
+ã{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Bomber","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+”
+-CakeDungeonCheckBomberForIncreaseAttackPoint2û
+õ{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleBomber","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonBomberIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+æ
+%CakeDungeonBomberIncreaseAttackPoint2é
+ã{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Bomber","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+—
+,CakeDungeonCheckHealerForIncreaseAttackPointù
+ö{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleHealer","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonHealerIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+Ω
+$CakeDungeonHealerIncreaseAttackPointé
+ã{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Healer","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+”
+-CakeDungeonCheckHealerForIncreaseAttackPoint2û
+õ{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleHealer","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonHealerIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+æ
+%CakeDungeonHealerIncreaseAttackPoint2é
+ã{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Healer","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+⁄
+/CakeDungeonCheckSupporterForIncreaseAttackPoint£
+†{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleSupporter","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonSupporterIncreaseAttackPoint"]}],"targetType":"Target","type":"Selector"}]}2
+√
+'CakeDungeonSupporterIncreaseAttackPointë
+é{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Supporter","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.54
+‹
+0CakeDungeonCheckSupporterForIncreaseAttackPoint2§
+°{"commands":[{"casterType":"Caster","selector":[{"condition":{"targetType":"Caster","type":"TeamRoleSupporter","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonSupporterIncreaseAttackPoint2"]}],"targetType":"Target","type":"Selector"}]}2
+ƒ
+(CakeDungeonSupporterIncreaseAttackPoint2ë
+é{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Supporter","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.75
+˘
+CakeDungeonTeamDecreaseCooltime–
+Õ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"DecreaseCooltime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+í
+/CakeDungeonAssassinIncreaseCriticalChanceDamage”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Assassin","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Assassin","targetType":"Target","type":"AddAbility"}]}0.3"0.75
+ê
+*CakeDungeonTeamIncreaseAttackPointAbsolute€
+ÿ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPointAbsolute","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3800
+ì
++CakeDungeonTeamincreaseDefencePointAbsolute‹
+Ÿ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseDefencePointAbsolute","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}12000
+ë
+*CakeDungeonTeamincreaseHealthPointAbsolute€
+ÿ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseHealthPointAbsolute","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}25000
+à
+CakeDungeonSummonﬁ
+€{"commands":[{"casterType":"Caster","search":[{"conditionType":"Position_TeamBack","conditionValues":[],"rangeOffset":[0,0,0],"rangeSize":[],"rangeType":"None","scopeType":"Ally"}],"summon":[{"attackPointRate":"$Value1","canSeveral":false,"characterStatDataId":1380102,"defencePointRate":"$Value2","duration":"$Value4","healthPointRate":"$Value3","offset":{"X":0,"Y":0,"Z":0},"tag":"CakeDungeon","teamOffset":{"X":0,"Y":-3.75,"Z":0}}],"targetType":"Target","type":"Summon"}]}0.6"0.3*0.32120
+ô
+CakeDungeonMeteoÑ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010002,"skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}
+Ü
+)CakeDungeonTeamIncreaseAttackPointUpgrade”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+Å
+&CakeDungeonTeamDecreaseCooltimeUpgrade–
+Õ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"DecreaseCooltime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.05
+‰
+CakeDungeonTeamShieldUpgrade∫
+∑{"commands":[{"ability":[{"antiResist":true,"duration":"$Value2","isRatio":true,"type":"Shield","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.05"5
+å
+,CakeDungeonTeamIncreaseCriticalChanceUpgrade÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+å
+,CakeDungeonTeamIncreaseCriticalDamageUpgrade÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+Ü
+)CakeDungeonTeamIncreaseAttackSpeedUpgrade”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+Æ
+(CakeDungeonTeamIncreaseFireAttackUpgrade¸
+˘{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Fire","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+ß
+!CakeDungeonTeamIncreaseFireAttack¸
+˘{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Fire","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+´
+#CakeDungeonTeamIncreasePoisonAttack˛
+˚{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Poison","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+©
+"CakeDungeonTeamIncreaseLightAttack˝
+˙{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Light","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+€
+!CakeDungeonCheckCommonCookieCount¶
+£{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamRarityCommon","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonCommonCookieBuffLevel5"]},{"condition":{"type":"TeamRarityCommon","valueGreater":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonCommonCookieBuffLevel4"]},{"condition":{"type":"TeamRarityCommon","valueGreater":"$Value3"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonCommonCookieBuffLevel3"]},{"condition":{"type":"TeamRarityCommon","valueGreater":"$Value4"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonCommonCookieBuffLevel2"]},{"condition":{"type":"TeamRarityCommon","valueGreater":"$Value5"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonCommonCookieBuffLevel1"]}],"targetType":"Target","type":"Selector"}]}5"4*322:1
+Ù
+!CakeDungeonCommonCookieBuffLevel5ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}3.5"3.5
+Ù
+!CakeDungeonCommonCookieBuffLevel4ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}2.8"2.8
+Ù
+!CakeDungeonCommonCookieBuffLevel3ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}2.1"2.1
+Ù
+!CakeDungeonCommonCookieBuffLevel2ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}1.4"1.4
+Ù
+!CakeDungeonCommonCookieBuffLevel1ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.7"0.7
+≈
+CakeDungeonCheckRareCookieCountí
+è{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamRarityRare","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRareCookieBuffLevel5"]},{"condition":{"type":"TeamRarityRare","valueGreater":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRareCookieBuffLevel4"]},{"condition":{"type":"TeamRarityRare","valueGreater":"$Value3"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRareCookieBuffLevel3"]},{"condition":{"type":"TeamRarityRare","valueGreater":"$Value4"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRareCookieBuffLevel2"]},{"condition":{"type":"TeamRarityRare","valueGreater":"$Value5"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRareCookieBuffLevel1"]}],"targetType":"Target","type":"Selector"}]}5"4*322:1
+Ú
+CakeDungeonRareCookieBuffLevel5ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}2.5"2.5
+Ó
+CakeDungeonRareCookieBuffLevel4ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}2"2
+Ú
+CakeDungeonRareCookieBuffLevel3ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}1.5"1.5
+Ó
+CakeDungeonRareCookieBuffLevel2ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}1"1
+Ú
+CakeDungeonRareCookieBuffLevel1ƒ
+¡{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"CriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.5"0.5
+≈
+CakeDungeonCheckEpicCookieCountí
+è{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamRarityEpic","valueGreater":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonEpicCookieBuffLevel5"]},{"condition":{"type":"TeamRarityEpic","valueGreater":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonEpicCookieBuffLevel4"]},{"condition":{"type":"TeamRarityEpic","valueGreater":"$Value3"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonEpicCookieBuffLevel3"]},{"condition":{"type":"TeamRarityEpic","valueGreater":"$Value4"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonEpicCookieBuffLevel2"]},{"condition":{"type":"TeamRarityEpic","valueGreater":"$Value5"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonEpicCookieBuffLevel1"]}],"targetType":"Target","type":"Selector"}]}5"4*322:1
+ñ
+CakeDungeonEpicCookieBuffLevel5‡
+›{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"DefencePoint","type":"IncreaseDefencePoint","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"HealthPoint","type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.15"0.25*0.25
+î
+CakeDungeonEpicCookieBuffLevel4‡
+›{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"DefencePoint","type":"IncreaseDefencePoint","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"HealthPoint","type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.12"0.2*0.2
+ñ
+CakeDungeonEpicCookieBuffLevel3‡
+›{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"DefencePoint","type":"IncreaseDefencePoint","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"HealthPoint","type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.09"0.15*0.15
+î
+CakeDungeonEpicCookieBuffLevel2‡
+›{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"DefencePoint","type":"IncreaseDefencePoint","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"HealthPoint","type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.06"0.1*0.1
+ñ
+CakeDungeonEpicCookieBuffLevel1‡
+›{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"DefencePoint","type":"IncreaseDefencePoint","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"tag":"HealthPoint","type":"IncreaseHealthPoint","value1":"$Value3"}],"casterType":"Caster","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.03"0.05*0.05
+˝
+CakeDungeonEnhanceDamageToBoss’
+“{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"EnhanceDamageToBoss","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+∆
+,CakeDungeonImmuneToDebuffIncreaseAttackPointÑ
+Å{"commands":[{"ability":[{"duration":"$Value1","maxStack":1,"resetOnStack":true,"type":"ImmuneToDebuff"},{"duration":"$Value3","type":"IncreaseAttackPoint","value1":"$Value2"},{"duration":"$Value1","tag":"ResistKnockback","type":"ResistKnockback"},{"duration":"$Value1","tag":"ResistAirborne","type":"ResistAirborne"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9999"0.2*9999
+É
+,CakeDungeonIncreaseSummonLifetimeAttackPoint 
+«{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseSummonLifetime","value1":"$Value1"},{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1"3.5
+±
+CakeDungeonTeamFixedDamageí
+è{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"condition":[{"isNot":true,"type":"Indirect"}],"duration":-1,"from":"Me","invokeCaster":"Attacker","invokeTarget":"Victim","isPassive":true,"nextActionId":["CakeDungeonTeamInvokeFixedDamage"],"type":"Attack"},{"condition":[{"type":"Dot"},{"isNot":true,"type":"Indirect"}],"duration":-1,"from":"Me","invokeCaster":"Attacker","invokeTarget":"Victim","isPassive":true,"nextActionId":["CakeDungeonTeamInvokeFixedDamage"],"type":"Attack"}],"type":"AddTrigger"}]}
+ﬂ
+ CakeDungeonTeamInvokeFixedDamageµ
+≤{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","damageType":"FixedDamage","type":"ActionDamage"}],"casterType":"Caster","targetType":"Target","type":"AttackIndirect"}]}0.1
+¢
+CakeDungeonLightingStrikeÑ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010018,"skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}
+Ω
+0CakeDungeonDecreaseCooltimeOnNormalAttackTriggerà
+Ö{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"condition":[{"isNot":true,"type":"Skill"},{"isNot":true,"type":"Indirect"}],"duration":-1,"from":"Me","invokeCaster":"Caster","invokeTarget":"Attacker","isPassive":true,"maxStack":1,"nextActionId":["CakeDungeonDecreaseCooltimeOnNormalAttack"],"resetOnStack":true,"tag":"Attack","type":"Attack"}],"type":"AddTrigger"}]}
+≤
+)CakeDungeonDecreaseCooltimeOnNormalAttack{
+y{"commands":[{"casterType":"Caster","singleValue":"$Value1","targetType":"Target","type":"DecreaseActiveSkillCooltime"}]}0.5*0.5
+¢
+CakeDungeonFrenzyˆ
+Û{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":"$Value5","maxStack":-1,"type":"Frenzy","value1":"$Value1","value2":"$Value2","value3":"$Value3","value4":"$Value4"}],"casterType":"Caster","search":[{"conditionType":"Character_AttackPoint_Highest","conditionValues":[1],"scopeType":"AllyCookie"}],"targetType":"Target","type":"AddAbility"}]}1"0.5*0.220:9999
+§
+CakeDungeonShopCookie0154Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101002001,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+ñ
+CakeDungeonShopCookie0154BuffË
+Â{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}7"0.15*1
+á
+CakeDungeonShopCookie0574È
+Ê{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101002105,"skillLevel":40}],"targetType":"None","type":"PlaySubSkill"},{"stringValue":"event:/se/battle/battle_system/treasure_epic_16_activate","type":"PlayEventSound"}]}
+§
+CakeDungeonShopCookie0589Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101002507,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+§
+CakeDungeonShopCookie0581Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101002603,"skillLevel":40}],"targetType":"None","type":"PlaySubSkill"}]}
+»
+CakeDungeonShopCookie0143™
+ß{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1014302,"skillLevel":50},{"skillId":101002705,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0528Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1052802,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0513Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010031,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+Ü
+CakeDungeonShopCookie0046Ë
+Â{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1004602,"skillLevel":50},{"skillId":100460201,"skillLevel":50},{"skillId":100460202,"skillLevel":50},{"skillId":100460203,"skillLevel":50},{"skillId":100460204,"skillLevel":50},{"skillId":100460205,"skillLevel":50},{"skillId":101003206,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+»
+CakeDungeonShopCookie0126™
+ß{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1012602,"skillLevel":50},{"skillId":101003302,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+ 
+CakeDungeonShopCookie0529¨
+©{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101003401,"skillLevel":50},{"skillId":101003405,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0567Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010041,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+§
+CakeDungeonShopCookie0063Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101004201,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0523Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010043,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0594Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010045,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+®
+CakeDungeonShopCookie0594BuffÜ
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101004501,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+»
+CakeDungeonShopCookie0614™
+ß{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1061402,"skillLevel":50},{"skillId":101004802,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0587Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010072,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+§
+CakeDungeonShopCookie0103Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101005401,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+§
+CakeDungeonShopCookie0059Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101006601,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0055Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010067,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0027Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010068,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+…
+CakeDungeonCookie0063Heal£
+†{"commands":[{"ability":[{"isRatio":false,"tag":"Heal","type":"Recovery","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2206
+§
+CakeDungeonShopCookie0598Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101004401,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+¢
+CakeDungeonShopCookie0539Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010070,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+§
+CakeDungeonShopCookie0576Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101007701,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+‹
+CakeDungeonShopCookie053901ú
+ô{"commands":[{"casterType":"Caster","summon":[{"attackPointRate":"$Value1","canSeveral":false,"characterStatDataId":1305391,"defencePointRate":"$Value2","duration":"$Value4","healthPointRate":"$Value3","tactics":{"locationType":"Line","offset":{"X":1,"Y":0,"Z":0},"repeatMax":"$Value6","repeatType":"CooldownReductionRate","repeatValue":"$Value5"},"tag":"Cookie0539"}],"targetType":"Caster","type":"Summon"}]}0.75"1.79*1.18213:0.181B4
+é
+CakeDungeonCookie0063DotHeal›
+⁄{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value4","resetOnStack":true,"tick":"$Value2","type":"RecoveryOverTime","value1":"$Value3"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}5"1*0.22121
+‚
+CakeDungeonCookie0598Healº
+π{"commands":[{"ability":[{"isRatio":false,"tag":"Heal","type":"Recovery","value1":"$Value1"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddAbility"}]}0.9013
+å
+CakeDungeonCookie0567Buff„
+‡{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"type":"DecreaseDebuff","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}7"0.2*1
+Ê
+CakeDungeonCookie0059AddAbility°
+û{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value7","resetOnStack":true,"tag":"CriticalChance","type":"IncreaseCriticalChance","value1":"$Value2"},{"duration":"$Value1","maxStack":"$Value7","resetOnStack":true,"tag":"AttackPoint","type":"IncreaseAttackPoint","value1":"$Value3"},{"duration":"$Value4","isRatio":false,"maxStack":"$Value7","resetOnStack":true,"tag":"Heal","tick":"$Value5","type":"RecoveryOverTime","value1":"$Value6"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddAbility"}]}10"0.15*0.11525:1B0.058J2
+ÿ
+CakeDungeonCookie0589Buff¢
+ü{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"tag":"CriticalDamage","targetElement":"Earth","type":"IncreaseCriticalDamage","value1":"$Value2"},{"duration":"$Value1","maxStack":"$Value5","resetOnStack":true,"targetElement":"Earth","type":"IncreaseAttackPoint","value1":"$Value4"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddAbility"}]}10"0.075*220.125:2
+≤
+CakeDungeonCookie0143AddAbilityÇ
+ˇ{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"tag":"CriticalChance","type":"IncreaseCriticalChance","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddAbility"}]}8"0.25*2
+ÿ
++CakeDungeonCookie0587IncreaseCriticalDamageö
+ó{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"tag":"CriticalDamage","targetElement":"Earth","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddAbility"}]}12"0.225*1
+ı
+CakeDungeonCookie0587TargetBuff—
+Œ{"commands":[{"casterType":"Origin","search":[{"scopeType":"Friends","targetActionTag":"Cookie0507CoffinInit","targetCounterType":"Trigger"},{"conditionType":"Character_AttackPointWithAbility_Highest","conditionValues":[1],"scopeType":"FriendsCookie"}],"stringValue":"Cookie0587Guardian","targetType":"Origin","type":"InvokeAction"}]}
+”
+$CakeDungeonCookie0581SpicyRockSpirit¶
+£{"commands":[{"abilityGroup":[{"ability":{"duration":"$Value1","resetOnStack":true,"tag":"Main"},"group":[{"trigger":[{"condition":[{"type":"Critical"},{"isNot":true,"type":"Indirect"}],"from":"Me","invokeCaster":"Owner","invokeTarget":"Victim","nextActionId":["Cookie0581SpicyRockSpiritStack"],"tag":"CriticalAttack","type":"Attack"},{"condition":[{"targets":["Overcurrent"],"type":"Dot"},{"isNot":true,"type":"Indirect"}],"from":"Me","invokeCaster":"Owner","invokeTarget":"Victim","nextActionId":["Cookie0581SpicyRockSpiritStack"],"tag":"Overcurrent","type":"Attack"},{"condition":[{"type":"Critical"},{"targets":["Overcurrent"],"type":"Dot"},{"isNot":true,"type":"Indirect"}],"from":"Me","invokeCaster":"Owner","invokeTarget":"Victim","nextActionId":["Cookie0581SpicyRockSpiritStack"],"tag":"CriticalOvercurrent","type":"Attack"}]}]}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddBuffGroup"}]}15
+Ã
+CakeDungeonCookie0539AddAbilityî
+ë{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value4","resetOnStack":true,"tag":"CriticalChance","type":"IncreaseCriticalChance","value1":"$Value2"},{"duration":"$Value1","maxStack":"$Value4","resetOnStack":true,"tag":"IncreaseCriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value3"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Target","type":"AddAbility"}]}17"0.165*0.1322
+§
+CakeDungeonShopCookie0579Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101007801,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+È
+CakeDungeonTacticSkill1¡
+æ{"commands":[{"casterType":"Caster","targetType":"Caster","teamAbility":[{"durationPolicy":"Instant","id":"$Value1","reapplyPolicy":"New","type":"AddTacticSkill"}],"type":"AddTeamAbility"}]}
+1090308939
+È
+CakeDungeonTacticSkill2¡
+æ{"commands":[{"casterType":"Caster","targetType":"Caster","teamAbility":[{"durationPolicy":"Instant","id":"$Value1","reapplyPolicy":"New","type":"AddTacticSkill"}],"type":"AddTeamAbility"}]}
+2001458625
+È
+CakeDungeonTacticSkill3¡
+æ{"commands":[{"casterType":"Caster","targetType":"Caster","teamAbility":[{"durationPolicy":"Instant","id":"$Value1","reapplyPolicy":"New","type":"AddTacticSkill"}],"type":"AddTeamAbility"}]}
+1771863587
+È
+CakeDungeonTacticSkill4¡
+æ{"commands":[{"casterType":"Caster","targetType":"Caster","teamAbility":[{"durationPolicy":"Instant","id":"$Value1","reapplyPolicy":"New","type":"AddTacticSkill"}],"type":"AddTeamAbility"}]}
+1874865359
+È
+CakeDungeonTacticSkill5¡
+æ{"commands":[{"casterType":"Caster","targetType":"Caster","teamAbility":[{"durationPolicy":"Instant","id":"$Value1","reapplyPolicy":"New","type":"AddTacticSkill"}],"type":"AddTeamAbility"}]}
+1962912786
+Ÿ
+CakeDungeonSummonedAngelCookie®
+•{"commands":[{"casterType":"Caster","search":[{"conditionType":"Position_TeamBack","conditionValues":[],"rangeOffset":[0,0,0],"rangeSize":[],"rangeType":"None","scopeType":"Ally"}],"summon":[{"canSeveral":false,"characterStatDataId":1380103,"duration":"$Value1","grade":"$Value3","level":"$Value2","offset":{"X":0,"Y":-3.75,"Z":0},"teamOffset":{"X":0,"Y":-3.75,"Z":0}}],"targetType":"Target","type":"SummonWithOwnStat"}]}9999"80*10
+€
+CakeDungeonSummonedDevilCookie™
+ß{"commands":[{"casterType":"Caster","search":[{"conditionType":"Position_TeamBack","conditionValues":[],"rangeOffset":[0,0,0],"rangeSize":[],"rangeType":"None","scopeType":"Ally"}],"summon":[{"canSeveral":false,"characterStatDataId":1380104,"duration":"$Value1","grade":"$Value3","level":"$Value2","offset":{"X":-1,"Y":-3.75,"Z":0},"teamOffset":{"X":-1,"Y":-3.75,"Z":0}}],"targetType":"Target","type":"SummonWithOwnStat"}]}9999"80*10
+¯
+,CakeDungeonTeamReflectDamageRatioHealthPoint¡
+æ{"commands":[{"ability":[{"duration":9999,"tag":"ReflectDamageAddDebuffOnUnderAttack","type":"Reflect","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.05
+¡
+CakeDungeonSummonedm90028î
+ë{"commands":[{"casterType":"Caster","search":[{"conditionType":"Position_TeamFront","conditionValues":[],"rangeOffset":[0,0,0],"rangeSize":[],"rangeType":"None","scopeType":"Ally"}],"summon":[{"canSeveral":false,"characterStatDataId":1390028,"duration":"$Value1","grade":"$Value3","level":"$Value2","tactics":{"locationType":"Line","offset":{"X":1,"Y":0,"Z":0},"repeatStart":"$Value4","repeatType":"None"},"teamOffset":{"X":0,"Y":-1,"Z":0},"teamOffsetType":"BackmostCookieYZ"}],"targetType":"Target","type":"SummonWithOwnStat"}]}-1"80*1022
+µ
+(CakeDungeonTeamIncreaseElectricityAttackÉ
+Ä{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Electricity","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+ß
+!CakeDungeonTeamIncreaseIronAttack¸
+˘{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Iron","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+©
+"CakeDungeonTeamIncreaseEarthAttack˝
+˙{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Earth","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ø
+%CakeDungeonTeamIncreaseDarknessAttackÄ
+˝{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Darkness","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+©
+"CakeDungeonTeamIncreaseWaterAttack˝
+˙{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Water","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+•
+ CakeDungeonTeamIncreaseIceAttack˚
+¯{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Ice","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+ß
+!CakeDungeonTeamIncreaseWindAttack¸
+˘{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"hideIcon":true,"hideText":true,"targetElement":"Wind","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+ô
+Cakedungeon_IronElementWeaknessÏ
+È{"commands":[{"ability":[{"antiResist":true,"category":"Others","duration":"$Value1","maxStack":1,"targetElement":"Iron","type":"ElementWeakness","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"3
+√
++Cakedungeon_IronPartsReduceDamageExceptIroné
+ã{"commands":[{"ability":[{"antiResist":true,"duration":9999,"elementOperatorType":"Except","hideText":true,"tag":"Effect","targetElement":"Iron","type":"ReduceDamageNoPenetration","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.8
+§
+CakeDungeonShopCookie0628Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101008101,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+§
+CakeDungeonShopCookie0597Ü
+É{"commands":[{"casterType":"Caster","subSkill":[{"skillId":101008201,"skillLevel":50}],"targetType":"None","type":"PlaySubSkill"}]}
+—
+CakeDungeonRandomCookieEffectØ
+¨{"commands":[{"casterType":"Caster","targetType":"Caster","trigger":[{"duration":-1,"tag":"VisualEffect","type":"None","visualEffectId":[139007005]}],"type":"AddTrigger"}]}
+≈
+ CakeDungeonRandomCookieSynergy01î
+ë{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Fire","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+ﬁ
+ CakeDungeonRandomCookieSynergy02∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseSummonLifetime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3
+l
+ CakeDungeonRandomCookieSynergy03<
+:{"commands":[{"id":"$Value1","type":"ShowCommentDialog"}]}
+1184511166
+â
+ CakeDungeonRandomCookieSynergy04ﬁ
+€{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Shooter","targetType":"Target","type":"AddAbility"}]}7.77
+Ú
+ CakeDungeonRandomCookieSynergy05Õ
+ {"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Electricity","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+é
+ CakeDungeonRandomCookieSynergy06‡
+›{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Darkness","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"5
+©
+ CakeDungeonRandomCookieSynergy07Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1390082,"skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}
+ˆ
+ CakeDungeonRandomCookieSynergy08≈
+¬{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"type":"IncreaseCriticalChance","value1":"$Value1"},{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Defender","targetType":"Target","type":"AddAbility"}]}0.55"3.33
+å
+ CakeDungeonRandomCookieSynergy09ﬁ
+€{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Poison","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"5
+â
+ CakeDungeonRandomCookieSynergy10€
+ÿ{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Ice","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"5
+Ï
+ CakeDungeonRandomCookieSynergy11«
+ƒ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Light","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+ä
+ CakeDungeonRandomCookieSynergy12ﬂ
+‹{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Magician","targetType":"Target","type":"AddAbility"}]}7.77
+ı
+ CakeDungeonRandomCookieSynergy13ƒ
+¡{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"type":"IncreaseCriticalChance","value1":"$Value1"},{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Shooter","targetType":"Target","type":"AddAbility"}]}0.55"3.33
+ä
+ CakeDungeonRandomCookieSynergy14‹
+Ÿ{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Wind","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"5
+∆
+ CakeDungeonRandomCookieSynergy15ï
+í{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Earth","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+¢
+ CakeDungeonRandomCookieSynergy16Ù
+Ò{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":"$Value3","tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Defender","targetType":"Target","type":"AddAbility"}]}"7.77*1
+Î
+ CakeDungeonRandomCookieSynergy17∆
+√{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Fire","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+≈
+ CakeDungeonRandomCookieSynergy18î
+ë{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Wind","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+Ô
+ CakeDungeonRandomCookieSynergy19 
+«{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Darkness","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+ˆ
+ CakeDungeonRandomCookieSynergy20≈
+¬{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"type":"IncreaseCriticalChance","value1":"$Value1"},{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Magician","targetType":"Target","type":"AddAbility"}]}0.55"3.33
+Ï
+ CakeDungeonRandomCookieSynergy21«
+ƒ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Water","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+ã
+ CakeDungeonRandomCookieSynergy22›
+⁄{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Water","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9998"5
+ç
+ CakeDungeonRandomCookieSynergy23‹
+Ÿ{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Iron","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9998"5*1
+ä
+ CakeDungeonRandomCookieSynergy25‹
+Ÿ{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Fire","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9998"5
+ë
+ CakeDungeonRandomCookieSynergy26„
+‡{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Electricity","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9998"5
+ﬁ
+ CakeDungeonRandomCookieSynergy27≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3.33
+⁄
+ CakeDungeonRandomCookieSynergy28Ø
+¨{"commands":[{"ability":[{"duration":"$Value1","maxStack":1,"resetOnStack":true,"type":"ImmuneToDebuff"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9999
+ˆ
+ CakeDungeonRandomCookieSynergy29≈
+¬{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"type":"IncreaseCriticalChance","value1":"$Value1"},{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Attacker","targetType":"Target","type":"AddAbility"}]}0.55"3.33
+«
+ CakeDungeonRandomCookieSynergy30ñ
+ì{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Poison","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+…
+ CakeDungeonRandomCookieSynergy31ò
+ï{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Darkness","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+≈
+ CakeDungeonRandomCookieSynergy32î
+ë{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Iron","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+õ
+ CakeDungeonRandomCookieSynergy33ˆ
+Û{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"from":"AllySummoned","invokeCaster":"Invoker","invokeTarget":"Invoker","nextActionId":["CakeDungeonAttackOnDieSummoned"],"type":"Die"}],"type":"AddTrigger"}]}
+ã
+ CakeDungeonRandomCookieSynergy34›
+⁄{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Light","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"5
+ä
+ CakeDungeonRandomCookieSynergy35ﬂ
+‹{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Assassin","targetType":"Target","type":"AddAbility"}]}7.77
+∆
+ CakeDungeonRandomCookieSynergy36ï
+í{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Water","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+Î
+ CakeDungeonRandomCookieSynergy37∆
+√{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Iron","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+¯
+ CakeDungeonRandomCookieSynergy38–
+Õ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"DecreaseCooltime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3
+ƒ
+ CakeDungeonRandomCookieSynergy39ì
+ê{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Ice","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+©
+ CakeDungeonRandomCookieSynergy40Ñ
+Å{"commands":[{"casterType":"Caster","subSkill":[{"skillId":1010090,"skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}
+ä
+ CakeDungeonRandomCookieSynergy41ﬂ
+‹{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Attacker","targetType":"Target","type":"AddAbility"}]}7.77
+Ó
+ CakeDungeonRandomCookieSynergy42√
+¿{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}7.77
+∆
+ CakeDungeonRandomCookieSynergy43ï
+í{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Light","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+Ì
+ CakeDungeonRandomCookieSynergy44»
+≈{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Poison","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+Ä
+ CakeDungeonRandomCookieSynergy45’
+“{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"EnhanceDamageToBoss","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9.99
+ﬂ
+ CakeDungeonRandomCookieSynergy46∑
+¥{"commands":[{"ability":[{"antiResist":true,"duration":999999,"type":"EnhanceDotDamageTaken","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2
+Ï
+ CakeDungeonRandomCookieSynergy47«
+ƒ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Earth","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+ã
+ CakeDungeonRandomCookieSynergy48›
+⁄{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Earth","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9998"5
+∞
+ CakeDungeonRandomCookieSynergy49ã
+à{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"condition":[{"isNot":true,"type":"Skill"},{"isNot":true,"type":"Indirect"}],"duration":-1,"from":"Me","invokeCaster":"Caster","invokeTarget":"Attacker","isPassive":true,"maxStack":1,"nextActionId":["CakeDungeonRandomCookieSynergy49NormalAttack"],"resetOnStack":true,"tag":"Attack","type":"Attack"}],"type":"AddTrigger"}]}
+∆
+ CakeDungeonRandomCookieSynergy50ï
+í{"commands":[{"ability":[{"category":"Buff","duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Grass","type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+Ï
+ CakeDungeonRandomCookieSynergy51«
+ƒ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Grass","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+Ú
+ CakeDungeonRandomCookieSynergy52«
+ƒ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Grass","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.05
+»
+ CakeDungeonRandomCookieSynergy53î
+ë{"commands":[{"casterType":"Caster","search":[{"conditionType":"Position_TeamFront","conditionValues":[],"rangeOffset":[0,0,0],"rangeSize":[],"rangeType":"None","scopeType":"Ally"}],"summon":[{"canSeveral":false,"characterStatDataId":1390028,"duration":"$Value1","grade":"$Value3","level":"$Value2","tactics":{"locationType":"Line","offset":{"X":1,"Y":0,"Z":0},"repeatStart":"$Value4","repeatType":"None"},"teamOffset":{"X":0,"Y":-1,"Z":0},"teamOffsetType":"BackmostCookieYZ"}],"targetType":"Target","type":"SummonWithOwnStat"}]}-1"80*1022
+±
+ CakeDungeonRandomCookieSynergy54Ä
+˝{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"targetElement":"Grass","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}9998"3*1
+Â
+ CakeDungeonRandomCookieSynergy55¿
+Ω{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"condition":[{"targets":["Stun"],"type":"AbilityType"}],"duration":-1,"from":"Enemy","invokeCaster":"Attacker","invokeTarget":"Victim","nextActionId":["CakeDungeonRandomCookieEnemyAttackOnResistStun"],"type":"ResistDebuff"}],"type":"AddTrigger"}]}
+à
+ CakeDungeonRandomCookieSynergy56›
+⁄{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Bomber","targetType":"Target","type":"AddAbility"}]}7.77
+à
+ CakeDungeonRandomCookieSynergy57›
+⁄{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Healer","targetType":"Target","type":"AddAbility"}]}7.77
+ã
+ CakeDungeonRandomCookieSynergy58‡
+›{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Warrior","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Supporter","targetType":"Target","type":"AddAbility"}]}7.77
+·
+ CakeDungeonRandomCookieSynergy59∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3.33
+⁄
+ CakeDungeonRandomCookieSynergy60©
+¶{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalChance","value1":"$Value1"},{"antiResist":true,"duration":9999,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Assassin","targetType":"Target","type":"AddAbility"}]}0.55"3.33
+ã
+ CakeDungeonRandomCookieSynergy61›
+⁄{"commands":[{"ability":[{"antiResist":true,"category":"Buff","duration":9999,"targetElement":"Grass","type":"IncreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9998"5
+ø
+ CakeDungeonRandomCookieSynergy62é
+ã{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCookieSynergy62GroupBuff"]}],"targetType":"Target","type":"Selector"}]}
+1759078288
+ø
+ CakeDungeonRandomCookieSynergy63é
+ã{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCookieSynergy63GroupBuff"]}],"targetType":"Target","type":"Selector"}]}
+1990074287
+ø
+ CakeDungeonRandomCookieSynergy64é
+ã{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCookieSynergy64GroupBuff"]}],"targetType":"Target","type":"Selector"}]}
+1990074287
+Î
+ CakeDungeonRandomCookieSynergy65∆
+√{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"targetElement":"Wind","type":"OverrideAttackElement"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+Ô
+ CakeDungeonRandomCookieSynergy66ƒ
+¡{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"Reric","type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2.22
+¿
+ CakeDungeonRandomCookieSynergy67õ
+ò{"commands":[{"casterType":"OriginOpponentMasterCharacter","subSkill":[{"skillId":1390084,"skillLevel":-1}],"targetType":"None","type":"PlaySubSkill"}]}
+ø
+ CakeDungeonRandomCookieSynergy68é
+ã{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCookieSynergy68GroupBuff"]}],"targetType":"Target","type":"Selector"}]}
+2090422588
+ø
+ CakeDungeonRandomCookieSynergy69é
+ã{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCookieSynergy69GroupBuff"]}],"targetType":"Target","type":"Selector"}]}
+2090422588
+ø
+ CakeDungeonRandomCookieSynergy70é
+ã{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TeamAllCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCookieSynergy70GroupBuff"]}],"targetType":"Target","type":"Selector"}]}
+1734529094
+ﬁ
+ CakeDungeonRandomCookieSynergy71¥
+±{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"DecreaseDefencePoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3.5
+ÿ
+ CakeDungeonRandomCookieSynergy72ß
+§{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalChance","value1":"$Value1"},{"antiResist":true,"duration":9999,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetRoleType":"Bomber","targetType":"Target","type":"AddAbility"}]}0.55"3.33
+¶
+(CakeDungeonRandomCookieSynergy67WeaknessÌ
+Í{"commands":[{"ability":[{"antiResist":true,"category":"Others","duration":"$Value1","maxStack":1,"targetElement":"Water","type":"ElementWeakness","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"0.25
+ﬂ
+.CakeDungeonRandomCookieEnemyAttackOnResistStun®
+•{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"AttackIndirect","useEffect":false}]}20
+˘
+)CakeDungeonRandomCookieSynergy62GroupBuff≈
+¬{"commands":[{"ability":[{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}5.55
+Ë
+)CakeDungeonRandomCookieSynergy63GroupBuff≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}11.11
+˘
+)CakeDungeonRandomCookieSynergy64GroupBuff≈
+¬{"commands":[{"ability":[{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}5.55
+˘
+)CakeDungeonRandomCookieSynergy68GroupBuff≈
+¬{"commands":[{"ability":[{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}5.55
+Á
+)CakeDungeonRandomCookieSynergy69GroupBuff≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}7.77
+Á
+)CakeDungeonRandomCookieSynergy70GroupBuff≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}7.77
+⁄
+CakeDungeonRandomCookieEffect01≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseHealthPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1
+’
+CakeDungeonRandomCookieEffect02¨
+©{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"ReduceDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Î
+CakeDungeonRandomCookieEffect03¬
+ø{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseSkillPenetrateReduceDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ÿ
+CakeDungeonRandomCookieEffect04∞
+≠{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"DecreaseCooltime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+º
+CakeDungeonRandomCookieEffect05ò
+ï{"commands":[{"ability":[{"duration":9999,"tag":"ResistStun","type":"ResistStun"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+Ç
+CakeDungeonRandomCookieEffect06ÿ
+’{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"StealLifeOnSkillAttack","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.05
+Ç
+CakeDungeonRandomCookieEffect07‘
+—{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseDefencePoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5"0.5
+á
+CakeDungeonRandomCookieEffect08Ÿ
+÷{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseCriticalDamage","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseCriticalChance","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.8"0.4
+Ç
+CakeDungeonRandomCookieEffect09÷
+”{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseAttackPoint","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseSummonLifetime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.6"1
+–
+CakeDungeonRandomCookieEffect10ü
+ú{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"isRatio":true,"maxStack":-1,"tick":"$Value2","type":"RecoveryOverTime","value1":"$Value3"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"isRatio":true,"maxStack":-1,"type":"DecreaseHealthPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5"5*0.5
+Ä
+CakeDungeonRandomCookieEffect11‘
+—{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseHealthPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseDefencePoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1"0.6
+Ñ
+CakeDungeonRandomCookieEffect12÷
+”{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseCriticalChance","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseAttackSpeed","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.4"0.2
+Å
+CakeDungeonRandomCookieEffect13”
+–{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseAttackSpeed","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.4"0.5
+Å
+CakeDungeonRandomCookieEffect14”
+–{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseAttackPoint","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseAttackSpeed","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5"0.4
+í
+CakeDungeonRandomCookieEffect15·
+ﬁ{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"maxStack":-1,"type":"DecreaseCooltime","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseMoveSpeed","value1":"$Value2"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseMass","value1":"$Value3"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2"0.3*1
+Ñ
+CakeDungeonRandomCookieEffect16÷
+”{"commands":[{"ability":[{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"IncreaseSummonLifetime","value1":"$Value1"},{"antiReduceEffect":true,"antiResist":true,"duration":9999,"maxStack":-1,"type":"DecreaseAttackPoint","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.6"0.9
+‹
+CakeDungeonRandomCookieEffect17µ
+≤{"commands":[{"ability":[{"antiResist":true,"duration":999999,"type":"EnhanceDamageToBoss","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1
+‹
+CakeDungeonRandomCookieEffect18≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1.2
+≥
+CakeDungeonRandomCookieEffect19Ö
+Ç{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseMoveSpeed","value1":"$Value1"},{"antiResist":true,"duration":9999,"type":"IncreaseAttackSpeed","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2"0.4
+Í
+CakeDungeonRandomCookieEffect20π
+∂{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value1"},{"duration":9999,"type":"Resize","value1":"$Value4"},{"antiResist":true,"duration":9999,"type":"DecreaseCooltime","value1":"$Value5"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}122.5:0.5
+°
+CakeDungeonRandomCookieEffect21˝
+˙{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":-1,"from":"Enemy","invokeCaster":"Attacker","invokeTarget":"Victim","nextActionId":["CakeDungeonRandomCookieEffect21AttackOnStun"],"type":"Stun"}],"type":"AddTrigger"}]}
+›
++CakeDungeonRandomCookieEffect21AttackOnStun®
+•{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","targetType":"Target","type":"AttackIndirect","useEffect":false}]}0.5
+ﬂ
+CakeDungeonRandomCookieEffect22∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+‡
+CakeDungeonRandomCookieEffect23∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.35
+ﬂ
+CakeDungeonRandomCookieEffect24∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseSummonLifetime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+¸
+CakeDungeonRandomCookieEffect25”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+ù
+CakeDungeonRandomCookieEffect26È
+Ê{"commands":[{"ability":[{"antiResist":true,"duration":9999,"limit":"$Value3","type":"IncreaseAttackPointByHealthPointRate","value1":"$Value1","value2":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.01"0.05*10
+û
+CakeDungeonRandomCookieEffect27Í
+Á{"commands":[{"ability":[{"antiResist":true,"duration":9999,"limit":"$Value3","type":"IncreaseAttackPointByDefencePointRate","value1":"$Value1","value2":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.01"0.05*10
+µ
+,CakeDungeonRandomCookieSynergy49NormalAttack{
+y{"commands":[{"casterType":"Caster","singleValue":"$Value1","targetType":"Target","type":"DecreaseActiveSkillCooltime"}]}0.5*0.5
+¢
+&CakeDungeonRandomCookieSynergy54PoisonÙ
+Ò{"commands":[{"ability":[{"duration":9998,"maxStack":1,"resetOnStack":true,"targetElement":"Poison","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetScopeType":"Ally","targetType":"Caster","type":"AddAbility"}]}3
+ø
+CakeDungeonAttackOnDieSummonedô
+ñ{"commands":[{"attackInfo":[{"attackPointRate":"$Value1","type":"Attacker"}],"casterType":"Caster","search":[{"conditionType":"Character_Nearest","conditionValues":[99],"rangeSize":[3.5],"rangeType":"Circle","scopeType":"Enemy"}],"targetType":"Target","type":"AttackIndirect"}]}3
+∫
+CakeDungeon1390080Stunú
+ô{"commands":[{"ability":[{"duration":"$Value1","random":1,"tag":"Stun","type":"Stun"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}5
+Ë
+CakeDungeonSynergySodaPop∞
+≠{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value6","invokeCaster":"Caster","invokeTarget":"Caster","maxStack":1,"nextActionId":["GwiMaSynergySodaPopShowCommentDialog"],"type":"Delay"}],"type":"AddTrigger"},{"ability":[{"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalChance","type":"IncreaseCriticalChance","value1":"$Value2"},{"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value3"},{"duration":"$Value1","maxStack":1,"type":"IncreaseAttackPoint","value1":"$Value4"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9999"0.5*0.6620.99B4
+ﬁ
+CakeDungeonSynergyGoldenõ
+ò{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value6","invokeCaster":"Caster","invokeTarget":"Caster","maxStack":1,"nextActionId":["GwiMaSynergyGoldenShowCommentDialog"],"type":"Delay"}],"type":"AddTrigger"},{"ability":[{"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalChance","type":"IncreaseCriticalChance","value1":"$Value2"},{"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value3"},{"duration":"$Value1","maxStack":1,"type":"IncreaseAttackPoint","value1":"$Value4"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"},{"casterType":"Caster","selector":[{"condition":{"type":"TargetCharacterInGroup","value":"$Value5"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["HonmoonGroupSynergyResize"]}],"targetType":"Target","type":"Selector"}]}9999"0.5*0.6620.99:
+1280485388B4
+Í
+CakeDungeonSynergyYourIdol±
+Æ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value6","invokeCaster":"Caster","invokeTarget":"Caster","maxStack":1,"nextActionId":["GwiMaSynergyYourIdolShowCommentDialog"],"type":"Delay"}],"type":"AddTrigger"},{"ability":[{"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalChance","type":"IncreaseCriticalChance","value1":"$Value2"},{"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value3"},{"duration":"$Value1","maxStack":1,"type":"IncreaseAttackPoint","value1":"$Value4"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9999"0.5*0.6620.99B4
+Ä
+#CakeDungeonGwiMaIncreaseAttackPoint”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+Ü
+&CakeDungeonGwiMaIncreaseCriticalChance÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ü
+&CakeDungeonGwiMaIncreaseCriticalDamage÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.4
+¶
+$CakeDungeonGwiMaIncreaseDamageWeightx
+v{"commands":[{"casterType":"Caster","singleValue":"$Value1","targetType":"Target","type":"IncreaseTeamDamageWeight"}]}0.05
+∏
+%CakeDungeonGwiMaEnemyEnhanceDotDamageâ
+Ü{"commands":[{"ability":[{"antiAffectRate":true,"antiAnchor":true,"antiReduceEffect":true,"antiResist":true,"category":"None","duration":999999,"type":"EnhanceDotDamageTaken","value1":"$Value1"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}0.2
+¸
+ CakeDungeonGwiMaDecreaseCooltime–
+Õ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"DecreaseCooltime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.075
+Å
+#CakeDungeonGwiMaIncreaseAttackSpeed”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.12
+˛
+ CakeDungeonGwiMaSummonedIncrease”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.25
+É
+#CakeDungeonGwiMaEnhanceDamageToBoss’
+“{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"EnhanceDamageToBoss","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.15
+Ü
+ CakeDungeonGwiMaEnhanceDamageAll‹
+Ÿ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"tag":"EnhanceDamageAll","targetElement":"All","type":"EnhanceDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+‹
+!CakeDungeonGwiMaIncreaseMoveSpeed±
+Æ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseMoveSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+ê
+CakeDungeonGwiMaLandRuleh
+f{"commands":[{"casterType":"Caster","id":"$Value1","targetType":"Caster","type":"StartStackTrigger"}]}
+1951540685
+◊
+ CakeDungeonRandomCookieSynergy73¶
+£{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"type":"IncreaseAttackPoint","value1":"$Value1"},{"duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseCriticalDamage","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9.99"7.77
+≥
+0CakeDungeonRandomCircusEffect06CheckNoneElements˛
+˚{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCircusEffect06"]}],"targetType":"Target","type":"Selector"}]}
+≥
+0CakeDungeonRandomCircusEffect07CheckNoneElements˛
+˚{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCircusEffect07"]}],"targetType":"Target","type":"Selector"}]}
+≥
+0CakeDungeonRandomCircusEffect08CheckNoneElements˛
+˚{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCircusEffect08"]}],"targetType":"Target","type":"Selector"}]}
+≥
+0CakeDungeonRandomCircusEffect09CheckNoneElements˛
+˚{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["CakeDungeonRandomCircusEffect09"]}],"targetType":"Target","type":"Selector"}]}
+⁄
+CakeDungeonRandomCircusEffect01≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseHealthPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1
+’
+CakeDungeonRandomCircusEffect02¨
+©{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"ReduceDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Î
+CakeDungeonRandomCircusEffect03¬
+ø{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseSkillPenetrateReduceDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ÿ
+CakeDungeonRandomCircusEffect04∞
+≠{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"DecreaseCooltime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+Ç
+CakeDungeonRandomCircusEffect05ÿ
+’{"commands":[{"ability":[{"antiResist":true,"duration":999999,"hideIcon":true,"hideText":true,"type":"StealLifeOnSkillAttack","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.05
+ﬂ
+CakeDungeonRandomCircusEffect06∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalChance","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.3
+‡
+CakeDungeonRandomCircusEffect07∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseCriticalDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.35
+‹
+CakeDungeonRandomCircusEffect08≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"EnhanceAttackDamage","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+ﬁ
+CakeDungeonRandomCircusEffect09µ
+≤{"commands":[{"ability":[{"antiResist":true,"duration":999999,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+‹
+CakeDungeonRandomCircusEffect10µ
+≤{"commands":[{"ability":[{"antiResist":true,"duration":999999,"type":"EnhanceDamageToBoss","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1
+‹
+CakeDungeonRandomCircusEffect11≥
+∞{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}1.2
+⁄
+CakeDungeonRandomCircusEffect12±
+Æ{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseMoveSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.1
+ñ
+CakeDungeonRandomCircusEffect13Ë
+Â{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseAttackPoint","value1":"$Value2"},{"duration":9999,"type":"Resize","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2.5"0.1
+ﬂ
+CakeDungeonRandomCircusEffect14∂
+≥{"commands":[{"ability":[{"antiResist":true,"duration":9999,"type":"IncreaseSummonLifetime","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.2
+¸
+CakeDungeonRandomCircusEffect15”
+–{"commands":[{"ability":[{"antiResist":true,"duration":9999,"hideIcon":true,"hideText":true,"type":"IncreaseAttackSpeed","value1":"$Value1"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.5
+ù
+CakeDungeonRandomCircusEffect16È
+Ê{"commands":[{"ability":[{"antiResist":true,"duration":9999,"limit":"$Value3","type":"IncreaseAttackPointByHealthPointRate","value1":"$Value1","value2":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.01"0.05*10
+û
+CakeDungeonRandomCircusEffect17Í
+Á{"commands":[{"ability":[{"antiResist":true,"duration":9999,"limit":"$Value3","type":"IncreaseAttackPointByDefencePointRate","value1":"$Value1","value2":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}0.01"0.05*10
+Ñ
+&Cakedungeon_Circus_IncreaseAttackPoint‘
+—{"commands":[{"ability":[{"category":"Buff","duration":9999,"maxStack":1,"resetOnStack":true,"type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}0.7
+í
+1390100InitÛ
+{"commands":[{"ability":[{"duration":"$Value1","maxStack":"$Value3","resetOnStack":true,"tag":"ReduceDamage","targetElement":"All","type":"ReduceDamage","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9999"0.85*1
+û
+1390100BattleStartGlitchDelayed˜
+Ù{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value1","invokeCaster":"Caster","invokeTarget":"Invoker","isRemoveOnDie":true,"nextActionId":["1390100BattleStartGlitch"],"type":"Delay"}],"type":"AddTrigger"}]}8
+ª
+1390100BattleStartGlitchò
+ï{"commands":[{"ability":[{"antiAffectRate":true,"antiReduceEffect":true,"antiResist":true,"duration":"$Value1","immediate":true,"maxStack":1,"resetOnStack":false,"tag":"Lag","type":"Glitch","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}3"3
+í
+1390100SightDebuffDelayedÒ
+Ó{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value1","invokeCaster":"Caster","invokeTarget":"Invoker","isRemoveOnDie":true,"nextActionId":["1390100SightDebuff"],"type":"Delay"}],"type":"AddTrigger"}]}8
+ˇ
+1390100SightDebuffŸ
+÷{"commands":[{"abilityGroup":[{"ability":{"addActionId":["1390100MeltdownTick"],"antiResist":true,"duration":9999,"endActionId":["1390100RemoveMeltdown"],"immediate":true,"maxStack":1,"resetOnStack":true,"tag":"SightDebuff"},"group":[{"ability":[{"type":"ReduceAttackDamage","value1":"$Value1"},{"type":"DecreaseAttackPoint","value1":"$Value2"},{"type":"DecreaseAttackSpeed","value1":"$Value3"}]}]}],"casterType":"Caster","targetType":"Target","type":"AddDebuffGroup"}]}0.4"0.3*0.3
+π
+1390100MeltdownTickû
+õ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value1","invokeCaster":"Caster","invokeTarget":"Invoker","maxStack":1,"nextActionId":["1390100MeltdownDebuff","1390100CheckMeltdownStack","1390100MeltdownTick"],"type":"Delay"}],"type":"AddTrigger"}]}1
+Ô
+1390100MeltdownDebuff—
+Œ{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"antiResist":true,"duration":9999,"maxStack":"$Value1","resetOnStack":true,"tag":"MeltdownDebuff","type":"None"}],"type":"AddTrigger"}]}10
+Î
+1390100CheckMeltdownStackÕ
+ {"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"1390100MeltdownDebuff","tag":"MeltdownDebuff","targetType":"Target","type":"Trigger","valueEquals":10},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["1390100RemoveMeltdown","1390100RemoveBuff"]}],"targetType":"Target","type":"Selector"}]}
+¬
+1390100RemoveMeltdown®
+•{"commands":[{"casterType":"Caster","count":-1,"stringValue":"1390100MeltdownDebuff.MeltdownDebuff","targetType":"Caster","type":"RemoveTrigger","useEffect":false}]}
+ß
+1390100RemoveBuffë
+é{"commands":[{"ability":[{"count":-1,"immediate":true,"type":"RemoveBuff"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}
+–
+1390100RemoveSightDebuff≥
+∞{"commands":[{"casterType":"Caster","count":-1,"stringValue":"1390100SightDebuff.SightDebuff","targetScopeType":"Enemy","targetType":"Caster","type":"RemoveAbility","useEffect":false},{"casterType":"Caster","count":-1,"stringValue":"1390100MeltdownDebuff.MeltdownDebuff","targetScopeType":"Enemy","targetType":"Caster","type":"RemoveTrigger","useEffect":false},{"casterType":"Caster","count":-1,"stringValue":"1390100MeltdownTick","targetScopeType":"Enemy","targetType":"Caster","type":"RemoveTrigger","useEffect":false},{"casterType":"Caster","count":-1,"stringValue":"1390100SightDebuffDelayed","targetScopeType":"Enemy","targetType":"Caster","type":"RemoveTrigger","useEffect":false}]}
+∫
+1390100GlitchSelectorî
+ë{"commands":[{"casterType":"Caster","selector":[{"condition":{"isNot":true,"targetType":"Target","type":"TargetCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["1390100Glitch"]}],"targetType":"Target","type":"Selector"}]}
+1393128433
+∞
+1390100Glitchò
+ï{"commands":[{"ability":[{"antiAffectRate":true,"antiReduceEffect":true,"antiResist":true,"duration":"$Value1","immediate":true,"maxStack":1,"resetOnStack":false,"tag":"Lag","type":"Glitch","value1":"$Value2"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}2"2
+›
+1390100CheckTargetCookie¥
+±{"commands":[{"casterType":"Caster","selector":[{"condition":{"isNot":true,"targetType":"Target","type":"TargetCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["1390100SightDebuff","1390100BattleStartGlitch"]}],"targetType":"Target","type":"Selector"}]}
+1393128433
+§
+ADC_BossInfoì
+ê{"commands":[{"casterType":"Caster","stringValue":"battle_bossinfoblock_adc","targetType":"Target","type":"SetCustomBossInfoBlockResourceKey"}]}
+Ô
+ADC_WeaknessActivatorø
+º{"commands":[{"ability":[{"antiResist":true,"boolValue":true,"category":"Others","count":"$Value6","duration":"$Value1","effectActionId":["ADC_ForceSkill9010003","1390100RemoveSightDebuff","1390100GroggyEnhanceDamage","1390100GroggyEndDelay"],"maxStack":1,"type":"WeaknessActivator","useEffect":true,"value1":"$Value2","value2":"$Value3","value3":"$Value4","value4":"$Value5"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}9999"5*020:0B10
+ª
+ADC_SkillWeaknessTriggerû
+õ{"commands":[{"casterType":"Caster","targetType":"Caster","trigger":[{"duration":-1,"from":"EnemyCookie","invokeCaster":"Caster","invokeTarget":"Attacker","maxStack":1,"nextActionId":["ADC_SkillWeaknessSelector"],"tag":"ADCSkillWeakness","type":"ActiveSkill"}],"type":"AddTrigger"}]}
+û
+ADC_SkillWeaknessSelectorÙ
+Ò{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TargetCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_AddWeaknessCount_Bonus"]},{"condition":{"type":"None"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_AddWeaknessCount"]}],"targetType":"Target","type":"Selector"}]}
+1393128433
+î
+ADC_AddWeaknessCount_Bonuss
+q{"commands":[{"casterType":"Caster","count":"$Value1","targetType":"Caster","type":"AddWeaknessActivatorCount"}]}5
+é
+ADC_AddWeaknessCounts
+q{"commands":[{"casterType":"Caster","count":"$Value1","targetType":"Caster","type":"AddWeaknessActivatorCount"}]}1
+x
+ADC_ForceSkill9010003_
+]{"commands":[{"casterType":"Caster","id":9010003,"targetType":"Target","type":"ForceSkill"}]}
+ç
+ADC_CHeckNoneElementsÛ
+{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_NoneElementsBuff"]}],"targetType":"Target","type":"Selector"}]}
+ˇ
+ADC_NoneElementsBuff÷
+”{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"IncreaseAttackPoint","type":"IncreaseAttackPoint","value1":"$Value1"},{"antiResist":true,"duration":9999,"maxStack":1,"tag":"DecreaseCooltime","type":"DecreaseCooltime","value1":"$Value2"},{"antiResist":true,"duration":9999,"maxStack":1,"tag":"IncreaseCriticalChance","type":"IncreaseCriticalChance","value1":"$Value3"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}0.3"0.2*0.25
+≠
+ADC_CheckTargetCookie1Ü
+É{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TargetCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_CheckTargetCookieNoneElements1"]}],"targetType":"Target","type":"Selector"}]}
+1393128433
+∏
+"ADC_CheckTargetCookieNoneElements1ë
+é{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_TargetRoleBuff1"]}],"targetScopeType":"AllyCookie","targetType":"Target","type":"Selector"}]}
+õ
+ADC_TargetRoleBuff1˛
+˚{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff1","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Shooter","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff2","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Magician","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff3","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Defender","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff4","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Healer","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.5
+≠
+ADC_CheckTargetCookie2Ü
+É{"commands":[{"casterType":"Caster","selector":[{"condition":{"type":"TargetCharacterInGroup","value":"$Value1"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_CheckTargetCookieNoneElements2"]}],"targetType":"Target","type":"Selector"}]}
+1393128433
+∏
+"ADC_CheckTargetCookieNoneElements2ë
+é{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_TargetRoleBuff2"]}],"targetScopeType":"AllyCookie","targetType":"Target","type":"Selector"}]}
+ù
+ADC_TargetRoleBuff2Ä
+˝{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff1","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Attacker","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff2","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Assassin","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff3","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Bomber","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"},{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"RoleBuff4","type":"IncreaseAttackPoint","value1":"$Value1"}],"casterType":"Caster","targetRoleType":"Supporter","targetScopeType":"AllyCookie","targetType":"Target","type":"AddAbility"}]}0.5
+›
+ADC_SeasonCookieCircusBuff≠
+™{"commands":[{"ability":[{"antiResist":true,"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"EnhanceAttackDamage","type":"EnhanceAttackDamage","value1":"$Value2"},{"antiResist":true,"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalDamage","type":"IncreaseCriticalDamage","value1":"$Value3"},{"antiResist":true,"duration":"$Value1","maxStack":1,"resetOnStack":true,"tag":"IncreaseCriticalChance","type":"IncreaseCriticalChance","value1":"$Value4"}],"casterType":"Caster","targetType":"Target","type":"AddAbility"}]}9999"1*120.5
+§
+1390100GroggyEnhanceDamage˝
+˙{"commands":[{"ability":[{"antiResist":true,"antiResistLevel2":true,"duration":"$Value1","immediate":true,"maxStack":1,"resetOnStack":false,"type":"EnhanceDamage","value1":"$Value2"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}5"0.7
+ì
+1390100GroggyEndDelayˆ
+Û{"commands":[{"casterType":"Caster","targetType":"Caster","trigger":[{"duration":"$Value1","invokeCaster":"Caster","invokeTarget":"Owner","isRemoveOnDie":true,"nextActionId":["1390100GroggyReapplySight"],"type":"Delay"}],"type":"AddTrigger"}]}5
+›
+1390100GroggyReapplySight≥
+∞{"commands":[{"casterType":"Caster","selector":[{"condition":{"isNot":true,"targetType":"Target","type":"TargetCharacterInGroup","value":"$Value1"},"invokeCaster":"Target","invokeTarget":"Target","nextActionId":["1390100SightDebuff"]}],"targetScopeType":"Enemy","targetType":"Caster","type":"Selector"}]}
+1393128433
+ö
+ADC_CheckHasElementsÅ
+˛{"commands":[{"casterType":"Caster","selector":[{"condition":{"actionId":"None","isNot":true,"type":"CheckSkillElement"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_HasElementsDebuff"]}],"targetType":"Target","type":"Selector"}]}
+É
+ADC_HasElementsDebuff⁄
+◊{"commands":[{"ability":[{"antiResist":true,"duration":9999,"maxStack":1,"tag":"ReduceAttackDamage","type":"ReduceAttackDamage","value1":"$Value1"},{"antiResist":true,"duration":9999,"maxStack":1,"tag":"DecreaseAttackPoint","type":"DecreaseAttackPoint","value1":"$Value2"},{"antiResist":true,"duration":9999,"maxStack":1,"tag":"DecreaseCriticalChance","type":"DecreaseCriticalChance","value1":"$Value3"}],"casterType":"Caster","targetType":"Caster","type":"AddAbility"}]}0.5"0.5*0.5
+–
+#ADC_WitherNormalAttackDebuffTrigger®
+•{"commands":[{"casterType":"Caster","targetType":"Caster","trigger":[{"condition":[{"type":"Normal"}],"duration":-1,"from":"Me","invokeCaster":"Victim","invokeTarget":"Attacker","isPassive":true,"nextActionId":["ADC_WitherNormalAttackDebuffStack"],"type":"UnderAttack"}],"type":"AddTrigger"}]}
+™
+!ADC_WitherNormalAttackDebuffStack˝
+˙{"commands":[{"casterType":"Caster","targetType":"Target","trigger":[{"duration":"$Value1","isRemoveOnDie":true,"maxStack":"$Value2","tag":"Stack","type":"None"}],"type":"AddTrigger"},{"casterType":"Caster","selector":[{"condition":{"actionId":"ADC_WitherNormalAttackDebuffStack","tag":"Stack","type":"Trigger","valueEquals":"$Value2"},"invokeCaster":"Caster","invokeTarget":"Target","nextActionId":["ADC_DebuffWither","ADC_WitherRemoveNormalAttackDebuffStack"]}],"targetType":"Target","type":"Selector"}]}6"25
+±
+ADC_DebuffWitherç
+ä{"commands":[{"abilityGroup":[{"ability":{"antiResistLevel2":true,"duration":"$Value1","maxStack":"$Value2","resetOnStack":true,"tag":"Wither"},"group":[{"ability":[{"tag":"DecreaseAttackPoint","type":"DecreaseAttackPoint","value1":"$Value3"},{"tag":"ReduceAttackDamage","type":"ReduceAttackDamage","value1":"$Value4"}]}]}],"casterType":"Caster","targetType":"Target","type":"AddDebuffGroup"}]}10"1*220.9
+◊
+'ADC_WitherRemoveNormalAttackDebuffStack´
+®{"commands":[{"casterType":"Caster","count":-1,"stringValue":"ADC_WitherNormalAttackDebuffStack.Stack","targetType":"Target","type":"RemoveTrigger","useEffect":false}]}
