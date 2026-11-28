@@ -1,0 +1,862 @@
+﻿target_key	element_type	element_type__enum	element_operator_type	element_operator_type__enum	target_value	icon	icon_overlay	icon_overlay__enum	name	text	text_color_code	text_move_type	text_move_type__enum	resist_text	resist_text_color_code	resist_text_move_type	resist_text_move_type__enum	activate_text	activate_text_color_code	activate_text_move_type	activate_text_move_type__enum	ability_icon_cell_type	ability_icon_cell_type__enum	ability_icon_cell_order	ability_icon_cell_order__enum	ability_icon_location_type	ability_icon_location_type__enum
+Invincible						ca_buff_unbeatable			Invincible	Invincible	#FFEF3D	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackSpeed						ca_buff_speed_increase			IncreaseAttackSpeed	IncreaseAttackSpeed	#8EFFAE	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint						ca_buff_power_increase			IncreaseAttackPoint	IncreaseAttackPoint	#FF9494	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	8190	All	1	Any		ca_buff_power_increase			IncreaseAttackPoint.All	IncreaseAttackPoint.All												1	Normal			1	StatusBlock
+IncreaseAttackPoint	128	Fire	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Fire	IncreaseAttackPoint.Fire	#F34453	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	64	Poison	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Poison	IncreaseAttackPoint.Poison												1	Normal			1	StatusBlock
+IncreaseAttackPoint	2	Light	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Light	IncreaseAttackPoint.Light	#FF9C00	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	32	Water	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Water	IncreaseAttackPoint.Water	#12E0D6	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	4	Earth	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Earth	IncreaseAttackPoint.Earth	#FFB400	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	512	Ice	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Ice	IncreaseAttackPoint.Ice	#4FB2F3	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	256	Electricity	1	Any		ca_buff_power_increase			IncreaseAttackPoint.electricity	IncreaseAttackPoint.electricity	#F2CA12	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	8	Darkness	1	Any		ca_buff_power_increase			IncreaseAttackPoint.darkness	IncreaseAttackPoint.darkness	#684FE6	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	16	Grass	1	Any		ca_buff_power_increase			IncreaseAttackPoint.grass	IncreaseAttackPoint.grass	#37A621	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPoint	1024	Wind	1	Any		ca_buff_power_increase			IncreaseAttackPoint.wind	IncreaseAttackPoint.wind	#00A661	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointAbsolute						ca_buff_power_increase			IncreaseAttackPointAbsolute	IncreaseAttackPointAbsolute												1	Normal			1	StatusBlock
+IncreaseDefencePointAbsolute						ca_buff_defense_increase			IncreaseDefencePointAbsolute	IncreaseDefencePointAbsolute												1	Normal			1	StatusBlock
+IncreaseDefencePoint						ca_buff_defense_increase			IncreaseDefencePoint	IncreaseDefencePoint	#89E2FF	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalChance						ca_buff_critical_increase			IncreaseCriticalChance	IncreaseCriticalChance	#F3FF8E	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalChanceByCasterToppingCriticalChance						ca_buff_critical_increase			IncreaseCriticalChanceByCasterToppingCriticalChance	IncreaseCriticalChance	#F3FF8E	1	Rise									1	Normal			1	StatusBlock
+ImmuneToDebuff						ca_buff_immunity			ImmuneToDebuff	ImmuneToDebuff	#E2FDFF	1	Rise									1	Normal			1	StatusBlock
+Stun						ca_debuff_faint			Stun	Stun	#A87B10			Stun	#8C3F3F	1	Rise					1	Normal			1	StatusBlock
+Electrocute						ca_debuff_shock			Electrocute	Electrocute												1	Normal			1	StatusBlock
+Slow						ca_debuff_dull			Slow	Slow	#8B8B8B	2	Fall									1	Normal			1	StatusBlock
+DecreaseAttackSpeed						ca_debuff_speed_decrease			DecreaseAttackSpeed	DecreaseAttackSpeed	#0AA959	2	Fall									1	Normal			1	StatusBlock
+DecreaseAttackPoint						ca_debuff_power_decrease			DecreaseAttackPoint	DecreaseAttackPoint	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+DecreaseDefencePoint						ca_debuff_defense_decrease			DecreaseDefencePoint	DecreaseDefencePoint	#0072C9	2	Fall									1	Normal			1	StatusBlock
+Airborne									Airborne	Airborne												1	Normal			1	StatusBlock
+Barrier									Barrier	Barrier	#FFEF3D	1	Rise									1	Normal			1	StatusBlock
+Blast									Blast	Blast												1	Normal			1	StatusBlock
+Burned						ca_debuff_burn			Burned	Burned	#BA0E0E	2	Fall	Burned	#EEB445	1	Rise					1	Normal			1	StatusBlock
+ExtremeBurned						ca_debuff_extremeburned			ExtremeBurned	ExtremeBurned	#BA0E0E	2	Fall	ExtremeBurned	#EEB445	1	Rise					1	Normal			1	StatusBlock
+Condition									Condition	Condition												1	Normal			1	StatusBlock
+DamageToNearby									DamageToNearby	DamageToNearby												1	Normal			1	StatusBlock
+DamageOverTimeDps									DecreaseHp	DecreaseHp												1	Normal			1	StatusBlock
+DecreaseMoveSpeed						ca_debuff_decreasemovespeed			DecreaseMoveSpeed	DecreaseMoveSpeed	#B9ADA3	2	Fall									1	Normal			1	StatusBlock
+Distracted									Distracted	Distracted												1	Normal			1	StatusBlock
+Frenzy						ca_buff_frenzy			Frenzy	Frenzy												1	Normal			1	StatusBlock
+Giant									Giant	Giant												1	Normal			1	StatusBlock
+ImmuneToNormalAttack									ImmuneToNormalAttack	ImmuneToNormalAttack	#E2FDFF	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointRateOverTime									IncreaseAttackPointRateOverTime	IncreaseAttackPointRateOverTime												1	Normal			1	StatusBlock
+IncreaseMoveSpeed									IncreaseMoveSpeed	IncreaseMoveSpeed												1	Normal			1	StatusBlock
+Knockback									Knockback	Knockback												1	Normal			1	StatusBlock
+Poisoned						ca_debuff_poisoned			Poisoned	Poisoned	#AC38F5	2	Fall	Poisoned	#C89AFD	1	Rise					1	Normal			1	StatusBlock
+Push									Push	Push												1	Normal			1	StatusBlock
+Rage									Rage	Rage												1	Normal			1	StatusBlock
+Recovery									Recovery	Recovery	#B6FF6E	1	Rise									1	Normal			1	StatusBlock
+RecoveryByStealLife									RecoveryByStealLife	RecoveryByStealLife												1	Normal			1	StatusBlock
+RecoveryOverTime									RecoveryOverTime	RecoveryOverTime	#B6FF6E	1	Rise									1	Normal			1	StatusBlock
+ReduceDamage						ca_buff_reducedamage			ReduceDamage	ReduceDamage	#CCCCCC	1	Rise									1	Normal			1	StatusBlock
+Reflect						ca_buff_reflctdamage			Reflect	Reflect	#FFA178	1	Rise									1	Normal			1	StatusBlock
+RemoveBuff									RemoveBuff	RemoveBuff	#8B8B8B	2	Fall									1	Normal			1	StatusBlock
+RemoveDebuff									RemoveDebuff	RemoveDebuff	#E2FDFF	1	Rise									1	Normal			1	StatusBlock
+Restrain						ca_debuff_bine			Restrain	Restrain	#8B8B8B											1	Normal			1	StatusBlock
+ResistRestrain						ca_buff_resistrestrain	1	Block	ResistRestrain	ResistRestrain	#8B8B8B	1	Rise									1	Normal			1	StatusBlock
+Revive						cookie0035life			Revive	Revive												1	Normal			1	StatusBlock
+Shield									Shield	Shield	#FFEF3D	1	Rise									1	Normal			1	StatusBlock
+ShieldCumulative									Shield	Shield	#FFEF3D	1	Rise									1	Normal			1	StatusBlock
+Silence						ca_debuff_silence			Silence	Silence	#8B8B8B											1	Normal			1	StatusBlock
+StealLife									StealLife	StealLife	#D74040	1	Rise									1	Normal			1	StatusBlock
+Stiff									Stiff	Stiff												1	Normal			1	StatusBlock
+StiffWeak									StiffWeak	StiffWeak												1	Normal			1	StatusBlock
+Taunted									Taunted	Taunted												1	Normal			1	StatusBlock
+Taunting						ca_buff_taunt			Taunting	Taunting	#CCCCCC											1	Normal			1	StatusBlock
+UndyingCourage									UndyingCourage	UndyingCourage												1	Normal			1	StatusBlock
+Charm						ca_debuff_charm			Charm	Charm	#FF9FF7	1	Rise									1	Normal			1	StatusBlock
+Dispersion									Dispersion	Dispersion	#FFF3A3	1	Rise									1	Normal			1	StatusBlock
+ExtraDamagePerAttackSpeedIncrease						ca_buff_damagebyattackspeed			ExtraDamagePerAttackSpeedIncrease	ExtraDamagePerAttackSpeedIncrease	#7CC2EF	1	Rise									1	Normal			1	StatusBlock
+DecreaseDebuff						ca_buff_debuff_decrease			DecreaseDebuff	DecreaseDebuff	#F0F0F0	1	Rise									1	Normal			1	StatusBlock
+IncreaseBuff						ca_buff_buff_increase			IncreaseBuff	IncreaseBuff	#8697E7	1	Rise									1	Normal			1	StatusBlock
+DecreaseRecovery						ca_debuff_heal_decrease			DecreaseRecovery	DecreaseRecovery	#E25454	2	Fall									1	Normal			1	StatusBlock
+IncreaseHealthPoint						ca_buff_healthpoint_increase			IncreaseHealthPoint	IncreaseHealthPoint	#55EF00	1	Rise									1	Normal			1	StatusBlock
+DamageConvergenceParent						ca_buff_damageconvergence			DamageConvergenceParent	DamageConvergenceParent	#FD5777	1	Rise									1	Normal			1	StatusBlock
+HealEnemyOnDeath									HealEnemyOnDeath	HealEnemyOnDeath	#FDF6DC	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage						ca_buff_criticaldamage_increase			IncreaseCriticalDamage	IncreaseCriticalDamage	#D23723	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	8190	All	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.All	IncreaseCriticalDamage.All	#CCCCCC	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	128	Fire	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.Fire	IncreaseCriticalDamage.Fire	#F34453	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	64	Poison	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.Poison	IncreaseCriticalDamage.Poison		1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	2	Light	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.Light	IncreaseCriticalDamage.Light	#FF9C00	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	32	Water	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.Water	IncreaseCriticalDamage.Water	#2355D2	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	4	Earth	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.Earth	IncreaseCriticalDamage.Earth	#E79B43	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	512	Ice	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.Ice	IncreaseCriticalDamage.Ice	#4FB2F3	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	256	Electricity	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.electricity	IncreaseCriticalDamage.electricity	#F2CA12	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	8	Darkness	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.darkness	IncreaseCriticalDamage.darkness	#684FE6	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	16	Grass	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.grass	IncreaseCriticalDamage.grass	#37A621	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	1024	Wind	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.wind	IncreaseCriticalDamage.wind	#00A661	1	Rise									1	Normal			1	StatusBlock
+Overcurrent						ca_debuff_overcurrent			Overcurrent	Overcurrent	#5EA5FF	2	Fall									1	Normal			1	StatusBlock
+ExtremeOvercurrent						ca_debuff_extremeovercurrent			ExtremeOvercurrent	ExtremeOvercurrent	#F2CA12	2	Fall									1	Normal			1	StatusBlock
+DecreaseSummonTimeReductionRate									DecreaseSummonTimeReductionRate	DecreaseSummonTimeReductionRate	#FB7015	1	Rise									1	Normal			1	StatusBlock
+Freeze						ca_debuff_freeze			Freeze	Freeze	#C4DFFF	2	Fall	Freeze	#C4DFFF	1	Rise					1	Normal			1	StatusBlock
+ResistStun						ca_buff_resist_stun	1	Block	ResistStun	ResistStun	#8C3F3F	1	Rise									1	Normal			1	StatusBlock
+DecreaseHealthPoint						ca_debuff_healthpoint_decrease			DecreaseHealthPoint	DecreaseHealthPoint	#8C2E82	2	Fall	DecreaseHealthPoint	#8C2E82	1	Rise					1	Normal			1	StatusBlock
+DamageOverTime						ca_debuff_damage_overtime			DamageOverTime	DamageOverTime	#927EB1	2	Fall									1	Normal			1	StatusBlock
+ImmuneToBuff						ca_debuff_resist_buff	1	Block	ImmuneToBuff	ImmuneToBuff	#8C7A9A	2	Fall									1	Normal			1	StatusBlock
+IncreaseDebuff						ca_debuff_debuff_increase			IncreaseDebuff	IncreaseDebuff	#AB7733	2	Fall									1	Normal			1	StatusBlock
+ResistShield						ca_debuff_resist_shield			ResistShield	ResistShield												1	Normal			1	StatusBlock
+Darkness						ca_debuff_darkness			Darkness	Darkness												1	Normal			1	StatusBlock
+Fear						ca_debuff_fear			Fear	Fear												1	Normal			1	StatusBlock
+ReduceDamageToNonCritical						ReduceDamageToNonCritical			ReduceDamageToNonCritical	ReduceDamageToNonCritical												1	Normal			1	StatusBlock
+ReduceDamagePauseOnStun						ca_buff_reducedamage			ReduceDamagePauseOnStun	ReduceDamagePauseOnStun												1	Normal			1	StatusBlock
+ReduceDamagePauseOnFreeze									ReduceDamagePauseOnFreeze	ReduceDamagePauseOnFreeze												1	Normal			1	StatusBlock
+IncreaseAttackPointPauseOnKnockback						ca_buff_power_increase			IncreaseAttackPointPauseOnKnockback	IncreaseAttackPointPauseOnKnockback												1	Normal			1	StatusBlock
+EnhanceDamage						ca_debuff_damage_increase			EnhanceDamage	EnhanceDamage	#F18F45	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	8190	All	1	Any		ca_debuff_damage_increase			EnhanceDamage.All	EnhanceDamage.All	#D4D3D3	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	128	Fire	1	Any		ca_debuff_damage_increase			EnhanceDamage.Fire	EnhanceDamage.Fire	#E02812	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	64	Poison	1	Any		ca_debuff_damage_increase			EnhanceDamage.Poison	EnhanceDamage.Poison												1	Normal			1	StatusBlock
+EnhanceDamage	2	Light	1	Any		ca_debuff_damage_increase			EnhanceDamage.Light	EnhanceDamage.Light												1	Normal			1	StatusBlock
+EnhanceDamage	32	Water	1	Any		ca_debuff_damage_increase			EnhanceDamage.Water	EnhanceDamage.Water	#2E2DC3	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	4	Earth	1	Any		ca_debuff_damage_increase			EnhanceDamage.Earth	EnhanceDamage.Earth	#C56000	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	512	Ice	1	Any		ca_debuff_damage_increase			EnhanceDamage.Ice	EnhanceDamage.Ice	#1A64DB	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	256	Electricity	1	Any		ca_debuff_damage_increase			EnhanceDamage.electricity	EnhanceDamage.electricity	#F2CA12	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	8	Darkness	1	Any		ca_debuff_damage_increase			EnhanceDamage.darkness	EnhanceDamage.darkness	#684FE6	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	16	Grass	1	Any		ca_debuff_damage_increase			EnhanceDamage.grass	EnhanceDamage.grass	#37A621	2	Fall									1	Normal			1	StatusBlock
+EnhanceDamage	1024	Wind	1	Any		ca_debuff_damage_increase			EnhanceDamage.wind	EnhanceDamage.wind	#00A661	2	Fall									1	Normal			1	StatusBlock
+IncreaseCriticalDamageTaken						ca_debuff_criticaldamage_increase			IncreaseCriticalDamageTaken	IncreaseCriticalDamageTaken	#FF8F00	2	Fall									1	Normal			1	StatusBlock
+ReduceDamageToNormal						ca_buff_reducedamage_normal			ReduceDamageToNormal	ReduceDamageToNormal	#8BE7E1	1	Rise									1	Normal			1	StatusBlock
+ReduceDamageToCritical						ca_buff_reducedamage_critical			ReduceDamageToCritical	ReduceDamageToCritical	#EFF39D	1	Rise									1	Normal			1	StatusBlock
+Bleeding						ca_debuff_bleeding			Bleeding	Bleeding				Bleeding	#F18853	1	Rise					1	Normal			1	StatusBlock
+Drown						ca_debuff_waterjade			Drown	Drown	#0090FF	2	Fall	Drown	#0090FF	1	Rise					1	Normal			1	StatusBlock
+DrownInstantDeath						ca_debuff_drown			DrownInstantDeath	DrownInstantDeath												1	Normal			1	StatusBlock
+Frost						ca_debuff_frost			Frost	Frost	#C2F3F3	2	Fall	Frost	#C2F3F3	1	Rise					1	Normal			1	StatusBlock
+Sleep						ca_debuff_sleep			Sleep	Sleep	#EBEDF3	2	Fall									1	Normal			1	StatusBlock
+Drowsy						ca_debuff_drowsiness			Drowsiness	Drowsiness	#A5A9B2	1	Rise									1	Normal			1	StatusBlock
+IncreaseHealTakenRate						ca_buff_heal_increase			IncreaseHealTakenRate	IncreaseHealTakenRate	#79FF49	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamageByCriticalChance						ca_buff_Increasecriticaldamage_by_criticalchance			IncreaseCriticalDamageByCriticalChance	IncreaseCriticalDamage	#D23723	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByCriticalChance						ca_buff_increaseattackpoint_by_criticalchance			IncreaseAttackPointByCriticalChance	IncreaseAttackPoint	#FF9494	1	Rise									1	Normal			1	StatusBlock
+RecoveryIntoDamage						ca_debuff_recoveryintodamage			RecoveryIntoDamage	RecoveryIntoDamage	#FF0300	1	Rise									1	Normal			1	StatusBlock
+EnhanceDotDamageTaken						ca_debuff_enhance_dot_damage_taken			EnhanceDotDamageTaken	EnhanceDotDamageTaken	#901FBC	2	Fall									1	Normal			1	StatusBlock
+EnhanceDotDamageTaken					Poison	ca_debuff_enhance_dot_damage_taken			EnhanceDotDamageTaken.Poison	EnhanceDotDamageTaken.Poison	#6F34A8	2	Fall									1	Normal			1	StatusBlock
+Immortality						ca_buff_immortality			Immortality	Immortality	#FF7339	1	Rise									1	Normal			1	StatusBlock
+ImmuneToDot									ImmuneToDot	ImmuneToDot	#CA40D1	1	Rise									1	Normal			1	StatusBlock
+DefenseBuff					RemoveDebuff	ca_debuff_defense_to_removedebuff			DefenseRemoveDebuff	DefenseRemoveDebuff	#6C357B	2	Fall					DefenseRemoveDebuff	#B03ED6	2	Fall	1	Normal			1	StatusBlock
+DefenseDebuff					ImmuneToBuff	ca_buff_defense_immune_to_buff	1	Block	DefenseImmuneToBuff	DefenseImmuneToBuff	#5585FF	1	Rise					DefenseImmuneToBuff	#2A7AFD	1	Rise	1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate						ca_buff_power_increase			IncreaseAttackPoint	IncreaseAttackPoint	#FF9494	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	128	Fire	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Fire	IncreaseAttackPoint.Fire	#F34453	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	2	Light	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Light	IncreaseAttackPoint.Light	#FF9C00	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	32	Water	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Water	IncreaseAttackPoint.Water	#12E0D6	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	4	Earth	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Earth	IncreaseAttackPoint.Earth	#FFB400	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	512	Ice	1	Any		ca_buff_power_increase			IncreaseAttackPoint.Ice	IncreaseAttackPoint.Ice	#4FB2F3	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	256	Electricity	1	Any		ca_buff_power_increase			IncreaseAttackPoint.electricity	IncreaseAttackPoint.electricity	#F2CA12	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	8	Darkness	1	Any		ca_buff_power_increase			IncreaseAttackPoint.darkness	IncreaseAttackPoint.darkness	#684FE6	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	16	Grass	1	Any		ca_buff_power_increase			IncreaseAttackPoint.grass	IncreaseAttackPoint.grass	#37A621	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	1024	Wind	1	Any		ca_buff_power_increase			IncreaseAttackPoint.wind	IncreaseAttackPoint.wind	#00A661	1	Rise									1	Normal			1	StatusBlock
+Foam						ca_debuff_foam			Foam	Foam	#468CF3	2	Fall									1	Normal			1	StatusBlock
+Chill						ca_debuff_chill			Chill	Chill	#C4C4C4	2	Fall	Chill	#DAE0E0	1	Rise					1	Normal			1	StatusBlock
+Moisture						ca_debuff_moisture			Moisture	Moisture	#C4C4C4	1	Rise									1	Normal			1	StatusBlock
+Disappear						ca_debuff_disappear			Disappear	Disappear												1	Normal			1	StatusBlock
+Error									Error	Error												1	Normal			1	StatusBlock
+Glitch						ca_debuff_glitch			Glitch	Glitch												1	Normal			1	StatusBlock
+Paralysis						ca_debuff_paralysis			Paralysis	Paralysis	#B03DD6	1	Rise									1	Normal			1	StatusBlock
+ThornPrison						ca_debuff_thornprison			ThornPrison	ThornPrison												1	Normal			1	StatusBlock
+DecreaseCriticalChance						ca_debuff_critical_decrease			DecreaseCriticalChance	DecreaseCriticalChance	#C0C040	2	Fall									1	Normal			1	StatusBlock
+ReduceDamageByOwnerLostHealthPointRate						ca_buff_reducedamage			ReduceDamage	ReduceDamage	#CCCCCC	1	Rise									1	Normal			1	StatusBlock
+DecreaseShield						ca_debuff_shield_decrease			DecreaseShield	DecreaseShield	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Spore									Spore	Spore												1	Normal			1	StatusBlock
+Mushroomized									Mushroomized	Mushroomized	#B03DD6	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamageByToppingIncreasedAttackPointRatio						ca_buff_criticaldamage_increase				IncreaseCriticalDamage	#D23723	1	Rise									1	Normal			1	StatusBlock
+EnhanceCasterEffect						ca_debuff_increase_dot_damage_duration			EnhanceDotCasterEffect	EnhanceDotCasterEffect												1	Normal			1	StatusBlock
+EnhanceCasterEffect					Poison	ca_debuff_increase_dot_damage_duration			EnhanceDotCasterEffect.Poison	EnhanceDotCasterEffect.Poison												1	Normal			1	StatusBlock
+DecreaseCooltime						ca_buff_cooltime_decrease			DecreaseCooltime													1	Normal			1	StatusBlock
+DecreaseCriticalDamage						ca_debuff_decreasecriticaldamage			DecreaseCriticalDamage	DecreaseCriticalDamage	#C0C040	2	Fall													1	StatusBlock
+ReduceDamageByCooldown						ca_buff_reducedamage			ReduceDamage	ReduceDamage	#CCCCCC	1	Rise									1	Normal			1	StatusBlock
+1383002Init					1383002Init	greatangel_tombstone			Monster1383002													1	Normal			1	StatusBlock
+Treasure3012ActiveSkillTrigger						treasureepic12			TreasureEpic12													1	Normal			1	StatusBlock
+Treasure3013AddUnderAttackTriggerFromEnemy						adddamage			AddDamage													1	Normal			1	StatusBlock
+Episode15AddAwakeTag					Awake	landrule_ep15			LandRuleEp15	LandRuleEp15												1	Normal			1	StatusBlock
+Episode16AddAwakeTag					Awake	landrule_ep16			LandRuleEp16	LandRuleEp16												1	Normal			1	StatusBlock
+SmashSeason6WaveShield					Stack	smash_waveshield	1	Block	WaveShield	WaveShield												1	Normal			1	StatusBlock
+FrozenWaveTowerRuleDrownAddAwakeTag					Awake	landrule_frozentower_waterjade			FrozenWaveTowerRuleDrown	FrozenWaveTowerRuleDrown												1	Normal			1	StatusBlock
+FrozenWaveTowerRuleFreezeAddAwakeTag					Awake	landrule_frozentower_frozen			FrozenWaveTowerRuleFreeze	FrozenWaveTowerRuleFreeze												1	Normal			1	StatusBlock
+Episode17AddAwakeTag					Awake	landrule_ep17			LandRuleEp17	LandRuleEp17												1	Normal			1	StatusBlock
+Episode18AddStackIcon					Awake	landrule_ep18			LandRuleEp18	LandRuleEp18												1	Normal			1	StatusBlock
+Skill117180202GoldenSpear					Stack	cookie0507goldspear			Cookie0507GoldSpear													1	Normal			1	StatusBlock
+InfiniteDungeon1AddAwakeTag					Awake	landrule_ep15			LandRuleEp15	LandRuleEp15												1	Normal			1	StatusBlock
+InfiniteDungeon2AddAwakeTag					Awake	landrule_ep16			LandRuleEp16	LandRuleEp16												1	Normal			1	StatusBlock
+InfiniteDungeon3AddAwakeTag					Awake	landrule_ep17			LandRuleEp17	LandRuleEp17												1	Normal			1	StatusBlock
+InfiniteDungeon4AddStackIcon					Awake	landrule_ep18			LandRuleEp18	LandRuleEp18												1	Normal			1	StatusBlock
+InfiniteDungeon5DrownAddAwakeTag					Awake	landrule_frozentower_waterjade			FrozenWaveTowerRuleDrown	FrozenWaveTowerRuleDrown												1	Normal			1	StatusBlock
+InfiniteDungeon6FreezeAddAwakeTag					Awake	landrule_frozentower_frozen			FrozenWaveTowerRuleFreeze	FrozenWaveTowerRuleFreeze												1	Normal			1	StatusBlock
+Bep1OnEndMushroomized										LandRuleBep1	#B03DD6	1	Rise									1	Normal			1	StatusBlock
+1350002Init						ReduceDamageToNonCritical			ReduceDamageToNonCritical	ReduceDamageToNonCritical												1	Normal			1	StatusBlock
+1350004Init						ReduceDamagePauseOnStun			ReduceDamagePauseOnStun													1	Normal			1	StatusBlock
+1350006Init						IncreaseAttackPointPauseOnKnockback																1	Normal			1	StatusBlock
+1383001OnResistDebuff					1383001IncreaseAttackPoint	greatangel_turnaround			Monster1383001													1	Normal			1	StatusBlock
+CookiePurpleMark						purplecookiearmy			PurpleCookieArmy	PurpleCookieArmy												1	Normal			1	StatusBlock
+SmashApplyPoisonCloud					PoisonCloud	poisoncloud			PoisonCloud													1	Normal			1	StatusBlock
+SmashSeasonRuleBuffToBad4						bad4buff			Bad4Buff													1	Normal			1	StatusBlock
+SmashSeasonRuleIncreaseFireAttack						smash_increasefireattack			IncreaseFireAttack													1	Normal			1	StatusBlock
+Treasure4001Buff					Resize	treasurespecial01			TreasureSpecial01	TreasureSpecial01	#7ECAFF	1	Rise									1	Normal			1	StatusBlock
+Treasure3015Buff					Treasure3015BuffIcon	TreasureEpic15			Treasure3015Buff	Treasure3015Buff	#E9F168	1	Rise									1	Normal			1	StatusBlock
+Treasure5001Buff					Treasure5001BuffIcon	TreasureSeriesEpic01			Treasure5001Buff	Treasure5001Buff	#D3B5EE	1	Rise									1	Normal			1	StatusBlock
+Treasure4002polymorph						treasure4002polymorph			Treasure4002Polymorph	Treasure4002Polymorph	#EE8DF3	2	Fall	Treasure4002Polymorph	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+AllElementWeakness						elementweakness_allelements			ElementWeaknessAllElements													1	Normal			1	StatusBlock
+FireElementWeakness						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+PoisonElementWeakness						elementweakness_poison			ElementWeaknessPoison													1	Normal			1	StatusBlock
+LightElementWeakness						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+WaterElementWeakness						elementweakness_water			ElementWeaknessWater													1	Normal			1	StatusBlock
+Skill510442					Magma	cookie0575magma			Magma	Magma	#F83559	2	Fall									1	Normal			1	StatusBlock
+CookieSquadIncreaseAttackPointRate						cookiesquad_buff			CookieSquadBuff													1	Normal			1	StatusBlock
+Skill510295					Magma	cookie0575magma			Magma	Magma	#F83559	2	Fall									1	Normal			1	StatusBlock
+Skill510822					Magma	cookie0575magma			Magma	Magma	#F83559	2	Fall									1	Normal			1	StatusBlock
+1351070Init						ReduceDamageToNonCritical			ReduceDamageToNonCritical	ReduceDamageToNonCritical												1	Normal			1	StatusBlock
+SpecialEpisodeReduceDamageToNonCritical						ReduceDamageToNonCritical																1	Normal			1	StatusBlock
+TauntedStatusWeakness_100_3						statusweakness_taunted			StatusWeaknessTaunted													1	Normal			1	StatusBlock
+StunStatusWeakness_100_3						statusweakness_stun			StatusWeaknessStun													1	Normal			1	StatusBlock
+RestrainStatusWeakness_100_3						statusweakness_restrain			StatusWeaknessRestrain													1	Normal			1	StatusBlock
+SilenceStatusWeakness_100_3						statusweakness_silence			StatusWeaknessSilence													1	Normal			1	StatusBlock
+CharmStatusWeakness_100_3						statusweakness_charm			StatusWeaknessCharm													1	Normal			1	StatusBlock
+HookStatusWeakness_100_3						statusweakness_hook			StatusWeaknessHook													1	Normal			1	StatusBlock
+FreezeStatusWeakness_100_3						statusweakness_freeze			StatusWeaknessFreeze													1	Normal			1	StatusBlock
+DecreaseHealthPointStatusWeakness_100_3						statusweakness_decreasehealthpoint			StatusWeaknessDecreaseHealthPoint													1	Normal			1	StatusBlock
+LightPrisonStatusWeakness_100_3						statusweakness_lightprison			StatusWeaknessLightPrison													1	Normal			1	StatusBlock
+OvercurrentStatusWeakness_100_3						statusweakness_overcurrent			StatusWeaknessOvercurrent													1	Normal			1	StatusBlock
+SleepStatusWeakness_100_3						statusweakness_sleep			StatusWeaknessSleep													1	Normal			1	StatusBlock
+PolymorphStatusWeakness_100_3						statusweakness_polymorph			StatusWeaknessPolymorph													1	Normal			1	StatusBlock
+FrostStatusWeakness_100_3						statusweakness_frost			StatusWeaknessFrost													1	Normal			1	StatusBlock
+FearStatusWeakness_100_3						statusweakness_fear			StatusWeaknessFear													1	Normal			1	StatusBlock
+ElectrocuteStatusWeakness_100_3						statusweakness_electrocute			StatusWeaknessElectrocute													1	Normal			1	StatusBlock
+BleedingStatusWeakness_100_3						statusweakness_bleeding			StatusWeaknessBleeding													1	Normal			1	StatusBlock
+DecreaseRecoveryStatusWeakness_100_3						statusweakness_decreaserecovery			StatusWeaknessDecreaseRecovery													1	Normal			1	StatusBlock
+DamageIncreaseStatusWeakness_100_3						statusweakness_damageincrease			StatusWeaknessDamageIncrease													1	Normal			1	StatusBlock
+BurnedStatusWeakness_100_3						statusweakness_burned			StatusWeaknessBurned													1	Normal			1	StatusBlock
+MagmaDebuffForMonster					Magma	cookie0575magma			Magma	Magma	#F83559	2	Fall									1	Normal			1	StatusBlock
+ReduceDamageToNonCriticalInit						ReduceDamageToNonCritical			ReduceDamageToNonCritical													1	Normal			1	StatusBlock
+Treasure4003Buff					Resize	treasurespecial03			TreasureSpecial03	TreasureSpecial03												1	Normal			1	StatusBlock
+FireElementWeakness25						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+PoisonElementWeakness25						elementweakness_poison			ElementWeaknessPoison													1	Normal			1	StatusBlock
+LightElementWeakness25						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+FireElementWeakness100						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+PoisonElementWeakness100						elementweakness_poison			ElementWeaknessPoison													1	Normal			1	StatusBlock
+LightElementWeakness100						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+FireElementWeakness75						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+PoisonElementWeakness75						elementweakness_poison			ElementWeaknessPoison													1	Normal			1	StatusBlock
+LightElementWeakness75						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+Treasure3016Buff					Treasure3016BuffIcon	treasureepic16			Treasure3016Buff	Treasure3016Buff												1	Normal			1	StatusBlock
+1381017InitPassive						elementweakness_earth			ElementWeaknessEarth													1	Normal			1	StatusBlock
+SpecialEpisodeHotTimeNormal					AttackPoint	hottime_se_04_normal_attack_defence			SpecialEpisode.HotTimeNormalDescription	SpecialEpisode.HotTimeNormal												1	Normal			1	StatusBlock
+SpecialEpisodeHotTimeHard					AttackPoint	hottime_se_04_hard_attack_defence			SpecialEpisode.HotTimeHardDescription	SpecialEpisode.HotTimeHard												1	Normal			1	StatusBlock
+1351215Init						ReduceDamagePauseOnStun			ReduceDamagePauseOnFreeze													1	Normal			1	StatusBlock
+1351217Init						ReduceDamagePauseOnStun			ReduceDamagePauseOnFreeze													1	Normal			1	StatusBlock
+Treasure4004Buff					IncreaseAttackPoint	treasurespecial04gift			TreasureSpecial04Gift	TreasureSpecial04Gift	#21D100	1	Rise									1	Normal			1	StatusBlock
+Treasure4004Polymorph						treasurespecial04ginger			TreasureSpecial04Ginger	TreasureSpecial04Ginger	#BE7432	2	Fall									1	Normal			1	StatusBlock
+OnSporeMaxStack					Mark	landrule_bep1			LandRuleBep1													1	Normal			1	StatusBlock
+1540208Restrain					Cookie0536	cookie0536lightprison			Cookie0536													1	Normal			1	StatusBlock
+1381021LightElementWeakness						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+ElectricityElementWeakness						elementweakness_electricity			ElementWeaknessElectricity													1	Normal			1	StatusBlock
+DefenseDebuff					RemoveBuff	ca_buff_defense_removebuff			DefenseRemoveBuff	DefenseRemoveBuff	#6C357B	1	Rise					DefenseRemoveBuff	#CEF76E	1	Rise	1	Normal			1	StatusBlock
+Bep3VainPower					VainPower	bep3_vainpower			VainPower	VainPower	#8789E0	2	Fall									1	Normal			1	StatusBlock
+AddVainStatus					VainStatus	bep3_vainstatus			VainStatus	VainStatus	#8789E0	2	Fall									1	Normal			1	StatusBlock
+KnockbackTolerance					Knockback	cookie0582coralarmor			Cookie0582CoralArmor	Cookie0582CoralArmor	#8789E0	2	Fall									2	Repeatable	1	Front	1	StatusBlock
+DecreaseAttackPointTolerance					DecreaseAttackPoint	cookie0582coralarmor			Cookie0582CoralArmor	Cookie0582CoralArmor	#8789E0	2	Fall									2	Repeatable	1	Front	1	StatusBlock
+Bep4BlackBuff					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+Bep4WhiteBuff					WhiteBuff	bep4_whitebuff			WhiteBuff	WhiteBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+EncroachmentOfDarkness						ca_debuff_encroachmentofdarkness			EncroachmentOfDarkness	EncroachmentOfDarkness	#684FE6	2	Fall									1	Normal			1	StatusBlock
+1381030DarknessElementWeakness					1381030DarknessElementWeakness	elementweakness_darkness			ElementWeaknessDarkness													1	Normal			1	StatusBlock
+BrBlackBuff_easy					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+BrBlackBuff_normal					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+BrBlackBuff_hard					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+BrBlackBuff_expert					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+BrBlackBuff_master					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+Bep4BlackBuffNormal					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+Bep4WhiteBuffNormal					WhiteBuff	bep4_whitebuff			WhiteBuff	WhiteBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+Bep4BlackBuffHard					BlackBuff	bep4_blackbuff			BlackBuff	BlackBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+Bep4WhiteBuffHard					WhiteBuff	bep4_whitebuff			WhiteBuff	WhiteBuff	#8789E0	2	Fall									1	Normal			1	StatusBlock
+InfiniteDungeonShadowEffectMeteorStackTrigger					starfall	shadow_starfall			shadow_starfall	shadow_starfall	#8C2E82	2	Fall									1	Normal			1	StatusBlock
+SmashSeason7MoonPhaseEmpty					EmptyMoon	buff_moon_empty			MoonPhaseEmpty	MoonPhaseEmpty	#223F89	1	Rise									1	Normal			1	StatusBlock
+SmashSeason7MoonPhaseHalf					HalfMoon	buff_moon_half			MoonPhaseHalf	MoonPhaseHalf	#223F89	1	Rise									1	Normal			1	StatusBlock
+SmashSeason7MoonPhaseFull					FullMoon	buff_moon_full			MoonPhaseFull	MoonPhaseFull	#223F89	1	Rise									1	Normal			1	StatusBlock
+IncreaseCasterAttackPointByDecreaseAttackPoint						ca_debuff_power_decrease			DecreaseAttackPoint	DecreaseAttackPoint	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+IncreaseCriticalChanceByCharacterAbilityCount						ca_buff_critical_increase			IncreaseCriticalChance	IncreaseCriticalChance	#F3FF8E	1	Rise									1	Normal			1	StatusBlock
+IncreaseAttackPointByAbilityCount						ca_buff_power_increase			IncreaseAttackPoint	IncreaseAttackPoint	#FF9494	1	Rise									1	Normal			1	StatusBlock
+ReduceDamageByAbilityCount						ca_buff_reducedamage			ReduceDamage	ReduceDamage	#CCCCCC	1	Rise									1	Normal			1	StatusBlock
+Cyclone						ca_debuff_cyclone			Cyclone	Cyclone	#2F9D27	2	Fall									1	Normal			1	StatusBlock
+WindBreeze						ca_buff_breeze			WindBreeze	WindBreeze	#DBFFD5	1	Rise									1	Normal			1	StatusBlock
+Treasure5008ActiveSkillTrigger					OnSkill	treasureseriesepic07			TreasureSeriesEpic07	TreasureSeriesEpic07	#FFEF85	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperSmogBuffStory					PepperSmogBuff	bep5_peppersmogbuff			PepperSmogBuff	PepperSmogBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperSmogDebuffStory					PepperSmogDebuff	bep5_peppersmogdebuff			PepperSmogDebuff	PepperSmogDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Bep5PepperStormBuffStory					PepperStormBuff	bep5_pepperstormbuff			PepperStormBuff	PepperStormBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperStormDebuffStory					PepperStormDebuff	bep5_pepperstormdebuff			PepperStormDebuff	PepperStormDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Bep5BattlefieldCookieBuffStory					BattlefieldCookieBuff	bep5_battlefieldbuff			BattlefieldCookieBuff	BattlefieldCookieBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5BattlefieldMonsterBuffStory					BattlefieldMonsterBuff	bep5_battlefieldbuff			BattlefieldMonsterBuff	BattlefieldMonsterBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperSmogBuffNormal					PepperSmogBuff	bep5_peppersmogbuff			PepperSmogBuff	PepperSmogBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperSmogDebuffNormal					PepperSmogDebuff	bep5_peppersmogdebuff			PepperSmogDebuff	PepperSmogDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Bep5PepperStormBuffNormal					PepperStormBuff	bep5_pepperstormbuff			PepperStormBuff	PepperStormBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperStormDebuffNormal					PepperStormDebuff	bep5_pepperstormdebuff			PepperStormDebuff	PepperStormDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Bep5PepperSmogBuffHard					PepperSmogBuff	bep5_peppersmogbuff			PepperSmogBuff	PepperSmogBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperSmogDebuffHard					PepperSmogDebuff	bep5_peppersmogdebuff			PepperSmogDebuff	PepperSmogDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Bep5PepperStormBuffHard					PepperStormBuff	bep5_pepperstormbuff			PepperStormBuff	PepperStormBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Bep5PepperStormDebuffHard					PepperStormDebuff	bep5_pepperstormdebuff			PepperStormDebuff	PepperStormDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+DebuffWither					Wither	ca_debuff_wither			Debuff.Wither	Debuff.Wither	#BA0E0E	2	Fall													1	StatusBlock
+1381030TrubleAttackSpeedLimit					RestrictSpeedIncrease	ca_debuff_restrict_speed_increase_unlock_impossibility	2	Restrict	Debuff.Restrict.Speed.Increase	Debuff.Restrict.Speed.Increase	#BA0E0E	2	Fall													1	StatusBlock
+MonsterMutation01					EpisodeLandMutation	landrule_episodelandmutation			EpisodeLandMutation	EpisodeLandMutation	#55EF00	1	Rise													1	StatusBlock
+EarthProtect						ca_buff_earthprotect			EarthProtect	EarthProtect	#EDCE7A	1	Rise													1	StatusBlock
+BlockRecovery						ca_debuff_block_recovery	1	Block	BlockRecovery	BlockRecovery	#FF3636	2	Fall													1	StatusBlock
+Bep7AddDistortionBuff					DistortionBuff	bep7_distortionbuff			DistortionBuff	DistortionBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep7AddDistortionDebuff					DistortionDebuff	bep7_distortiondebuff			DistortionDebuff	DistortionDebuff	#CC3D3D	2	Fall									1	Normal			1	StatusBlock
+Bep7AddTrickBuff					TrickBuff	bep7_trickbuff			TrickBuff	TrickBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep7AddTrickDebuff					TrickDebuff	bep7_trickdebuff			TrickDebuff	TrickDebuff	#CC3D3D	2	Fall									1	Normal			1	StatusBlock
+Treasure3017Buff					Treasure3017GroupBuff	treasureepic17			Treasure3017Buff	Treasure3017Buff	#E9F168	1	Rise									1	Normal			1	StatusBlock
+TacticSkillBep7Corruption					Mark	Cookie0605Corruption			Cookie0605Corruption	Cookie0605Corruption	#3572EF	2	Fall									1	Normal			1	StatusBlock
+BossRush_FireElementWeakness						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+BossRush_PoisonElementWeakness						elementweakness_poison			ElementWeaknessPoison													1	Normal			1	StatusBlock
+BossRush_LightElementWeakness						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+BossRush_WaterElementWeakness						elementweakness_water			ElementWeaknessWater													1	Normal			1	StatusBlock
+BossRush_ElectricityElementWeakness						elementweakness_electricity			ElementWeaknessElectricity													1	Normal			1	StatusBlock
+BossRush_DarknessElementWeakness						elementweakness_darkness			ElementWeaknessDarkness													1	Normal			1	StatusBlock
+BossRush_EarthElementWeakness						elementweakness_earth			ElementWeaknessEarth													1	Normal			1	StatusBlock
+BossRush_IceElementWeakness						elementweakness_ice			ElementWeaknessIce													1	Normal			1	StatusBlock
+BossRush_WindElementWeakness						elementweakness_wind			ElementWeaknessWind													1	Normal			1	StatusBlock
+8107712AddQteBuff01					Trigger	qte_cardbuff_icon_01			8107712AddQteBuff01													1	Normal			2	LandAbility
+8107712AddQteBuff02					Trigger	qte_cardbuff_icon_02			8107712AddQteBuff02													1	Normal			2	LandAbility
+8107712AddQteBuff03					Trigger	qte_cardbuff_icon_03			8107712AddQteBuff03													1	Normal			2	LandAbility
+ReduceAttackDamage						ca_debuff_reduceattackdamage			ReduceAttackDamage	ReduceAttackDamage	#F18F45	2	Fall									1	Normal			1	StatusBlock
+BeastRaid04_Core_TriggerHealBuff					Trigger	ca_buff_heal_increase			IncreaseHealTakenRate													1	Normal			2	LandAbility
+BeastRaid04_Core_TriggeAttackPointBuff					Trigger	ca_buff_enhanceattackdamage			EnhanceAttackDamage													1	Normal			2	LandAbility
+Bep8AmusementBuffAdd					AmusementBuff	bep8_amusementbuff			AmusementBuff	AmusementBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep8AmusementDebuffFinish					Wither	ca_debuff_wither			Debuff.Wither	Debuff.Wither	#BA0E0E	2	Fall													1	StatusBlock
+Amusement						bep8_amusementdebuff			AmusementDebuff	AmusementDebuff	#CC3D3D	2	Fall	AmusementDebuff	#CC3D3D	1	Rise					1	Normal			1	StatusBlock
+Bep8RedemptionBuffAdd					Attack	bep8_redemptionbuff			RedemptionBuff	RedemptionBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep8RedemptionDebuffAdd					ReduceAttackDamage	bep8_redemptiondebuff			RedemptionDebuff	RedemptionDebuff	#CC3D3D	2	Fall									1	Normal			1	StatusBlock
+RemoveDebuff					DecreaseRecovery				RemoveDebuffDecreaseRecovery	RemoveDebuffDecreaseRecovery	#E2FDFF	1	Rise									1	Normal			1	StatusBlock
+LightOfBlessing						ca_buff_lightofblessing			LightOfBlessing	LightOfBlessing	#FFFF8F	1	Rise									1	Normal			1	StatusBlock
+m40818Corruption					Mark	Cookie0605Corruption			Cookie0605Corruption	Cookie0605Corruption	#3572EF	2	Fall									1	Normal			1	StatusBlock
+Treasure3003EnhanceExtremeBurnedAttackDamage					Treasure3003	TreasureEpic03			TreasureEpic03	TreasureEpic03	#FF5A5A	1	Rise									1	Normal			1	StatusBlock
+Treasure5010ForkTrigger					Stack	treasureseriesepic09			TreasureSeriesEpic09													1	Normal			1	StatusBlock
+Bep9VigorFullStack					VigorBuff	bep9_vigorbuff			VigorBuff	VigorBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep9LethargicFullStack					LethargicDebuff	bep9_lethargicdebuff			LethargicDebuff	LethargicDebuff	#CC3D3D	2	Fall									1	Normal			1	StatusBlock
+BeastRaid05_PoisonElementWeakness						landrule_dreamphase_poison			dreamphase_poison													1	Normal			2	LandAbility
+BeastRaid05_IronElementWeakness						landrule_dreamphase_iron			dreamphase_iron													1	Normal			2	LandAbility
+BeastRaid05Phase2OnStartSlothStackTrigger					ResistChanged	landrule_dreamphase_delirium			dreamphase_delirium													1	Normal			2	LandAbility
+BeastRaid05Phase1OnStartSlothStackTrigger					ResistChanged	landrule_dreamphase_delirium			dreamphase_delirium													1	Normal			2	LandAbility
+Rapture						cookie0603rapture			Cookie0603Rapture	Cookie0603Rapture	#F361A6	2	Fall	Rapture	#F361A6	1	Rise					1	Normal			1	StatusBlock
+MCookie0603SlothPureCookie					MCookie0603SlothPureCookie	cookie0603sloth			Cookie0603Sloth	Cookie0603Sloth	#FFD9FA	2	Fall	Sloth	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+MCookie0603SlothNotPureCookie					MCookie0603SlothPureCookie	cookie0603sloth			Cookie0603Sloth	Cookie0603Sloth	#FFD9FA	2	Fall	Sloth	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+DecreaseCooldownRecoverySpeed						ca_debuff_decrease_cooldown_recovery_speed			DecreaseCooldownRecoverySpeed	DecreaseCooldownRecoverySpeed	#C90000	2	Fall									1	Normal			1	StatusBlock
+IncreaseCooldownRecoverySpeed						ca_buff_IncreaseCooldownRecoverySpeed			IncreaseCooldownRecoverySpeed	IncreaseCooldownRecoverySpeed	#47C83E	1	Rise									1	Normal			1	StatusBlock
+MCookie0631Redthread					Main	cookie0631redthread			Cookie0631Redthread													1	Normal			1	StatusBlock
+BossRush02_FireElementWeakness						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+BossRush02_PoisonElementWeakness						elementweakness_poison			ElementWeaknessPoison													1	Normal			1	StatusBlock
+BossRush02_LightElementWeakness						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+BossRush02_WaterElementWeakness						elementweakness_water			ElementWeaknessWater													1	Normal			1	StatusBlock
+BossRush02_ElectricityElementWeakness						elementweakness_electricity			ElementWeaknessElectricity													1	Normal			1	StatusBlock
+BossRush02_DarknessElementWeakness						elementweakness_darkness			ElementWeaknessDarkness													1	Normal			1	StatusBlock
+BossRush02_EarthElementWeakness						elementweakness_earth			ElementWeaknessEarth													1	Normal			1	StatusBlock
+BossRush02_IceElementWeakness						elementweakness_ice			ElementWeaknessIce													1	Normal			1	StatusBlock
+BossRush02_WindElementWeakness						elementweakness_wind			ElementWeaknessWind													1	Normal			1	StatusBlock
+BossRush02_AllElementWeakness						elementweakness_allelements			ElementWeaknessAllElements													1	Normal			1	StatusBlock
+Bep10StickyFullStack					StickyJam	bep10_stickyjam			StickyJam													1	Normal			1	StatusBlock
+Bep10TankPassiveInvoke					TankPassive	bep10_tankpassive			TankPassive													1	Normal			1	StatusBlock
+CookieCitrusSynergy					Main	cookie0053citrussynergy			Cookie0053CitrusSynergy	Cookie0053CitrusSynergy	#FFCD12	1	Rise									1	Normal			1	StatusBlock
+CookieCitrusSynergyAnother					Main	cookie0053citrussynergy			Cookie0053CitrusSynergy	Cookie0053CitrusSynergy	#FFCD12	1	Rise									1	Normal			1	StatusBlock
+DecreaseCooltimeByStatIncreaseHealthPointRate						ca_buff_cooltime_decrease			DecreaseCooltime													1	Normal			1	StatusBlock
+1385001WaterWeakness						elementweakness_water			ElementWeaknessWater													1	Normal			1	StatusBlock
+IncreaseAttackPoint	2048	Iron	1	Any		ca_buff_power_increase			IncreaseAttackPoint.iron	IncreaseAttackPoint.iron	#3E4359	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	2048	Iron	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.iron	IncreaseCriticalDamage.iron	#3E4359	1	Rise									1	Normal			1	StatusBlock
+EnhanceDamage	2048	Iron	1	Any		ca_debuff_damage_increase			EnhanceDamage.iron	EnhanceDamage.iron	#3E4359	2	Fall									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	2048	Iron	1	Any		ca_buff_power_increase			IncreaseAttackPoint.iron	IncreaseAttackPoint.iron	#3E4359	1	Rise									1	Normal			1	StatusBlock
+Bep11SaltRockAddStrong					SaltRockDebuff	bep11_saltrockdebuff			SaltRockDebuff	SaltRockDebuff	#F6F6F6	2	Fall									1	Normal			1	StatusBlock
+Bep11SaltRockAddWeak					SaltRockDebuff	bep11_saltrockdebuff			SaltRockDebuff	SaltRockDebuff	#F6F6F6	2	Fall									1	Normal			1	StatusBlock
+Bep11SaltSpiritAdd					SaltSpiritBuff	bep11_saltspiritbuff			SaltSpiritBuff	SaltSpiritBuff	#3E4359	1	Rise									1	Normal			1	StatusBlock
+Bep11SaltDreadAdd					SaltDreadDebuff	bep11_saltdreaddebuff			SaltDreadDebuff	SaltDreadDebuff	#FFD9FA	2	Fall									1	Normal			1	StatusBlock
+Bep11SaltSealAdd					SaltSealDebuff	bep11_saltsealdebuff			SaltSealDebuff	SaltSealDebuff	#FFD9FA	2	Fall									1	Normal			1	StatusBlock
+Treasure5011Buff					Treasure5011Buff	5011berrynecklace			5011berrynecklace	5011berrynecklace	#003399	1	Rise									1	Normal			1	StatusBlock
+BeastRaid06Summon01					Beastraid06Summon01	landrule_soldier_01			landrule_soldier_01													1	Normal			2	LandAbility
+BeastRaid06Summon02					Beastraid06Summon02	landrule_soldier_02			landrule_soldier_02													1	Normal			2	LandAbility
+m41114Skill2SoulDrain					SoulDrain	cookie0638souldrain			Cookie0638SoulDrain	Cookie0638SoulDrain	#3E4359	1	Rise									1	Normal			1	StatusBlock
+ReduceTakenDamage						ca_buff_reducetakendamage			ReduceTakenDamage	ReduceTakenDamage	#CCCCCC	1	Rise														
+Bep12KalanamakAddMark					Mark	bep12_kalanamakdebuff			Bep12KalanamakDebuff	Bep12KalanamakDebuff	#FFD9FA	2	Fall									1	Normal			1	StatusBlock
+Bep12FloweringTryAddNormalPetal					Petal	bep12_petalbuff			Bep12PetalBuff	Bep12PetalBuff	#3E4359	1	Rise									1	Normal			1	StatusBlock
+Bep12FloweringTryAddSpecialPetal					Petal	bep12_petalbuff			Bep12PetalBuff	Bep12PetalBuff	#3E4359	1	Rise									1	Normal			1	StatusBlock
+Bep12FloweringAddNormalBloom					KalanamakMarkResist	bep12_floweringbuff			Bep12FloweringBuff	Bep12FloweringBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep12FloweringAddSpecialBloom					KalanamakMarkResist	bep12_fullbloombuff			Bep12FullbloomBuff	Bep12FullbloomBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+DecreaseBuff						ca_debuff_buff_decrease			DecreaseBuff	DecreaseBuff	#8697E7	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamageTaken	16	Grass	1	Any		ca_debuff_criticaldamage_increase			IncreaseCriticalDamageTaken.grass	IncreaseCriticalDamageTaken.grass	#37A621	2	Fall									1	Normal			1	StatusBlock
+DefenseHardCC						ca_buff_defense_to_hardcc			DefenseHardCCBuff	DefenseHardCCBuff	#6C357B	1	Rise					DefenseHardCCBuff	#CEF76E	1	Rise	1	Normal			1	StatusBlock
+ResistHardCC						ca_buff_immune_to_hardcc			ResistHardCCBuff	ResistHardCCBuff	#6C357B	1	Rise									1	Normal			1	StatusBlock
+Confusion						ca_debuff_confusion			Confusion	Confusion												1	Normal			1	StatusBlock
+ReduceDamageDecayingOverTime						ca_buff_reducedamage			ReduceDamage	ReduceDamage	#CCCCCC	1	Rise									1	Normal			1	StatusBlock
+Bep13InfectionAddStack					InfectionStack	bep13_infectionkdebuff			InfectionStackDebuff	InfectionStackDebuff	#F6F6F6	2	Fall									1	Normal			1	StatusBlock
+Bep13GarnetAddStack					GarnetStack	bep13_garnetbuff			GarnetStackBuff	GarnetStackBuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep13GarnetFullStack					GarnetFullStack	bep13_garnetbuff2			GarnetFullStackBuff	GarnetFullStackBuff	#AA2A21	1	Rise														
+BlockShield						resistshield	1	Block	BlockShield													1	Normal			1	StatusBlock
+IncreaseAttackPoint	4096	Chaos	1	Any		ca_buff_power_increase			IncreaseAttackPoint.chaos	IncreaseAttackPoint.chaos	#99004C	1	Rise									1	Normal			1	StatusBlock
+IncreaseCriticalDamage	4096	Chaos	1	Any		ca_buff_criticaldamage_increase			IncreaseCriticalDamage.chaos	IncreaseCriticalDamage.chaos	#99004C	1	Rise									1	Normal			1	StatusBlock
+EnhanceDamage	4096	Chaos	1	Any		ca_debuff_damage_increase			EnhanceDamage.chaos	EnhanceDamage.chaos	#D941C5	2	Fall									1	Normal			1	StatusBlock
+IncreaseAttackPointByLostTotalCookieHealthPointRate	4096	Chaos	1	Any		ca_buff_power_increase			IncreaseAttackPoint.chaos	IncreaseAttackPoint.chaos	#99004C	1	Rise									1	Normal			1	StatusBlock
+BEP13_m41312AddStack					M41312Infection	m41312_buff_infection			M41312Infection	M41312Infection	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+DecreaseDefencePointStatusWeakness_100_3						statusweakness_decreasedefencepoint			StatusWeaknessDefencePoint													1	Normal			1	StatusBlock
+Bep14PsywaveAddDebuff					PsywaveDebuff	bep14_psychicdebuff			PsywaveDebuff	PsywaveDebuff	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep14MagicCircleAddDebuffStrong					MagicCircleDebuffStrong	bep14_magiccircledebuff			MagicCircleDebuffStrong	MagicCircleDebuffStrong	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep14MagicCircleAddDebuffWeak					MagicCircleDebuffWeak	bep14_magiccircledebuff			MagicCircleDebuffWeak	MagicCircleDebuffWeak	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Bep14MagicCircleAddBuff					MagicCircleBuff	bep14_magiccirclebuff			MagicCircleBuff	MagicCircleBuff	#AA2A21	1	Rise														
+WitchRaidSoulJamTrigger01					WitchRaidSoulJamTrigger01	witchraidsouljambuff02			WitchRaidSoulJamTrigger01	WitchRaidSoulJamTrigger01	#89F781	2	Fall									1	Normal			1	StatusBlock
+WitchRaidSoulJamTrigger02					WitchRaidSoulJamTrigger02	witchraidsouljambuff01			WitchRaidSoulJamTrigger02	WitchRaidSoulJamTrigger02	#89F781	2	Fall									1	Normal			1	StatusBlock
+WitchRaidSoulJamTrigger03					WitchRaidSoulJamTrigger03	witchraidsouljambuff04			WitchRaidSoulJamTrigger03	WitchRaidSoulJamTrigger03	#89F781	2	Fall									1	Normal			1	StatusBlock
+WitchRaidSoulJamTrigger04					WitchRaidSoulJamTrigger04	witchraidsouljambuff03			WitchRaidSoulJamTrigger04	WitchRaidSoulJamTrigger04	#89F781	2	Fall									1	Normal			1	StatusBlock
+WitchRaidSoulJamTrigger05					WitchRaidSoulJamTrigger05	witchraidsouljambuff05			WitchRaidSoulJamTrigger05	WitchRaidSoulJamTrigger05	#89F781	2	Fall									1	Normal			1	StatusBlock
+WitchRaidSoulJamClearTrigger01					WitchRaidSoulJamClearTrigger01	witchraidsouljamlandrule01			witchraidsouljamlandrule01													1	Normal			2	LandAbility
+WitchRaidSoulJamClearTrigger02					WitchRaidSoulJamClearTrigger02	witchraidsouljamlandrule02			witchraidsouljamlandrule02													1	Normal			2	LandAbility
+WitchRaidSoulJamClearTrigger03					WitchRaidSoulJamClearTrigger03	witchraidsouljamlandrule04			witchraidsouljamlandrule04													1	Normal			2	LandAbility
+WitchRaidSoulJamClearTrigger04					WitchRaidSoulJamClearTrigger04	witchraidsouljamlandrule03			witchraidsouljamlandrule03													1	Normal			2	LandAbility
+WitchRaidSoulJamClearTrigger05					WitchRaidSoulJamClearTrigger05	witchraidsouljamlandrule05			witchraidsouljamlandrule05													1	Normal			2	LandAbility
+WitchRaidCorruption					Mark	Cookie0605Corruption			Cookie0605Corruption	Cookie0605Corruption	#3572EF	2	Fall									1	Normal			1	StatusBlock
+WitchRaidOnUnderAttack					WitchRaidOnUnderAttack	ca_debuff_damage_overtime			WitchRaidOnUnderAttack													1	Normal			2	LandAbility
+WitchRaidElectricityElementWeakness						elementweakness_electricity			ElementWeaknessElectricity													1	Normal			1	StatusBlock
+WitchRaidLightElementWeakness						elementweakness_light			ElementWeaknessLight													1	Normal			1	StatusBlock
+WitchRaidWindElementWeakness						elementweakness_wind			ElementWeaknessWind													1	Normal			1	StatusBlock
+WitchRaidFireElementWeakness						elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+WitchRaidWaterElementWeakness						elementweakness_water			ElementWeaknessWater													1	Normal			1	StatusBlock
+WitchRaidAddVain					VainStatus	bep3_vainstatus			VainStatus	VainStatus	#8789E0	2	Fall									1	Normal			1	StatusBlock
+WitchRaidDebuffOnUnderAttack					DamageOverTime	ca_debuff_damage_overtime			DamageOverTime	DamageOverTime	#927EB1	2	Fall									1	Normal			1	StatusBlock
+Bep14AddVainStatus_Story					VainStatus	bep3_vainstatus			VainStatus	VainStatus	#8789E0	2	Fall									1	Normal			1	StatusBlock
+Bep14_m41414_skill3_ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Bep15FlameAddDebuffWeak					FlameDebuffWeak	bep15_flamedebuff			Bep15FlameDebuff	Bep15FlameDebuff	#BA0E0E	2	Fall	FlameDebuff	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+Bep15FlameAddDebuffStrong					FlameDebuffStrong	bep15_flamedebuff			Bep15FlameDebuff	Bep15FlameDebuff	#BA0E0E	2	Fall	FlameDebuff	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+Bep15FeatherAddBuff					FeatherBuff	bep15_holyswanbuff			Bep15HolyswanBuff	Bep15HolyswanBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+TacticSkillBep15_Brave					BraveBuff	bep15_bravebuff			Bep15BraveBuff	Bep15BraveBuff	#FCB0FF	1	Rise														
+Bep15AncientBuff					AncientBuff	landrule_bep15_ancientbuff			Bep15AncientBuff	Bep15AncientBuff	#FCB0FF	1	Rise														
+BossRush04_ChaosElementWeakness						elementweakness_chaos			ElementWeaknessChaos													1	Normal			1	StatusBlock
+Bep15MFlameAddDebuff					Bep15MFlameAddDebuff	bep15_flamedebuff			Bep15FlameDebuff	Bep15FlameDebuff	#BA0E0E	2	Fall	FlameDebuff	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+BossRush03_GrassElementWeakness						elementweakness_grass			ElementWeaknessGrass													1	Normal			1	StatusBlock
+BossRush03_IronElementWeakness						elementweakness_iron			ElementWeaknessIron													1	Normal			1	StatusBlock
+Bep15M41511AttackSpeedLimit					RestrictSpeedIncrease	ca_debuff_restrict_speed_increase_unlock_impossibility	2	Restrict	Debuff.Restrict.Speed.Increase	Debuff.Restrict.Speed.Increase	#BA0E0E	2	Fall													1	StatusBlock
+Bep15M41511ResistShield					ResistShield	ca_debuff_resist_shield			ResistShield	ResistShield												1	Normal			1	StatusBlock
+Tep01_StoryDarkForcesBuff					Main	tep01_darkforcesbuff			Tep01DarkforcesBuff	Tep01DarkforcesBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Tep01_StoryDarkForcesDebuff					Main	tep01_darkforcesdebuff			Tep01DarkforcesDebuff	Tep01DarkforcesDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep01_StoryLieForcesBuff					Main	tep01_lieforcesbuff			Tep01LieforcesBuff	Tep01LieforcesBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Tep01_StoryAshenMistDebuffOnTargetCookies					Main																	1	Normal			1	StatusBlock
+Tep01_StoryAshenMistDebuff					Main																	1	Normal			1	StatusBlock
+Tep01_StoryTimelineRestorationBuff					Tep01_StoryTimelineRestorationBuff	tep01_timelinerestorationbuff			Tep01TimelinerestorationBuff	Tep01TimelinerestorationBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Tep01_StoryTimelineRestorationDebuff					Tep01TimelineRestorationDebuff	tep01_timelinerestorationdebuff			Tep01TimelinerestorationDebuff	Tep01TimelinerestorationDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep01DarkForcesBuff					Main	tep01_darkforcesbuff			Tep01DarkforcesBuff	Tep01DarkforcesBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Tep01DarkForcesDebuff					Main	tep01_darkforcesdebuff			Tep01DarkforcesDebuff	Tep01DarkforcesDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep01LieForcesBuff					Main	tep01_lieforcesbuff			Tep01LieforcesBuff	Tep01LieforcesBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Tep01AshenMistDebuffOnTargetCookies					Main																	1	Normal			1	StatusBlock
+Tep01AshenMistDebuff					Main																	1	Normal			1	StatusBlock
+Tep01TimelineRestorationBuff					Tep01TimelineRestorationBuff	tep01_timelinerestorationbuff			Tep01TimelinerestorationBuff	Tep01TimelinerestorationBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Tep01TimelineRestorationDebuff					Tep01TimelineRestorationDebuff	tep01_timelinerestorationdebuff			Tep01TimelinerestorationDebuff	Tep01TimelinerestorationDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+1560007MonsterImmortality						ca_buff_immortality			Immortality	Immortality	#FF7339	1	Rise									1	Normal			1	StatusBlock
+ChocoCakeTower_SilenceStatusWeakness						statusweakness_silence			StatusWeaknessSilence													1	Normal			1	StatusBlock
+ChocoCakeTower_RestrainStatusWeakness						statusweakness_restrain			StatusWeaknessRestrain													1	Normal			1	StatusBlock
+ChocoCakeTower_HookStatusWeakness						statusweakness_hook			StatusWeaknessHook													1	Normal			1	StatusBlock
+ChocoCakeTower_SleepStatusWeakness						statusweakness_sleep			StatusWeaknessSleep													1	Normal			1	StatusBlock
+ChocoCakeTower_LightPrisonStatusWeakness						statusweakness_lightprison			StatusWeaknessLightPrison													1	Normal			1	StatusBlock
+ChocoCakeTower_TauntedStatusWeakness						statusweakness_taunted			StatusWeaknessTaunted													1	Normal			1	StatusBlock
+Tep03ManaVacuumDebuff_Story					Main	tep03_manavacuumdebuff			Tep03ManaVacuumDebuff													1	Normal			1	StatusBlock
+Tep03ManaVacuumDebuff_Hard					Main	tep03_manavacuumdebuff			Tep03ManaVacuumDebuff													1	Normal			1	StatusBlock
+Tep04ManaVacuumDebuff_Hard					Main	tep03_manavacuumdebuff			Tep03ManaVacuumDebuff													1	Normal			1	StatusBlock
+DecreaseMaxHealthRatioRecovery						ca_debuff_ratioheal_decrease			DecreaseMaxHealthRatioRecovery	DecreaseMaxHealthRatioRecovery	#E25454	2	Fall									1	Normal			1	StatusBlock
+ExcessiveBleeding						ca_debuff_excessive_bleeding			ExcessiveBleeding	ExcessiveBleeding	#ED0000	2	Fall		#F18853	1	Rise					1	Normal			1	StatusBlock
+ChaosRaidDebuffGroup					ChaosRaidDebuffGroup	ca_debuff_chaos			Debuff.ChaosRaid.Chaos													1	Normal			1	StatusBlock
+Tep07OblivionSeedFullStack					Encroach	tep07_encroachdebuff			Tep07OblivionSeedFullStack	Tep07OblivionSeedFullStack												1	Normal			1	StatusBlock
+1601171WaterWeakness						elementweakness_water			ElementWeaknessWater													1	Normal			1	StatusBlock
+InfiniteDungeon_Bleeding_StatusWeakness						statusweakness_bleeding			StatusWeaknessBleeding													1	Normal			1	StatusBlock
+InfiniteDungeon_Burned_StatusWeakness						statusweakness_burned			StatusWeaknessBurned													1	Normal			1	StatusBlock
+InfiniteDungeon_Charm_StatusWeakness						statusweakness_charm			StatusWeaknessCharm													1	Normal			1	StatusBlock
+InfiniteDungeon_EnhanceDamage_StatusWeakness						statusweakness_damageincrease			StatusWeaknessEnhanceDamage													1	Normal			1	StatusBlock
+InfiniteDungeon_DecreaseDefencePoint_StatusWeakness						statusweakness_decreasedefencepoint			StatusWeaknessDecreaseDefencePoint													1	Normal			1	StatusBlock
+InfiniteDungeon_DecreaseHealthPoint_StatusWeakness						statusweakness_decreasehealthpoint			StatusWeaknessDecreaseHealthPoint													1	Normal			1	StatusBlock
+InfiniteDungeon_DecreaseRecovery_StatusWeakness						statusweakness_decreaserecovery			StatusWeaknessDecreaseRecovery													1	Normal			1	StatusBlock
+InfiniteDungeon_Fear_StatusWeakness						statusweakness_fear			StatusWeaknessFear													1	Normal			1	StatusBlock
+InfiniteDungeon_Freeze_StatusWeakness						statusweakness_freeze			StatusWeaknessFreeze													1	Normal			1	StatusBlock
+InfiniteDungeon_Hook_StatusWeakness						statusweakness_hook			StatusWeaknessHook													1	Normal			1	StatusBlock
+InfiniteDungeon_LightPrison_StatusWeakness						statusweakness_lightprison			StatusWeaknessLightPrison													1	Normal			1	StatusBlock
+InfiniteDungeon_OverCurrent_StatusWeakness						statusweakness_overcurrent			StatusWeaknessOvercurrent													1	Normal			1	StatusBlock
+InfiniteDungeon_Polymorph_StatusWeakness						statusweakness_polymorph			StatusWeaknessPolymorph													1	Normal			1	StatusBlock
+InfiniteDungeon_Restrain_StatusWeakness						statusweakness_restrain			StatusWeaknessRestrain													1	Normal			1	StatusBlock
+InfiniteDungeon_Silence_StatusWeakness						statusweakness_silence			StatusWeaknessSilence													1	Normal			1	StatusBlock
+InfiniteDungeon_Sleep_StatusWeakness						statusweakness_sleep			StatusWeaknessSleep													1	Normal			1	StatusBlock
+InfiniteDungeon_Stun_StatusWeakness						statusweakness_stun			StatusWeaknessStun													1	Normal			1	StatusBlock
+InfiniteDungeon_Taunted_StatusWeakness						statusweakness_taunted			StatusWeaknessTaunted													1	Normal			1	StatusBlock
+InfiniteDungeon_BlockRecovery_StatusWeakness						statusweakness_blockrecovery			StatusWeaknessBlockRecovery													1	Normal			1	StatusBlock
+InfiniteDungeon_ImmuneToBuff_StatusWeakness						statusweakness_immunetobuff			StatusWeaknessImmuneToBuff													1	Normal			1	StatusBlock
+InfiniteDungeon_ReduceAttackDamage_StatusWeakness						statusweakness_reduceattackdamage			StatusWeaknessReduceAttackDamage													1	Normal			1	StatusBlock
+InfiniteDungeon_ReduceDamageToCritical_StatusWeakness						statusweakness_reducedamagetocritical			StatusWeaknessReduceDamageToCritical													1	Normal			1	StatusBlock
+InfiniteDungeon_Cyclone_StatusWeakness						statusweakness_cyclone			StatusWeaknessCyclone													1	Normal			1	StatusBlock
+InfiniteDungeon_IncreaseCriticalDamageTaken_StatusWeakness						statusweakness_increasecriticaldamagetaken			StatusWeaknessIncreaseCriticalDamageTaken													1	Normal			1	StatusBlock
+InfiniteDungeon_Foam_StatusWeakness						statusweakness_foam			StatusWeaknessFoam													1	Normal			1	StatusBlock
+InfiniteDungeon_MarkOfStar_StatusWeakness						statusweakness_markofstar			StatusWeaknessMarkOfStar													1	Normal			1	StatusBlock
+InfiniteDungeon_WaterJade_StatusWeakness						statusweakness_waterjade			StatusWeaknessWaterJade													1	Normal			1	StatusBlock
+InfiniteDungeon_ChaosInfusion_StatusWeakness						statusweakness_chaosinfusion			StatusWeaknessChaosInfusion													1	Normal			1	StatusBlock
+InfiniteDungeon_Stream_StatusWeakness						statusweakness_stream			StatusWeaknessStream													1	Normal			1	StatusBlock
+Tep10AddAwakeTag					Awake	landrule_tep10_modulation			Tep10Modulation	Tep10Modulation												1	Normal			1	StatusBlock
+Tep10AddDisappear					Modulation	ca_debuff_disappear			Modulation	Modulation												1	Normal			1	StatusBlock
+Tep10AddDisappearTarget					Modulation	ca_debuff_disappear			Modulation	Modulation												1	Normal			1	StatusBlock
+Tep10AddGlitch					Lag	ca_debuff_glitch			Lag	Lag												1	Normal			1	StatusBlock
+Tep10AddGlitchTarget					Lag	ca_debuff_glitch			Lag	Lag												1	Normal			1	StatusBlock
+Tep10PepperSmogBuff					PepperSmogBuff	bep5_peppersmogbuff			PepperHazeBuff	PepperHazeBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep10PepperSmogDebuff					PepperSmogDebuff	bep5_peppersmogdebuff			PepperHazeDebuff	PepperHazeDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep10PepperStormBuff					PepperStormBuff	bep5_pepperstormbuff			PepperTyphoonBuff	PepperTyphoonBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep10PepperStormDebuff					PepperStormDebuff	bep5_pepperstormdebuff			PepperTyphoonDebuff	PepperTyphoonDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep10PepperSmogDebuffTarget					PepperSmogDebuff	bep5_peppersmogdebuff			PepperHazeDebuff	PepperHazeDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep10PepperStormDebuffTarget					PepperStormDebuff	bep5_pepperstormdebuff			PepperTyphoonDebuff	PepperTyphoonDebuff	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+Tep9TacitEyeDebuff					TacitEyeDebuff	tep09_apocalypsedebuff			Tep09ApocalypseDebuff	Tep09ApocalypseDebuff												1	Normal			1	StatusBlock
+1560906ReviveMark					Revive	cookie0035life			Revive	Revive												1	Normal			1	StatusBlock
+1560907ResistShield					ResistShield	ca_debuff_resist_shield			ResistShield	ResistShield												1	Normal			1	StatusBlock
+1560907AttackSpeedLimit					RestrictSpeedIncrease	ca_debuff_restrict_speed_increase_unlock_impossibility	2	Restrict	Debuff.Restrict.Speed.Increase	Debuff.Restrict.Speed.Increase	#BA0E0E	2	Fall													1	StatusBlock
+Tep9DarkSight					DarkSight	tep09_darksightbuff			DarkSight	DarkSight												1	Normal			1	StatusBlock
+Tep11VanishFlameBuffWithInterval					VanishFlameBuff	tep11_vanishflamebuff			VanishFlameBuff	VanishFlameBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11VanishFlameDebuffAdd					VanishFlameDebuff	tep11_vanishflamedebuff			VanishFlameDebuff	VanishFlameDebuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11VanishFlameBuffAddToTarget					VanishFlameBuff	tep11_vanishflamebuff			VanishFlameBuff	VanishFlameBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11VanishFlameBuffWithInterval_Boss					VanishFlameBuff	tep11_vanishflamebuff			VanishFlameBuff	VanishFlameBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11VanishFlameDebuffAdd_Boss					VanishFlameDebuff	tep11_vanishflamedebuff			VanishFlameDebuff	VanishFlameDebuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11VanishFlameBuffAddToTarget_Boss					VanishFlameBuff	tep11_vanishflamebuff			VanishFlameBuff	VanishFlameBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11MortalFlameBuffWithInterval					MortalFlameBuff	tep11_vanishflamebuff_enhance			MortalFlameBuff	MortalFlameBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11MortalFlameDebuffAdd					MortalFlameDebuff	tep11_vanishflamedebuff_enhance			MortalFlameDebuff	MortalFlameDebuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+Tep11MortalFlameBuffAddToTarget					MortalFlameBuff	tep11_vanishflamebuff_enhance			MortalFlameBuff	MortalFlameBuff	#FF9494	1	Rise									1	Normal			1	StatusBlock
+ChaosRaidPendraDebuffGroup					ChaosRaidPendraDebuffGroup	ca_debuff_pendra			Debuff.ChaosRaid.Pendra													1	Normal			1	StatusBlock
+ChaosRaidElementIron					ChaosRaidElementIron	debuff_elementgimmick_iron			ChaosRaid.Iron													1	Normal			2	LandAbility
+ChaosRaidElementLight					ChaosRaidElementLight	debuff_elementgimmick_light			ChaosRaid.Light													1	Normal			2	LandAbility
+ChaosRaidElementEarth					ChaosRaidElementEarth	debuff_elementgimmick_earth			ChaosRaid.Earth													1	Normal			2	LandAbility
+ChaosRaidElementChaos					ChaosRaidElementChaos	debuff_elementgimmick_chaos			ChaosRaid.Chaos													1	Normal			2	LandAbility
+ChaosRaidElementGrass					ChaosRaidElementGrass	debuff_elementgimmick_grass			ChaosRaid.Grass													1	Normal			2	LandAbility
+ChaosRaidElementDarkness					ChaosRaidElementDarkness	debuff_elementgimmick_darkness			ChaosRaid.Darkness													1	Normal			2	LandAbility
+ChaosRaidElementPoison					ChaosRaidElementPoison	debuff_elementgimmick_poison			ChaosRaid.Poison													1	Normal			2	LandAbility
+ChaosRaidElementElectricity					ChaosRaidElementElectricity	debuff_elementgimmick_electricity			ChaosRaid.Electricity													1	Normal			2	LandAbility
+ChaosRaidElementFire					ChaosRaidElementFire	debuff_elementgimmick_fire			ChaosRaid.Fire													1	Normal			2	LandAbility
+ChaosRaidElementWater					ChaosRaidElementWater	debuff_elementgimmick_water			ChaosRaid.Water													1	Normal			2	LandAbility
+ChaosRaidElementIce					ChaosRaidElementIce	debuff_elementgimmick_ice			ChaosRaid.Ice													1	Normal			2	LandAbility
+ChaosRaidElementWind					ChaosRaidElementWind	debuff_elementgimmick_wind			ChaosRaid.Wind													1	Normal			2	LandAbility
+ChaosRaidElementNormal					ChaosRaidElementNormal	handicap_decrease_enemy_damage			ChaosRaid.Normal																		
+BlockRevive						ca_debuff_blockrevive	1	Block	BlockRevive	BlockRevive	#FF0000	2	Fall					BlockRevive	#FF0000	2	Fall	1	Normal			1	StatusBlock
+1381131InitPassive					ElementWeakness	elementweakness_fire			ElementWeaknessFire													1	Normal			1	StatusBlock
+Tep13RedMoonDebuff					RedMoonDebuff	tep13_redmoondebuff			RedMoonDebuff	RedMoonDebuff												1	Normal			1	StatusBlock
+Tep13RedMoonDebuffForTarget					RedMoonDebuffForTarget	tep13_redmoondebuff			RedMoonDebuff	RedMoonDebuff												1	Normal			1	StatusBlock
+Tep13RedMoonBuff					RedMoonBuff	tep13_redmoonbuff			RedMoonBuff	RedMoonBuff												1	Normal			1	StatusBlock
+Tep13RambutanBuff					RambutanBuff	tep13_rambutanbuff			RambutanBuff	RambutanBuff												1	Normal			1	StatusBlock
+Tep13SweetSleep					SweetSleep	tep13_sweetsleepdebuff			SweetSleep	SweetSleep				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+Tep13SweetSleepForTarget					SweetSleepForTarget	tep13_sweetsleepdebuff			SweetSleepForTarget	SweetSleepForTarget				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+BeforeSweetSleep						tep13_beforesweetsleepdebuff			BeforeSweetSleep	BeforeSweetSleep												1	Normal			1	StatusBlock
+1390100SightDebuff					SightDebuff	ca_debuff_sight			CircusSight	CircusSight	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+1390100MeltdownDebuff					MeltdownDebuff	ca_debuff_meltdown	2	Restrict	CircusMeltdown	CircusMeltdown												1	Normal			1	StatusBlock
+1362650HardCCStatusWeakness					HardCCWeakness	statusweakness_cookie0198charm			StatusWeaknessCookie0198Charm													1	Normal	1	Front	1	StatusBlock
+1362650StarAttackOnSleep					SweetSleep	tep13_sweetsleepdebuff			SweetSleep	SweetSleep				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+1362650MeteorSweetSleep					SweetSleep	tep13_sweetsleepdebuff			SweetSleep	SweetSleep				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+ADC_DebuffWither					Wither	ca_debuff_wither			Debuff.Wither	Debuff.Wither	#BA0E0E	2	Fall									1	Normal			1	StatusBlock
+ResistCooldownBlockIncrease						ca_buff_resistcooldownblockIncrease			ResistCooldownBlockIncrease	ResistCooldownBlockIncrease	#47C83E	1	Rise									1	Normal			1	StatusBlock
+Tep13SweetSleep_Story					SweetSleep	tep13_sweetsleepdebuff			SweetSleep	SweetSleep				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+Tep13SweetSleep_Normal					SweetSleep	tep13_sweetsleepdebuff			SweetSleep	SweetSleep				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+Tep13SweetSleep_Hard					SweetSleep	tep13_sweetsleepdebuff			SweetSleep	SweetSleep				Tep13SweetSleep	#F18853	1	Rise					1	Normal			1	StatusBlock
+Tep15ApplyRoleEffects					LeadRoleBuff	tep15_perfectscript_buff			Tep15PerfectScriptBuff													1	Normal			1	StatusBlock
+Tep15ApplyRoleEffects					SupportingRoleBuff	tep15_perfectscript_buff			Tep15PerfectScriptBuff													1	Normal			1	StatusBlock
+Tep15LeadRoleDebuff					LeadRoleDebuff	tep15_perfectscript_debuff_main			Tep15PerfectScriptMainDebuff	Tep15PerfectScriptMainDebuff	#0000FF	1	Rise									1	Normal			1	StatusBlock
+Tep15SupportingRoleDebuff					SupportingRoleDebuff	tep15_perfectscript_debuff_sub			Tep15PerfectScriptSubDebuff	Tep15PerfectScriptSubDebuff	#0000FF	1	Rise									1	Normal			1	StatusBlock
+Cookie0640Buff					Main	cookie0640rampage			Cookie0640Rampage	Cookie0640Rampage	#AA2A21	1	Rise									1	Normal			1	StatusBlock
+Cookie0640TransformEndDeBuff					Main	cookie0640exhaustion			Cookie0640Exhaustion	Cookie0640Exhaustion	#63302d	1	Rise									1	Normal			1	StatusBlock
+Treasure5012Buff					Main	5012redwhistle			5012redwhistle	5012redwhistle	#F34453	1	Rise														
+Cookie0109ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0109DrainBuff					Main	cookie0109drain			Cookie0109Drain	Cookie0109Drain	#99004C	1	Rise									1	Normal			1	StatusBlock
+Cookie0109ArcaneRelease					ArcaneRelease	cookie0109arcane			Cookie0109Arcane	Cookie0109Arcane	#AB125E	1	Rise									1	Normal			1	StatusBlock
+Cookie0109CurseDebuff					CurseDebuff	cookie0109curse			Cookie0109Curse	Cookie0109Curse	#510004	2	Fall									1	Normal			1	StatusBlock
+Cookie0109Polymorph					Failure	cookie0109failure			Cookie0109Polymorph	Cookie0109Polymorph	#42000F	2	Fall									1	Normal			1	StatusBlock
+Cookie0503ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0533ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0570ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0597ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0170ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0640ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0641ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0642ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0642Spore					Cookie0642	cookie0642spore			Cookie0642Spore	Cookie0642Spore	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0641DeathGrip					Cookie0641DeathGrip	cookie0641deathgrip			Cookie0641DeathGrip	Cookie0641DeathGrip	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0231FeatherBuff					Main	cookie0231featherbuff			Cookie0231FeatherBuff	Cookie0231FeatherBuff	#FCB0FF	1	Rise									1	Normal			1	StatusBlock
+Cookie0231LakeBuff					Main	cookie0231lakebuff			Cookie0231LakeBuff	Cookie0231LakeBuff	#93ADFC	1	Rise									1	Normal			1	StatusBlock
+Cookie0231FinalProtection					Main				Cookie0231FinalProtection	Cookie0231FinalProtection	#93ADFC	1	Rise									1	Normal			1	StatusBlock
+Cookie0641VenomEssence					Stack	cookie0641venomessence			Cookie0641VenomEssence	Cookie0641VenomEssence												1	Normal			1	StatusBlock
+Cookie0641VenomCore					Stack	cookie0641venomcore			Cookie0641VenomCore	Cookie0641VenomCore	#99004C	1	Rise									1	Normal			1	StatusBlock
+Cookie0126M1GemBuff					Main	cookie0126buff			Cookie0126Buff	Cookie0126Buff	#CB0000	1	Rise									1	Normal			1	StatusBlock
+Treasure5012DebuffText									5012corrosion	5012corrosion	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0645FanBuff					Cookie0645FanBuff	cookie0645fanbuff			Cookie0645FanBuff	Cookie0645FanBuff	#FFFF8F	1	Rise									1	Normal			1	StatusBlock
+Cookie0166ClockDebuff					Cookie0166ClockDebuff	cookie0166clockdebuff			Cookie0166ClockDebuff	Cookie0166ClockDebuff	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0166FixBuff					Cookie0166FixBuff	cookie0166fixbuff			Cookie0166FixBuff	Cookie0166FixBuff	#D25A19	1	Rise									1	Normal			1	StatusBlock
+Cookie0167DialLock					DialLock	cookie0167diallock	1	Block	Cookie0167DialLock	Cookie0167DialLock	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0167Backing					Cookie0167BackingToCookie	cookie0167backing			Cookie0167Backing	Cookie0167Backing	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0167BackingOnRevive					Cookie0167BackingToCookieOnRevive	cookie0167backingonrevive			Cookie0167BackingOnRevive	Cookie0167BackingOnRevive	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0654SaltTrigger					SaltTrigger	cookie0654salt			Cookie0654Salt	Cookie0654Salt	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+Treasure5013BuffAfterRevive					Treasure5013BuffIcon	treasureseriesepic21			Treasure5013BuffAfterRevive	Treasure5013BuffAfterRevive	#E9F168	1	Rise									1	Normal			1	StatusBlock
+Cookie0167DialLockOnRevive					DialLock	cookie0167dialockonrevive	1	Block	Cookie0167DialLockOnRevive	Cookie0167DialLockOnRevive	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0656DataSample					DataSample	cookie0656weakpointdata			Cookie0656DataSample	Cookie0656DataSample												1	Normal			1	StatusBlock
+Cookie0656Debuff					Main	cookie0656weakpoint			Cookie0656Debuff	Cookie0656Debuff	#FF2424	2	Fall									1	Normal			1	StatusBlock
+Cookie0655Buff					Main	cookie0655buff			Cookie0655Buff	Cookie0655Buff	#FFA7A7	1	Rise									1	Normal			1	StatusBlock
+Cookie0655Init					Main	cookie0655buff			Cookie0655Init	Cookie0655Init	#FFA7A7	1	Rise									1	Normal			1	StatusBlock
+Cookie0656ChaosRaidDebuff					Main	cookie0656weakpoint			Cookie0656Debuff	Cookie0656Debuff	#FF2424	2	Fall									1	Normal			1	StatusBlock
+Cookie0155GoldBuff					Main	cookie0155goldbuff			Cookie0155GoldBuff	Cookie0155GoldBuff	#FFFF8F	1	Rise									1	Normal			1	StatusBlock
+Cookie0155DragonBuff					Main	cookie0155dragonbuff			Cookie0155DragonBuff	Cookie0155DragonBuff	#FFFF8F	1	Rise									1	Normal			1	StatusBlock
+Cookie0155EnhancedDragonBuff					Main	cookie0155dragonbuff			Cookie0155EnhancedDragonBuff	Cookie0155EnhancedDragonBuff	#FFFF8F	1	Rise									1	Normal			1	StatusBlock
+Cookie0155LandBuff					Stack	cookie0155landbuff			Cookie0155LandBuff													1	Normal			1	StatusBlock
+Cookie0155PassiveScale					Main	Cookie0138DragonScale			Cookie0155PassiveScale	Cookie0155PassiveScale	#FFFF8F	1	Rise									1	Normal			1	StatusBlock
+Cookie0589M1Buff					Main	cookie0589bellbuff			Cookie0589BellBuff	Cookie0589BellBuff	#FAED7D	1	Rise									1	Normal			1	StatusBlock
+Cookie0657ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0502ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0126M1ChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0657Init					Main	cookie0657ruler			Cookie0657Ruler	Cookie0657Ruler	#39369C	1	Rise														
+Cookie0657SoulStack					Stack	cookie0657stack			Cookie0657Stack	Cookie0657Stack	#4641D9	1	Rise														
+Cookie0657RingImmortality					Immortality	cookie0657ring			Cookie0657Ring																		
+Cookie0657Immortality					Immortality	cookie0657ring			Cookie0657Ring																		
+Cookie0657RingBuff					Main	cookie0657power			Cookie0657Power	Cookie0657Power	#F15F5F	1	Rise														
+Cookie0657SoulDebuff					Cookie0657SoulDebuff	cookie0657soul			Cookie0657Soul	Cookie0657Soul	#CC3D3D	2	Fall														
+Cookie0659ShadowPlayDebuff					ShadowDebuff	cookie0659shadowplaydebuff			Cookie0659ShadowPlayDebuff	Cookie0659ShadowPlayDebuff	#BDBDBD	2	Fall									1	Normal			1	StatusBlock
+Cookie0659ShadowStigmaTrigger					ShadowStigma	cookie0659shadowstigma			Cookie0659ShadowStigmaTrigger	Cookie0659ShadowStigmaTrigger	#BDBDBD	2	Fall									1	Normal			1	StatusBlock
+Cookie0659Passive					ReduceAbilityStat	buff_reduceeffect_decreasecriticalchance			ReduceEffectDecreaseCriticalChance	ReduceEffectDecreaseCriticalChance	#CCCCCC	1	Rise														
+Cookie0660MobileBuff					Main	cookie0660mobilebuff			Cookie0660MobileBuff	Cookie0660MobileBuff	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+EnhanceAttackDamageToCookie						ca_buff_enhanceattackdamage			EnhanceAttackDamageToCookie	EnhanceAttackDamageToCookie	#FFEF3D	1	Rise														
+EnhanceAttackDamage						ca_buff_enhanceattackdamage			EnhanceAttackDamage	EnhanceAttackDamage	#FFEF3D	1	Rise									1	Normal			1	StatusBlock
+EnhanceAttackDamageToMonster						ca_buff_enhanceattackdamage			EnhanceAttackDamageToMonster	EnhanceAttackDamageToMonster	#FFEF3D	1	Rise									1	Normal			1	StatusBlock
+Cookie0532									Cookie0532	Cookie0532												1	Normal			1	StatusBlock
+Cookie0134M1Madness					Stack	cookie0134madness			Cookie0134Madness													1	Normal			1	StatusBlock
+Cookie0135M1MilkStack					Stack	cookie0135milk			Cookie0135Milk													1	Normal			1	StatusBlock
+Cookie0059VisualTrigger						Cookie0059Finish			Cookie0059Finish	Cookie0059Finish												1	Normal			1	StatusBlock
+Cookie0044M1OnAttackOnDecreaseHealthPoint					Cookie0044TearWound	cookie0044tearwound			Cookie0044TearWound	Cookie0044TearWound												1	Normal			1	StatusBlock
+Cookie0510HollyBerry					HollyBerry	cookie0510hollyberry			Cookie0510HollyBerry	Cookie0510HollyBerry												1	Normal			1	StatusBlock
+Cookie0148GreedCount						cookie0148Greed			Cookie0148Greed	Cookie0148Greed												1	Normal			1	StatusBlock
+Cookie0106DonutCount					DonutCount	Cookie0106DonutDash			Cookie0106DonutDash	Cookie0106DonutDash												1	Normal			1	StatusBlock
+Cookie0027SkillEffectToMe					Trigger	Cookie0027RockSpirit			Cookie0027RockSpirit	Cookie0027RockSpirit	#E74B4B	1	Rise									1	Normal			1	StatusBlock
+Cookie0027SkillEffectToFriends					Trigger	Cookie0027RockSpirit			Cookie0027RockSpirit	Cookie0027RockSpirit	#E74B4B	1	Rise									1	Normal			1	StatusBlock
+Cookie0523M1OverHeal						cookie0523parfait			Cookie0523Parfait													1	Normal			1	StatusBlock
+Cookie0507GoldenSpear					Stack	cookie0507goldspear			Cookie0507GoldSpear													1	Normal			1	StatusBlock
+Cookie0509LightBuffStack					LightBuffStack	cookie0509lilium			Cookie0509Lilium	Cookie0509Lilium	#2FF3DC	1	Rise									1	Normal			1	StatusBlock
+Cookie0532AddBuff					Cookie0532AddBuff	cookie0532			Cookie0532													1	Normal			1	StatusBlock
+Cookie0532AddBuffLast					Cookie0532AddBuffLast	cookie0532			Cookie0532													1	Normal			1	StatusBlock
+Cookie0134M1RemoveMadness					Mark	cookie0134patience			Cookie0134Patience													1	Normal			1	StatusBlock
+Cookie0035M1ReserveReviveToCharacter						cookie0035life			Cookie0035Life													1	Normal			1	StatusBlock
+Cookie0044M1OnAttackOnDecreaseHealthPoint					IncreaseDecreaseHealthPointLimit	cookie0044fatalwound			Cookie0044FatalWound	Cookie0044FatalWound												1	Normal			1	StatusBlock
+Cookie0510HollySeed					HollySeed	cookie0510hollyseed			Cookie0510HollySeed	Cookie0510HollySeed												1	Normal			1	StatusBlock
+Cookie0148AddSpellBookGreed					Cookie0148SpellBookGreedDebuff	cookie0148SpellbookGreed			Cookie0148SpellbookGreed	Cookie0148SpellbookGreed	#E74545	2	Fall									1	Normal			1	StatusBlock
+Cookie0048M1ChouxStack					Cookie0048choux	cookie0048choux			Cookie0048choux	Cookie0048choux	#FFF6D5	1	Rise									1	Normal			1	StatusBlock
+Cookie0106Donut1						Cookie0106Donut			Cookie0106Donut	Cookie0106Donut	#EE8DF3	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0106Donut2						Cookie0106Donut			Cookie0106Donut	Cookie0106Donut	#EE8DF3	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0106Donut3						Cookie0106Donut			Cookie0106Donut	Cookie0106Donut	#EE8DF3	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0106Donut1Big						Cookie0106Donut			Cookie0106Donut	Cookie0106Donut	#EE8DF3	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0106Donut2Big						Cookie0106Donut			Cookie0106Donut	Cookie0106Donut	#EE8DF3	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0106Donut3Big						Cookie0106Donut			Cookie0106Donut	Cookie0106Donut	#EE8DF3	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0143M1BuffCriticalChance					Cookie0143M1CriticalChance	cookie0143spicy			Cookie0143Spicy	Cookie0143Spicy	#E51313	1	Rise									1	Normal			1	StatusBlock
+Cookie0138Init					TargetRarity	Cookie0138DragonScale			Cookie0138DragonScale													1	Normal			1	StatusBlock
+Cookie0169ShiningRockSpiritToFriends										Cookie0169RockSpirit	#865AF1	1	Rise									1	Normal			1	StatusBlock
+Cookie0169ShiningRockSpiritToMe										Cookie0169RockSpirit	#865AF1	1	Rise									1	Normal			1	StatusBlock
+Cookie0507SpecialRevive						cookie0035life			Cookie0035Life													1	Normal			1	StatusBlock
+Cookie0509Restrain					Restrain	cookie0509vine			Cookie0509Vine	Cookie0509Vine	#6AAD5B	2	Fall									1	Normal			1	StatusBlock
+Cookie0110RestainDebuff					Main	cookie0110grasp			Cookie0110Grasp	Cookie0110Grasp	#4F763D	2	Fall									1	Normal			1	StatusBlock
+Cookie0148M1CriticalChance					ChargingCurrent	chargingcurrent			ChargingCurrent	ChargingCurrent	#F3FF8E	1	Rise									1	Normal			1	StatusBlock
+Cookie0527M1CriticalChance					ChargingCurrent	chargingcurrent			ChargingCurrent	ChargingCurrent	#F3FF8E	1	Rise									1	Normal			1	StatusBlock
+Cookie0508AkSkill2Debuff					IncreaseDecreaseHealthPointLimit	cookie0044fatalwound			Cookie0044FatalWound	Cookie0044FatalWound	#8C2E82	2	Fall									1	Normal			1	StatusBlock
+Cookie0508AkSkill3DebuffMonsterGloom					Gloom	cookie0508awaken_gloom			Cookie0508AwakenGloom	Cookie0508AwakenGloom	#684FE6	2	Fall									1	Normal			1	StatusBlock
+Cookie0508AkSkill3DebuffCookieGloom					Gloom	cookie0508awaken_gloom			Cookie0508AwakenGloom	Cookie0508AwakenGloom	#684FE6	2	Fall									1	Normal			1	StatusBlock
+Cookie0070StormBuff					Main	cookie0070storm			Cookie0070StormBuff	Cookie0070StormBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0070Tracker					Stack	cookie0070evidence			Cookie0070Evidence	Cookie0070Evidence	#005000	2	Fall									1	Normal			1	StatusBlock
+Cookie0520Pray					Cookie0520Pray	cookie0520pray			Cookie0520Pray	Cookie0520Pray	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0046WindBuff					Main	cookie0046wind			Cookie0046WindBuff	Cookie0046WindBuff	#A5DE9F	1	Rise									1	Normal			1	StatusBlock
+Cookie0070TraceOfWind					Cookie0070Wind	cookie0070trace			Cookie0070TraceOfWind	Cookie0070TraceOfWind	#006700	2	Fall									1	Normal			1	StatusBlock
+Cookie0070TraceOfWind2					Cookie0070All	cookie0070trace			Cookie0070TraceOfWind													1	Normal			1	StatusBlock
+Cookie0070TraceOfWind3					Cookie0070Wind2	cookie0070trace			Cookie0070TraceOfWind	Cookie0070TraceOfWind	#006700	2	Fall									1	Normal			1	StatusBlock
+Cookie0070TraceOfWind4					Cookie0070All2	cookie0070trace			Cookie0070TraceOfWind													1	Normal			1	StatusBlock
+Cookie0507AkGoldenSpear					Stack	cookie0507Immortalityspear			Cookie0507ImmortalitySpear																	1	StatusBlock
+Cookie0507AkPunish						cookie0507punish			Cookie0507Punish	Cookie0507Punish	#993800	2	Fall													1	StatusBlock
+Cookie0507AkBuffOnRevive					Main	cookie0507return			Cookie0507Return	Cookie0507Return	#FFEE85	1	Rise													1	StatusBlock
+Cookie0228CandyTrigger					OnLowHP	cookie0228buffcandy			Cookie0228CandyTrigger	Cookie0228CandyTrigger	#AA2A21	1	Rise													1	StatusBlock
+Cookie0228Init					Cookie0228InitBuffIcon	cookie0228buffpocket			Cookie0228BuffPocket	Cookie0228BuffPocket	#AA2A21	1	Rise													1	StatusBlock
+Cookie0111M1BuffCocktail					Cookie0111M1BuffCocktail	cookie0111buffcocktail			Cookie0111M1BuffCocktail	Cookie0111M1BuffCocktail	#F3FF8E	1	Rise									1	Normal			1	StatusBlock
+Cookie0506AkFragmentDebuff					FragmentDebuff	cookie0506fragment			Cookie0506AkFragmentDebuff	Cookie0506AkFragmentDebuff	#FFFFE4	2	Fall									1	Normal			1	StatusBlock
+Cookie0506AkAvailable					TruthHeal	cookie0506truth			Cookie0506Truth	Cookie0506Truth	#FAED71	1	Rise									1	Normal			1	StatusBlock
+Cookie0524Counter					Cookie0524	cookie0524counter			Cookie0524Counter	Cookie0524Counter	#FFDD73	1	Rise									1	Normal			1	StatusBlock
+Cookie0524M1Scar					Cookie0524M1	cookie0524scar			Cookie0524Scar	Cookie0524Scar	#FFD9FA	2	Fall									1	Normal			1	StatusBlock
+Cookie0510Ak01GuardianStack						cookie0510guardianstack			Cookie0510GuardianStack	Cookie0510GuardianStack	#FFFFFF	1	Rise														
+Cookie0510Ak01AddBuff					Main	cookie0510shield			Cookie0510Shield	Cookie0510Shield	#FFFFFF	1	Rise														
+Cookie0510Ak01AddBuffOnGuardian					Main	cookie0510shield			Cookie0510Shield	Cookie0510Shield	#FFFFFF	1	Rise														
+Cookie0053OrangeCurrent					OrangeCurrent	Cookie0053OrangeCurrent			Cookie0053OrangeCurrent	Cookie0053OrangeCurrent	#EDA900	2	Fall									1	Normal			1	StatusBlock
+Cookie0510Ak01AddBuffToAllyCookie					ReduceAbilityStat	reduceeffectenhancedamage			ReduceEffectEnhanceDamage	ReduceEffectEnhanceDamage	#D23723	1	Rise									1	Normal			1	StatusBlock
+Cookie0075SoftEggBunnyBuff					Main	cookie0075softeggbunny			Cookie0075SoftEggBunny	Cookie0075SoftEggBunny	#FFDD73	1	Rise									1	Normal			1	StatusBlock
+Cookie0075SweetEggBunnyBuff					Main	cookie0075sweeteggbunny			Cookie0075SweetEggBunny	Cookie0075SweetEggBunny	#FFDD73	1	Rise									1	Normal			1	StatusBlock
+Cookie0075FluffyEggBunnyBuff					Main	cookie0075fluffyeggbunny			Cookie0075FluffyEggBunny	Cookie0075FluffyEggBunny	#FFDD73	1	Rise									1	Normal			1	StatusBlock
+Cookie0075SweetBunnyBuff						Cookie0075SweetBunny			Cookie0075SweetBunny	Cookie0075SweetBunny	#FFDD73	1	Rise									1	Normal			1	StatusBlock
+Cookie0054buff4					Main	cookie0054PartyBuff			Cookie0054buff4	Cookie0054buff4	#E5FF47	1	Rise									1	Normal			1	StatusBlock
+Cookie0065Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0055Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0124Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0154Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0160Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0509Ak01LightBuffStack					LightBuffStack	cookie0509shinylilium			Cookie0509Ak01LightBuffStack	Cookie0509Ak01LightBuffStack	#2FF3DC	1	Rise									1	Normal			1	StatusBlock
+Cookie0509Ak01SeedTrigger					Seed	cookie0509seed			Cookie0509Seed	Cookie0509Seed	#469840	2	Fall									1	Normal			1	StatusBlock
+Cookie0509Ak01PetalBuffTrigger					CheckHardCC	cookie0509petal			Cookie0509Petal	Cookie0509Petal	#FFFFD2	1	Rise									1	Normal			1	StatusBlock
+Cookie0170BlackBishopDebuff					BlackBishopDebuff	cookie0170blackbishopdebuff			Cookie0170BlackBishopDebuff	Cookie0170BlackBishopDebuff	#8C3F3F	2	Fall									1	Normal			1	StatusBlock
+Cookie0170BlackBishop					BlackBishop	cookie0170blackbishop			Cookie0170BlackBishop	Cookie0170BlackBishop	#8C3F3F	2	Fall									1	Normal			1	StatusBlock
+Cookie0170BlackBishopBoss					BlackBishop	cookie0170blackbishop			Cookie0170BlackBishop	Cookie0170BlackBishop	#8C3F3F	2	Fall									1	Normal			1	StatusBlock
+Cookie0170BlackBishopEpisodeBoss					BlackBishop	cookie0170blackbishop			Cookie0170BlackBishop	Cookie0170BlackBishop	#8C3F3F	2	Fall									1	Normal			1	StatusBlock
+Cookie0170WhiteRookBuff					WhiteRookBuff	cookie0170whiterookbuff			Cookie0170WhiteRookBuff	Cookie0170WhiteRookBuff	#FFF1DB	1	Rise									1	Normal			1	StatusBlock
+Cookie0170WhiteRook					WhiteRook	cookie0170whiterook			Cookie0170WhiteRook	Cookie0170WhiteRook	#FFF1DB	2	Fall									1	Normal			1	StatusBlock
+Cookie0170WhiteRookBoss					WhiteRook	cookie0170whiterook			Cookie0170WhiteRook	Cookie0170WhiteRook	#FFF1DB	2	Fall									1	Normal			1	StatusBlock
+Cookie0170WhiteRookEpisodeBoss					WhiteRook	cookie0170whiterook			Cookie0170WhiteRook	Cookie0170WhiteRook	#FFF1DB	2	Fall									1	Normal			1	StatusBlock
+Cookie0170CheckMate					CheckMate	cookie0170blackwhiteking			Cookie0170WBlakckWhiteKing	Cookie0170WBlakckWhiteKing	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0170CheckMateBoss					CheckMate	cookie0170blackwhiteking			Cookie0170WBlakckWhiteKing	Cookie0170WBlakckWhiteKing	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0170CheckMateEpisodeBoss					CheckMate	cookie0170blackwhiteking			Cookie0170WBlakckWhiteKing	Cookie0170WBlakckWhiteKing	#D25A19	2	Fall									1	Normal			1	StatusBlock
+Cookie0170PromotionRook					PromotionRook	cookie0170promotion			Cookie0170PromotionRook	Cookie0170PromotionRook	#D25A19	1	Rise									1	Normal			1	StatusBlock
+Cookie0170PromotionKnight					PromotionKnight	cookie0170promotion			Cookie0170PromotionKnight	Cookie0170PromotionKnight	#D25A19	1	Rise									1	Normal			1	StatusBlock
+Cookie0170PromotionBishop					PromotionBishop	cookie0170promotion			Cookie0170PromotionBishop	Cookie0170PromotionBishop	#D25A19	1	Rise									1	Normal			1	StatusBlock
+Cookie0170PromotionQueen					PromotionQueen	cookie0170promotion			Cookie0170PromotionQueen	Cookie0170PromotionQueen	#D25A19	1	Rise									1	Normal			1	StatusBlock
+Cookie0125TreeDefenceBuff					Main	cookie0125treedefencebuff			Cookie0125TreeDefenceBuff	Cookie0125TreeDefenceBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0125TreeAttackBuff					Main	cookie0125treeattackbuff			Cookie0125TreeAttackBuff	Cookie0125TreeAttackBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0125TreeAttackBuffWithShield					Main	cookie0125treeattackbuff			Cookie0125TreeAttackBuff	Cookie0125TreeAttackBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0125TreeDebuff					Main	cookie0125treedebuff			Cookie0125TreeDebuff	Cookie0125TreeDebuff	#3E4359	2	Fall									1	Normal			1	StatusBlock
+Cookie0125ElementBuff					Main	cookie0125elementsbuff			Cookie0125ElementsBuff	Cookie0125ElementsBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0125ElementBuffForLegendary					Main	cookie0125elementsbuff			Cookie0125ElementsBuffForLegendary	Cookie0125ElementsBuffForLegendary	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0070js01StrongStormBuff					Main	cookie0070strongstorm			Cookie0070StrongStormBuff	Cookie0070StrongStormBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0070js01StormBuff					Main	cookie0070storm			Cookie0070StormBuff	Cookie0070StormBuff	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0534OnAttackTransformSkill					TransfromAttackStack	cookie0534arrow			Cookie0534													1	Normal			1	StatusBlock
+Cookie0535OnUnderAttack					Cookie0535	cookie0535wild			Cookie0535													1	Normal			1	StatusBlock
+Cookie0537NormalAttackMark					Cookie0537	cookie0537claw			Cookie0537													1	Normal			1	StatusBlock
+Cookie0538Escort						cookie0538protect			Cookie0538Protect	Cookie0538Protect												1	Normal			1	StatusBlock
+Cookie0581SpicyRockSpiritStack					Mark	cookie0581rock			Cookie0581Rock													1	Normal			1	StatusBlock
+Cookie0568JsSkillStackTriggerOnAllyCookieDead					TickAlive	cookie0568fiercehatred			Cookie0568FierceHatred	Cookie0568FierceHatred	#EC2344	1	Rise									1	Normal			1	StatusBlock
+Cookie0595MercuryBuff						cookie0595buffmercury			Cookie0595BuffMercury	Cookie0595BuffMercury	#897E7E	1	Rise									1	Normal			1	StatusBlock
+Cookie0595DebuffMercury					Stack	cookie0595debuffmercury			Cookie0595DebuffMercury	Cookie0595DebuffMercury	#A4A8A8	2	Fall									1	Normal			1	StatusBlock
+Cookie0596PrismShardsCount						cookie0596checktarget			Cookie0596CheckTarget													1	Normal			1	StatusBlock
+Cookie0536Restrain					Cookie0536	cookie0536lightprison			Cookie0536													1	Normal			1	StatusBlock
+Cookie0537Init					Mark	ca_buff_cookie0537_wolftrainer			PretendingSummonedCharacter													1	Normal			1	StatusBlock
+Cookie0538StartProtectShield					Mark	cookie0538protectshield			Cookie0538ProtectShield	Cookie0538ProtectShield												1	Normal			1	StatusBlock
+Cookie0538BuffToEscortCookie					Mark	cookie0538protectshield			Cookie0538ProtectShield	Cookie0538ProtectShield												1	Normal			1	StatusBlock
+Cookie0538M1StartProtectShield					Mark	cookie0538protectshield			Cookie0538ProtectShield	Cookie0538ProtectShield												1	Normal			1	StatusBlock
+Cookie0538M1BuffToEscortCookie					Mark	cookie0538protectshield			Cookie0538ProtectShield	Cookie0538ProtectShield												1	Normal			1	StatusBlock
+Cookie0569Mark						cookie0569soul			Cookie0569Soul	Cookie0569Soul	#3A847B	1	Rise									1	Normal			1	StatusBlock
+Cookie0569NormalDebuff					EnhanceDamage	RevealWeakness			RevealWeakness	RevealWeakness	#FF7272	2	Fall									1	Normal			1	StatusBlock
+Cookie0570HammerDebuff					Cookie0570Hammer	cookie0570hammer			Cookie0570Hammer													1	Normal			1	StatusBlock
+Cookie0571ReduceDecreaseDebuffEffect						IgnoreDebuffDecrease			IgnoreDebuffDecrease	IgnoreDebuffDecrease	#D65252	2	Fall									1	Normal			1	StatusBlock
+Cookie0572M1ReduceAbilityStat					ReduceAbilityStat	ReduceEffectDecreaseAttackSpeed			ReduceEffectDecreaseAttackSpeed	reduceeffectdecreaseattackspeed												1	Normal			1	StatusBlock
+Cookie0573ReduceEffectStun						ReduceEffectStun			ReduceEffectStun	ReduceEffectStun	#78D3F8	1	Rise									1	Normal			1	StatusBlock
+Cookie0575Magma					Magma	cookie0575magma			Magma	Magma	#F83559	2	Fall									1	Normal			1	StatusBlock
+Cookie0577OnTransformStart					ReduceAbilityStat	ReduceEffectDecreaseAttackSpeed			ReduceEffectDecreaseAttackSpeed	reduceeffectdecreaseattackspeed												1	Normal			1	StatusBlock
+Cookie0580Init					Dragon	cookie0580dragon			Cookie0580Dragon	Cookie0580Dragon	#EE3E96	1	Rise									1	Normal			1	StatusBlock
+Cookie0580Skill2Buff					ReduceEffect	ReduceEffectStun			ReduceEffectStun	ReduceEffectStun	#78D3F8	1	Rise									1	Normal			1	StatusBlock
+Cookie0581SkillEffectToTarget					CriticalDamageTaken	ca_debuff_criticaldamage_increase			IncreaseCriticalDamageTaken	IncreaseCriticalDamageTaken	#FF8F00	2	Fall									1	Normal			1	StatusBlock
+Cookie0582SkillReduceDecreaseDefencePoint						buff_reduceeffect_decreasedefencepoint			ReduceEffectDecreaseDefencePoint	ReduceEffectDecreaseDefencePoint	#3C76EE	1	Rise									1	Normal			1	StatusBlock
+Cookie0591Buff					Cookie0591	ReduceEffectFreeze			ReduceEffectFreeze	ReduceEffectFreeze	#0AA0EE	1	Rise									1	Normal			1	StatusBlock
+Cookie0593BuffToMe					IncreaseAttackSpeed	cookie0593accelerando			Cookie0593Accelerando	Cookie0593Accelerando	#E9C222	1	Rise									1	Normal			1	StatusBlock
+Cookie0594Dot					Dot	cookie0594pollen			Cookie0594Pollen	Cookie0594Pollen	#B5EBEC	2	Fall									1	Normal			1	StatusBlock
+Cookie0594DotEp19					Dot	cookie0594pollen			Cookie0594Pollen	Cookie0594Pollen	#B5EBEC	2	Fall									1	Normal			1	StatusBlock
+Cookie0596PrismShardForMe					IgnoreExcessDamage	cookie0596prismshard			Cookie0596Prismshard	Cookie0596Prismshard	#674FFF	1	Rise									1	Normal			1	StatusBlock
+Cookie0596PrismShardForCookie0509					IgnoreExcessDamage	cookie0596prismshard			Cookie0596Prismshard	Cookie0596Prismshard	#674FFF	1	Rise									1	Normal			1	StatusBlock
+Cookie0596PrismShardForOtherCookies					IgnoreExcessDamage	cookie0596prismshard			Cookie0596Prismshard	Cookie0596Prismshard	#674FFF	1	Rise									1	Normal			1	StatusBlock
+Cookie0598Init					Cookie0598InitBuffIcon	cookie0598guide			Cookie0598Guide	Cookie0598Guide	#FFEC9C	1	Rise									1	Normal			1	StatusBlock
+Cookie0568OceanFear					Mark	cookie0568oceanfear			Cookie0568OceanFear	Cookie0568OceanFear	#8789E0	2	Fall	Cookie0568OceanFear	#8689E0	1	Rise					1	Normal			1	StatusBlock
+Cookie0572M1TransfromBuff					Main	cookie0572snow			Cookie0572Snow	Cookie0572Snow												1	Normal			1	StatusBlock
+Cookie0574MarkOfStar					Main	Cookie0574Rage			Cookie0574Rage	Cookie0574Rage	#3020BE	2	Fall									1	Normal			1	StatusBlock
+Cookie0581SpicyRockSpirit					Main	cookie0581rockspirit			Cookie0581RockSpirit	Cookie0581RockSpirit	#FBFFAF	1	Rise									1	Normal			1	StatusBlock
+Cookie0582CoralArmor					Mark	cookie0582coralarmor			Cookie0582CoralArmor	Cookie0582CoralArmor	#C31C0E	1	Rise									1	Normal			1	StatusBlock
+Cookie0587OnSummonCookie0507Coffin					Main	cookie0587guardianrage			Cookie0587GuardianRage	Cookie0587GuardianRage												1	Normal			1	StatusBlock
+Cookie0587Guardian					Main	cookie0587guardian			Cookie0587Guardian	Cookie0587Guardian												1	Normal			1	StatusBlock
+Cookie0587BuffForMe					Main	cookie0587guardian			Cookie0587Guardian	Cookie0587Guardian												1	Normal			1	StatusBlock
+Cookie0588Buff					Main	cookie0588bandage			Cookie0588Bandage	Cookie0588Bandage												1	Normal			1	StatusBlock
+Cookie0588Immortality					Mark	ca_buff_immortality			Immortality	Immortality	#FF7339	1	Rise									1	Normal			1	StatusBlock
+Cookie0593AddBuffToAlly					Mark	cookie0593melody			Cookie0593Melody	Cookie0593Melody	#FAE160	1	Rise									1	Normal			1	StatusBlock
+Cookie0592SuspectDebuff					Main	cookie0592suspect			Cookie0592Suspect	Cookie0592Suspect	#A62020	2	Fall									1	Normal			1	StatusBlock
+Cookie0600Supercharge					Supercharge	cookie0600buff			Cookie0600Buff	Cookie0600Buff	#F2CB61	1	Rise									1	Normal			1	StatusBlock
+Cookie0600SuperchargeSub					SuperchargeSub	cookie0600buff			Cookie0600Buff	Cookie0600Buff	#F2CB61	1	Rise									1	Normal			1	StatusBlock
+Cookie0601WhitePlague					WhitePlague	cookie0601whiteplague			Cookie0601WhitePlague	Cookie0601WhitePlague	#F6F6F6	2	Fall					DefenseRemoveBuff	#CEF76E	1	Rise	1	Normal			1	StatusBlock
+Cookie0601InitLampLight					Tick					Cookie0601LampLigit	#FFD073	1	Rise									1	Normal			1	StatusBlock
+Cookie0601WhisperBuff					Main	cookie0601vainbuff			Cookie0601WhisperBuff	Cookie0601WhisperBuff	#FAF4C0	1	Rise									1	Normal			1	StatusBlock
+Cookie0602Berserk					Cookie0602	cookie0602berserk			Cookie0602Berserk	Cookie0602Berserk	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0602Rage					Main	cookie0602rage			Cookie0602Rage	Cookie0602Rage	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0602TyrantMark					Cookie0602	cookie0602tyrantmark			Cookie0602TyrantMark	Cookie0602TyrantMark	#F34453	2	Fall									1	Normal			1	StatusBlock
+Cookie0602Flame					Main	cookie0602flame			Cookie0602Flame	Cookie0602Flame	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0600Js01Supercharge					Js01Supercharge	cookie0600buff			Cookie0600Buff	Cookie0600Buff	#F2CB61	1	Rise									1	Normal			1	StatusBlock
+Cookie0600Js01SuperchargeSub					Js01SuperchargeSub	cookie0600buff			Cookie0600Buff	Cookie0600Buff	#F2CB61	1	Rise									1	Normal			1	StatusBlock
+Cookie0600Js01Hypercharge					Hypercharge	cookie0600buff2			Cookie0600Buff2	Cookie0600Buff2	#FFFF97	1	Rise									1	Normal			1	StatusBlock
+Cookie0600Js01HyperchargeSub					HyperchargeSub	cookie0600buff2			Cookie0600Buff2	Cookie0600Buff2	#FFFF97	1	Rise									1	Normal			1	StatusBlock
+Cookie0600Js01Passive					ReduceAbilityStat	buff_reduceeffect_decreasecriticalchance			ReduceEffectDecreaseCriticalChance	ReduceEffectDecreaseCriticalChance	#D23723	1	Rise														
+Cookie0568Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0582Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0567Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0586Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0602MBerserk					Cookie0602	cookie0602berserk			Cookie0602Berserk	Cookie0602Berserk	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0602MRage					Main	cookie0602rage			Cookie0602Rage	Cookie0602Rage	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0602MTyrantMark					Cookie0602	cookie0602tyrantmark			Cookie0602TyrantMark	Cookie0602TyrantMark	#F34453	2	Fall									1	Normal			1	StatusBlock
+Cookie0602MFlame					Main	cookie0602flame			Cookie0602Flame	Cookie0602Flame	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0601MWhitePlague					WhitePlague	cookie0601whiteplague			Cookie0601WhitePlague	Cookie0601WhitePlague	#F6F6F6	2	Fall					DefenseRemoveBuff	#CEF76E	1	Rise	1	Normal			1	StatusBlock
+Cookie0601MWhisperBuff					Main	cookie0601vainbuff			Cookie0601WhisperBuff	Cookie0601WhisperBuff	#FAF4C0	1	Rise									1	Normal			1	StatusBlock
+Cookie0611GroupBuff					Main	cookie0611loyalty			Cookie0611Loyalty	Cookie0611Loyalty	#FAED7D	1	Rise									1	Normal			1	StatusBlock
+Cookie0612BuffGroup					Cookie0612	cookie0612peach			Cookie0612Peach	Cookie0612Peach	#FAED7D	1	Rise									1	Normal			1	StatusBlock
+Cookie0612DeBuffGroup					Cookie0612	cookie0612badpeach			Cookie0612BadPeach	Cookie0612BadPeach	#A62020	2	Fall									1	Normal			1	StatusBlock
+Cookie0611StopImmuneToDebuff					PauseAbility	ca_debuff_stopimmunetodebuff			StopImmuneTodebuff	StopImmuneTodebuff	#878787	2	Fall									1	Normal			1	StatusBlock
+Cookie0613Skill3Buff					Cookie0613	cookie0613muffler			Cookie0613Muffler	Cookie0613Muffler	#FAED7D	1	Rise									1	Normal			1	StatusBlock
+Cookie0613Available					Skill4	cookie0613friend			Cookie0613Friend	Cookie0613Friend	#FAED7D	1	Rise									1	Normal			1	StatusBlock
+Cookie0614Skill2CoralBuff					CoralBuff	cookie0606buffcoral			Cookie0606BuffCoral	Cookie0606BuffCoral	#223F89	1	Rise									1	Normal			1	StatusBlock
+Cookie0615FireBuff					FireBuff	cookie0615buff			Cookie0615Buff	Cookie0615Buff	#FFA7A7	1	Rise													1	StatusBlock
+Cookie0615SummonedBuff					SummonendBuff	cookie0615buff			Cookie0615Buff	Cookie0615Buff	#FFA7A7	1	Rise													1	StatusBlock
+Cookie0615Summon01BuffTo0602					IncreaseAttackPoint	ca_buff_power_increase			IncreaseAttackPoint	Cookie0615Summon01BuffTo0602	#FFA7A7	1	Rise													1	StatusBlock
+Cookie0615Summon02BuffTo0602					ReduceDamage	ca_buff_reducedamage			ReduceDamage	Cookie0615Summon01BuffTo0602	#FFA7A7	1	Rise													1	StatusBlock
+Cookie0616ReturnBuff					ReturnBuff	cookie0616return			Cookie0616Return	Cookie0616Return	#FFDD73	1	Rise													1	StatusBlock
+Cookie0616ReturnBuff2					ReturnBuff	cookie0616return			Cookie0616Return	Cookie0616Return	#FFDD73	1	Rise													1	StatusBlock
+Cookie0618ShadowDebuff					Mark	cookie0618shadowdebuff			Cookie0618ShadowDebuff	Cookie0618ShadowDebuff	#CC3D3D	2	Fall													1	StatusBlock
+Cookie0618ShadowDebuffToOther					Mark	cookie0618shadowdebuff			Cookie0618ShadowDebuff	Cookie0618ShadowDebuff	#CC3D3D	2	Fall													1	StatusBlock
+Cookie0605Debuff					Mark	Cookie0605PuppetShow			Cookie0605PuppetShow	Cookie0605PuppetShow	#3572EF	2	Fall									1	Normal			1	StatusBlock
+Cookie0605Corruption					Mark	Cookie0605Corruption			Cookie0605Corruption	Cookie0605Corruption	#3572EF	2	Fall									1	Normal			1	StatusBlock
+Cookie0629WeddingBuff					Main	Cookie0629Wedding			Cookie0629Wedding	Cookie0629Wedding	#FFFED7	1	Rise									1	Normal			1	StatusBlock
+Cookie0631Redthread					Main	cookie0631redthread			Cookie0631Redthread													1	Normal			1	StatusBlock
+Cookie0603Sweet					Cookie0603Sweet	cookie0603sweet			Cookie0603Sweet													1	Normal			1	StatusBlock
+Cookie0603SlothPureCookie					Cookie0603SlothPureCookie	cookie0603sloth			Cookie0603Sloth	Cookie0603Sloth	#FFD9FA	2	Fall	Sloth	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+Cookie0603SlothNotPureCookie					Cookie0603SlothPureCookie	cookie0603sloth			Cookie0603Sloth	Cookie0603Sloth	#FFD9FA	2	Fall	Sloth	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+Cookie0632Sugar					Cookie0632	cookie0632sugar			Cookie0632Sugar	Cookie0632Sugar	#FFDD73	1	Rise									1	Normal			1	StatusBlock
+Cookie1004Training					TrainingBuff	cookie1004training			Cookie1004Training	Cookie1004Training	#C4FDFF	1	Rise									1	Normal			1	StatusBlock
+Cookie0634Debuff					Mark	cookie0634shell			Cookie0634Shell	Cookie0634Shell	#D1B2FF	2	Fall									1	Normal			1	StatusBlock
+Cookie0634DebuffWithTeam					Mark	cookie0634shell			Cookie0634Shell	Cookie0634Shell	#D1B2FF	2	Fall									1	Normal			1	StatusBlock
+Cookie0636MonsterSparklingBubble					Mark	cookie0636sparklingdebuff			Cookie0636SparklingDebuff	Cookie0636SparklingDebuff	#223F89	2	Fall									1	Normal			1	StatusBlock
+Cookie0636BossSparklingBubble					Mark	cookie0636sparklingdebuff			Cookie0636SparklingDebuff	Cookie0636SparklingDebuff	#223F89	2	Fall									1	Normal			1	StatusBlock
+Cookie1004Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0634Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0635Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0637Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0636Stream					Mark	ca_debuff_stream			Stream	Stream	#008299	2	Fall									1	Normal			1	StatusBlock
+Cookie0636Heal					Mark	cookie0636bubbleup			Cookie0636BubbleUp	Cookie0636BubbleUp	#223F89	1	Rise									1	Normal			1	StatusBlock
+Cookie0633FanaticBuff					Main	cookie0633fanatic			Cookie0633Fanatic	Cookie0633Fanatic	#9B7CC9	1	Rise									1	Normal			1	StatusBlock
+Cookie0633BlessingBuff					Main	cookie0633blessing			Cookie0633Blessing	Cookie0633Blessing	#A465FD	1	Rise									1	Normal			1	StatusBlock
+Cookie0633Sacrifice					Main	cookie0633sacrifice			Cookie0633Sacrifice	Cookie0633Sacrifice	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+Cookie0633FinalDebuff					Main	cookie0633preach			Cookie0633Preach	Cookie0633Preach	#999999	2	Fall									1	Normal			1	StatusBlock
+Cookie0638SoulDrain					SoulDrain	cookie0638souldrain			Cookie0638SoulDrain	Cookie0638SoulDrain	#3E4359	1	Rise									1	Normal			1	StatusBlock
+Cookie0604ForgottenFreedom					Main	cookie0604forgottenfreedom			Cookie0604ForgottenFreedom	Cookie0604ForgottenFreedom	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+Cookie0604CatacombAnger					Main	cookie0604endofsilence			Cookie0604EndOfSilence	Cookie0604EndOfSilence	#999999	2	Fall									1	Normal			1	StatusBlock
+Cookie0620M1GreenteaShield					GreenteaShield	cookie0620greenteashield			Cookie0620GreenTeaShield	Cookie0620GreenTeaShield	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0620M1GreenteaScent					GreenteaScent	cookie0620greenteascent			Cookie0620GreenTeaScent	Cookie0620GreenTeaScent	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0620M1GreenteaReverb					GreenteaReverb	cookie0620greenteareverb			Cookie0620GreenTeaReverb	Cookie0620GreenTeaReverb	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0620M1GreenteaMousse					GreenteaMousse	cookie0620greenteamousse			Cookie0620GreenTeaMousse	Cookie0620GreenTeaMousse	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0620M1GreenteaEnergy					GreenteaEnergy	cookie0620greenteasenergy			Cookie0620GreenTeaEnergy	Cookie0620GreenTeaEnergy	#89F781	1	Rise									1	Normal			1	StatusBlock
+Cookie0639Buff					Cookie0639Buff	cookie0639kalanamakcare			cookie0639kalanamakcare	cookie0639kalanamakcare	#F6F6F6	1	Rise									1	Normal			1	StatusBlock
+Cookie0644BuffMe					Main	cookie0644glindabest			cookie0644glindabest	cookie0644glindabest	#F361A6	1	Rise									1	Normal			1	StatusBlock
+Cookie0643Cake1						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643Cake2						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643Cake3						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643Cake4						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643CakeBig1						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643CakeBig2						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643CakeBig3						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643CakeBig4						cookie0643cake			Cookie0643Cake	Cookie0643Cake	#649200	2	Fall	Cookie0106Donut	#EE8DF3	1	Rise					1	Normal			1	StatusBlock
+Cookie0643FriendShip					Cookie0598InitBuffIcon	cookie0643friendship			Cookie0643FriendShip	Cookie0643FriendShip	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0643FriendShipTo0644					Cookie0598InitBuffIcon	cookie0643friendship			Cookie0643FriendShip	Cookie0643FriendShip	#F361A6	1	Rise									1	Normal			1	StatusBlock
+Cookie0605MCorruption					Mark	Cookie0605Corruption			Cookie0605Corruption	Cookie0605Corruption	#3572EF	2	Fall									1	Normal			1	StatusBlock
+Cookie0605MDebuff					Mark	Cookie0605PuppetShow			Cookie0605PuppetShow	Cookie0605PuppetShow	#3572EF	2	Fall									1	Normal			1	StatusBlock
+Cookie0604MForgottenFreedom					Main	cookie0604forgottenfreedom			Cookie0604ForgottenFreedom	Cookie0604ForgottenFreedom	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+Cookie0604MCatacombAnger					Main	cookie0604endofsilence			Cookie0604EndOfSilence	Cookie0604EndOfSilence	#999999	2	Fall									1	Normal			1	StatusBlock
+Cookie0603MSlothPureCookie					Cookie0603SlothPureCookie	cookie0603sloth			Cookie0603Sloth	Cookie0603Sloth	#FFD9FA	2	Fall	Sloth	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+Cookie0603MSlothNotPureCookie					Cookie0603SlothPureCookie	cookie0603sloth			Cookie0603Sloth	Cookie0603Sloth	#FFD9FA	2	Fall	Sloth	#FFD9FA	1	Rise					1	Normal			1	StatusBlock
+Cookie0641MVenomEssence					Stack	cookie0641venomessence			Cookie0641VenomEssence	Cookie0641VenomEssence												1	Normal			1	StatusBlock
+Cookie0641MVenomCore					Stack	cookie0641venomcore			Cookie0641VenomCore	Cookie0641VenomCore	#99004C	1	Rise									1	Normal			1	StatusBlock
+Cookie0641MDeathGrip					Cookie0641MDeathGrip	cookie0641deathgrip			Cookie0641DeathGrip	Cookie0641DeathGrip	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0640MChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0641MChaosInfusion					Mark	ca_debuff_chaos_infusion			ChaosInfusion	ChaosInfusion	#D941C5	2	Fall									1	Normal			1	StatusBlock
+Cookie0668EnhancedPower					Main	cookie0668enhancedpower			Cookie0668EnhancedPower	Cookie0668EnhancedPower	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0668MortalDebuff					Main	cookie0668mortaldebuff			Cookie0668MortalDebuff	Cookie0668MortalDebuff	#F34453	2	Fall									1	Normal			1	StatusBlock
+Cookie0668MortalSpiceBuffStack					Stack	cookie0668spicesbuff			Cookie0668MortalSpiceBuffStack	Cookie0668MortalSpiceBuffStack	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0668MortalSpices					Main	cookie0668spicesdebuff			Cookie0668MortalSpices	Cookie0668MortalSpices	#F34453	2	Fall									1	Normal			1	StatusBlock
+Cookie0668MortalSpiceBuff					Main	cookie0668mortalspicebuff			Cookie0668MortalSpiceBuff	Cookie0668MortalSpiceBuff	#F34453	1	Rise									1	Normal			1	StatusBlock
+Cookie0661StoryStack					Stack	cookie0661storystack			Cookie0661StoryStack	Cookie0661StoryStack												1	Normal			1	StatusBlock
+Cookie0661StoryBuff					Main	cookie0661storybuff			Cookie0661StoryBuff	Cookie0661StoryBuff	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0672BuffForMe					Main	cookie0672spotlight			Cookie0672SpotLight	Cookie0672SpotLight	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0198Init					Main	cookie0198scale			Cookie0198Scale	Cookie0198Scale	#92198E	1	Rise									1	Normal			1	StatusBlock
+Cookie0198MindControlForMagician					Cookie0198	cookie0198mindcontrol			Cookie0198MindControlForMagician	Cookie0198MindControlForMagician	#92198E	2	Fall									1	Normal			1	StatusBlock
+Cookie0198MindControlForNormal					Cookie0198	cookie0198mindcontrol			Cookie0198MindControl	Cookie0198MindControl	#92198E	2	Fall									1	Normal			1	StatusBlock
+Cookie0198ReserveCharm					Trigger	cookie0198charm			Cookie0198Charm	Cookie0198Charm	#92198E	2	Fall									1	Normal			1	StatusBlock
+Cookie0197PowerBuff					Cookie0197AddBuff	cookie0197buff			Cookie0197Buff	Cookie0197Buff	#844719	1	Rise									1	Normal			1	StatusBlock
+Cookie0673DecreaseCooltime					Main	cookie0672spotlight			Cookie0672SpotLight	Cookie0672SpotLight	#649200	1	Rise									1	Normal			1	StatusBlock
+Cookie0595M1Buff					Main	cookie0595buff			Cookie0595Buff	Cookie0595Buff	#C9D3DD	1	Rise									1	Normal			1	StatusBlock
+Cookie0679Sanctuary					Main	cookie0679sanctuary			Cookie0679Sanctuary	Cookie0679Sanctuary	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+Cookie0679Revelation					Main	cookie0679revelation			Cookie0679Revelation	Cookie0679Revelation	#BDBDBD	1	Rise									1	Normal			1	StatusBlock
+Cookie0679Judgment					Main	cookie0679judgment			Cookie0679Judgment	Cookie0679Judgment	#999999	2	Fall									1	Normal			1	StatusBlock
+Treasure5014Buff					Main	treasureseriesepic13			5014Buff	5014Buff	#E9F168	1	Rise									1	Normal			1	StatusBlock

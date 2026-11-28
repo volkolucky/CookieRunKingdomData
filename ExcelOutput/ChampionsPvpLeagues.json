@@ -1,0 +1,234 @@
+[
+  {
+    "league_type": 1,
+    "league_type__enum": "Qualifier",
+    "order": 1,
+    "name": {
+      "tstring": {
+        "key": "ChampionsPvpLeague.Name.1"
+      }
+    },
+    "name__en": "Qualifier Round",
+    "group_size": 5,
+    "advance_per_group_expect": 1,
+    "defence_deck_set_start_time": {
+      "millis": "3600000"
+    },
+    "defence_deck_set_end_time": {
+      "millis": "43200000"
+    },
+    "attack_start_time": {
+      "millis": "43200000"
+    },
+    "attack_end_time": {
+      "millis": "86400000"
+    },
+    "settle_end_time": {
+      "millis": "90000000"
+    },
+    "cheer_end_time": {
+      "millis": "75600000"
+    },
+    "land_id": {
+      "int": 300101
+    },
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 300101,
+      "rows": 1,
+      "name_en": "Champions League",
+      "resource_key": "level_pvp01001"
+    },
+    "cheer_coin_value": 1500,
+    "background_resource_key": "championspvp_background_main_normal",
+    "background_sound_path": "event:/music/battle/pvp_lobby_champions"
+  },
+  {
+    "league_type": 2,
+    "league_type__enum": "Main1",
+    "order": 2,
+    "name": {
+      "tstring": {
+        "key": "ChampionsPvpLeague.Name.2"
+      }
+    },
+    "name__en": "Main Round 1",
+    "start_day_offset": 1,
+    "is_server_merged": true,
+    "group_size": 6,
+    "advance_per_group_expect": 2,
+    "defence_deck_set_start_time": {
+      "millis": "3600000"
+    },
+    "defence_deck_set_end_time": {
+      "millis": "86400000"
+    },
+    "attack_start_time": {
+      "millis": "86400000"
+    },
+    "attack_end_time": {
+      "millis": "172800000"
+    },
+    "settle_end_time": {
+      "millis": "176400000"
+    },
+    "cheer_end_time": {
+      "millis": "162000000"
+    },
+    "land_id": {
+      "int": 300101
+    },
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 300101,
+      "rows": 1,
+      "name_en": "Champions League",
+      "resource_key": "level_pvp01001"
+    },
+    "cheer_coin_value": 1500,
+    "background_resource_key": "championspvp_background_main_normal",
+    "background_sound_path": "event:/music/battle/pvp_lobby_champions"
+  },
+  {
+    "league_type": 3,
+    "league_type__enum": "Main2",
+    "order": 3,
+    "name": {
+      "tstring": {
+        "key": "ChampionsPvpLeague.Name.3"
+      }
+    },
+    "name__en": "Main Round 2",
+    "start_day_offset": 3,
+    "is_server_merged": true,
+    "group_size": 6,
+    "advance_per_group_expect": 2,
+    "defence_deck_set_start_time": {
+      "millis": "3600000"
+    },
+    "defence_deck_set_end_time": {
+      "millis": "86400000"
+    },
+    "attack_start_time": {
+      "millis": "86400000"
+    },
+    "attack_end_time": {
+      "millis": "172800000"
+    },
+    "settle_end_time": {
+      "millis": "176400000"
+    },
+    "cheer_end_time": {
+      "millis": "162000000"
+    },
+    "land_id": {
+      "int": 300101
+    },
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 300101,
+      "rows": 1,
+      "name_en": "Champions League",
+      "resource_key": "level_pvp01001"
+    },
+    "cheer_coin_value": 1500,
+    "background_resource_key": "championspvp_background_main_normal",
+    "background_sound_path": "event:/music/battle/pvp_lobby_champions"
+  },
+  {
+    "league_type": 4,
+    "league_type__enum": "Main3",
+    "order": 4,
+    "name": {
+      "tstring": {
+        "key": "ChampionsPvpLeague.Name.4"
+      }
+    },
+    "name__en": "Main Round 3",
+    "start_day_offset": 5,
+    "is_server_merged": true,
+    "group_size": 4,
+    "advance_per_group_expect": 1,
+    "defence_deck_set_start_time": {
+      "millis": "3600000"
+    },
+    "defence_deck_set_end_time": {
+      "millis": "43200000"
+    },
+    "attack_start_time": {
+      "millis": "43200000"
+    },
+    "attack_end_time": {
+      "millis": "86400000"
+    },
+    "settle_end_time": {
+      "millis": "90000000"
+    },
+    "cheer_end_time": {
+      "millis": "75600000"
+    },
+    "land_id": {
+      "int": 300101
+    },
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 300101,
+      "rows": 1,
+      "name_en": "Champions League",
+      "resource_key": "level_pvp01001"
+    },
+    "cheer_coin_value": 1500,
+    "background_resource_key": "championspvp_background_main_normal",
+    "background_sound_path": "event:/music/battle/pvp_lobby_champions"
+  },
+  {
+    "league_type": 5,
+    "league_type__enum": "Final",
+    "order": 5,
+    "name": {
+      "tstring": {
+        "key": "ChampionsPvpLeague.Name.5"
+      }
+    },
+    "name__en": "Final Round",
+    "start_day_offset": 6,
+    "is_server_merged": true,
+    "group_size": 4,
+    "defence_deck_set_start_time": {
+      "millis": "3600000"
+    },
+    "defence_deck_set_end_time": {
+      "millis": "43200000"
+    },
+    "attack_start_time": {
+      "millis": "43200000"
+    },
+    "attack_end_time": {
+      "millis": "86400000"
+    },
+    "settle_end_time": {
+      "millis": "118800000"
+    },
+    "cheer_end_time": {
+      "millis": "75600000"
+    },
+    "land_id": {
+      "int": 300102
+    },
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 300102,
+      "rows": 1,
+      "name_en": "Champions League",
+      "resource_key": "level_pvp01001"
+    },
+    "cheer_coin_value": 1500,
+    "background_resource_key": "championspvp_background_main_final",
+    "background_sound_path": "event:/music/battle/pvp_lobby_champions_final"
+  }
+]

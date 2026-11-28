@@ -1,0 +1,54 @@
+[
+  {
+    "order": 1,
+    "port_id": 1749694583,
+    "port_acquisition_type": 1,
+    "port_acquisition_type__enum": "PortAcquisitionType_Free"
+  },
+  {
+    "order": 2,
+    "port_id": 2054671133,
+    "additional_slot_requirement_types": [
+      73
+    ],
+    "additional_slot_requirement_types__enum": [
+      "Structure_Level_Complete"
+    ],
+    "requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1923054227
+          },
+          {
+            "int": 12
+          }
+        ]
+      }
+    ],
+    "slot_price_item_ids": [
+      1300071945
+    ],
+    "slot_price_item_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1300071945,
+        "rows": 1,
+        "name_en": "Rainbow Pearl",
+        "resource_key": "icon_port_pearl"
+      }
+    ],
+    "slot_price_quantities": [
+      5000
+    ],
+    "port_acquisition_type": 2,
+    "port_acquisition_type__enum": "PortAcquisitionType_Purchase"
+  },
+  {
+    "order": 3,
+    "port_id": 1838330180,
+    "port_acquisition_type": 3,
+    "port_acquisition_type__enum": "PortAcquisitionType_Passive"
+  }
+]

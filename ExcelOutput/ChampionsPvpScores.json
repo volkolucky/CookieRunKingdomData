@@ -1,0 +1,43 @@
+[
+  {
+    "score_type": 1,
+    "score_type__enum": "AttackWin",
+    "point": 500
+  },
+  {
+    "score_type": 2,
+    "score_type__enum": "AttackDraw",
+    "point": 80
+  },
+  {
+    "score_type": 3,
+    "score_type__enum": "AttackLose",
+    "point": 60
+  },
+  {
+    "score_type": 4,
+    "score_type__enum": "DefenceWin"
+  },
+  {
+    "score_type": 5,
+    "score_type__enum": "DefenceDraw"
+  },
+  {
+    "score_type": 6,
+    "score_type__enum": "DefenceLose"
+  },
+  {
+    "score_type": 7,
+    "score_type__enum": "SurvivedCookie",
+    "apply_on_attack_win_only": true,
+    "point": 30,
+    "standard_value": 1.0
+  },
+  {
+    "score_type": 8,
+    "score_type__enum": "RemainBattleTime",
+    "apply_on_attack_win_only": true,
+    "point": 1,
+    "standard_value": 1.0
+  }
+]

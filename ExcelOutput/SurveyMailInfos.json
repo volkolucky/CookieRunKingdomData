@@ -1,0 +1,65 @@
+[
+  {
+    "survey_id": 1553593266,
+    "mail_id": 1313201949,
+    "survey_name": {
+      "tstring": {
+        "key": "SurveyMailInfo.SurveyName.1553593266"
+      }
+    },
+    "survey_name__en": "2026, Survey 1",
+    "trigger_requirement_types": [
+      918
+    ],
+    "trigger_requirement_types__enum": [
+      "LoginDays_WithinPeriod"
+    ],
+    "trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1527148484
+          },
+          {
+            "int": 2069959487
+          },
+          {
+            "int": 5
+          }
+        ]
+      }
+    ],
+    "start_date": {
+      "millis_since_unix_epoch": "1791903600000"
+    },
+    "end_date": {
+      "millis_since_unix_epoch": "1792529999000"
+    },
+    "reward_ids": [
+      1464007916,
+      1356709640
+    ],
+    "reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1464007916,
+        "rows": 1,
+        "name_en": "Crystals",
+        "resource_key": "icon_crystal"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1356709640,
+        "rows": 1,
+        "name_en": "Rainbow Cubes",
+        "resource_key": "icon_skin_item01"
+      }
+    ],
+    "reward_quantities": [
+      500,
+      500
+    ]
+  }
+]

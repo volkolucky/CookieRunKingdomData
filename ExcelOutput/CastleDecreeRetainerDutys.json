@@ -1,0 +1,439 @@
+[
+  {
+    "retainer_duty_id": 1087607449,
+    "order": 1,
+    "retainer_duty_type": 1,
+    "retainer_duty_type__enum": "WishTree",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1087607449"
+      }
+    },
+    "name__en": "Tree of Wishes",
+    "resource_key": "castle_decree_wishtree",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_desc": {
+      "no_tstring": {}
+    },
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1087607449"
+      }
+    },
+    "summary__en": "Assign a Retainer to grant wishes and collect rewards.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1087607449"
+      }
+    },
+    "description1__en": "Fulfill or refresh wishes if required items are unavailable.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1087607449"
+      }
+    },
+    "description2__en": "Fulfill up to 45 wishes per day (the amount needed for all daily rewards).",
+    "description3": {
+      "tstring": {
+        "key": "RetainerDuty.Description3.1087607449"
+      }
+    },
+    "description3__en": "Claim daily rewards automatically."
+  },
+  {
+    "retainer_duty_id": 1916353880,
+    "order": 2,
+    "retainer_duty_type": 2,
+    "retainer_duty_type__enum": "Train",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1916353880"
+      }
+    },
+    "name__en": "Bear Jelly Train",
+    "resource_key": "castle_decree_train",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_desc": {
+      "no_tstring": {}
+    },
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1916353880"
+      }
+    },
+    "summary__en": "Assign a Retainer to load goods and collect rewards.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1916353880"
+      }
+    },
+    "description1__en": "Claim rewards from returned trains.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1916353880"
+      }
+    },
+    "description2__en": "Load trains with items. Start with Train 1 and load each train in order.",
+    "description3": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "retainer_duty_id": 1473775341,
+    "order": 3,
+    "retainer_duty_type": 3,
+    "retainer_duty_type__enum": "Expansion",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1473775341"
+      }
+    },
+    "name__en": "Territory Expansion",
+    "resource_key": "castle_decree_expansion",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_desc": {
+      "no_tstring": {}
+    },
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1473775341"
+      }
+    },
+    "summary__en": "Assign a Retainer to expand territory in the Kingdom.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1473775341"
+      }
+    },
+    "description1__en": "Proceed with territory expansion and update each tile\\'s status.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1473775341"
+      }
+    },
+    "description2__en": "Spend resources to proceed with expanding territory.",
+    "description3": {
+      "tstring": {
+        "key": "RetainerDuty.Description3.1473775341"
+      }
+    },
+    "description3__en": "Only one tile can be expanded per cycle."
+  },
+  {
+    "retainer_duty_id": 2128127518,
+    "order": 4,
+    "retainer_duty_type": 4,
+    "retainer_duty_type__enum": "CookieHouseLevel",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.2128127518"
+      }
+    },
+    "name__en": "Cookie House",
+    "resource_key": "castle_decree_cookiehouse",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_desc": {
+      "no_tstring": {}
+    },
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.2128127518"
+      }
+    },
+    "summary__en": "Assign a Retainer to level up Cookie Houses.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.2128127518"
+      }
+    },
+    "description1__en": "Confirm Cookie House level-ups and update their status.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.2128127518"
+      }
+    },
+    "description2__en": "Spend resources to upgrade eligible Cookie Houses. Only one Cookie House can be upgraded per cycle.",
+    "description3": {
+      "tstring": {
+        "key": "RetainerDuty.Description3.2128127518"
+      }
+    },
+    "description3__en": "Starts leveling up Cookie Houses, beginning with the lowest level."
+  },
+  {
+    "retainer_duty_id": 1777716145,
+    "order": 5,
+    "retainer_duty_type": 5,
+    "retainer_duty_type__enum": "AirBalloon",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1777716145"
+      }
+    },
+    "name__en": "Beast-Yeast Balloon Dock",
+    "resource_key": "castle_decree_airballoon",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_types": [
+      11
+    ],
+    "unlock_requirement_types__enum": [
+      "Land_Clear_UserState"
+    ],
+    "unlock_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1201030
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "unlock_requirement_desc": {
+      "tstring": {
+        "key": "RetainerDuty.UnlockRequirementDesc.1777716145"
+      }
+    },
+    "unlock_requirement_desc__en": "Clear Beast-Yeast 1-30",
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1777716145"
+      }
+    },
+    "summary__en": "Assign a Retainer to send balloon expeditions to Beast-Yeast and collect rewards.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1777716145"
+      }
+    },
+    "description1__en": "Claim rewards from completed expeditions.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1777716145"
+      }
+    },
+    "description2__en": "Send expeditions to the selected Beast-Yeast region.",
+    "description3": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "retainer_duty_id": 1504613696,
+    "order": 6,
+    "retainer_duty_type": 6,
+    "retainer_duty_type__enum": "Craft",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1504613696"
+      }
+    },
+    "name__en": "Production",
+    "resource_key": "castle_decree_craft",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_types": [
+      182
+    ],
+    "unlock_requirement_types__enum": [
+      "GnomeLab_Research_Level_Complete_UserState"
+    ],
+    "unlock_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 2042879825
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "unlock_requirement_desc": {
+      "tstring": {
+        "key": "RetainerDuty.UnlockRequirementDesc.1504613696"
+      }
+    },
+    "unlock_requirement_desc__en": "Research \\\"Production Dashboard\\\"\nin the Sugar Gnome Laboratory.",
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1504613696"
+      }
+    },
+    "summary__en": "Assign a Retainer to manage production queues and collect production items.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1504613696"
+      }
+    },
+    "description1__en": "Collect finished production items.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1504613696"
+      }
+    },
+    "description2__en": "Fill the production queue with items from the selected preset.",
+    "description3": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "retainer_duty_id": 1409738975,
+    "order": 7,
+    "retainer_duty_type": 7,
+    "retainer_duty_type__enum": "Port",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1409738975"
+      }
+    },
+    "name__en": "Harbor",
+    "resource_key": "castle_decree_port",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_types": [
+      73
+    ],
+    "unlock_requirement_types__enum": [
+      "Structure_Level_Complete"
+    ],
+    "unlock_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1472811778
+          },
+          {
+            "int": 2
+          }
+        ]
+      }
+    ],
+    "unlock_requirement_desc": {
+      "tstring": {
+        "key": "RetainerDuty.UnlockRequirementDesc.1409738975"
+      }
+    },
+    "unlock_requirement_desc__en": "Clear \\\"Trade Harbor, You Say?\\\" quest",
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1409738975"
+      }
+    },
+    "summary__en": "Assign a Retainer to load cargo and send out ships.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1409738975"
+      }
+    },
+    "description1__en": "Auto-load items and send out ships. Load only if minimum cargo points can be met.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1409738975"
+      }
+    },
+    "description2__en": "Load cargo at each dock in order starting with Dock 1.",
+    "description3": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "retainer_duty_id": 1304976955,
+    "order": 8,
+    "retainer_duty_type": 8,
+    "retainer_duty_type__enum": "Mine",
+    "name": {
+      "tstring": {
+        "key": "RetainerDuty.Name.1304976955"
+      }
+    },
+    "name__en": "Mine Venture",
+    "resource_key": "castle_decree_mine",
+    "action_schedule_times": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "unlock_requirement_types": [
+      12
+    ],
+    "unlock_requirement_types__enum": [
+      "Quest_Clear"
+    ],
+    "unlock_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1903100957
+          }
+        ]
+      }
+    ],
+    "unlock_requirement_desc": {
+      "tstring": {
+        "key": "RetainerDuty.UnlockRequirementDesc.1304976955"
+      }
+    },
+    "unlock_requirement_desc__en": "Reach Cookie Castle Lv.6 \nand clear \\\"Restore the Mines\\\" quest",
+    "summary": {
+      "tstring": {
+        "key": "RetainerDuty.Summary.1304976955"
+      }
+    },
+    "summary__en": "Assign a Retainer to send Cookies to venture the Mines.",
+    "description1": {
+      "tstring": {
+        "key": "RetainerDuty.Description1.1304976955"
+      }
+    },
+    "description1__en": "Claim rewards from completed expeditions.",
+    "description2": {
+      "tstring": {
+        "key": "RetainerDuty.Description2.1304976955"
+      }
+    },
+    "description2__en": "Auto-select Cookies for an expedition. The Miner Pack will not be filled automatically.",
+    "description3": {
+      "tstring": {
+        "key": "RetainerDuty.Description3.1304976955"
+      }
+    },
+    "description3__en": "Excludes Mine Cards that have expired since the Expedition was completed."
+  }
+]

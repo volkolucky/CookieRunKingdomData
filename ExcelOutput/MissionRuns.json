@@ -1,0 +1,3392 @@
+[
+  {
+    "sub_game_group_id": 1278373512,
+    "sub_game_id": 1691531398,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 1,
+    "land_id": 1901000,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901000,
+      "rows": 1,
+      "resource_key": "level_square_run00"
+    },
+    "mission_run_resrouce_key": "questicon_icon_building",
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 5,
+    "first_clear_reward_ids": [
+      1464007916
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1464007916,
+        "rows": 1,
+        "name_en": "Crystals",
+        "resource_key": "icon_crystal"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      100
+    ],
+    "drop_reward_ids": [
+      1154589354,
+      1405399437
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      }
+    ],
+    "drop_reward_quantities": [
+      100,
+      10
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1873355287,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 1,
+    "land_id": 1901001,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901001,
+      "rows": 1,
+      "name_en": "EASY 01",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly",
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 1,
+    "first_clear_reward_ids": [
+      1406991719
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1406991719,
+        "rows": 1,
+        "name_en": "Stamina Jellies",
+        "resource_key": "icon_bravejelly"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      30
+    ],
+    "drop_reward_ids": [
+      1142643774,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      2,
+      168,
+      11
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1235391751,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 2,
+    "land_id": 1901002,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901002,
+      "rows": 1,
+      "name_en": "EASY 02",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1873355287
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 3,
+    "first_clear_reward_ids": [
+      1984470256
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1984470256,
+        "rows": 1,
+        "name_en": "Aurora Pillar",
+        "resource_key": "rare_material_construction0001"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      5
+    ],
+    "drop_reward_ids": [
+      1910506157,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1910506157,
+        "rows": 1,
+        "name_en": "Soul Essence",
+        "resource_key": "soul_piece_common"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      5,
+      504,
+      32
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1204159003,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 3,
+    "land_id": 1901003,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901003,
+      "rows": 1,
+      "name_en": "EASY 03",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1235391751
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 3,
+    "first_clear_reward_ids": [
+      1987711647
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1987711647,
+        "rows": 1,
+        "name_en": "Aurora Brick",
+        "resource_key": "rare_material_construction0002"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      5
+    ],
+    "drop_reward_ids": [
+      1991489607,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1991489607,
+        "rows": 1,
+        "name_en": "Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity1"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      5,
+      504,
+      32
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1233847240,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 4,
+    "land_id": 1901004,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901004,
+      "rows": 1,
+      "name_en": "EASY 04",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1204159003
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 3,
+    "first_clear_reward_ids": [
+      1845051395
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1845051395,
+        "rows": 1,
+        "name_en": "Aurora Compass",
+        "resource_key": "rare_material_construction0003"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      5
+    ],
+    "drop_reward_ids": [
+      1142643774,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      5,
+      504,
+      32
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1914122579,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 5,
+    "land_id": 1901005,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901005,
+      "rows": 1,
+      "name_en": "EASY 05",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_life",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1233847240
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 5,
+    "first_clear_reward_ids": [
+      1294641764
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1294641764,
+        "rows": 1,
+        "name_en": "Special Cookie Cutter",
+        "resource_key": "cookiecutter0001"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      15
+    ],
+    "drop_reward_ids": [
+      1910506157,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1910506157,
+        "rows": 1,
+        "name_en": "Soul Essence",
+        "resource_key": "soul_piece_common"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      9,
+      840,
+      54
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1650206412,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 6,
+    "land_id": 1901006,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901006,
+      "rows": 1,
+      "name_en": "EASY 06",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1914122579
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 5,
+    "first_clear_reward_ids": [
+      1816989583
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1816989583,
+        "rows": 1,
+        "name_en": "Treasure Ticket",
+        "resource_key": "icon_treasure_ticket"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      30
+    ],
+    "drop_reward_ids": [
+      1671868482,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1671868482,
+        "rows": 1,
+        "name_en": "Common Topping Random Chest (10 kinds)",
+        "resource_key": "randombox_topping_rarity1"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      9,
+      840,
+      54
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1558610548,
+    "difficulty": 1,
+    "difficulty__enum": "Easy",
+    "order": 7,
+    "land_id": 1901007,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901007,
+      "rows": 1,
+      "name_en": "EASY 07",
+      "resource_key": "level_square_run01"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1650206412
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 5,
+    "first_clear_reward_ids": [
+      1898891432
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1898891432,
+        "rows": 1,
+        "name_en": "10 Skill Powder Choice Chest",
+        "resource_key": "selectablebox_powder_rarity1"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      5
+    ],
+    "drop_reward_ids": [
+      1142643774,
+      1405399437,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1405399437,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.1",
+        "resource_key": "expcandy0001"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      9,
+      840,
+      54
+    ],
+    "magic_jelly_score_policy_id": 1708441472,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1103282307,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 1,
+    "land_id": 1901101,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901101,
+      "rows": 1,
+      "name_en": "NORMAL 01",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1558610548
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 7,
+    "first_clear_reward_ids": [
+      1406991719
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1406991719,
+        "rows": 1,
+        "name_en": "Stamina Jellies",
+        "resource_key": "icon_bravejelly"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      100
+    ],
+    "drop_reward_ids": [
+      2091864120,
+      1283796849,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2091864120,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.4",
+        "resource_key": "expcandy0004"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1283796849,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.2",
+        "resource_key": "expcandy0002"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      8,
+      1940,
+      155
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1552442175,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 2,
+    "land_id": 1901102,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901102,
+      "rows": 1,
+      "name_en": "NORMAL 02",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_life",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1103282307
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 7,
+    "first_clear_reward_ids": [
+      1984470256
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1984470256,
+        "rows": 1,
+        "name_en": "Aurora Pillar",
+        "resource_key": "rare_material_construction0001"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      10
+    ],
+    "drop_reward_ids": [
+      1910506157,
+      1283796849,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1910506157,
+        "rows": 1,
+        "name_en": "Soul Essence",
+        "resource_key": "soul_piece_common"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1283796849,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.2",
+        "resource_key": "expcandy0002"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      8,
+      1940,
+      155
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1328522619,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 3,
+    "land_id": 1901103,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901103,
+      "rows": 1,
+      "name_en": "NORMAL 03",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1552442175
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 7,
+    "first_clear_reward_ids": [
+      1987711647
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1987711647,
+        "rows": 1,
+        "name_en": "Aurora Brick",
+        "resource_key": "rare_material_construction0002"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      10
+    ],
+    "drop_reward_ids": [
+      1580655050,
+      1283796849,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1580655050,
+        "rows": 1,
+        "name_en": "Refined Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity2"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1283796849,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.2",
+        "resource_key": "expcandy0002"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      8,
+      1940,
+      155
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 2058991877,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 4,
+    "land_id": 1901104,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901104,
+      "rows": 1,
+      "name_en": "NORMAL 04",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_silver",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1328522619
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 7,
+    "first_clear_reward_ids": [
+      1845051395
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1845051395,
+        "rows": 1,
+        "name_en": "Aurora Compass",
+        "resource_key": "rare_material_construction0003"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      10
+    ],
+    "drop_reward_ids": [
+      2091864120,
+      1283796849,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2091864120,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.4",
+        "resource_key": "expcandy0004"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1283796849,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.2",
+        "resource_key": "expcandy0002"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      8,
+      1940,
+      155
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1964965199,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 5,
+    "land_id": 1901105,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901105,
+      "rows": 1,
+      "name_en": "NORMAL 05",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 2058991877
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 7,
+    "first_clear_reward_ids": [
+      1234857881
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1234857881,
+        "rows": 1,
+        "name_en": "10 Refined Skill Powder Choice Chest",
+        "resource_key": "selectablebox_powder_rarity2"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      5
+    ],
+    "drop_reward_ids": [
+      1614226806,
+      1283796849,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1614226806,
+        "rows": 1,
+        "name_en": "Rare Topping Random Chest (10 kinds)",
+        "resource_key": "randombox_topping_rarity2"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1283796849,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.2",
+        "resource_key": "expcandy0002"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      8,
+      1940,
+      155
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1662925598,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 6,
+    "land_id": 1901106,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901106,
+      "rows": 1,
+      "name_en": "NORMAL 06",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1964965199
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 10,
+    "first_clear_reward_ids": [
+      502516556
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 502516556,
+        "rows": 1,
+        "name_en": "Star Jelly Concentrate Lv.50",
+        "resource_key": "forced_exp_levelup_50"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      1
+    ],
+    "drop_reward_ids": [
+      1580655050,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1580655050,
+        "rows": 1,
+        "name_en": "Refined Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity2"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      11,
+      3780,
+      852
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1175853865,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 7,
+    "land_id": 1901107,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901107,
+      "rows": 1,
+      "name_en": "NORMAL 07",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_silver",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1662925598
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 10,
+    "first_clear_reward_ids": [
+      1887476563
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1887476563,
+        "rows": 1,
+        "name_en": "Purity Crystals",
+        "resource_key": "sugar_stone_06"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      60
+    ],
+    "drop_reward_ids": [
+      2091864120,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2091864120,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.4",
+        "resource_key": "expcandy0004"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      11,
+      3780,
+      852
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1564117206,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 8,
+    "land_id": 1901108,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901108,
+      "rows": 1,
+      "name_en": "NORMAL 08",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1175853865
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 10,
+    "first_clear_reward_ids": [
+      2117362171
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2117362171,
+        "rows": 1,
+        "name_en": "Strength Crystals",
+        "resource_key": "sugar_stone_01"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      30
+    ],
+    "drop_reward_ids": [
+      1100577092,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1100577092,
+        "rows": 1,
+        "name_en": "Rare Soul Essence",
+        "resource_key": "soul_piece_rare"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      11,
+      3780,
+      852
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1506550694,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 9,
+    "land_id": 1901109,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901109,
+      "rows": 1,
+      "name_en": "NORMAL 09",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_life",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1564117206
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 10,
+    "first_clear_reward_ids": [
+      1997486920
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1997486920,
+        "rows": 1,
+        "name_en": "Swiftness Crystals",
+        "resource_key": "sugar_stone_02"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      30
+    ],
+    "drop_reward_ids": [
+      1614226806,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1614226806,
+        "rows": 1,
+        "name_en": "Rare Topping Random Chest (10 kinds)",
+        "resource_key": "randombox_topping_rarity2"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      11,
+      3780,
+      852
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1714802775,
+    "difficulty": 2,
+    "difficulty__enum": "Normal",
+    "order": 10,
+    "land_id": 1901110,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901110,
+      "rows": 1,
+      "name_en": "NORMAL 10",
+      "resource_key": "level_square_run02"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1506550694
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 10,
+    "first_clear_reward_ids": [
+      2075665066
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2075665066,
+        "rows": 1,
+        "name_en": "Arcane Crystals",
+        "resource_key": "sugar_stone_03"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      30
+    ],
+    "drop_reward_ids": [
+      2091864120,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2091864120,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.4",
+        "resource_key": "expcandy0004"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      4,
+      11,
+      3780,
+      852
+    ],
+    "magic_jelly_score_policy_id": 1735121243,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1635752689,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 1,
+    "land_id": 1901201,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901201,
+      "rows": 1,
+      "name_en": "HARD 01",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_pink_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1714802775
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1710454769
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1710454769,
+        "rows": 1,
+        "name_en": "Radiant Shards",
+        "resource_key": "icon_piece_of_light"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      500
+    ],
+    "drop_reward_ids": [
+      1580655050,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1580655050,
+        "rows": 1,
+        "name_en": "Refined Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity2"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1970763205,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 2,
+    "land_id": 1901202,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901202,
+      "rows": 1,
+      "name_en": "HARD 02",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_pink_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1635752689
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1887476563
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1887476563,
+        "rows": 1,
+        "name_en": "Purity Crystals",
+        "resource_key": "sugar_stone_06"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      100
+    ],
+    "drop_reward_ids": [
+      1638367634,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1638367634,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.5",
+        "resource_key": "expcandy0005"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1330859507,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 3,
+    "land_id": 1901203,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901203,
+      "rows": 1,
+      "name_en": "HARD 03",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_jelly_coin",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1970763205
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      2117362171
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2117362171,
+        "rows": 1,
+        "name_en": "Strength Crystals",
+        "resource_key": "sugar_stone_01"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1100577092,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1100577092,
+        "rows": 1,
+        "name_en": "Rare Soul Essence",
+        "resource_key": "soul_piece_rare"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1919831284,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 4,
+    "land_id": 1901204,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901204,
+      "rows": 1,
+      "name_en": "HARD 04",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_life",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1330859507
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1997486920
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1997486920,
+        "rows": 1,
+        "name_en": "Swiftness Crystals",
+        "resource_key": "sugar_stone_02"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1279944579,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1279944579,
+        "rows": 1,
+        "name_en": "Epic Topping Random Chest (10 kinds)",
+        "resource_key": "randombox_topping_rarity3"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1209238729,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 5,
+    "land_id": 1901205,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901205,
+      "rows": 1,
+      "name_en": "HARD 05",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_pink_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1919831284
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      2075665066
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2075665066,
+        "rows": 1,
+        "name_en": "Arcane Crystals",
+        "resource_key": "sugar_stone_03"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1523449611,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1523449611,
+        "rows": 1,
+        "name_en": "Pristine Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity3"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      1,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1727569573,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 6,
+    "land_id": 1901206,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901206,
+      "rows": 1,
+      "name_en": "HARD 06",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_memories_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1209238729
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      366732207
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 366732207,
+        "rows": 1,
+        "name_en": "Star Jelly Concentrate Lv.60",
+        "resource_key": "forced_exp_levelup_60"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      1
+    ],
+    "drop_reward_ids": [
+      1638367634,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1638367634,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.5",
+        "resource_key": "expcandy0005"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "tstring": {
+        "key": "MissionRun.MissionDescription.1727569573"
+      }
+    },
+    "mission_description__en": "Last 70 seconds with 3 or less Weird Bear Jellies."
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1625126027,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 7,
+    "land_id": 1901207,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901207,
+      "rows": 1,
+      "name_en": "HARD 07",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1727569573
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1612895226
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1612895226,
+        "rows": 1,
+        "name_en": "Bites Lv.2",
+        "resource_key": "beascuit_exp_02"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1100577092,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1100577092,
+        "rows": 1,
+        "name_en": "Rare Soul Essence",
+        "resource_key": "soul_piece_rare"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1446970053,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 8,
+    "land_id": 1901208,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901208,
+      "rows": 1,
+      "name_en": "HARD 08",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1625126027
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1228575873
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1228575873,
+        "rows": 1,
+        "name_en": "Beascuit Dough",
+        "resource_key": "beascuit_reset_01"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1279944579,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1279944579,
+        "rows": 1,
+        "name_en": "Epic Topping Random Chest (10 kinds)",
+        "resource_key": "randombox_topping_rarity3"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 2125422801,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 9,
+    "land_id": 1901209,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901209,
+      "rows": 1,
+      "name_en": "HARD 09",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_pink_jelly_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1446970053
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      2041043138
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 2041043138,
+        "rows": 1,
+        "name_en": "10 Pristine Skill Powder Choice Chest",
+        "resource_key": "selectablebox_powder_rarity3"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      10
+    ],
+    "drop_reward_ids": [
+      1523449611,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1523449611,
+        "rows": 1,
+        "name_en": "Pristine Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity3"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      2,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1901855135,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 10,
+    "land_id": 1901210,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901210,
+      "rows": 1,
+      "name_en": "HARD 10",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_life",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 2125422801
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1538907470
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1538907470,
+        "rows": 1,
+        "name_en": "Juicy Stamina Jellies",
+        "resource_key": "icon_big_bravejelly"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1638367634,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1638367634,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.5",
+        "resource_key": "expcandy0005"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1403798294,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 11,
+    "land_id": 1901211,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901211,
+      "rows": 1,
+      "name_en": "HARD 11",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1901855135
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1612895226
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1612895226,
+        "rows": 1,
+        "name_en": "Bites Lv.2",
+        "resource_key": "beascuit_exp_02"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      100
+    ],
+    "drop_reward_ids": [
+      1100577092,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1100577092,
+        "rows": 1,
+        "name_en": "Rare Soul Essence",
+        "resource_key": "soul_piece_rare"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      4,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1627850019,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 12,
+    "land_id": 1901212,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901212,
+      "rows": 1,
+      "name_en": "HARD 12",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_run",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1403798294
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1228575873
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1228575873,
+        "rows": 1,
+        "name_en": "Beascuit Dough",
+        "resource_key": "beascuit_reset_01"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      100
+    ],
+    "drop_reward_ids": [
+      1279944579,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1279944579,
+        "rows": 1,
+        "name_en": "Epic Topping Random Chest (10 kinds)",
+        "resource_key": "randombox_topping_rarity3"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "sub_game_group_id": 1797601197,
+    "sub_game_id": 1728239917,
+    "difficulty": 3,
+    "difficulty__enum": "Hard",
+    "order": 13,
+    "land_id": 1901213,
+    "land_id__ref": {
+      "table": "Lands",
+      "key": "id",
+      "id": 1901213,
+      "rows": 1,
+      "name_en": "HARD 13",
+      "resource_key": "level_square_run03"
+    },
+    "mission_run_resrouce_key": "run_mission_icon_memories_bear",
+    "mission_trigger_requirement_types": [
+      543
+    ],
+    "mission_trigger_requirement_types__enum": [
+      "ClearCount_SubGame_UserState"
+    ],
+    "mission_trigger_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1627850019
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "require_item_id": 1406991719,
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 12,
+    "first_clear_reward_ids": [
+      1604383202
+    ],
+    "first_clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1604383202,
+        "rows": 1,
+        "name_en": "Radiant Beascuit Dough",
+        "resource_key": "beascuit_reset_02"
+      }
+    ],
+    "first_clear_reward_quantities": [
+      50
+    ],
+    "drop_reward_ids": [
+      1523449611,
+      1142643774,
+      1134814356,
+      1154589354
+    ],
+    "drop_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1523449611,
+        "rows": 1,
+        "name_en": "Pristine Skill Powders Random Chest",
+        "resource_key": "randombox_powder_rarity3"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1142643774,
+        "rows": 1,
+        "name_en": "EXP Star Jelly Lv.3",
+        "resource_key": "expcandy0003"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1134814356,
+        "rows": 1,
+        "name_en": "Kingdom EXP",
+        "resource_key": "icon_exp"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1154589354,
+        "rows": 1,
+        "name_en": "Coins",
+        "resource_key": "icon_coin"
+      }
+    ],
+    "drop_reward_quantities": [
+      3,
+      15,
+      5720,
+      2291
+    ],
+    "magic_jelly_score_policy_id": 1776320027,
+    "mission_description": {
+      "tstring": {
+        "key": "MissionRun.MissionDescription.1728239917"
+      }
+    },
+    "mission_description__en": "Last 120 seconds with 1 or no Weird Bear Jelly."
+  }
+]

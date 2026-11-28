@@ -1,0 +1,430 @@
+﻿content_type	content_type__enum	flag_type	flag_type__enum	red_flag	yellow_flag	policy	policy__enum
+1	Pvp	1	MaxAttack	1103570.0	735713.0	1	Reject
+1	Pvp	2	MaxDefense	2119679.0	1413120.0	1	Reject
+1	Pvp	3	MaxHealth	21271351.0	14180900.0	1	Reject
+1	Pvp	4	MaxDamage	419266122.0	83853224.0	1	Reject
+1	Pvp	5	MinCoolTime	2.4	2.4	1	Reject
+1	Pvp	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+1	Pvp	18	CookieStatChange			2	Flag
+1	Pvp	19	QuickWinNoAttack			2	Flag
+1	Pvp	20	BattleTeamMalformed			3	Ignore
+1	Pvp	23	MaxNormalAttackRaw			3	Ignore
+1	Pvp	17	Checksum			3	Ignore
+1	Pvp	22	InvalidCookieHpDiffernece			2	Flag
+1	Pvp	28	RemainEndHealthPoint			2	Flag
+1	Pvp	29	NotEnoughDamageTaken			2	Flag
+1	Pvp	30	MinSecondPerNormalAttack			2	Flag
+1	Pvp	31	MinSecondPerSkillAttack			2	Flag
+1	Pvp	35	NoOpponentAttackCount			2	Flag
+1	Pvp	36	UnexpectedPvpBattleResult			2	Flag
+2	Guild	1	MaxAttack	1103570.0	735713.0	1	Reject
+2	Guild	2	MaxDefense	2119679.0	1413120.0	1	Reject
+2	Guild	3	MaxHealth	21271351.0	14180900.0	1	Reject
+2	Guild	4	MaxDamage	4105875000.0	821175000.0	1	Reject
+2	Guild	5	MinCoolTime	2.4	2.4	1	Reject
+2	Guild	34	MaxTotalDamageToBoss	83178388788.0	55452259192.0	1	Reject
+2	Guild	18	CookieStatChange			2	Flag
+2	Guild	17	Checksum			2	Flag
+2	Guild	30	MinSecondPerNormalAttack			2	Flag
+2	Guild	31	MinSecondPerSkillAttack			2	Flag
+3	TowerAdventurePvp	1	MaxAttack	1103570.0	735713.0	1	Reject
+3	TowerAdventurePvp	2	MaxDefense	2119679.0	1413120.0	1	Reject
+3	TowerAdventurePvp	3	MaxHealth	21271351.0	14180900.0	1	Reject
+3	TowerAdventurePvp	4	MaxDamage	419266122.0	83853224.0	1	Reject
+3	TowerAdventurePvp	5	MinCoolTime	2.4	2.4	1	Reject
+3	TowerAdventurePvp	18	CookieStatChange			2	Flag
+3	TowerAdventurePvp	17	Checksum			2	Flag
+18	NormalPve	1	MaxAttack	1103570.0	735713.0	3	Ignore
+18	NormalPve	2	MaxDefense	2119679.0	1413120.0	3	Ignore
+18	NormalPve	3	MaxHealth	21271351.0	14180900.0	3	Ignore
+18	NormalPve	4	MaxDamage	419266122.0	83853224.0	3	Ignore
+18	NormalPve	5	MinCoolTime	2.4	2.4	1	Reject
+18	NormalPve	18	CookieStatChange			2	Flag
+18	NormalPve	17	Checksum			2	Flag
+4	PvpSmash	1	MaxAttack	1103570.0	735713.0	1	Reject
+4	PvpSmash	2	MaxDefense	2119679.0	1413120.0	1	Reject
+4	PvpSmash	3	MaxHealth	21271351.0	14180900.0	1	Reject
+4	PvpSmash	4	MaxDamage	419266122.0	83853224.0	1	Reject
+4	PvpSmash	5	MinCoolTime	2.4	2.4	1	Reject
+4	PvpSmash	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+4	PvpSmash	18	CookieStatChange			2	Flag
+4	PvpSmash	19	QuickWinNoAttack			2	Flag
+4	PvpSmash	17	Checksum			2	Flag
+5	InfiniteDungeon	1	MaxAttack	1103570.0	735713.0	1	Reject
+5	InfiniteDungeon	2	MaxDefense	2119679.0	1413120.0	1	Reject
+5	InfiniteDungeon	3	MaxHealth	21271351.0	14180900.0	1	Reject
+5	InfiniteDungeon	4	MaxDamage	1001571855.0	200314371.0	1	Reject
+5	InfiniteDungeon	5	MinCoolTime	2.4	2.4	1	Reject
+5	InfiniteDungeon	7	MaxDamageRaw	3004996265.0	600999253.0	2	Flag
+5	InfiniteDungeon	9	MaxScore	45000000.0	36000000.0	1	Reject
+5	InfiniteDungeon	11	MinTotalPlayTime	300.0	300.0	1	Reject
+5	InfiniteDungeon	18	CookieStatChange			3	Ignore
+5	InfiniteDungeon	17	Checksum			2	Flag
+6	BoardAdventure	9	MaxScore	40000000.0	30000000.0	1	Reject
+7	BoardAdventureBattle	1	MaxAttack	885255.0	590170.0	1	Reject
+7	BoardAdventureBattle	2	MaxDefense	1696944.0	1131296.0	1	Reject
+7	BoardAdventureBattle	3	MaxHealth	17026530.0	11351020.0	1	Reject
+7	BoardAdventureBattle	4	MaxDamage	1812626658.0	362525332.0	1	Reject
+7	BoardAdventureBattle	5	MinCoolTime	2.4	2.4	1	Reject
+7	BoardAdventureBattle	7	MaxDamageRaw	23991775.0	16794242.0	1	Reject
+7	BoardAdventureBattle	18	CookieStatChange			2	Flag
+7	BoardAdventureBattle	17	Checksum			2	Flag
+8	BoardAdventureRunMiniGame	12	MaxCoin	2500.0	2150.0	1	Reject
+8	BoardAdventureRunMiniGame	13	MaxBoardAdventureSessionCoin	6000.0	4500.0	1	Reject
+9	CakeDungeon	1	MaxAttack	1103570.0	735713.0	1	Reject
+9	CakeDungeon	2	MaxDefense	2119679.0	1413120.0	1	Reject
+9	CakeDungeon	3	MaxHealth	21271351.0	14180900.0	1	Reject
+9	CakeDungeon	4	MaxDamage	86223375000.0	31478375000.0	1	Reject
+9	CakeDungeon	5	MinCoolTime	2.4	2.4	1	Reject
+9	CakeDungeon	11	MinTotalPlayTime	50000.0	60000.0	1	Reject
+9	CakeDungeon	18	CookieStatChange			2	Flag
+9	CakeDungeon	17	Checksum			2	Flag
+11	CakeDungeonRun	9	MaxScore	17000000.0	16000000.0	2	Flag
+11	CakeDungeonRun	16	MaxEventItem	1300.0	1200.0	2	Flag
+12	MemoryGame	11	MinTotalPlayTime	500.0	1000.0	1	Reject
+12	MemoryGame	24	MaxDurationError	10000.0	6000.0	3	Ignore
+12	MemoryGame	25	FailCountsOutOfRange			1	Reject
+12	MemoryGame	26	TotalFlipCountsOutOfRange			1	Reject
+12	MemoryGame	27	TotalFlipCountsMismatchOnComplete			1	Reject
+13	SocialRaid	1	MaxAttack	1103570.0	735713.0	2	Flag
+13	SocialRaid	2	MaxDefense	2119679.0	1413120.0	2	Flag
+13	SocialRaid	3	MaxHealth	21271351.0	14180900.0	2	Flag
+13	SocialRaid	4	MaxDamage	2175151988.0	1087575994.0	2	Flag
+13	SocialRaid	5	MinCoolTime	2.4	2.4	2	Flag
+13	SocialRaid	11	MinTotalPlayTime	50000.0	60000.0	2	Flag
+13	SocialRaid	18	CookieStatChange			2	Flag
+13	SocialRaid	17	Checksum			2	Flag
+13	SocialRaid	34	MaxTotalDamageToBoss	5820587749.0	2910293875.0	2	Flag
+14	RandomDungeon	1	MaxAttack	885255.0	590170.0	1	Reject
+14	RandomDungeon	2	MaxDefense	1696944.0	1131296.0	1	Reject
+14	RandomDungeon	3	MaxHealth	17026530.0	11351020.0	1	Reject
+14	RandomDungeon	4	MaxDamage	2175151988.0	1087575994.0	3	Ignore
+14	RandomDungeon	5	MinCoolTime	2.4	2.4	3	Ignore
+14	RandomDungeon	18	CookieStatChange			3	Ignore
+14	RandomDungeon	17	Checksum			2	Flag
+14	RandomDungeon	8	MaxTotalDamage	7275734687.0	3637867343.0	3	Ignore
+15	BeastRaid	1	MaxAttack	1103570.0	735713.0	1	Reject
+15	BeastRaid	2	MaxDefense	2119679.0	1413120.0	1	Reject
+15	BeastRaid	3	MaxHealth	21271351.0	14180900.0	1	Reject
+15	BeastRaid	4	MaxDamage	2175151988.0	1087575994.0	1	Reject
+15	BeastRaid	5	MinCoolTime	2.4	2.4	1	Reject
+15	BeastRaid	11	MinTotalPlayTime	2000.0	2000.0	1	Reject
+15	BeastRaid	10	MinDamage			1	Reject
+15	BeastRaid	18	CookieStatChange			2	Flag
+15	BeastRaid	17	Checksum			2	Flag
+15	BeastRaid	34	MaxTotalDamageToBoss	4812209687.0	2406104843.0	1	Reject
+16	ChocoCakeTower	1	MaxAttack	1103570.0	735713.0	1	Reject
+16	ChocoCakeTower	2	MaxDefense	2119679.0	1413120.0	1	Reject
+16	ChocoCakeTower	3	MaxHealth	21271351.0	14180900.0	1	Reject
+16	ChocoCakeTower	4	MaxDamage	906313329.0	453156665.0	1	Reject
+16	ChocoCakeTower	5	MinCoolTime	2.4	2.4	1	Reject
+16	ChocoCakeTower	18	CookieStatChange			2	Flag
+16	ChocoCakeTower	17	Checksum			2	Flag
+17	StrawberryCakeTower	1	MaxAttack	1103570.0	735713.0	1	Reject
+17	StrawberryCakeTower	2	MaxDefense	2119679.0	1413120.0	1	Reject
+17	StrawberryCakeTower	3	MaxHealth	21271351.0	14180900.0	1	Reject
+17	StrawberryCakeTower	4	MaxDamage	906313329.0	453156665.0	1	Reject
+17	StrawberryCakeTower	5	MinCoolTime	2.4	2.4	1	Reject
+17	StrawberryCakeTower	18	CookieStatChange			2	Flag
+17	StrawberryCakeTower	17	Checksum			2	Flag
+21	PvpArcadeEpic7	1	MaxAttack	1103570.0	735713.0	1	Reject
+21	PvpArcadeEpic7	2	MaxDefense	2119679.0	1413120.0	1	Reject
+21	PvpArcadeEpic7	3	MaxHealth	21271351.0	14180900.0	1	Reject
+21	PvpArcadeEpic7	4	MaxDamage	167706446.0	83853223.0	1	Reject
+21	PvpArcadeEpic7	5	MinCoolTime	2.4	2.4	1	Reject
+21	PvpArcadeEpic7	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+21	PvpArcadeEpic7	18	CookieStatChange			2	Flag
+21	PvpArcadeEpic7	19	QuickWinNoAttack			2	Flag
+21	PvpArcadeEpic7	20	BattleTeamMalformed			1	Reject
+21	PvpArcadeEpic7	23	MaxNormalAttackRaw			2	Flag
+21	PvpArcadeEpic7	17	Checksum			2	Flag
+21	PvpArcadeEpic7	22	InvalidCookieHpDiffernece			2	Flag
+21	PvpArcadeEpic7	28	RemainEndHealthPoint			2	Flag
+21	PvpArcadeEpic7	29	NotEnoughDamageTaken			2	Flag
+21	PvpArcadeEpic7	30	MinSecondPerNormalAttack			2	Flag
+21	PvpArcadeEpic7	31	MinSecondPerSkillAttack			3	Ignore
+21	PvpArcadeEpic7	35	NoOpponentAttackCount			2	Flag
+21	PvpArcadeEpic7	36	UnexpectedPvpBattleResult			2	Flag
+20	PvpArcadeAny7	1	MaxAttack	1103570.0	735713.0	1	Reject
+20	PvpArcadeAny7	2	MaxDefense	2119679.0	1413120.0	1	Reject
+20	PvpArcadeAny7	3	MaxHealth	21271351.0	14180900.0	1	Reject
+20	PvpArcadeAny7	4	MaxDamage	167706446.0	83853223.0	1	Reject
+20	PvpArcadeAny7	5	MinCoolTime	2.4	2.4	1	Reject
+20	PvpArcadeAny7	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+20	PvpArcadeAny7	18	CookieStatChange			2	Flag
+20	PvpArcadeAny7	19	QuickWinNoAttack			2	Flag
+20	PvpArcadeAny7	20	BattleTeamMalformed			1	Reject
+20	PvpArcadeAny7	23	MaxNormalAttackRaw			2	Flag
+20	PvpArcadeAny7	17	Checksum			2	Flag
+20	PvpArcadeAny7	22	InvalidCookieHpDiffernece			2	Flag
+20	PvpArcadeAny7	28	RemainEndHealthPoint			2	Flag
+20	PvpArcadeAny7	29	NotEnoughDamageTaken			2	Flag
+20	PvpArcadeAny7	30	MinSecondPerNormalAttack			2	Flag
+20	PvpArcadeAny7	31	MinSecondPerSkillAttack			2	Flag
+20	PvpArcadeAny7	35	NoOpponentAttackCount			2	Flag
+20	PvpArcadeAny7	36	UnexpectedPvpBattleResult			2	Flag
+19	PvpArcadeEpic5	1	MaxAttack	1103570.0	735713.0	1	Reject
+19	PvpArcadeEpic5	2	MaxDefense	2119679.0	1413120.0	1	Reject
+19	PvpArcadeEpic5	3	MaxHealth	21271351.0	14180900.0	1	Reject
+19	PvpArcadeEpic5	4	MaxDamage	167706446.0	83853223.0	1	Reject
+19	PvpArcadeEpic5	5	MinCoolTime	2.4	2.4	1	Reject
+19	PvpArcadeEpic5	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+19	PvpArcadeEpic5	18	CookieStatChange			2	Flag
+19	PvpArcadeEpic5	19	QuickWinNoAttack			2	Flag
+19	PvpArcadeEpic5	20	BattleTeamMalformed			1	Reject
+19	PvpArcadeEpic5	23	MaxNormalAttackRaw			2	Flag
+19	PvpArcadeEpic5	17	Checksum			2	Flag
+19	PvpArcadeEpic5	22	InvalidCookieHpDiffernece			2	Flag
+19	PvpArcadeEpic5	28	RemainEndHealthPoint			2	Flag
+19	PvpArcadeEpic5	29	NotEnoughDamageTaken			2	Flag
+19	PvpArcadeEpic5	30	MinSecondPerNormalAttack			2	Flag
+19	PvpArcadeEpic5	31	MinSecondPerSkillAttack			3	Ignore
+19	PvpArcadeEpic5	35	NoOpponentAttackCount			2	Flag
+19	PvpArcadeEpic5	36	UnexpectedPvpBattleResult			2	Flag
+22	BossRush	1	MaxAttack	1103570.0	735713.0	1	Reject
+22	BossRush	2	MaxDefense	2119679.0	1413120.0	1	Reject
+22	BossRush	3	MaxHealth	21271351.0	14180900.0	1	Reject
+22	BossRush	4	MaxDamage	3517595766.0	1758797883.0	1	Reject
+22	BossRush	5	MinCoolTime	2.4	2.4	1	Reject
+22	BossRush	34	MaxTotalDamageToBoss	116059400000.0	58029700000.0	1	Reject
+22	BossRush	18	CookieStatChange			2	Flag
+22	BossRush	17	Checksum			2	Flag
+22	BossRush	30	MinSecondPerNormalAttack			2	Flag
+22	BossRush	31	MinSecondPerSkillAttack			2	Flag
+22	BossRush	11	MinTotalPlayTime	4000.0	4000.0	1	Reject
+23	CakeDungeonHiddenStage	1	MaxAttack	1103570.0	735713.0	1	Reject
+23	CakeDungeonHiddenStage	2	MaxDefense	2119679.0	1413120.0	1	Reject
+23	CakeDungeonHiddenStage	3	MaxHealth	21271351.0	14180900.0	1	Reject
+23	CakeDungeonHiddenStage	4	MaxDamage	12591350000.0	6295675000.0	1	Reject
+23	CakeDungeonHiddenStage	5	MinCoolTime	2.4	2.4	1	Reject
+23	CakeDungeonHiddenStage	11	MinTotalPlayTime	50000.0	60000.0	1	Reject
+23	CakeDungeonHiddenStage	18	CookieStatChange			2	Flag
+23	CakeDungeonHiddenStage	17	Checksum			2	Flag
+23	CakeDungeonHiddenStage	8	MaxTotalDamage	183150862285.0	91575431143.0	1	Reject
+24	PvpArcadeCommonRare7	1	MaxAttack	1103570.0	735713.0	1	Reject
+24	PvpArcadeCommonRare7	2	MaxDefense	2119679.0	1413120.0	1	Reject
+24	PvpArcadeCommonRare7	3	MaxHealth	21271351.0	14180900.0	1	Reject
+24	PvpArcadeCommonRare7	4	MaxDamage	167706446.0	83853223.0	1	Reject
+24	PvpArcadeCommonRare7	5	MinCoolTime	2.4	2.4	1	Reject
+24	PvpArcadeCommonRare7	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+24	PvpArcadeCommonRare7	18	CookieStatChange			2	Flag
+24	PvpArcadeCommonRare7	19	QuickWinNoAttack			2	Flag
+24	PvpArcadeCommonRare7	20	BattleTeamMalformed			1	Reject
+24	PvpArcadeCommonRare7	23	MaxNormalAttackRaw			2	Flag
+24	PvpArcadeCommonRare7	17	Checksum			2	Flag
+24	PvpArcadeCommonRare7	22	InvalidCookieHpDiffernece			2	Flag
+24	PvpArcadeCommonRare7	28	RemainEndHealthPoint			2	Flag
+24	PvpArcadeCommonRare7	29	NotEnoughDamageTaken			2	Flag
+24	PvpArcadeCommonRare7	30	MinSecondPerNormalAttack			2	Flag
+24	PvpArcadeCommonRare7	31	MinSecondPerSkillAttack			2	Flag
+24	PvpArcadeCommonRare7	35	NoOpponentAttackCount			2	Flag
+24	PvpArcadeCommonRare7	36	UnexpectedPvpBattleResult			2	Flag
+25	PvpArcadeAny7Treasure5	1	MaxAttack	1103570.0	735713.0	1	Reject
+25	PvpArcadeAny7Treasure5	2	MaxDefense	2119679.0	1413120.0	1	Reject
+25	PvpArcadeAny7Treasure5	3	MaxHealth	21271351.0	14180900.0	1	Reject
+25	PvpArcadeAny7Treasure5	4	MaxDamage	167706446.0	83853223.0	1	Reject
+25	PvpArcadeAny7Treasure5	5	MinCoolTime	2.4	2.4	1	Reject
+25	PvpArcadeAny7Treasure5	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+25	PvpArcadeAny7Treasure5	18	CookieStatChange			2	Flag
+25	PvpArcadeAny7Treasure5	19	QuickWinNoAttack			2	Flag
+25	PvpArcadeAny7Treasure5	20	BattleTeamMalformed			1	Reject
+25	PvpArcadeAny7Treasure5	23	MaxNormalAttackRaw			2	Flag
+25	PvpArcadeAny7Treasure5	17	Checksum			2	Flag
+25	PvpArcadeAny7Treasure5	22	InvalidCookieHpDiffernece			2	Flag
+25	PvpArcadeAny7Treasure5	28	RemainEndHealthPoint			2	Flag
+25	PvpArcadeAny7Treasure5	29	NotEnoughDamageTaken			2	Flag
+25	PvpArcadeAny7Treasure5	30	MinSecondPerNormalAttack			2	Flag
+25	PvpArcadeAny7Treasure5	31	MinSecondPerSkillAttack			2	Flag
+25	PvpArcadeAny7Treasure5	35	NoOpponentAttackCount			2	Flag
+25	PvpArcadeAny7Treasure5	36	UnexpectedPvpBattleResult			2	Flag
+26	PvpArcadeAny5	1	MaxAttack	1103570.0	735713.0	1	Reject
+26	PvpArcadeAny5	2	MaxDefense	2119679.0	1413120.0	1	Reject
+26	PvpArcadeAny5	3	MaxHealth	21271351.0	14180900.0	1	Reject
+26	PvpArcadeAny5	4	MaxDamage	167706446.0	83853223.0	1	Reject
+26	PvpArcadeAny5	5	MinCoolTime	2.4	2.4	1	Reject
+26	PvpArcadeAny5	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+26	PvpArcadeAny5	18	CookieStatChange			2	Flag
+26	PvpArcadeAny5	19	QuickWinNoAttack			2	Flag
+26	PvpArcadeAny5	20	BattleTeamMalformed			1	Reject
+26	PvpArcadeAny5	23	MaxNormalAttackRaw			2	Flag
+26	PvpArcadeAny5	17	Checksum			2	Flag
+26	PvpArcadeAny5	22	InvalidCookieHpDiffernece			2	Flag
+26	PvpArcadeAny5	28	RemainEndHealthPoint			2	Flag
+26	PvpArcadeAny5	29	NotEnoughDamageTaken			2	Flag
+26	PvpArcadeAny5	30	MinSecondPerNormalAttack			2	Flag
+26	PvpArcadeAny5	31	MinSecondPerSkillAttack			2	Flag
+26	PvpArcadeAny5	35	NoOpponentAttackCount			2	Flag
+26	PvpArcadeAny5	36	UnexpectedPvpBattleResult			2	Flag
+27	CakeDungeonStoryBattle	1	MaxAttack	1103570.0	735713.0	1	Reject
+27	CakeDungeonStoryBattle	2	MaxDefense	2119679.0	1413120.0	1	Reject
+27	CakeDungeonStoryBattle	3	MaxHealth	21271351.0	14180900.0	1	Reject
+27	CakeDungeonStoryBattle	4	MaxDamage	12591350000.0	6295675000.0	1	Reject
+27	CakeDungeonStoryBattle	5	MinCoolTime	2.4	2.4	1	Reject
+27	CakeDungeonStoryBattle	11	MinTotalPlayTime	50000.0	60000.0	1	Reject
+27	CakeDungeonStoryBattle	18	CookieStatChange			2	Flag
+27	CakeDungeonStoryBattle	17	Checksum			2	Flag
+28	PvpArcadeEpic5Treasure5	1	MaxAttack	1103570.0	735713.0	1	Reject
+28	PvpArcadeEpic5Treasure5	2	MaxDefense	2119679.0	1413120.0	1	Reject
+28	PvpArcadeEpic5Treasure5	3	MaxHealth	21271351.0	14180900.0	1	Reject
+28	PvpArcadeEpic5Treasure5	4	MaxDamage	167706446.0	83853223.0	1	Reject
+28	PvpArcadeEpic5Treasure5	5	MinCoolTime	2.4	2.4	1	Reject
+28	PvpArcadeEpic5Treasure5	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+28	PvpArcadeEpic5Treasure5	18	CookieStatChange			2	Flag
+28	PvpArcadeEpic5Treasure5	19	QuickWinNoAttack			2	Flag
+28	PvpArcadeEpic5Treasure5	20	BattleTeamMalformed			1	Reject
+28	PvpArcadeEpic5Treasure5	23	MaxNormalAttackRaw			2	Flag
+28	PvpArcadeEpic5Treasure5	17	Checksum			2	Flag
+28	PvpArcadeEpic5Treasure5	22	InvalidCookieHpDiffernece			2	Flag
+28	PvpArcadeEpic5Treasure5	28	RemainEndHealthPoint			2	Flag
+28	PvpArcadeEpic5Treasure5	29	NotEnoughDamageTaken			2	Flag
+28	PvpArcadeEpic5Treasure5	30	MinSecondPerNormalAttack			2	Flag
+28	PvpArcadeEpic5Treasure5	31	MinSecondPerSkillAttack			2	Flag
+28	PvpArcadeEpic5Treasure5	35	NoOpponentAttackCount			2	Flag
+28	PvpArcadeEpic5Treasure5	36	UnexpectedPvpBattleResult			2	Flag
+29	JamStoneDungeonBattle	1	MaxAttack	1103570.0	735713.0	1	Reject
+29	JamStoneDungeonBattle	2	MaxDefense	2119679.0	1413120.0	1	Reject
+29	JamStoneDungeonBattle	3	MaxHealth	21271351.0	14180900.0	1	Reject
+29	JamStoneDungeonBattle	4	MaxDamage	12591350000.0	6295675000.0	2	Flag
+29	JamStoneDungeonBattle	5	MinCoolTime	2.4	2.4	1	Reject
+29	JamStoneDungeonBattle	11	MinTotalPlayTime			2	Flag
+29	JamStoneDungeonBattle	10	MinDamage			1	Reject
+29	JamStoneDungeonBattle	18	CookieStatChange			2	Flag
+29	JamStoneDungeonBattle	17	Checksum			2	Flag
+30	GuildSiege	1	MaxAttack	1103570.0	735713.0	1	Reject
+30	GuildSiege	2	MaxDefense	2119679.0	1413120.0	1	Reject
+30	GuildSiege	3	MaxHealth	21271351.0	14180900.0	1	Reject
+30	GuildSiege	4	MaxDamage	12591350000.0	6295675000.0	1	Reject
+30	GuildSiege	5	MinCoolTime	2.4	2.4	1	Reject
+30	GuildSiege	34	MaxTotalDamageToBoss	117318862061.0	58659431030.0	1	Reject
+30	GuildSiege	18	CookieStatChange			2	Flag
+30	GuildSiege	17	Checksum			2	Flag
+30	GuildSiege	30	MinSecondPerNormalAttack			2	Flag
+30	GuildSiege	31	MinSecondPerSkillAttack			2	Flag
+31	DefenseGame	9	MaxScore	48380000.0	35640000.0	1	Reject
+33	AbyssRaid	1	MaxAttack	1103570.0	735713.0	1	Reject
+33	AbyssRaid	2	MaxDefense	2119679.0	1413120.0	1	Reject
+33	AbyssRaid	3	MaxHealth	21271351.0	14180900.0	1	Reject
+33	AbyssRaid	4	MaxDamage	6295675000.0	786959375.0	2	Flag
+33	AbyssRaid	5	MinCoolTime	2.4	2.4	1	Reject
+33	AbyssRaid	11	MinTotalPlayTime			2	Flag
+33	AbyssRaid	10	MinDamage			1	Reject
+33	AbyssRaid	18	CookieStatChange			2	Flag
+33	AbyssRaid	17	Checksum			2	Flag
+34	PvpArcadeElite2Standard4	1	MaxAttack	1103570.0	735713.0	1	Reject
+34	PvpArcadeElite2Standard4	2	MaxDefense	2119679.0	1413120.0	1	Reject
+34	PvpArcadeElite2Standard4	3	MaxHealth	21271351.0	14180900.0	1	Reject
+34	PvpArcadeElite2Standard4	4	MaxDamage	167706446.0	83853223.0	1	Reject
+34	PvpArcadeElite2Standard4	5	MinCoolTime	2.4	2.4	1	Reject
+34	PvpArcadeElite2Standard4	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+34	PvpArcadeElite2Standard4	18	CookieStatChange			2	Flag
+34	PvpArcadeElite2Standard4	19	QuickWinNoAttack			2	Flag
+34	PvpArcadeElite2Standard4	20	BattleTeamMalformed			1	Reject
+34	PvpArcadeElite2Standard4	23	MaxNormalAttackRaw			2	Flag
+34	PvpArcadeElite2Standard4	17	Checksum			2	Flag
+34	PvpArcadeElite2Standard4	22	InvalidCookieHpDiffernece			2	Flag
+34	PvpArcadeElite2Standard4	28	RemainEndHealthPoint			2	Flag
+34	PvpArcadeElite2Standard4	29	NotEnoughDamageTaken			2	Flag
+34	PvpArcadeElite2Standard4	30	MinSecondPerNormalAttack			2	Flag
+34	PvpArcadeElite2Standard4	31	MinSecondPerSkillAttack			2	Flag
+34	PvpArcadeElite2Standard4	35	NoOpponentAttackCount			2	Flag
+34	PvpArcadeElite2Standard4	36	UnexpectedPvpBattleResult			2	Flag
+35	StarTower	1	MaxAttack	1103570.0	735713.0	1	Reject
+35	StarTower	2	MaxDefense	2119679.0	1413120.0	1	Reject
+35	StarTower	3	MaxHealth	21271351.0	14180900.0	1	Reject
+35	StarTower	4	MaxDamage	6295675000.0	786959375.0	2	Flag
+35	StarTower	5	MinCoolTime	2.4	2.4	1	Reject
+35	StarTower	11	MinTotalPlayTime			2	Flag
+35	StarTower	10	MinDamage			1	Reject
+35	StarTower	18	CookieStatChange			2	Flag
+35	StarTower	17	Checksum			2	Flag
+36	StarTowerDealtmeter	1	MaxAttack	1103570.0	735713.0	1	Reject
+36	StarTowerDealtmeter	2	MaxDefense	2119679.0	1413120.0	1	Reject
+36	StarTowerDealtmeter	3	MaxHealth	21271351.0	14180900.0	1	Reject
+36	StarTowerDealtmeter	4	MaxDamage	6295675000.0	786959375.0	2	Flag
+36	StarTowerDealtmeter	5	MinCoolTime	2.4	2.4	1	Reject
+36	StarTowerDealtmeter	11	MinTotalPlayTime			2	Flag
+36	StarTowerDealtmeter	10	MinDamage			1	Reject
+36	StarTowerDealtmeter	18	CookieStatChange			2	Flag
+36	StarTowerDealtmeter	17	Checksum			2	Flag
+37	WitchRaidLand	1	MaxAttack	1103570.0	735713.0	2	Flag
+37	WitchRaidLand	2	MaxDefense	2119679.0	1413120.0	2	Flag
+37	WitchRaidLand	3	MaxHealth	21271351.0	14180900.0	2	Flag
+37	WitchRaidLand	4	MaxDamage	2175151988.0	1087575994.0	2	Flag
+37	WitchRaidLand	5	MinCoolTime	2.4	2.4	2	Flag
+37	WitchRaidLand	11	MinTotalPlayTime			2	Flag
+37	WitchRaidLand	10	MinDamage			2	Flag
+37	WitchRaidLand	18	CookieStatChange			2	Flag
+37	WitchRaidLand	17	Checksum			2	Flag
+37	WitchRaidLand	34	MaxTotalDamageToBoss	3849767749.0	1924883875.0	1	Reject
+38	WitchRaidBoss	1	MaxAttack	885255.0	590170.0	1	Reject
+38	WitchRaidBoss	2	MaxDefense	1696944.0	1131296.0	1	Reject
+38	WitchRaidBoss	3	MaxHealth	17026530.0	11351020.0	1	Reject
+38	WitchRaidBoss	4	MaxDamage	1740121590.0	870060795.0	1	Reject
+38	WitchRaidBoss	5	MinCoolTime	2.4	2.4	1	Reject
+38	WitchRaidBoss	11	MinTotalPlayTime	2000.0	2000.0	1	Reject
+38	WitchRaidBoss	10	MinDamage			1	Reject
+38	WitchRaidBoss	18	CookieStatChange			2	Flag
+38	WitchRaidBoss	17	Checksum			2	Flag
+38	WitchRaidBoss	34	MaxTotalDamageToBoss	3849767749.0	1924883875.0	1	Reject
+39	CakeDungeonMusicBattle	1	MaxAttack	1103570.0	735713.0	1	Reject
+39	CakeDungeonMusicBattle	2	MaxDefense	2119679.0	1413120.0	1	Reject
+39	CakeDungeonMusicBattle	3	MaxHealth	21271351.0	14180900.0	1	Reject
+39	CakeDungeonMusicBattle	4	MaxDamage	31478375000.0	6295675000.0	1	Reject
+39	CakeDungeonMusicBattle	5	MinCoolTime	2.4	2.4	1	Reject
+39	CakeDungeonMusicBattle	11	MinTotalPlayTime	50000.0	60000.0	1	Reject
+39	CakeDungeonMusicBattle	18	CookieStatChange			2	Flag
+39	CakeDungeonMusicBattle	17	Checksum			2	Flag
+41	ChaosRaid	1	MaxAttack	1103570.0	735713.0	1	Reject
+41	ChaosRaid	2	MaxDefense	2119679.0	1413120.0	1	Reject
+41	ChaosRaid	3	MaxHealth	21271351.0	14180900.0	1	Reject
+41	ChaosRaid	4	MaxDamage	31478375000.0	6295675000.0	1	Reject
+41	ChaosRaid	5	MinCoolTime	2.4	2.4	1	Reject
+41	ChaosRaid	11	MinTotalPlayTime	50000.0	60000.0	1	Reject
+41	ChaosRaid	18	CookieStatChange			2	Flag
+41	ChaosRaid	17	Checksum			2	Flag
+41	ChaosRaid	34	MaxTotalDamageToBoss	98541000000000.0	10948999999999.0	1	Reject
+42	MazeDungeon	1	MaxAttack	1103570.0	735713.0	1	Reject
+42	MazeDungeon	2	MaxDefense	2119679.0	1413120.0	1	Reject
+42	MazeDungeon	3	MaxHealth	21271351.0	14180900.0	1	Reject
+42	MazeDungeon	4	MaxDamage	31478375000.0	6295675000.0	1	Reject
+42	MazeDungeon	5	MinCoolTime	2.4	2.4	1	Reject
+42	MazeDungeon	11	MinTotalPlayTime	50000.0	60000.0	1	Reject
+42	MazeDungeon	18	CookieStatChange			2	Flag
+42	MazeDungeon	17	Checksum			2	Flag
+42	MazeDungeon	34	MaxTotalDamageToBoss	98541000000000.0	10948999999999.0	1	Reject
+44	PvpArcadeCommonRare5	1	MaxAttack	1103570.0	735713.0	1	Reject
+44	PvpArcadeCommonRare5	2	MaxDefense	2119679.0	1413120.0	1	Reject
+44	PvpArcadeCommonRare5	3	MaxHealth	21271351.0	14180900.0	1	Reject
+44	PvpArcadeCommonRare5	4	MaxDamage	167706446.0	83853223.0	1	Reject
+44	PvpArcadeCommonRare5	5	MinCoolTime	2.4	2.4	1	Reject
+44	PvpArcadeCommonRare5	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+44	PvpArcadeCommonRare5	18	CookieStatChange			2	Flag
+44	PvpArcadeCommonRare5	19	QuickWinNoAttack			2	Flag
+44	PvpArcadeCommonRare5	20	BattleTeamMalformed			1	Reject
+44	PvpArcadeCommonRare5	23	MaxNormalAttackRaw			2	Flag
+44	PvpArcadeCommonRare5	17	Checksum			2	Flag
+44	PvpArcadeCommonRare5	22	InvalidCookieHpDiffernece			2	Flag
+44	PvpArcadeCommonRare5	28	RemainEndHealthPoint			2	Flag
+44	PvpArcadeCommonRare5	29	NotEnoughDamageTaken			2	Flag
+44	PvpArcadeCommonRare5	30	MinSecondPerNormalAttack			2	Flag
+44	PvpArcadeCommonRare5	31	MinSecondPerSkillAttack			2	Flag
+44	PvpArcadeCommonRare5	35	NoOpponentAttackCount			2	Flag
+44	PvpArcadeCommonRare5	36	UnexpectedPvpBattleResult			2	Flag
+45	PvpArcadeSuperEpic5	1	MaxAttack	1103570.0	735713.0	1	Reject
+45	PvpArcadeSuperEpic5	2	MaxDefense	2119679.0	1413120.0	1	Reject
+45	PvpArcadeSuperEpic5	3	MaxHealth	21271351.0	14180900.0	1	Reject
+45	PvpArcadeSuperEpic5	4	MaxDamage	167706446.0	83853223.0	1	Reject
+45	PvpArcadeSuperEpic5	5	MinCoolTime	2.4	2.4	1	Reject
+45	PvpArcadeSuperEpic5	6	MaxCombatPowerRatio	15.0	15.0	2	Flag
+45	PvpArcadeSuperEpic5	18	CookieStatChange			2	Flag
+45	PvpArcadeSuperEpic5	19	QuickWinNoAttack			2	Flag
+45	PvpArcadeSuperEpic5	20	BattleTeamMalformed			1	Reject
+45	PvpArcadeSuperEpic5	23	MaxNormalAttackRaw			2	Flag
+45	PvpArcadeSuperEpic5	17	Checksum			2	Flag
+45	PvpArcadeSuperEpic5	22	InvalidCookieHpDiffernece			2	Flag
+45	PvpArcadeSuperEpic5	28	RemainEndHealthPoint			2	Flag
+45	PvpArcadeSuperEpic5	29	NotEnoughDamageTaken			2	Flag
+45	PvpArcadeSuperEpic5	30	MinSecondPerNormalAttack			2	Flag
+45	PvpArcadeSuperEpic5	31	MinSecondPerSkillAttack			2	Flag
+45	PvpArcadeSuperEpic5	35	NoOpponentAttackCount			2	Flag
+45	PvpArcadeSuperEpic5	36	UnexpectedPvpBattleResult			2	Flag

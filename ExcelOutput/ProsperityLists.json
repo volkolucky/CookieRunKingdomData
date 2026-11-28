@@ -1,0 +1,558 @@
+[
+  {
+    "prosperity_type": 1,
+    "prosperity_type__enum": "CookieCastleLevel",
+    "order": 1,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.CookieCastleLevel"
+      }
+    },
+    "name__en": "Cookie Castle Lv.{0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "no_tstring": {}
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.CookieCastleLevel"
+      }
+    },
+    "zero_point_description__en": "Restore the Cookie Castle"
+  },
+  {
+    "prosperity_type": 2,
+    "prosperity_type__enum": "KingdomTerritoryExpension",
+    "order": 2,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.KingdomTerritoryExpension"
+      }
+    },
+    "name__en": "Territories expanded: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "no_tstring": {}
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.KingdomTerritoryExpension"
+      }
+    },
+    "zero_point_description__en": "Expand the Kingdom\\'s territory"
+  },
+  {
+    "prosperity_type": 3,
+    "prosperity_type__enum": "LandmarkLevel",
+    "order": 3,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.LandmarkLevel"
+      }
+    },
+    "name__en": "Total Lv. of Landmarks: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.LandmarkLevel"
+      }
+    },
+    "popup_title__en": "Landmarks",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.LandmarkLevel"
+      }
+    },
+    "description__en": "{0} Lv.{1}",
+    "description_parameter_type": [
+      5,
+      1
+    ],
+    "description_parameter_type__enum": [
+      "StructureName",
+      "RawValue"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.LandmarkLevel"
+      }
+    },
+    "zero_point_description__en": "Build a Landmark"
+  },
+  {
+    "prosperity_type": 4,
+    "prosperity_type__enum": "ProductionStructureLevel",
+    "order": 4,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.ProductionStructureLevel"
+      }
+    },
+    "name__en": "Total Lv. of Production Buildings: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.ProductionStructureLevel"
+      }
+    },
+    "popup_title__en": "Production Buildings",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.ProductionStructureLevel"
+      }
+    },
+    "description__en": "{0} Lv.{1}",
+    "description_parameter_type": [
+      5,
+      1
+    ],
+    "description_parameter_type__enum": [
+      "StructureName",
+      "RawValue"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.ProductionStructureLevel"
+      }
+    },
+    "zero_point_description__en": "Build a Production Building"
+  },
+  {
+    "prosperity_type": 5,
+    "prosperity_type__enum": "CookieHouseLevel",
+    "order": 5,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.CookieHouseLevel"
+      }
+    },
+    "name__en": "Total Lv. of Cookie Houses: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.CookieHouseLevel"
+      }
+    },
+    "popup_title__en": "Cookie Houses",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.CookieHouseLevel"
+      }
+    },
+    "description__en": "{0} Lv.{1}",
+    "description_parameter_type": [
+      5,
+      1
+    ],
+    "description_parameter_type__enum": [
+      "StructureName",
+      "RawValue"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.CookieHouseLevel"
+      }
+    },
+    "zero_point_description__en": "Build a Cookie House"
+  },
+  {
+    "prosperity_type": 6,
+    "prosperity_type__enum": "GnomeLabResearch",
+    "order": 6,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.GnomeLabResearch"
+      }
+    },
+    "name__en": "Technologies researched: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.GnomeLabResearch"
+      }
+    },
+    "popup_title__en": "Sugar Gnome Laboratory",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.GnomeLabResearch"
+      }
+    },
+    "description__en": "{0} Lv.{1}",
+    "description_parameter_type": [
+      32,
+      1
+    ],
+    "description_parameter_type__enum": [
+      "GnomeLabResearchName",
+      "RawValue"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.GnomeLabResearch"
+      }
+    },
+    "zero_point_description__en": "Research a technology"
+  },
+  {
+    "prosperity_type": 7,
+    "prosperity_type__enum": "SodaIslandExpansion",
+    "order": 7,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.SodaIslandExpansion"
+      }
+    },
+    "name__en": "Tropical Soda Islands discovered: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "no_tstring": {}
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.SodaIslandExpansion"
+      }
+    },
+    "zero_point_description__en": "Unlock a new Tropical Soda Island"
+  },
+  {
+    "prosperity_type": 8,
+    "prosperity_type__enum": "CookieQuantity",
+    "order": 8,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.CookieQuantity"
+      }
+    },
+    "name__en": "Cookies met: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.CookieQuantity"
+      }
+    },
+    "popup_title__en": "Cookies",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.CookieQuantity"
+      }
+    },
+    "description__en": "{0} {1}",
+    "description_parameter_type": [
+      2,
+      58
+    ],
+    "description_parameter_type__enum": [
+      "CharacterName",
+      "GradeName"
+    ],
+    "zero_point_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "prosperity_type": 9,
+    "prosperity_type__enum": "SugarGnomeQuantity",
+    "order": 9,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.SugarGnomeQuantity"
+      }
+    },
+    "name__en": "Sugar Gnomes working: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "no_tstring": {}
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "zero_point_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "prosperity_type": 10,
+    "prosperity_type__enum": "StorageQuantity",
+    "order": 10,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.StorageQuantity"
+      }
+    },
+    "name__en": "Storage slots expanded: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "no_tstring": {}
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.StorageQuantity"
+      }
+    },
+    "zero_point_description__en": "Expand your Storage"
+  },
+  {
+    "prosperity_type": 11,
+    "prosperity_type__enum": "CompleteDecoTheme",
+    "order": 11,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.CompleteDecoTheme"
+      }
+    },
+    "name__en": "Decor themes completed: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.CompleteDecoTheme"
+      }
+    },
+    "popup_title__en": "Decor Themes",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.CompleteDecoTheme"
+      }
+    },
+    "description__en": "{0}",
+    "description_parameter_type": [
+      23
+    ],
+    "description_parameter_type__enum": [
+      "ThemeName"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.CompleteDecoTheme"
+      }
+    },
+    "zero_point_description__en": "Complete a Decor Theme"
+  },
+  {
+    "prosperity_type": 12,
+    "prosperity_type__enum": "CookieCastleSkinQuantity",
+    "order": 12,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.CookieCastleSkinQuantity"
+      }
+    },
+    "name__en": "Castle designs obtained: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.CookieCastleSkinQuantity"
+      }
+    },
+    "popup_title__en": "Castle Designs",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.CookieCastleSkinQuantity"
+      }
+    },
+    "description__en": "{0}",
+    "description_parameter_type": [
+      71
+    ],
+    "description_parameter_type__enum": [
+      "StructureSkinName"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.CookieCastleSkinQuantity"
+      }
+    },
+    "zero_point_description__en": "Obtain a Castle design"
+  },
+  {
+    "prosperity_type": 13,
+    "prosperity_type__enum": "CookieSkinQuantity",
+    "order": 13,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.CookieSkinQuantity"
+      }
+    },
+    "name__en": "Cookie costumes found: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.CookieSkinQuantity"
+      }
+    },
+    "popup_title__en": "Cookie Costumes",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.CookieSkinQuantity"
+      }
+    },
+    "description__en": "{0}",
+    "description_parameter_type": [
+      44
+    ],
+    "description_parameter_type__enum": [
+      "CookieSkinName"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.CookieSkinQuantity"
+      }
+    },
+    "zero_point_description__en": "Obtain a costume"
+  },
+  {
+    "prosperity_type": 14,
+    "prosperity_type__enum": "HeroesHallLevel",
+    "order": 14,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.HeroesHallLevel"
+      }
+    },
+    "name__en": "Statue of Heroic Radiance Lv.{0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "no_tstring": {}
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.HeroesHallLevel"
+      }
+    },
+    "zero_point_description__en": "Restore the Hall of Ancient Heroes"
+  },
+  {
+    "prosperity_type": 15,
+    "prosperity_type__enum": "WonderSkinQuantity",
+    "order": 15,
+    "has_detail_popup": true,
+    "name": {
+      "tstring": {
+        "key": "ProsperityList.Name.WonderSkinQuantity"
+      }
+    },
+    "name__en": "Wonders obtained: {0}",
+    "name_parameter_type": [
+      1
+    ],
+    "name_parameter_type__enum": [
+      "RawValue"
+    ],
+    "popup_title": {
+      "tstring": {
+        "key": "ProsperityList.PopupTitle.WonderSkinQuantity"
+      }
+    },
+    "popup_title__en": "Obtained Wonders",
+    "description": {
+      "tstring": {
+        "key": "ProsperityList.Description.WonderSkinQuantity"
+      }
+    },
+    "description__en": "{0}",
+    "description_parameter_type": [
+      71
+    ],
+    "description_parameter_type__enum": [
+      "StructureSkinName"
+    ],
+    "zero_point_description": {
+      "tstring": {
+        "key": "ProsperityList.ZeroPointDescription.WonderSkinQuantity"
+      }
+    },
+    "zero_point_description__en": "Obtain a Wonder first!"
+  }
+]

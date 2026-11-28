@@ -1,0 +1,374 @@
+[
+  {
+    "sub_game_group_id": 1960065368,
+    "jumping_platform_id": 1154419412,
+    "name": {
+      "tstring": {
+        "key": "JumpingPlatformInfo.Name.1154419412"
+      }
+    },
+    "name__en": "Tiger Lily Cookie\\'s Berry Jump",
+    "play_cost_item_id": {
+      "int": 1668746762
+    },
+    "play_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1668746762,
+      "rows": 1,
+      "name_en": "Berry Jump Tickets",
+      "resource_key": "icon_jumping_platform_ticket"
+    },
+    "play_cost_count": {
+      "int": 1
+    },
+    "continue_cost_item_id": {
+      "int": 1801254614
+    },
+    "continue_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1801254614,
+      "rows": 1,
+      "name_en": "Life Berries",
+      "resource_key": "icon_jumping_platform_continue_ticket"
+    },
+    "continue_cost_count": {
+      "int": 1
+    },
+    "quick_start_cost_item_id": {
+      "no_int": {}
+    },
+    "quick_start_cost_count": {
+      "no_int": {}
+    },
+    "clear_type": 1,
+    "clear_type__enum": "ReachFloor",
+    "clear_value": 500,
+    "reward_item_id": 1209093817,
+    "reward_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1209093817,
+      "rows": 1,
+      "name_en": "Sweet \\'n\\' Sour Berries",
+      "resource_key": "icon_jumping_platform_berry_1"
+    },
+    "max_floor_reward_item_id": {
+      "int": 1843468997
+    },
+    "max_floor_reward_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1843468997,
+      "rows": 1,
+      "name_en": "Special Berries",
+      "resource_key": "icon_jumping_platform_berry_special"
+    },
+    "should_persist_item": true,
+    "character_resource_key": "cookie0040_jumpingplatform",
+    "package_shortcut_id": {
+      "int": 1234573946
+    },
+    "character_id": 2009816496,
+    "character_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2009816496,
+      "rows": 1,
+      "name_en": "Tiger Lily Cookie",
+      "resource_key": "cookie0040"
+    },
+    "character_scale": 1.0
+  },
+  {
+    "sub_game_group_id": 1327213230,
+    "jumping_platform_id": 2003949123,
+    "allow_single_clear_only": true,
+    "name": {
+      "tstring": {
+        "key": "JumpingPlatformInfo.Name.2003949123"
+      }
+    },
+    "name__en": "Berry Challenge",
+    "play_cost_item_id": {
+      "no_int": {}
+    },
+    "play_cost_count": {
+      "no_int": {}
+    },
+    "continue_cost_item_id": {
+      "no_int": {}
+    },
+    "continue_cost_count": {
+      "no_int": {}
+    },
+    "quick_start_cost_item_id": {
+      "no_int": {}
+    },
+    "quick_start_cost_count": {
+      "no_int": {}
+    },
+    "clear_type": 2,
+    "clear_type__enum": "GetRewardItem",
+    "clear_value": 50,
+    "clear_reward_ids": [
+      1199393881,
+      1816989583,
+      1294641764
+    ],
+    "clear_reward_ids__ref": [
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1199393881,
+        "rows": 1,
+        "name_en": "Topping Pieces",
+        "resource_key": "icon_topping_piece"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1816989583,
+        "rows": 1,
+        "name_en": "Treasure Ticket",
+        "resource_key": "icon_treasure_ticket"
+      },
+      {
+        "table": "Items",
+        "key": "id",
+        "id": 1294641764,
+        "rows": 1,
+        "name_en": "Special Cookie Cutter",
+        "resource_key": "cookiecutter0001"
+      }
+    ],
+    "clear_reward_quantities": [
+      50,
+      10,
+      5
+    ],
+    "reward_item_id": 1209093817,
+    "reward_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1209093817,
+      "rows": 1,
+      "name_en": "Sweet \\'n\\' Sour Berries",
+      "resource_key": "icon_jumping_platform_berry_1"
+    },
+    "max_floor_reward_item_id": {
+      "no_int": {}
+    },
+    "character_resource_key": "cookie0040_jumpingplatform",
+    "package_shortcut_id": {
+      "no_int": {}
+    },
+    "character_id": 2009816496,
+    "character_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2009816496,
+      "rows": 1,
+      "name_en": "Tiger Lily Cookie",
+      "resource_key": "cookie0040"
+    },
+    "character_scale": 1.0
+  },
+  {
+    "sub_game_group_id": 1282767167,
+    "jumping_platform_id": 1616463932,
+    "active_requirement_types": [
+      25
+    ],
+    "active_requirement_types__enum": [
+      "Kingdom_Level"
+    ],
+    "active_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "name": {
+      "tstring": {
+        "key": "JumpingPlatformInfo.Name.1616463932"
+      }
+    },
+    "name__en": "Rumi Cookie\\'s Derpy Jump",
+    "play_cost_item_id": {
+      "int": 1691763051
+    },
+    "play_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1691763051,
+      "rows": 1,
+      "name_en": "Derpy Jump Tickets",
+      "resource_key": "icon_jumping_platform_ticket_02"
+    },
+    "play_cost_count": {
+      "int": 1
+    },
+    "continue_cost_item_id": {
+      "int": 2088418186
+    },
+    "continue_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 2088418186,
+      "rows": 1,
+      "name_en": "Sticky Letter",
+      "resource_key": "icon_jumping_platform_continue_ticket_02"
+    },
+    "continue_cost_count": {
+      "int": 1
+    },
+    "quick_start_cost_item_id": {
+      "no_int": {}
+    },
+    "quick_start_cost_count": {
+      "no_int": {}
+    },
+    "clear_type": 1,
+    "clear_type__enum": "ReachFloor",
+    "clear_value": 500,
+    "reward_item_id": 1591032387,
+    "reward_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1591032387,
+      "rows": 1,
+      "name_en": "Lost Fan Letter",
+      "resource_key": "icon_jumping_platform_letter_random"
+    },
+    "max_floor_reward_item_id": {
+      "int": 1586533098
+    },
+    "max_floor_reward_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1586533098,
+      "rows": 1,
+      "name_en": "Knotted Bracelet of Hope",
+      "resource_key": "icon_jumping_platform_letter_special"
+    },
+    "should_persist_item": true,
+    "character_resource_key": "goldbar_cookie0653_jumpingplatform",
+    "package_shortcut_id": {
+      "int": 1493794794
+    },
+    "character_id": 1397592788,
+    "character_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1397592788,
+      "rows": 1,
+      "name_en": "Rumi Cookie",
+      "resource_key": "cookie0645"
+    },
+    "character_scale": 1.3,
+    "theme_resource_key": "goldbar"
+  },
+  {
+    "sub_game_group_id": 1282767167,
+    "jumping_platform_id": 1218088903,
+    "active_requirement_types": [
+      25
+    ],
+    "active_requirement_types__enum": [
+      "Kingdom_Level"
+    ],
+    "active_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "name": {
+      "tstring": {
+        "key": "JumpingPlatformInfo.Name.1218088903"
+      }
+    },
+    "name__en": "Rumi Cookie\\'s Derpy Jump",
+    "play_cost_item_id": {
+      "int": 1691763051
+    },
+    "play_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1691763051,
+      "rows": 1,
+      "name_en": "Derpy Jump Tickets",
+      "resource_key": "icon_jumping_platform_ticket_02"
+    },
+    "play_cost_count": {
+      "int": 1
+    },
+    "continue_cost_item_id": {
+      "int": 2088418186
+    },
+    "continue_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 2088418186,
+      "rows": 1,
+      "name_en": "Sticky Letter",
+      "resource_key": "icon_jumping_platform_continue_ticket_02"
+    },
+    "continue_cost_count": {
+      "int": 1
+    },
+    "quick_start_cost_item_id": {
+      "int": 1411299537
+    },
+    "quick_start_cost_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1411299537,
+      "rows": 1,
+      "name_en": "Glitter Butter Letter",
+      "resource_key": "icon_jumping_platform_quickstart_ticket"
+    },
+    "quick_start_cost_count": {
+      "int": 1
+    },
+    "clear_type": 3,
+    "clear_type__enum": "Infinity",
+    "clear_value": 500,
+    "reward_item_id": 1591032387,
+    "reward_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1591032387,
+      "rows": 1,
+      "name_en": "Lost Fan Letter",
+      "resource_key": "icon_jumping_platform_letter_random"
+    },
+    "max_floor_reward_item_id": {
+      "no_int": {}
+    },
+    "should_persist_item": true,
+    "character_resource_key": "goldbar_cookie0653_jumpingplatform",
+    "package_shortcut_id": {
+      "int": 1493794794
+    },
+    "character_id": 1397592788,
+    "character_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1397592788,
+      "rows": 1,
+      "name_en": "Rumi Cookie",
+      "resource_key": "cookie0645"
+    },
+    "character_scale": 1.3,
+    "theme_resource_key": "goldbar"
+  }
+]

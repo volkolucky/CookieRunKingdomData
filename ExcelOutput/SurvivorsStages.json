@@ -1,0 +1,110 @@
+[
+  {
+    "season_id": 1975834009,
+    "id": 1498736151,
+    "stage_order": 1,
+    "stage_name": {
+      "tstring": {
+        "key": "SurvivorsStage.StageName.1498736151"
+      }
+    },
+    "stage_name__en": "Normal",
+    "map_resource_key": "survivors_map_season01",
+    "score_max_seconds": 300,
+    "score_time_multiplier": 1.0,
+    "difficulty_type": 1,
+    "difficulty_type__enum": "Normal",
+    "unlock_requirement_description": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "season_id": 1975834009,
+    "id": 1248516620,
+    "stage_order": 2,
+    "stage_name": {
+      "tstring": {
+        "key": "SurvivorsStage.StageName.1248516620"
+      }
+    },
+    "stage_name__en": "Hard",
+    "map_resource_key": "survivors_map_season01",
+    "score_max_seconds": 600,
+    "score_time_multiplier": 1.2,
+    "unlock_requirement_types": [
+      875
+    ],
+    "unlock_requirement_types__enum": [
+      "Count_KillSpecificMonsterInSeason_Survoivors_Season_UserState"
+    ],
+    "unlock_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1975834009
+          },
+          {
+            "int": 1498736151
+          },
+          {
+            "int": 6
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "difficulty_type": 2,
+    "difficulty_type__enum": "Hard",
+    "unlock_requirement_description": {
+      "tstring": {
+        "key": "SurvivorsStage.UnlockRequirementDescription.1248516620"
+      }
+    },
+    "unlock_requirement_description__en": "Unlocked after clearing Normal"
+  },
+  {
+    "season_id": 1975834009,
+    "id": 1549292862,
+    "stage_order": 3,
+    "stage_name": {
+      "tstring": {
+        "key": "SurvivorsStage.StageName.1549292862"
+      }
+    },
+    "stage_name__en": "Expert",
+    "map_resource_key": "survivors_map_season01",
+    "score_max_seconds": 900,
+    "score_time_multiplier": 1.5,
+    "unlock_requirement_types": [
+      877
+    ],
+    "unlock_requirement_types__enum": [
+      "ClearCount_Survivors_Season_UserState"
+    ],
+    "unlock_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 1975834009
+          },
+          {
+            "int": 1248516620
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "difficulty_type": 3,
+    "difficulty_type__enum": "Expert",
+    "unlock_requirement_description": {
+      "tstring": {
+        "key": "SurvivorsStage.UnlockRequirementDescription.1549292862"
+      }
+    },
+    "unlock_requirement_description__en": "Unlocked after clearing Hard"
+  }
+]
