@@ -14,8 +14,6 @@ cd CookieRunKingdomData
 Или скачать [ZIP-архив](https://github.com/volkolucky/CookieRunKingdomData/archive/refs/heads/main.zip)
 через **Code → Download ZIP** и распаковать его.
 
-**Git LFS не требуется.** Крупные файлы хранятся в обычном Git как архивы `.xz`.
-
 ## Распаковать большие файлы
 
 Из корня скачанного репозитория запустить:
