@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Restore the large dump files with Python's standard library."""
 
 import hashlib
 import json
