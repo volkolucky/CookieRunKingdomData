@@ -1,0 +1,273 @@
+Calls 16
+CALL 79726DC A6104DC
+79726a8: mov      x2, xzr
+79726ac: ldr      x30, [sp], #0x20
+79726b0: b        #0x9a67b30 ; {::public int __Gen_Wrap_121(object P0)
+79726b4: adrp     x8, #0x1355d000
+79726b8: ldr      x8, [x8, #0x790] ; 0x13ba41d0 token=0x200412c5
+79726bc: ldr      x0, [x8]
+79726c0: ldr      w8, [x0, #0xe0]
+79726c4: cbnz     w8, #0x79726cc
+79726c8: bl       #0xf373510
+79726cc: adrp     x8, #0x1355d000
+79726d0: ldr      x8, [x8, #0x798] ; 0x13d97cd0 'maintenance-popup-delay'
+79726d4: mov      x1, xzr
+79726d8: ldr      x0, [x8]
+79726dc: bl       #0xa6104dc ; {::public static string GetString(string key)
+79726e0: ldp      x20, x19, [sp, #0x10]
+79726e4: mov      x1, xzr
+CALL 7976B84 A6104DC
+7976b50: mov      x1, xzr
+7976b54: bl       #0xa6954d8 ; {::public static bool IsNullOrEmpty(string this)
+7976b58: tbnz     w0, #0, #0x7976b98
+7976b5c: adrp     x8, #0x1355d000
+7976b60: ldr      x8, [x8, #0x790] ; 0x13ba41d0 token=0x200412c5
+7976b64: ldr      x0, [x8]
+7976b68: ldr      w8, [x0, #0xe0]
+7976b6c: cbnz     w8, #0x7976b74
+7976b70: bl       #0xf373510
+7976b74: adrp     x8, #0x1355d000
+7976b78: ldr      x8, [x8, #0x7c0] ; 0x13d95088 'iap-fail'
+7976b7c: mov      x1, xzr
+7976b80: ldr      x0, [x8]
+7976b84: bl       #0xa6104dc ; {::public static string GetString(string key)
+7976b88: mov      x1, xzr
+7976b8c: mov      x20, x0
+CALL 7976D30 A6104DC
+7976cfc: mov      x1, xzr
+7976d00: bl       #0xa6954d8 ; {::public static bool IsNullOrEmpty(string this)
+7976d04: tbnz     w0, #0, #0x7976d44
+7976d08: adrp     x8, #0x1355d000
+7976d0c: ldr      x8, [x8, #0x790] ; 0x13ba41d0 token=0x200412c5
+7976d10: ldr      x0, [x8]
+7976d14: ldr      w8, [x0, #0xe0]
+7976d18: cbnz     w8, #0x7976d20
+7976d1c: bl       #0xf373510
+7976d20: adrp     x8, #0x1355d000
+7976d24: ldr      x8, [x8, #0x7d0] ; 0x13d95080 'iap-error-code'
+7976d28: mov      x1, xzr
+7976d2c: ldr      x0, [x8]
+7976d30: bl       #0xa6104dc ; {::public static string GetString(string key)
+7976d34: mov      x1, xzr
+7976d38: mov      x20, x0
+CALL 7976F10 A6104DC
+7976edc: mov      x2, xzr
+7976ee0: ldr      x30, [sp], #0x20
+7976ee4: b        #0x9b1363c ; {::public string[] __Gen_Wrap_2850(object P0)
+7976ee8: adrp     x8, #0x1355d000
+7976eec: ldr      x8, [x8, #0x790] ; 0x13ba41d0 token=0x200412c5
+7976ef0: ldr      x0, [x8]
+7976ef4: ldr      w8, [x0, #0xe0]
+7976ef8: cbnz     w8, #0x7976f00
+7976efc: bl       #0xf373510
+7976f00: adrp     x8, #0x1355d000
+7976f04: ldr      x8, [x8, #0x7c8] ; 0x13d85168 'cmp-test-device-hashed-ids'
+7976f08: mov      x1, xzr
+7976f0c: ldr      x0, [x8]
+7976f10: bl       #0xa6104dc ; {::public static string GetString(string key)
+7976f14: mov      x1, xzr
+7976f18: mov      x19, x0
+CALL A5FA2F4 A610250
+a5fa2c0: ldrb     w8, [x8, #8]
+a5fa2c4: ldr      x24, [x24, #0xf10]
+a5fa2c8: ldr      x23, [x23, #0xf08]
+a5fa2cc: ldr      x21, [x21, #0xf00]
+a5fa2d0: ldr      x22, [x22, #0xef8]
+a5fa2d4: cbnz     w8, #0xa5fa34c
+a5fa2d8: ldr      x0, [x25]
+a5fa2dc: ldr      w8, [x0, #0xe0]
+a5fa2e0: cbnz     w8, #0xa5fa2e8
+a5fa2e4: bl       #0xf373510
+a5fa2e8: ldr      x0, [x24]
+a5fa2ec: mov      w1, wzr
+a5fa2f0: mov      x2, xzr
+a5fa2f4: bl       #0xa610250 ; {::public static void SetInAppDefault(string key, bool value)
+a5fa2f8: ldr      x0, [x23]
+a5fa2fc: mov      w1, #0x27c0
+CALL A5FA308 A60FFA8
+a5fa2d4: cbnz     w8, #0xa5fa34c
+a5fa2d8: ldr      x0, [x25]
+a5fa2dc: ldr      w8, [x0, #0xe0]
+a5fa2e0: cbnz     w8, #0xa5fa2e8
+a5fa2e4: bl       #0xf373510
+a5fa2e8: ldr      x0, [x24]
+a5fa2ec: mov      w1, wzr
+a5fa2f0: mov      x2, xzr
+a5fa2f4: bl       #0xa610250 ; {::public static void SetInAppDefault(string key, bool value)
+a5fa2f8: ldr      x0, [x23]
+a5fa2fc: mov      w1, #0x27c0
+a5fa300: movk     w1, #9, lsl #16
+a5fa304: mov      x2, xzr
+a5fa308: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a5fa30c: ldr      x0, [x21]
+a5fa310: mov      w1, #0x1388
+CALL A5FA318 A60FFA8
+a5fa2e4: bl       #0xf373510
+a5fa2e8: ldr      x0, [x24]
+a5fa2ec: mov      w1, wzr
+a5fa2f0: mov      x2, xzr
+a5fa2f4: bl       #0xa610250 ; {::public static void SetInAppDefault(string key, bool value)
+a5fa2f8: ldr      x0, [x23]
+a5fa2fc: mov      w1, #0x27c0
+a5fa300: movk     w1, #9, lsl #16
+a5fa304: mov      x2, xzr
+a5fa308: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a5fa30c: ldr      x0, [x21]
+a5fa310: mov      w1, #0x1388
+a5fa314: mov      x2, xzr
+a5fa318: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a5fa31c: ldr      x0, [x22]
+a5fa320: mov      w1, #0x2710
+CALL A5FA328 A60FFA8
+a5fa2f4: bl       #0xa610250 ; {::public static void SetInAppDefault(string key, bool value)
+a5fa2f8: ldr      x0, [x23]
+a5fa2fc: mov      w1, #0x27c0
+a5fa300: movk     w1, #9, lsl #16
+a5fa304: mov      x2, xzr
+a5fa308: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a5fa30c: ldr      x0, [x21]
+a5fa310: mov      w1, #0x1388
+a5fa314: mov      x2, xzr
+a5fa318: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a5fa31c: ldr      x0, [x22]
+a5fa320: mov      w1, #0x2710
+a5fa324: mov      x2, xzr
+a5fa328: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a5fa32c: ldr      x0, [x20]
+a5fa330: ldr      w8, [x0, #0xe0]
+CALL A5FA364 A6105B0
+a5fa330: ldr      w8, [x0, #0xe0]
+a5fa334: cbnz     w8, #0xa5fa340
+a5fa338: bl       #0xf373510
+a5fa33c: ldr      x0, [x20]
+a5fa340: ldr      x8, [x0, #0xb8]
+a5fa344: mov      w9, #1
+a5fa348: strb     w9, [x8, #8]
+a5fa34c: ldr      x0, [x25]
+a5fa350: ldr      w8, [x0, #0xe0]
+a5fa354: cbnz     w8, #0xa5fa35c
+a5fa358: bl       #0xf373510
+a5fa35c: ldr      x0, [x24]
+a5fa360: mov      x1, xzr
+a5fa364: bl       #0xa6105b0 ; {::public static bool GetBool(string key)
+a5fa368: ldr      x8, [x23]
+a5fa36c: and      w23, w0, #1
+CALL A5FA378 A610334
+a5fa344: mov      w9, #1
+a5fa348: strb     w9, [x8, #8]
+a5fa34c: ldr      x0, [x25]
+a5fa350: ldr      w8, [x0, #0xe0]
+a5fa354: cbnz     w8, #0xa5fa35c
+a5fa358: bl       #0xf373510
+a5fa35c: ldr      x0, [x24]
+a5fa360: mov      x1, xzr
+a5fa364: bl       #0xa6105b0 ; {::public static bool GetBool(string key)
+a5fa368: ldr      x8, [x23]
+a5fa36c: and      w23, w0, #1
+a5fa370: mov      x0, x8
+a5fa374: mov      x1, xzr
+a5fa378: bl       #0xa610334 ; {::public static long GetLong(string key)
+a5fa37c: adrp     x8, #0x13539000
+a5fa380: ldr      x8, [x8, #0x258] ; 0x13b9f210 token=0x2003dd57
+CALL A5FA3B4 A610334
+a5fa380: ldr      x8, [x8, #0x258]
+a5fa384: mov      x20, x0
+a5fa388: ldr      x0, [x8]
+a5fa38c: ldr      w8, [x0, #0xe0]
+a5fa390: cbnz     w8, #0xa5fa398
+a5fa394: bl       #0xf373510
+a5fa398: mov      w1, #0x2710
+a5fa39c: mov      x0, x20
+a5fa3a0: mov      x2, xzr
+a5fa3a4: bl       #0x10099348 ; {::public static long Max(long val1, long val2)
+a5fa3a8: mov      x20, x0
+a5fa3ac: ldr      x0, [x21]
+a5fa3b0: mov      x1, xzr
+a5fa3b4: bl       #0xa610334 ; {::public static long GetLong(string key)
+a5fa3b8: mov      w1, #0x3e8
+a5fa3bc: mov      x2, xzr
+CALL A5FA3D0 A610334
+a5fa39c: mov      x0, x20
+a5fa3a0: mov      x2, xzr
+a5fa3a4: bl       #0x10099348 ; {::public static long Max(long val1, long val2)
+a5fa3a8: mov      x20, x0
+a5fa3ac: ldr      x0, [x21]
+a5fa3b0: mov      x1, xzr
+a5fa3b4: bl       #0xa610334 ; {::public static long GetLong(string key)
+a5fa3b8: mov      w1, #0x3e8
+a5fa3bc: mov      x2, xzr
+a5fa3c0: bl       #0x10099348 ; {::public static long Max(long val1, long val2)
+a5fa3c4: mov      x21, x0
+a5fa3c8: ldr      x0, [x22]
+a5fa3cc: mov      x1, xzr
+a5fa3d0: bl       #0xa610334 ; {::public static long GetLong(string key)
+a5fa3d4: mov      w1, #0x2710
+a5fa3d8: mov      x2, xzr
+CALL A674814 A610250
+a6747e0: adrp     x20, #0x13648000
+a6747e4: ldr      x8, [x8, #0xb8]
+a6747e8: ldrb     w8, [x8]
+a6747ec: ldr      x21, [x21, #0x790]
+a6747f0: ldr      x20, [x20, #0xba8] ; 0x13d8c5c0 'devplay_full_context_request_headers_enabled'
+a6747f4: cbnz     w8, #0xa674828
+a6747f8: ldr      x0, [x21]
+a6747fc: ldr      w8, [x0, #0xe0]
+a674800: cbnz     w8, #0xa674808
+a674804: bl       #0xf373510
+a674808: ldr      x0, [x20]
+a67480c: mov      w1, wzr
+a674810: mov      x2, xzr
+a674814: bl       #0xa610250 ; {::public static void SetInAppDefault(string key, bool value)
+a674818: ldr      x8, [x19]
+a67481c: mov      w9, #1
+CALL A674840 A6105B0
+a67480c: mov      w1, wzr
+a674810: mov      x2, xzr
+a674814: bl       #0xa610250 ; {::public static void SetInAppDefault(string key, bool value)
+a674818: ldr      x8, [x19]
+a67481c: mov      w9, #1
+a674820: ldr      x8, [x8, #0xb8]
+a674824: strb     w9, [x8]
+a674828: ldr      x0, [x21]
+a67482c: ldr      w8, [x0, #0xe0]
+a674830: cbnz     w8, #0xa674838
+a674834: bl       #0xf373510
+a674838: ldr      x0, [x20]
+a67483c: mov      x1, xzr
+a674840: bl       #0xa6105b0 ; {::public static bool GetBool(string key)
+a674844: ldp      x20, x19, [sp, #0x10]
+a674848: and      w0, w0, #1
+CALL A67D1A0 A60FFA8
+a67d16c: ldr      x30, [sp], #0x20
+a67d170: ret      
+a67d174: adrp     x8, #0x1355d000
+a67d178: ldr      x8, [x8, #0x790] ; 0x13ba41d0 token=0x200412c5
+a67d17c: ldr      x0, [x8]
+a67d180: ldr      w8, [x0, #0xe0]
+a67d184: cbnz     w8, #0xa67d18c
+a67d188: bl       #0xf373510
+a67d18c: adrp     x8, #0x13649000
+a67d190: ldr      x8, [x8, #0x148] ; 0x13d9a498 'pulse_interval'
+a67d194: mov      x1, xzr
+a67d198: mov      x2, xzr
+a67d19c: ldr      x0, [x8]
+a67d1a0: bl       #0xa60ffa8 ; {::public static void SetInAppDefault(string key, long value)
+a67d1a4: adrp     x8, #0x13642000
+a67d1a8: ldr      x8, [x8, #0xed0] ; 0x13b8a0e8 token=0x2002c12b
+CALL A67E570 A610334
+a67e53c: cbnz     w8, #0xa67e800
+a67e540: mov      w8, #-1
+a67e544: str      w8, [x19, #0x10]
+a67e548: adrp     x8, #0x1355d000
+a67e54c: ldr      x8, [x8, #0x790] ; 0x13ba41d0 token=0x200412c5
+a67e550: ldr      x0, [x8]
+a67e554: ldr      w8, [x0, #0xe0]
+a67e558: cbnz     w8, #0xa67e560
+a67e55c: bl       #0xf373510
+a67e560: adrp     x8, #0x13649000
+a67e564: ldr      x8, [x8, #0x148] ; 0x13d9a498 'pulse_interval'
+a67e568: ldr      x0, [x8]
+a67e56c: mov      x1, xzr
+a67e570: bl       #0xa610334 ; {::public static long GetLong(string key)
+a67e574: mov      x20, x0
+a67e578: cmp      x0, #0

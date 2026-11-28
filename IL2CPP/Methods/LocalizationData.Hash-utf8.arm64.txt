@@ -1,0 +1,45 @@
+{::public static long Hash(ReadOnlySpan<byte> utf8Key)
+a3efa34: mov      x23, x0
+a3efa38: mov      x0, sp
+a3efa3c: mov      x1, xzr
+a3efa40: bl       #0x11e80c60 ; {::public ReadOnlySpan<byte> ReadStringSpan()
+a3efa44: cbz      x21, #0xa3efae0
+a3efa48: ldr      w8, [sp, #0x54]
+a3efa4c: mov      x5, x1
+a3efa50: mov      x0, x21
+a3efa54: mov      x1, x23
+a3efa58: sub      w4, w8, w5
+a3efa5c: mov      x2, x20
+a3efa60: mov      x3, x19
+a3efa64: bl       #0xa3f0e88 ; {::public void Add(long shortKey, ReadOnlySpan<byte> source, int valueOffset, int valueLength)
+a3efa68: subs     w22, w22, #1
+a3efa6c: b.ne     #0xa3efa04
+a3efa70: adrp     x22, #0x13542000
+a3efa74: ldr      x22, [x22, #0xc90] ; 0x13b9eb10 token=0x2003d87d
+a3efa78: ldr      x0, [x22]
+a3efa7c: ldr      w8, [x0, #0xe0]
+a3efa80: cbnz     w8, #0xa3efa88
+a3efa84: bl       #0xf373510
+a3efa88: adrp     x8, #0x1361c000
+a3efa8c: ldr      x8, [x8, #0xeb0] ; 0x13d1abc8 'Key'
+a3efa90: ldr      x0, [x8]
+a3efa94: bl       #0xa3ef084 ; {::public static long Hash(string key)
+a3efa98: cbz      x21, #0xa3efae0
+a3efa9c: mov      x3, x0
+a3efaa0: mov      x0, x21
+a3efaa4: mov      x1, x20
+a3efaa8: mov      x2, x19
+a3efaac: bl       #0xa3f0fa8 ; {::public LocalizationStringTable Build(ReadOnlySpan<byte> source, long ignoreKey)
+a3efab0: ldr      x8, [x22]
+a3efab4: ldr      x8, [x8, #0xb8]
+a3efab8: mov      x1, x0
+a3efabc: str      x0, [x8, #8]!
+a3efac0: mov      x0, x8
+a3efac4: bl       #0xf3734e0
+a3efac8: ldp      x20, x19, [sp, #0x90]
+a3efacc: ldp      x22, x21, [sp, #0x80]
+a3efad0: ldp      x24, x23, [sp, #0x70]
+a3efad4: ldp      x30, x25, [sp, #0x60]
+a3efad8: add      sp, sp, #0xa0
+a3efadc: ret      
+a3efae0: bl       #0xf3734ec
