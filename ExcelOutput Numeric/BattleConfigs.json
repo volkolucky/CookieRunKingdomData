@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "BaseHealthPoint",
+    "type": "double",
+    "value": "3000"
+  },
+  {
+    "id": "HealthPointPerLevel",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "HealthPointPerGrade",
+    "type": "double",
+    "value": "15"
+  },
+  {
+    "id": "HealthPointPerCookie",
+    "type": "double",
+    "value": "150"
+  },
+  {
+    "id": "CameraShakeRough",
+    "type": "double",
+    "value": "5"
+  },
+  {
+    "id": "CharacterSpreadVolumeScale",
+    "type": "double",
+    "value": "1.3"
+  },
+  {
+    "id": "CriticalDamageRatio",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "InitialCooltimeRatio",
+    "type": "double",
+    "value": "0.3"
+  },
+  {
+    "id": "DamageRatioCorrectionNumberA",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "DamageRatioCorrectionNumberB",
+    "type": "double",
+    "value": "5000"
+  },
+  {
+    "id": "DamageRatioCorrectionNumberC",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "CombatPowerAttackCorrectionNumber",
+    "type": "double",
+    "value": "0.2"
+  },
+  {
+    "id": "CombatPowerPenetrateReduceCorrectionNumber",
+    "type": "double",
+    "value": "15"
+  },
+  {
+    "id": "CombatPowerDefenceCorrectionNumber",
+    "type": "double",
+    "value": "40"
+  },
+  {
+    "id": "CombatPowerBuffIncreaseCorrectionNumber",
+    "type": "double",
+    "value": "0.2"
+  },
+  {
+    "id": "CombatPowerDebuffDecreaseCorrectionNumber",
+    "type": "double",
+    "value": "0.2"
+  },
+  {
+    "id": "CombatPowerCorrectionNumber",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "ReplayDefaultTimeScaleType",
+    "type": "string",
+    "value": "Normal"
+  },
+  {
+    "id": "TimeScaleSlow",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "TimeScaleNormal",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "TimeScaleFast",
+    "type": "double",
+    "value": "1.2"
+  },
+  {
+    "id": "TimeScaleVeryFast",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "TimeScaleVeryVeryFast",
+    "type": "double",
+    "value": "2.5"
+  },
+  {
+    "id": "ReplayBattleTimeScaleTypes",
+    "type": "list<string>",
+    "value": "Slow,Normal,VeryFast,VeryVeryFast"
+  },
+  {
+    "id": "LongBattleTimeScaleTypes",
+    "type": "list<string>",
+    "value": "Normal,VeryFast,VeryVeryFast"
+  },
+  {
+    "id": "FlexibleBattleTimeScaleTypes",
+    "type": "list<string>",
+    "value": "Slow,Normal,Fast,VeryFast,VeryVeryFast"
+  },
+  {
+    "id": "ShortBattleTimeScaleTypes",
+    "type": "list<string>",
+    "value": "Normal,Fast,VeryFast"
+  },
+  {
+    "id": "WideBattleTimeScaleTypes",
+    "type": "list<string>",
+    "value": "Slow,Normal,VeryFast,VeryVeryFast"
+  },
+  {
+    "id": "InitialJumpZSpeed",
+    "type": "double",
+    "value": "18"
+  },
+  {
+    "id": "JumpDuration",
+    "type": "double",
+    "value": "0.55"
+  },
+  {
+    "id": "MovingSpeedInBattle",
+    "type": "double",
+    "value": "6.5"
+  },
+  {
+    "id": "MovingSpeedInRhythmRun",
+    "type": "double",
+    "value": "7.3"
+  },
+  {
+    "id": "RhythmRunComboRange",
+    "type": "list<int>",
+    "value": "50, 100, 200"
+  },
+  {
+    "id": "EventDungeonMovingSpeedRate",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "SonicRingLostRatio",
+    "type": "double",
+    "value": "0.2"
+  },
+  {
+    "id": "MoveSingleDirectionDistance",
+    "type": "double",
+    "value": "4"
+  },
+  {
+    "id": "AlmostLandDistance",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "MinFallingSpeed",
+    "type": "double",
+    "value": "-20"
+  },
+  {
+    "id": "JumpCountMax",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "CollisionInvincibleDuration",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "GiantTargetScale",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "GiantScaleUpDuration",
+    "type": "double",
+    "value": "0.7"
+  },
+  {
+    "id": "GiantScaleDownDuration",
+    "type": "double",
+    "value": "0.7"
+  },
+  {
+    "id": "MapObjectFlyingSpeed",
+    "type": "double",
+    "value": "60"
+  },
+  {
+    "id": "CharacterFlyingSpeed",
+    "type": "double",
+    "value": "25"
+  },
+  {
+    "id": "MapObjectFlyingRotationSpeed",
+    "type": "double",
+    "value": "480"
+  },
+  {
+    "id": "BattleStateDurationInit",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "BattleStateDurationStart",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "BattleStateDurationBattleEnd",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "BattleStateDurationEnd",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "BattleStateDurationClear",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "BattleStateDurationGameOver",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "BattleTotalTime",
+    "type": "double",
+    "value": "180"
+  },
+  {
+    "id": "AutoPlayUseSkillInterval",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "AfterSkillDelay",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "ObstacleSizeSingleJump",
+    "type": "grid3double",
+    "value": "1,2,1"
+  },
+  {
+    "id": "ObstacleSizeDoubleJump",
+    "type": "grid3double",
+    "value": "1,2,2"
+  },
+  {
+    "id": "JumpAreaJellyCountMin",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "BattleProjectileRotationMultiplierZ",
+    "type": "double",
+    "value": "0.3"
+  },
+  {
+    "id": "AttackTargetsFindTargetRadiusAddition",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "DamageTextOffsetY",
+    "type": "double",
+    "value": "30"
+  },
+  {
+    "id": "PvpAttackRate",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "PvpHealthRate",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "PvpRecoveryRate",
+    "type": "double",
+    "value": "1.7"
+  },
+  {
+    "id": "PvpSupportRangeRate",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "PvpCharacterSpreadVolumeScale",
+    "type": "double",
+    "value": "1.3"
+  },
+  {
+    "id": "PvpBattleTotalTime",
+    "type": "double",
+    "value": "90"
+  },
+  {
+    "id": "PvpDamageWeightOverTime",
+    "type": "list<double>",
+    "value": "30, 2.0, 60, 4.5"
+  },
+  {
+    "id": "PvpInitialCooltimeRatio",
+    "type": "double",
+    "value": "0.3"
+  },
+  {
+    "id": "PvpSuddenDeathExtraTime",
+    "type": "double",
+    "value": "15"
+  },
+  {
+    "id": "SmashBattleRoundTime",
+    "type": "double",
+    "value": "60"
+  },
+  {
+    "id": "SmashDamageWeightOverTime",
+    "type": "list<double>",
+    "value": "20, 2.0, 30, 2.5, 40, 3.0, 50, 3.5"
+  },
+  {
+    "id": "SmashAttackRate",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "SmashHealthRate",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "SmashRecoveryRate",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "UseSmashWinDeckFullColltime",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseSmashWinDeckShield",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "SmashWinDeckShieldDuration",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "SmashWinDeckShieldRate",
+    "type": "double",
+    "value": "0.2"
+  },
+  {
+    "id": "SmashRemoveProjectileExclude",
+    "type": "list<int>",
+    "value": "71001"
+  },
+  {
+    "id": "TestValue1",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue2",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue3",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue4",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue5",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue6",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue7",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue8",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue9",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "TestValue10",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "SupportRangeRate",
+    "type": "double",
+    "value": "1.4"
+  },
+  {
+    "id": "BattleMapWidth",
+    "type": "double",
+    "value": "8"
+  },
+  {
+    "id": "GuildRaidBattleTotalTime",
+    "type": "double",
+    "value": "60"
+  },
+  {
+    "id": "ReduceDamageLimitToStat",
+    "type": "double",
+    "value": "0.9"
+  },
+  {
+    "id": "PvpReduceDamageLimitForCookieAndSummoned",
+    "type": "double",
+    "value": "0.9"
+  },
+  {
+    "id": "PvpReduceDamageLimitForMonster",
+    "type": "double",
+    "value": "0.9"
+  },
+  {
+    "id": "PveReduceDamageLimitForCookieAndSummoned",
+    "type": "double",
+    "value": "0.9"
+  },
+  {
+    "id": "PveReduceDamageLimitForMonster",
+    "type": "double",
+    "value": "0.95"
+  },
+  {
+    "id": "ReduceNormalDamageLimit",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "ReduceCriticalDamageLimit",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "ReduceCooltimeLimit",
+    "type": "double",
+    "value": "0.6"
+  },
+  {
+    "id": "CriticalDamageRateUnderLimit",
+    "type": "double",
+    "value": "1.1"
+  },
+  {
+    "id": "AttackCriticalDamageRateUnderLimit",
+    "type": "double",
+    "value": "1.1"
+  },
+  {
+    "id": "BattleFixedTargetFrame",
+    "type": "double",
+    "value": "16"
+  },
+  {
+    "id": "BattleMaximumAllowedTimestep",
+    "type": "double",
+    "value": "0.333333"
+  },
+  {
+    "id": "JumpLineFixedTargetFrame",
+    "type": "double",
+    "value": "32"
+  },
+  {
+    "id": "OceanAdventureBattleTotalTime",
+    "type": "double",
+    "value": "600"
+  },
+  {
+    "id": "SocialRaidBattleTotalTime",
+    "type": "double",
+    "value": "90"
+  },
+  {
+    "id": "MaxHealthPointDamageCap",
+    "type": "int",
+    "value": "400000"
+  },
+  {
+    "id": "IncreaseBuffLimit",
+    "type": "double",
+    "value": "0.75"
+  },
+  {
+    "id": "DecreaseBuffLimit",
+    "type": "double",
+    "value": "0.25"
+  },
+  {
+    "id": "DecreaseDebuffLimit",
+    "type": "double",
+    "value": "0.75"
+  },
+  {
+    "id": "MoveSpeedUnderLimit",
+    "type": "double",
+    "value": "0.01"
+  },
+  {
+    "id": "MagnetizedMagicJellyAcceleration",
+    "type": "double",
+    "value": "50"
+  },
+  {
+    "id": "MagnetForceLimit",
+    "type": "double",
+    "value": "30"
+  },
+  {
+    "id": "SideMovementSpeedRate",
+    "type": "double",
+    "value": "1.2"
+  },
+  {
+    "id": "PvpTeamDistanceLimit",
+    "type": "double",
+    "value": "17.5"
+  },
+  {
+    "id": "TeamDistanceLimit",
+    "type": "double",
+    "value": "100"
+  },
+  {
+    "id": "SummonCharacterPerUnitIdLimit",
+    "type": "int",
+    "value": "99"
+  },
+  {
+    "id": "DefaultAutoSkillRange",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "PvpAutoSkillRange",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "ExpandedAutoSkillRange",
+    "type": "double",
+    "value": "9999"
+  },
+  {
+    "id": "SmashAutoSkillRange",
+    "type": "double",
+    "value": "9"
+  },
+  {
+    "id": "UnionWarAutoSkillRange",
+    "type": "double",
+    "value": "9999"
+  },
+  {
+    "id": "BeastRaidAutoSkillRange",
+    "type": "double",
+    "value": "14"
+  },
+  {
+    "id": "BossRushAutoSkillRange",
+    "type": "double",
+    "value": "12"
+  },
+  {
+    "id": "ExceptAveragePositionCharacters",
+    "type": "list<int>",
+    "value": "1400001, 1400002, 1380102, 1300411, 1412502, 1412503"
+  },
+  {
+    "id": "UseSubtractEnemyVolumeRadius",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "MinimumEnemyVolumeRadiusToSubtract",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "UseSubtractEnemyVolumeRadiusDisabledMode",
+    "type": "list<string>"
+  },
+  {
+    "id": "UseSubtractEnemyVolumeRadiusEnabledMode",
+    "type": "list<string>",
+    "value": "CakeDungeon"
+  },
+  {
+    "id": "InfiniteTagCooltime",
+    "type": "double",
+    "value": "180"
+  },
+  {
+    "id": "BattleStateDurationTagShift",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "UseInfiniteStorableAbility",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "InfiniteStorableActionAbility",
+    "type": "list<string>",
+    "value": "Cookie0532AddBuffOnAllyCookieDie,Selector,Cookie0532Init"
+  },
+  {
+    "id": "InfiniteStorableNonActionAbility",
+    "type": "list<string>",
+    "value": "DecreaseHealthPoint"
+  },
+  {
+    "id": "IsFadeOutRemoveEffectNullCheck",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "BattleEffectCacheFlushInterval",
+    "type": "double",
+    "value": "20"
+  },
+  {
+    "id": "BattleEffectCacheLifetime",
+    "type": "double",
+    "value": "30"
+  },
+  {
+    "id": "PvpDecreaseHealthPointRateLimitForCookieAndSummoned",
+    "type": "double",
+    "value": "0.25"
+  },
+  {
+    "id": "PvpDecreaseHealthPointRateLimitForMonster",
+    "type": "double",
+    "value": "0.25"
+  },
+  {
+    "id": "PveDecreaseHealthPointRateLimitForCookieAndSummoned",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "PveDecreaseHealthPointRateLimitForMonster",
+    "type": "double",
+    "value": "0.25"
+  },
+  {
+    "id": "DecreaseHealthPointAmountLimitForCookieAndSummoned",
+    "type": "double",
+    "value": "500000"
+  },
+  {
+    "id": "DecreaseHealthPointAmountLimitForMonster",
+    "type": "double",
+    "value": "1000000"
+  },
+  {
+    "id": "AttackSpeedUnderLimit",
+    "type": "double",
+    "value": "0.3"
+  },
+  {
+    "id": "BattleEffectLocationInterval",
+    "type": "double",
+    "value": "100"
+  },
+  {
+    "id": "ExceptOwnerEffects",
+    "type": "list<string>",
+    "value": "AttackPointUp, AttackPointDown, IncreaseAttackSpeed, DecreaseAttackSpeed, DefencePointUp, DefencePointDown, IncreaseCriticalChance, IncreaseCriticalDamage, ExtraDamagePerAttackSpeedIncrease, ReduceDamage, DecreaseRecovery, MoveSpeedUp, MoveSpeedDown, Electrocute_Cookie0508, Electrocute, DecreaseDebuff"
+  },
+  {
+    "id": "EventDungeonJumpLineCameraXOffset",
+    "type": "double",
+    "value": "0"
+  },
+  {
+    "id": "BattleStateDurationSmashShift",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "SmashShiftDistance",
+    "type": "double",
+    "value": "30"
+  },
+  {
+    "id": "UseSmashWinDeckClearAbility",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CheckMonsterGroupManualStatus",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "MaxFlyingTime",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "InfiniteCourageCorrectionLevel",
+    "type": "int",
+    "value": "40"
+  },
+  {
+    "id": "NormalAttackDamageTextOffsetZ",
+    "type": "list<float>",
+    "value": "15,0,-15"
+  },
+  {
+    "id": "CombatPowerMagicCandyNumber",
+    "type": "int",
+    "value": "10000"
+  },
+  {
+    "id": "TreatAsCookieCharacterIds",
+    "type": "list<int>",
+    "value": "1441528484, 1851168801, 1707081262, 1886767028, 1075548548,2020518979, 1203945312, 1593348312, 1953589555, 1333392376, 1524892733"
+  },
+  {
+    "id": "BlackOceanRunGameMovingSpeedRate",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "DreamTrainRunGameMovingSpeedRate",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "JellyLineHealthPointAlertBoundary",
+    "type": "double",
+    "value": "0.1"
+  },
+  {
+    "id": "SwitchingSpeedInRhythmRun",
+    "type": "double",
+    "value": "17"
+  },
+  {
+    "id": "CollisionDamageInRhythmRun",
+    "type": "double",
+    "value": "600"
+  },
+  {
+    "id": "ComboGapRateInRhythmRun",
+    "type": "double",
+    "value": "25"
+  },
+  {
+    "id": "RhythmRunFeverDuration",
+    "type": "double",
+    "value": "15"
+  },
+  {
+    "id": "BattleRunSceneCameraDelayActivationFrameCount",
+    "type": "int",
+    "value": "7"
+  },
+  {
+    "id": "BattleRunSceneCameraDelayActivationTargetVendorId",
+    "type": "int",
+    "value": "0"
+  },
+  {
+    "id": "ResistedFreezeDamageRate",
+    "type": "double",
+    "value": "0.7"
+  },
+  {
+    "id": "IncreaseFreezeDamageRateLimit",
+    "type": "double",
+    "value": "3.5"
+  },
+  {
+    "id": "SleepAbilityFloatingValues",
+    "type": "list<double>",
+    "value": "100, 0.2, 1, 0.1"
+  },
+  {
+    "id": "DrownAbilityFloatingValues",
+    "type": "list<double>",
+    "value": "100, 0.2, 1, 0.1"
+  },
+  {
+    "id": "CycloneAbilityFloatingValues",
+    "type": "list<double>",
+    "value": "100, 0.5, 1.5, 0.2, 1"
+  },
+  {
+    "id": "CakeDungeonBattleTotalTime",
+    "type": "int",
+    "value": "60"
+  },
+  {
+    "id": "BattleEpsilonFactorForRange",
+    "type": "int",
+    "value": "16"
+  },
+  {
+    "id": "BattleEpsilonFactorForComparison",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "BattleEpsilonFactorForCeilToInteger",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "AllowedAbilityIdsWhenMakeOwnerEffect",
+    "type": "list<int>",
+    "value": "3006, 116112, 1060600"
+  },
+  {
+    "id": "TrainRunInvincibleDuration",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "TrainRunDecreaseMoveSpeedDuration",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "TrainRunDecreaseMoveSpeedRate",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "UseCriticalRecordInReplay",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "FixedRandomSeed",
+    "type": "int",
+    "value": "0"
+  },
+  {
+    "id": "DecreaseAttackLimit",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "RelayDungeonBattleTotalTime",
+    "type": "int",
+    "value": "180"
+  },
+  {
+    "id": "CloneMaskVolumeRadiusLimit",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "SkillVoiceLowPitch",
+    "type": "double",
+    "value": "0.95"
+  },
+  {
+    "id": "CombatPowerJamStoneNumber",
+    "type": "int",
+    "value": "20000"
+  },
+  {
+    "id": "TowerAdventureRunGameMovingSpeedRate",
+    "type": "double",
+    "value": "1.4"
+  },
+  {
+    "id": "BossEmergeBlueScreenTypeTargetIds",
+    "type": "list<int>",
+    "value": "1311719"
+  },
+  {
+    "id": "ReduceDotDamageLimit",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "ReduceIndirectDamageLimit",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "MaxTiredStackForCookieShape",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "MaxTiredStackForExcludeCookieShape",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "MaxErrorStackForCookieShape",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "MaxErrorStackForExcludeCookieShape",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "LaneThicknessInRhythmRun",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "RhythmRunTunnelObstacleActivationDistance",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "RhythmRunCollisionInvincibleDuration",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "RhythmRunResumeCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "RhythmRunResumeTimePerCount",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "RhythmRunCameraWidth",
+    "type": "double",
+    "value": "3000"
+  },
+  {
+    "id": "Episode17RunGameMovingSpeedRate",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "RecoveryTextCountLimit",
+    "type": "double",
+    "value": "15"
+  },
+  {
+    "id": "BattleStateDurationRhythmRunOpening",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "BattleStateDurationRhythmRunEndReaction",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "DefaultProjectileShadowSize",
+    "type": "double",
+    "value": "0.25"
+  },
+  {
+    "id": "SmashShiftDistanceShort",
+    "type": "double",
+    "value": "25.2"
+  },
+  {
+    "id": "MapObjectLauncherDefaultDistance",
+    "type": "double",
+    "value": "15"
+  },
+  {
+    "id": "Episode17RunGameMovingColliderSlowDuration",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "RhythmRunFixedTargetFrame",
+    "type": "double",
+    "value": "32"
+  },
+  {
+    "id": "UpdateSkeletonAnimationWithZeroDelta",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "SkillVoiceNormalPitch",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "SkillVoiceHighPitch",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "SlowMotionTweenTimeScale",
+    "type": "double",
+    "value": "0.1"
+  },
+  {
+    "id": "SlowMotionTweenDuration",
+    "type": "double",
+    "value": "0.3"
+  },
+  {
+    "id": "GroupEncounterAlertDistance",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "HideGlobalBoneOnAnimation",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "GenerateMapCorrection",
+    "type": "double",
+    "value": "5"
+  },
+  {
+    "id": "ClampCookieLevelWithGradeCookieMaxLevelInBattleResult",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "UsePrewarmOnBattlePrefabEffect",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "StatisticOffAfterGameEndForReplay",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ReplayDate",
+    "type": "string",
+    "value": "45054"
+  },
+  {
+    "id": "ReplayVersion",
+    "type": "string",
+    "value": "4.4"
+  },
+  {
+    "id": "ReplayBattleId",
+    "type": "string",
+    "value": "PBa92d385b-a653-4e7e-8eb6-605d3024c38b"
+  },
+  {
+    "id": "UseMoveSpeedMultiplierWithActionCooltimeOnPVE",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseMoveSpeedMultiplierWithActionCooltimeOnPVP",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "CameraVisualEffectForceEndingFastForwardSpeedMultiplier",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "InfiniteDungeonRemainTimeAlert",
+    "type": "double",
+    "value": "30"
+  },
+  {
+    "id": "UseRangeBasedFilteringForTargetPosition",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "CombinePrewarmCountForEffectPreload",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "MaxSporeStackForCookieShapePerLandDifficulty",
+    "type": "list<int>",
+    "value": "20, 10, 10, 10, 10, 10, 20, 20, 10, 30, 20, 10, 20, 10, 10, 10, 10, 10, 10, 10"
+  },
+  {
+    "id": "MaxSporeStackForExcludeCookieShapePerLandDifficulty",
+    "type": "list<int>",
+    "value": "20, 5, 5, 5, 5, 5, 20, 20, 10, 10, 10, 10, 20, 20, 10, 10, 10, 10, 10, 10"
+  },
+  {
+    "id": "AbilityCellExtraPrewarmCount",
+    "type": "list<int>",
+    "value": "6, 4, 2"
+  },
+  {
+    "id": "UseCancelSkillBeforeChangePattern",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CheckForSetTeamBCharacterMoveStateOnTagShiftEnd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CheckForSetTeamBCharacterStopActionOnTagShiftStart",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CheckForSetMoveStateOnTagShiftEnd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnionWarBattleTotalTime",
+    "type": "double",
+    "value": "60"
+  },
+  {
+    "id": "SquareRunGameMovingSpeedRate",
+    "type": "double",
+    "value": "1.3"
+  },
+  {
+    "id": "SquareRunGameEndMovingSpeedRate",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "MissionRunBattleStateEndDuration",
+    "type": "double",
+    "value": "1"
+  },
+  {
+    "id": "MissionRunBattleStateAfterDuration",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "DecreaseRecoveryLimit",
+    "type": "double",
+    "value": "0.85"
+  },
+  {
+    "id": "BeastRaid02RemoveObjectOnPhase1End",
+    "type": "int",
+    "value": "7"
+  },
+  {
+    "id": "OmitCommonHitEffectWhenCustomHitEffectExists",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseNewFloatingRefreshText",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "ReduceAttackDamageLimit",
+    "type": "double",
+    "value": "0.9"
+  },
+  {
+    "id": "UserCommnadHistoryLimit",
+    "type": "int",
+    "value": "5000"
+  },
+  {
+    "id": "GuildBattleReconnectionInBattleReadyTimeSec",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "IncreaseAttackSpeedLimit",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "EnhanceDamageRateLimit",
+    "type": "double",
+    "value": "5"
+  },
+  {
+    "id": "EnhanceElementDamageRateLimit",
+    "type": "double",
+    "value": "5"
+  },
+  {
+    "id": "EnhanceAbilityAttackDamageMultiplierUpperLimit",
+    "type": "double",
+    "value": "2"
+  },
+  {
+    "id": "IncreaseCooldownRecoverySpeedLimit",
+    "type": "double",
+    "value": "1.5"
+  },
+  {
+    "id": "DecreaseCooldownRecoverySpeedLimit",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "IgnoreChangeBattleStateEfterEnd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseBattleModeActionGeographicObjectVanish",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseSwallowSpitSafeCode",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ReduceTakenDamageRateLimit",
+    "type": "double",
+    "value": "0.9"
+  },
+  {
+    "id": "UseOriginAsEffectOwner",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "BattleAbilityResizeMin",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "BattleAbilityResizeMax",
+    "type": "double",
+    "value": "3"
+  },
+  {
+    "id": "WitchRaidBattleTotalTime",
+    "type": "double",
+    "value": "360"
+  },
+  {
+    "id": "DotTextCountLimit",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "DieStateDurationForPureCookie",
+    "type": "double",
+    "value": "0.5"
+  },
+  {
+    "id": "EpisodeRaidDeckCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "EpisodeRaidTagCooltime",
+    "type": "double",
+    "value": "10"
+  },
+  {
+    "id": "ExceptCakeDungeonDealtDamageCharacters",
+    "type": "list<int>",
+    "value": "1390082, 1390083, 1390092, 1370715"
+  },
+  {
+    "id": "TimeoutAtExactBattleDuration",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TimeoutAtExactBattleDurationAtGuildRaid",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "StarAbilityEffectMaxCap",
+    "type": "double",
+    "value": "1630"
+  },
+  {
+    "id": "StarAbilityEffectGrowthScale",
+    "type": "double",
+    "value": "1300"
+  },
+  {
+    "id": "StarDamageApplyScale",
+    "type": "double",
+    "value": "0.0001322"
+  },
+  {
+    "id": "StarDefenseApplyScale",
+    "type": "double",
+    "value": "0.000282"
+  },
+  {
+    "id": "StarHealApplyScale",
+    "type": "double",
+    "value": "0.0008"
+  },
+  {
+    "id": "DeepDestroyLevel",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "BattleReadyAnimationSummonedSetting",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "VisualEffectFrontIsFromCaster",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ManipulateVictimHealthPointAttackPointMaxMultiplier",
+    "type": "double",
+    "value": "1.6"
+  },
+  {
+    "id": "BlockAttackSkillOnCharacterWaitState",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "FateDuelSummonLeadMargin",
+    "type": "double",
+    "value": "5"
+  }
+]
