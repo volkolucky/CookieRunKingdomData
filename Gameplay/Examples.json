@@ -1,0 +1,398 @@
+{
+  "ActionRpgActions": [
+    {
+      "action_data_id": 2019621439,
+      "action_name": {
+        "no_tstring": {}
+      },
+      "action_rpg_action_type": 2,
+      "action_rpg_action_type__enum": "BasicAttack",
+      "attack_range": 1.0,
+      "action_rpg_action_cool_time_type": 2,
+      "action_rpg_action_cool_time_type__enum": "AttackSpeed",
+      "animation_key": "skill1",
+      "is_attack_speed_apply": true,
+      "attack_action_id": {
+        "int": 1290972472
+      },
+      "charging_action_data_id": {
+        "no_int": {}
+      },
+      "next_action_data_id": {
+        "no_int": {}
+      }
+    }
+  ],
+  "ActionRpgActionResults": [
+    {
+      "attack_action_id": 1290972472,
+      "action_rpg_target_filter_type": 2,
+      "action_rpg_target_filter_type__enum": "Enemy",
+      "action_rpg_detect_result_type": 1,
+      "action_rpg_detect_result_type__enum": "Damage",
+      "detect_result_value1": 100,
+      "hit_effect_resource_key": "fx_action_rpg_hit_001",
+      "action_rpg_hit_effect_type": 1,
+      "action_rpg_hit_effect_type__enum": "Always"
+    }
+  ],
+  "Skills": [
+    {
+      "split_binary_group_id": 1250179825,
+      "id": 512540301,
+      "name": {
+        "no_tstring": {}
+      },
+      "skill_class_type": 172,
+      "skill_class_type__enum": "Attack_Melee",
+      "desc": {
+        "no_tstring": {}
+      },
+      "projectile_offset": {},
+      "projectile_random_offset": {},
+      "activate_type": 4,
+      "activate_type__enum": "SkillRelated",
+      "find_target_radius": 5.0,
+      "target_priority_type": 6,
+      "target_priority_type__enum": "OnlyCookieShape",
+      "target_type": 1,
+      "target_type__enum": "NearestCharacters",
+      "target_parameter": 1.0,
+      "start_duration": 0.667,
+      "close_duration": 1.667,
+      "time_scale": 1.0,
+      "magic_stat_type1": 200001,
+      "magic_stat_type1__enum": "Skill_AttackPointRate",
+      "value1": [
+        0.5
+      ],
+      "cookie_id": 1330722,
+      "cookie_id__ref": {
+        "table": "CharacterLists",
+        "key": "char_id",
+        "id": 1330722,
+        "rows": 1,
+        "name_en": "Choco Chip Yeti",
+        "resource_key": "m11306"
+      },
+      "parent_skill_id": 5125403,
+      "sight_radius": 5.0,
+      "range_offset": {},
+      "offset": {},
+      "search_condition_type": 52,
+      "search_condition_type__enum": "OnAttack_Parent_Skill"
+    },
+    {
+      "split_binary_group_id": 1250179825,
+      "id": 512540302,
+      "name": {
+        "no_tstring": {}
+      },
+      "skill_class_type": 172,
+      "skill_class_type__enum": "Attack_Melee",
+      "desc": {
+        "no_tstring": {}
+      },
+      "projectile_offset": {},
+      "projectile_random_offset": {},
+      "activate_type": 4,
+      "activate_type__enum": "SkillRelated",
+      "find_target_radius": 5.0,
+      "target_priority_type": 3,
+      "target_priority_type__enum": "OnlySummoned",
+      "target_type": 1,
+      "target_type__enum": "NearestCharacters",
+      "target_parameter": 1.0,
+      "start_duration": 0.667,
+      "close_duration": 1.667,
+      "time_scale": 1.0,
+      "magic_stat_type1": 200001,
+      "magic_stat_type1__enum": "Skill_AttackPointRate",
+      "value1": [
+        0.0
+      ],
+      "magic_stat_type2": 200035,
+      "magic_stat_type2__enum": "Skill_AddDamage_MaxHealthPointRate",
+      "value2": [
+        1.0
+      ],
+      "magic_stat_type3": 200043,
+      "magic_stat_type3__enum": "Skill_FixedDamage",
+      "magic_stat_type4": 200044,
+      "magic_stat_type4__enum": "Skill_NoneCritical",
+      "cookie_id": 1330722,
+      "cookie_id__ref": {
+        "table": "CharacterLists",
+        "key": "char_id",
+        "id": 1330722,
+        "rows": 1,
+        "name_en": "Choco Chip Yeti",
+        "resource_key": "m11306"
+      },
+      "parent_skill_id": 5125403,
+      "sight_radius": 5.0,
+      "range_offset": {},
+      "offset": {},
+      "search_condition_type": 52,
+      "search_condition_type__enum": "OnAttack_Parent_Skill"
+    },
+    {
+      "split_binary_group_id": 1250179825,
+      "id": 30527201,
+      "name": {
+        "no_tstring": {}
+      },
+      "skill_class_type": 172,
+      "skill_class_type__enum": "Attack_Melee",
+      "desc": {
+        "no_tstring": {}
+      },
+      "data_index": 2,
+      "priority": 2,
+      "projectile_offset": {},
+      "projectile_random_offset": {},
+      "activate_type": 4,
+      "activate_type__enum": "SkillRelated",
+      "find_target_radius": 9.0,
+      "target_priority_type": 1,
+      "target_priority_type__enum": "ExcludeSummoned",
+      "target_type": 1,
+      "target_type__enum": "NearestCharacters",
+      "target_parameter": 99.0,
+      "start_duration": 0.748,
+      "run_duration": 1.497,
+      "close_duration": 0.336,
+      "time_scale": 1.0,
+      "magic_stat_type1": 200001,
+      "magic_stat_type1__enum": "Skill_AttackPointRate",
+      "value1": [
+        0.5
+      ],
+      "magic_stat_type2": 200014,
+      "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+      "value2": [
+        3.0,
+        0.4
+      ],
+      "magic_stat_type3": 200009,
+      "magic_stat_type3__enum": "Skill_Stun",
+      "value3": [
+        1.0,
+        1.0
+      ],
+      "cookie_id": 1330527,
+      "cookie_id__ref": {
+        "table": "CharacterLists",
+        "key": "char_id",
+        "id": 1330527,
+        "rows": 1,
+        "name_en": "Jelly Wyrm",
+        "resource_key": "m10129"
+      },
+      "parent_skill_id": 305272,
+      "range_offset": {},
+      "offset": {},
+      "search_condition_type": 54,
+      "search_condition_type__enum": "OnPlay_Parent_Skill"
+    },
+    {
+      "split_binary_group_id": 1755346663,
+      "id": 3009,
+      "name": {
+        "no_tstring": {}
+      },
+      "skill_class_type": 338,
+      "skill_class_type__enum": "Treasure_PinCushion",
+      "skill_class_parameter": [
+        9999.0,
+        0.3
+      ],
+      "desc": {
+        "no_tstring": {}
+      },
+      "battle_description_id": 3009,
+      "battle_description_id__ref": {
+        "table": "BattleDescriptions",
+        "key": "id",
+        "id": 3009,
+        "rows": 1
+      },
+      "projectile_offset": {},
+      "projectile_random_offset": {},
+      "activate_type": 10,
+      "activate_type__enum": "Treasure",
+      "target_priority_type": 4,
+      "target_priority_type__enum": "OnlySummonedWithAbility",
+      "range_offset": {},
+      "offset": {}
+    },
+    {
+      "split_binary_group_id": 1946031656,
+      "id": 101600206,
+      "name": {
+        "no_tstring": {}
+      },
+      "skill_class_type": 172,
+      "skill_class_type__enum": "Attack_Melee",
+      "desc": {
+        "no_tstring": {}
+      },
+      "data_index": 2,
+      "priority": 2,
+      "projectile_offset": {},
+      "projectile_random_offset": {},
+      "activate_type": 4,
+      "activate_type__enum": "SkillRelated",
+      "attack_stiff_point": 1,
+      "target_priority_type": 5,
+      "target_priority_type__enum": "ExcludeCookieShape",
+      "time_scale": 1.0,
+      "magic_stat_type1": 200001,
+      "magic_stat_type1__enum": "Skill_AttackPointRate",
+      "value1": [
+        3.78
+      ],
+      "magic_stat_type2": 201005,
+      "magic_stat_type2__enum": "Skill_Element_Water",
+      "cookie_id": 2005175968,
+      "cookie_id__ref": {
+        "table": "CharacterLists",
+        "key": "char_id",
+        "id": 2005175968,
+        "rows": 1,
+        "name_en": "Sorbet Shark Cookie",
+        "resource_key": "cookie0160"
+      },
+      "parent_skill_id": 101600204,
+      "animation_name": "skill2",
+      "time_keys": [
+        0.0
+      ],
+      "delays": [
+        0.0
+      ],
+      "sight_radius": 12.0,
+      "damage_weight": 1.0,
+      "range_offset": {},
+      "offset": {},
+      "search_condition_type": 52,
+      "search_condition_type__enum": "OnAttack_Parent_Skill",
+      "search_condition_values": [
+        0.0
+      ],
+      "skill_hit_sound_event_path": "event:/se/battle/pc/cookie0160/skill_hit"
+    }
+  ],
+  "ContentsUnlocks": [
+    {
+      "contents_id": 1809027712,
+      "unlock_requirement_types": [
+        25
+      ],
+      "unlock_requirement_types__enum": [
+        "Kingdom_Level"
+      ],
+      "unlock_requirement_values": [
+        {
+          "values": [
+            {
+              "int": 1
+            }
+          ]
+        }
+      ],
+      "is_hide_type": true,
+      "open_content_descriptions": {
+        "no_tstring": {}
+      },
+      "unlock_requirement_description": {
+        "no_tstring": {}
+      },
+      "shortcut_id": {
+        "no_int": {}
+      },
+      "shortcut_value": {
+        "no_int": {}
+      },
+      "version": 1,
+      "version_start_date": {
+        "no_date_time": {}
+      },
+      "version_end_date": {
+        "no_date_time": {}
+      }
+    },
+    {
+      "contents_id": 1516838674,
+      "jumping_ids": [
+        1184709121,
+        1696071008
+      ],
+      "contents_type": "SocialRaid",
+      "unlock_requirement_types": [
+        25
+      ],
+      "unlock_requirement_types__enum": [
+        "Kingdom_Level"
+      ],
+      "unlock_requirement_values": [
+        {
+          "values": [
+            {
+              "int": 20
+            }
+          ]
+        }
+      ],
+      "is_hide_type": true,
+      "open_content_descriptions": {
+        "tstring": {
+          "key": "ContentsUnlock.OpenContentDescriptions.1516838674"
+        }
+      },
+      "open_content_descriptions__en": "A Co-op Raid has appeared!",
+      "content_resource_keys": "unlock_social_raid_season2",
+      "unlock_requirement_description": {
+        "tstring": {
+          "key": "ContentsUnlock.UnlockRequirementDescription.1516838674"
+        }
+      },
+      "unlock_requirement_description__en": "Reach Kingdom Lv.20 to unlock!",
+      "show_unlock_fx_already_cleared_requirement": true,
+      "is_show_unlock_popup": true,
+      "unlock_popup_resource_key": "contents_unlock_popup",
+      "shortcut_id": {
+        "no_int": {}
+      },
+      "shortcut_value": {
+        "no_int": {}
+      },
+      "version": 3,
+      "version_start_date": {
+        "date_time": {
+          "millis_since_unix_epoch": "1791333000000"
+        }
+      },
+      "version_end_date": {
+        "date_time": {
+          "millis_since_unix_epoch": "1792529999000"
+        }
+      }
+    }
+  ],
+  "BattleAbilityAttributes": [
+    {
+      "target_key": "ImmuneToDebuff",
+      "icon": "ca_buff_immunity",
+      "name": "ImmuneToDebuff",
+      "text": "ImmuneToDebuff",
+      "text_color_code": "#E2FDFF",
+      "text_move_type": 1,
+      "text_move_type__enum": "Rise",
+      "ability_icon_cell_type": 1,
+      "ability_icon_cell_type__enum": "Normal",
+      "ability_icon_location_type": 1,
+      "ability_icon_location_type__enum": "StatusBlock"
+    }
+  ]
+}
