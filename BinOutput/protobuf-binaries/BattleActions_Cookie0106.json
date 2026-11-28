@@ -1,0 +1,723 @@
+[
+  {
+    "id": "Cookie0106Skill02Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0106/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0106/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0106/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0106/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.4787",
+    "value2": "0.4103"
+  },
+  {
+    "id": "Cookie0106Skill03Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0106/skill3_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0106/skill3_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0106/skill3_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0106/skill3_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.8371",
+    "value2": "2.2963"
+  },
+  {
+    "id": "Cookie0106CheckDecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"DecreaseDefencePoint\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0106AttackIfVictimDefenceDecreasePoint\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "DecreaseDefencePoint",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0106AttackIfVictimDefenceDecreasePoint"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106AttackIfVictimDefenceDecreasePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0106/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0106/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0106/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0106/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.4742",
+    "value2": "0.9484"
+  },
+  {
+    "id": "Cookie0106DecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.4",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0106IncreaseDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"IncreaseDebuff\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "IncreaseDebuff",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0106TryDonut",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"}},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0106CheckDonutPolymorph\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              }
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0106CheckDonutPolymorph"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106CheckDonutPolymorph",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0106Donut1\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0106Donut2\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0106Donut3\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0106Donut1Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0106Donut2Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0106Donut3Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"VolumeRadius\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0106RandomDonutBig\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0106RandomDonut\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0106Donut1",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0106Donut2",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0106Donut3",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0106Donut1Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0106Donut2Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0106Donut3Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "VolumeRadius",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0106RandomDonutBig"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0106RandomDonut"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "0.6"
+  },
+  {
+    "id": "Cookie0106RandomDonut",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1],\"stringValues\":[\"Cookie0106Donut1\",\"Cookie0106Donut2\",\"Cookie0106Donut3\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Cookie0106Donut1",
+            "Cookie0106Donut2",
+            "Cookie0106Donut3"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106RandomDonutBig",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1],\"stringValues\":[\"Cookie0106Donut1Big\",\"Cookie0106Donut2Big\",\"Cookie0106Donut3Big\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Cookie0106Donut1Big",
+            "Cookie0106Donut2Big",
+            "Cookie0106Donut3Big"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106Donut1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0106TryDonutCount\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":1010601,\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0106TryDonutCount"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": 1010601,
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "101060301"
+  },
+  {
+    "id": "Cookie0106Donut2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0106TryDonutCount\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":1010601,\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0106TryDonutCount"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": 1010601,
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "101060302"
+  },
+  {
+    "id": "Cookie0106Donut3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0106TryDonutCount\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":1010601,\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0106TryDonutCount"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": 1010601,
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "101060303"
+  },
+  {
+    "id": "Cookie0106Donut1Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0106TryDonutCount\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":1010601,\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0106TryDonutCount"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": 1010601,
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "101060401"
+  },
+  {
+    "id": "Cookie0106Donut2Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0106TryDonutCount\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":1010601,\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0106TryDonutCount"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": 1010601,
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "101060402"
+  },
+  {
+    "id": "Cookie0106Donut3Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0106TryDonutCount\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":1010601,\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0106TryDonutCount"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": 1010601,
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "101060403"
+  },
+  {
+    "id": "Cookie0106TryDonutCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckDead\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0106ResetDonutCount\"]},{\"condition\":{\"actionId\":\"Cookie0106DonutCount\",\"isEqualsCaster\":true,\"tag\":\"DonutCount\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0106ResetDonutCount\",\"Cookie0106ReserveSkill3\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0106DonutCount\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckDead"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0106ResetDonutCount"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0106DonutCount",
+                "isEqualsCaster": true,
+                "tag": "DonutCount",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0106ResetDonutCount",
+                "Cookie0106ReserveSkill3"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0106DonutCount"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "9"
+  },
+  {
+    "id": "Cookie0106DonutCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":-1,\"isRemoveOnDie\":true,\"maxStack\":\"$Value1\",\"tag\":\"DonutCount\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": -1,
+              "isRemoveOnDie": true,
+              "maxStack": "$Value1",
+              "tag": "DonutCount",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "Cookie0106ResetDonutCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0106DonutCount.DonutCount\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0106DonutCount.DonutCount",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106ReserveSkill3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1010603,\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1010603,
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106Invincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"9998\",\"immediate\":true,\"maxStack\":1,\"tag\":\"Invincible\",\"type\":\"Invincible\",\"useEffect\":true}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "9998",
+              "immediate": true,
+              "maxStack": 1,
+              "tag": "Invincible",
+              "type": "Invincible",
+              "useEffect": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0106RemoveInvincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0106Invincible.Invincible\",\"targetType\":\"Caster\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0106Invincible.Invincible",
+          "targetType": "Caster",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  }
+]

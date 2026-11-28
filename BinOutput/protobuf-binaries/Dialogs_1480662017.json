@@ -1,0 +1,951 @@
+[
+  {
+    "dialog_id": 1969727207,
+    "order": 1,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1969727207"
+      }
+    },
+    "random_touch_dialog__en": "For Her Highness!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/default/default_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1969727207"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "I am here to protect\nHer Highness!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0009/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1969727207"
+      }
+    },
+    "random_loading_dialog__en": "Gah... Where\\'d \nshe go?!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1969727207"
+      }
+    },
+    "random_battle_dialog__en": "Back off!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0009/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1969727207"
+      }
+    },
+    "upgrade_dialog__en": "My efforts have\nbeen recognized!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1969727207"
+      }
+    },
+    "random_levelup_dialog__en": "Did my armor get...\nheavier?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1969727207"
+      }
+    },
+    "random_victory_dialog__en": "Once more, I have\nkept the princess safe!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0009/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1969727207"
+      }
+    },
+    "random_lose_dialog__en": "Oh, the shame...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0009/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0009/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0009/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0009/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0009/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1969727207"
+      }
+    },
+    "castle_king_assign_dialog__en": "I\\'m the King?! But then who will protect the princess?!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1969727207"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "As your Retainer, I swear to protect both King and Princess!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1969727207"
+      }
+    },
+    "castle_touch_dialog__en": "Um... Have you seen Her Highness in the banquet hall, perchance?!"
+  },
+  {
+    "dialog_id": 1629576343,
+    "order": 2,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1629576343"
+      }
+    },
+    "random_touch_dialog__en": "Salutations!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1629576343"
+      }
+    },
+    "random_loading_dialog__en": "Time to go\non a quest!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1629576343"
+      }
+    },
+    "random_battle_dialog__en": "To arms!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0009/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1629576343"
+      }
+    },
+    "upgrade_dialog__en": "Call me if you\nsee a dragon!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1629576343"
+      }
+    },
+    "random_levelup_dialog__en": "I will continue to\nprotect the princess...!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1629576343"
+      }
+    },
+    "random_victory_dialog__en": "As expected!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0009/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1629576343"
+      }
+    },
+    "random_lose_dialog__en": "How could\nI have lost...?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0009/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1629576343"
+      }
+    },
+    "castle_touch_dialog__en": "Castle gates secure! All clear!"
+  },
+  {
+    "dialog_id": 1885195343,
+    "order": 3,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1885195343"
+      }
+    },
+    "random_touch_dialog__en": "You wish to spar?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1885195343"
+      }
+    },
+    "random_loading_dialog__en": "I will find \nthe Princess!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1885195343"
+      }
+    },
+    "random_battle_dialog__en": "Taste my steel!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0009/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1885195343"
+      }
+    },
+    "upgrade_dialog__en": "I will master my\nskills with the sword!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1885195343"
+      }
+    },
+    "random_levelup_dialog__en": "I must hone my\nswordsmanship!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1885195343"
+      }
+    },
+    "random_victory_dialog__en": "Uh...\nDid Her Highness\nsee me...?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0009/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1885195343"
+      }
+    },
+    "random_lose_dialog__en": "This is\nembarrassing...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0009/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1885195343"
+      }
+    },
+    "castle_touch_dialog__en": "Checked beneath the throne, too! Still all clear!"
+  },
+  {
+    "dialog_id": 2119991701,
+    "order": 4,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2119991701"
+      }
+    },
+    "random_touch_dialog__en": "This Kingdom is\nunder my guard!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2119991701"
+      }
+    },
+    "random_loading_dialog__en": "I must become\nstronger!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2119991701"
+      }
+    },
+    "random_battle_dialog__en": "On your guard!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0009/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2119991701"
+      }
+    },
+    "upgrade_dialog__en": "For honor!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2119991701"
+      }
+    },
+    "random_levelup_dialog__en": "I am not yet satisfied\nwith my training!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1627964234,
+    "order": 5,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1627964234"
+      }
+    },
+    "random_touch_dialog__en": "Do not underestimate\nmy sword.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1627964234"
+      }
+    },
+    "random_loading_dialog__en": "Have I told you about\nthe dragon\\'s tail...?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1627964234"
+      }
+    },
+    "random_battle_dialog__en": "I have no fear!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0009/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1627964234"
+      }
+    },
+    "upgrade_dialog__en": "I must not fail\nthe princess!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1627964234"
+      }
+    },
+    "random_levelup_dialog__en": "Is Her Highness safe?!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1215174202,
+    "order": 6,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1215174202"
+      }
+    },
+    "random_touch_dialog__en": "Where\\'s Her Highness?!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1215174202"
+      }
+    },
+    "random_loading_dialog__en": "My duty is to protect\nthe princess!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1215174202"
+      }
+    },
+    "upgrade_dialog__en": "Have I told you \nabout the dragon\\'s tail?!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1215174202"
+      }
+    },
+    "random_levelup_dialog__en": "I am the only warrior who\ncan defeat the dragon!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1829822557,
+    "order": 7,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1829822557"
+      }
+    },
+    "random_touch_dialog__en": "GAH! \nThought you\nwere a dragon...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1829822557"
+      }
+    },
+    "random_loading_dialog__en": "I fear nothing!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1829822557"
+      }
+    },
+    "upgrade_dialog__en": "I will master my\nskills with the sword!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1829822557"
+      }
+    },
+    "random_levelup_dialog__en": "I will become\nstronger!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1670045053,
+    "order": 8,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1670045053"
+      }
+    },
+    "random_touch_dialog__en": "Good day!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1670045053"
+      }
+    },
+    "random_loading_dialog__en": "This sword\nfears no enemy!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1670045053"
+      }
+    },
+    "upgrade_dialog__en": "For honor!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1670045053"
+      }
+    },
+    "random_levelup_dialog__en": "My blade will cut\nthrough anything!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0009/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2105071313,
+    "order": 9,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2105071313"
+      }
+    },
+    "random_touch_dialog__en": "Stay vigilant.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2105071313"
+      }
+    },
+    "random_loading_dialog__en": "Don\\'t stand\nin my way!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2105071313"
+      }
+    },
+    "upgrade_dialog__en": "I must not fail\nthe princess!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1787129651,
+    "order": 10,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1787129651"
+      }
+    },
+    "random_touch_dialog__en": "GAH!\nYou again!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1787129651"
+      }
+    },
+    "random_loading_dialog__en": "The dragon will\ntremble in fear!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0009/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1787129651"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m coming for\nyou, dragon!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0009/upgrade/upgrade_15",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1356349653,
+    "order": 11,
+    "cookie_id": 2133222060,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2133222060,
+      "rows": 1,
+      "name_en": "Knight Cookie",
+      "resource_key": "cookie0009"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1356349653"
+      }
+    },
+    "random_touch_dialog__en": "Um... Have you seen\nHer Highness, perchance?!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0009/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

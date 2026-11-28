@@ -1,0 +1,907 @@
+[
+  {
+    "id": "Cookie0618Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"from\":\"Enemy\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0618TryAddEnhancedDrizzleAttackMark\"],\"tag\":\"CheckDrizzleMark\",\"type\":\"HealthPointRate\",\"value1\":\"$Value1\"},{\"duration\":9999,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0618RemoveReservedSkillEnhancedDrizzleAttack\",\"Cookie0618CheckReserveEhancedDrizzleAttack\"],\"tag\":\"Update\",\"type\":\"Tick\",\"updateCondition\":\"TimerOn\",\"value1\":\"$Value2\"},{\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0618RemoveReservedSkillEnhancedDrizzleAttack\"],\"tag\":\"OnDie\",\"type\":\"Die\"},{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0618CheckGroup\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "from": "Enemy",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0618TryAddEnhancedDrizzleAttackMark"
+              ],
+              "tag": "CheckDrizzleMark",
+              "type": "HealthPointRate",
+              "value1": "$Value1"
+            },
+            {
+              "duration": 9999,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0618RemoveReservedSkillEnhancedDrizzleAttack",
+                "Cookie0618CheckReserveEhancedDrizzleAttack"
+              ],
+              "tag": "Update",
+              "type": "Tick",
+              "updateCondition": "TimerOn",
+              "value1": "$Value2"
+            },
+            {
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0618RemoveReservedSkillEnhancedDrizzleAttack"
+              ],
+              "tag": "OnDie",
+              "type": "Die"
+            },
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0618CheckGroup"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.35",
+    "value2": "0.0625"
+  },
+  {
+    "id": "Cookie0618CheckGroup",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0618GroupBuffToMe\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0618GroupBuffToMe"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1238219308"
+  },
+  {
+    "id": "Cookie0618GroupBuffToMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15",
+    "value2": "0.1"
+  },
+  {
+    "id": "Cookie0618CheckGroup2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Caster\",\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0618RemoveBuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Caster",
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0618RemoveBuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1238219308"
+  },
+  {
+    "id": "Cookie0618RemoveBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"hideIcon\":true,\"immediate\":true,\"type\":\"RemoveBuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "hideIcon": true,
+              "immediate": true,
+              "type": "RemoveBuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618SavePosition",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0618SavePosition\",\"targetType\":\"Target\",\"type\":\"SavePosition\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0618SavePosition",
+          "targetType": "Target",
+          "type": "SavePosition"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618RestorePosition",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0618SavePosition\",\"targetType\":\"Target\",\"type\":\"RestorePosition\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0618SavePosition",
+          "targetType": "Target",
+          "type": "RestorePosition"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618FindSkill2Target",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"conditionType\":\"Character_Farthest\",\"conditionValues\":[99],\"limitType\":\"Value\",\"limitValue\":\"1\",\"rangeSize\":[\"$Value1\"],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0618ShadowDebuff.Mark\",\"targetCounterType\":\"Ability\"},{\"conditionType\":\"Character_Farthest\",\"conditionValues\":[99],\"limitType\":\"Value\",\"limitValue\":\"1\",\"rangeSize\":[\"$Value1\"],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0618ShadowDebuffToOther.Mark\",\"targetCounterType\":\"Ability\"},{\"conditionType\":\"Character_Farthest\",\"conditionValues\":[1],\"priorityType\":\"CookieShapeFirst\",\"rangeSize\":[\"$Value1\"],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"subSkill\":[{\"skillId\":\"$Value2\",\"skillLevel\":-1}],\"targetType\":\"Origin\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "conditionType": "Character_Farthest",
+              "conditionValues": [
+                99
+              ],
+              "limitType": "Value",
+              "limitValue": "1",
+              "rangeSize": [
+                "$Value1"
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0618ShadowDebuff.Mark",
+              "targetCounterType": "Ability"
+            },
+            {
+              "conditionType": "Character_Farthest",
+              "conditionValues": [
+                99
+              ],
+              "limitType": "Value",
+              "limitValue": "1",
+              "rangeSize": [
+                "$Value1"
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0618ShadowDebuffToOther.Mark",
+              "targetCounterType": "Ability"
+            },
+            {
+              "conditionType": "Character_Farthest",
+              "conditionValues": [
+                1
+              ],
+              "priorityType": "CookieShapeFirst",
+              "rangeSize": [
+                "$Value1"
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "subSkill": [
+            {
+              "skillId": "$Value2",
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Origin",
+          "type": "PlaySubSkill"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "106180202"
+  },
+  {
+    "id": "Cookie0618CheckReserveEhancedDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"limitType\":\"Value\",\"limitValue\":\"1\",\"rangeSize\":[\"$Value1\"],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0618EnhancedDrizzleAttackMark.Mark\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"Cookie0618ReserveSkillEnhancedDrizzleAttack\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "limitType": "Value",
+              "limitValue": "1",
+              "rangeSize": [
+                "$Value1"
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0618EnhancedDrizzleAttackMark.Mark",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "Cookie0618ReserveSkillEnhancedDrizzleAttack",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "Cookie0618ReserveSkillEnhancedDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1061803,\"targetType\":\"Target\",\"type\":\"ReserveSkillToCasterWithTargets\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1061803,
+          "targetType": "Target",
+          "type": "ReserveSkillToCasterWithTargets"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618RemoveReservedSkillEnhancedDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"id\":1061803,\"targetType\":\"Target\",\"type\":\"RemoveReservedSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "id": 1061803,
+          "targetType": "Target",
+          "type": "RemoveReservedSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618ShadowDebuffSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0618ShadowDebuff\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0618ShadowDebuffToOther\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0618ShadowDebuff"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0618ShadowDebuffToOther"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618ShadowDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Mark\",\"visualEffectId\":106180202},\"group\":[{\"ability\":[{\"tag\":\"DecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"},{\"tag\":\"EnhanceDamage\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"},{\"tag\":\"DecreaseRecovery\",\"type\":\"DecreaseRecovery\",\"value1\":\"$Value5\"}],\"trigger\":[{\"category\":\"Debuff\",\"from\":\"Me\",\"invokeCaster\":\"Origin\",\"invokeTarget\":\"Victim\",\"isApplyAbilityRate\":true,\"nextActionId\":[\"Cookie0618TransitionShadowDebuff\",\"Cookie0618CheckDecreaseCooltime\"],\"resetOnStack\":true,\"tag\":\"Die\",\"type\":\"Die\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": "$Value2",
+                "resetOnStack": true,
+                "tag": "Mark",
+                "visualEffectId": 106180202
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "DecreaseDefencePoint",
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "tag": "EnhanceDamage",
+                      "type": "EnhanceDamage",
+                      "value1": "$Value4"
+                    },
+                    {
+                      "tag": "DecreaseRecovery",
+                      "type": "DecreaseRecovery",
+                      "value1": "$Value5"
+                    }
+                  ],
+                  "trigger": [
+                    {
+                      "category": "Debuff",
+                      "from": "Me",
+                      "invokeCaster": "Origin",
+                      "invokeTarget": "Victim",
+                      "isApplyAbilityRate": true,
+                      "nextActionId": [
+                        "Cookie0618TransitionShadowDebuff",
+                        "Cookie0618CheckDecreaseCooltime"
+                      ],
+                      "resetOnStack": true,
+                      "tag": "Die",
+                      "type": "Die"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.5",
+    "value4": "0.4",
+    "value5": "0.6"
+  },
+  {
+    "id": "Cookie0618ShadowDebuffToOther",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Mark\",\"visualEffectId\":106180202},\"group\":[{\"ability\":[{\"tag\":\"DecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"},{\"tag\":\"EnhanceDamage\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"},{\"tag\":\"DecreaseRecovery\",\"type\":\"DecreaseRecovery\",\"value1\":\"$Value5\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": "$Value2",
+                "resetOnStack": true,
+                "tag": "Mark",
+                "visualEffectId": 106180202
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "DecreaseDefencePoint",
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "tag": "EnhanceDamage",
+                      "type": "EnhanceDamage",
+                      "value1": "$Value4"
+                    },
+                    {
+                      "tag": "DecreaseRecovery",
+                      "type": "DecreaseRecovery",
+                      "value1": "$Value5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.1",
+    "value4": "0.05",
+    "value5": "0.1"
+  },
+  {
+    "id": "Cookie0618TransitionShadowDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"scopeType\":\"FriendsCookie\"}],\"stringValue\":\"Cookie0618ShadowDebuff\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "scopeType": "FriendsCookie"
+            }
+          ],
+          "stringValue": "Cookie0618ShadowDebuff",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618CheckDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0618DecreaseCooltime\",\"isNot\":true,\"tag\":\"Mark\",\"type\":\"Trigger\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Origin\",\"invokeTarget\":\"Origin\",\"nextActionId\":[\"Cookie0618DecreaseCooltime\"]}],\"targetType\":\"Origin\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0618DecreaseCooltime",
+                "isNot": true,
+                "tag": "Mark",
+                "type": "Trigger",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Origin",
+              "invokeTarget": "Origin",
+              "nextActionId": [
+                "Cookie0618DecreaseCooltime"
+              ]
+            }
+          ],
+          "targetType": "Origin",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0618DecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"isRemoveOnDie\":false,\"maxStack\":-1,\"tag\":\"Mark\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"DecreaseActiveSkillCooltime\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "isRemoveOnDie": false,
+              "maxStack": -1,
+              "tag": "Mark",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "targetType": "Target",
+          "type": "DecreaseActiveSkillCooltime",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "Cookie0618CheckDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0618ShadowDebuff\",\"tag\":\"Mark\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0618ForceSkillDrizzleAttack\"]},{\"condition\":{\"actionId\":\"Cookie0618ShadowDebuffToOther\",\"tag\":\"Mark\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0618ForceSkillDrizzleAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0618ShadowDebuff",
+                "tag": "Mark",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0618ForceSkillDrizzleAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0618ShadowDebuffToOther",
+                "tag": "Mark",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0618ForceSkillDrizzleAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618ForceSkillDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1061804,\"targetType\":\"Target\",\"type\":\"ForceSkillToCasterWithTargets\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1061804,
+          "targetType": "Target",
+          "type": "ForceSkillToCasterWithTargets"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618InvokeEnhancedDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"stringValues\":[\"Cookie0618EnhancedDrizzleAttackDoneMark\",\"Cookie0618ForceSkillEnhancedDrizzleAttack\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "stringValues": [
+            "Cookie0618EnhancedDrizzleAttackDoneMark",
+            "Cookie0618ForceSkillEnhancedDrizzleAttack"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618CheckEnhancedDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"limitType\":\"Value\",\"limitValue\":\"1\",\"rangeSize\":[\"$Value1\"],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0618EnhancedDrizzleAttackMark.Mark\",\"targetCounterType\":\"Trigger\"}],\"stringValues\":[\"Cookie0618EnhancedDrizzleAttackDoneMark\",\"Cookie0618ForceSkillEnhancedDrizzleAttack\"],\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "limitType": "Value",
+              "limitValue": "1",
+              "rangeSize": [
+                "$Value1"
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0618EnhancedDrizzleAttackMark.Mark",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValues": [
+            "Cookie0618EnhancedDrizzleAttackDoneMark",
+            "Cookie0618ForceSkillEnhancedDrizzleAttack"
+          ],
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "Cookie0618ForceSkillEnhancedDrizzleAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1061805,\"targetType\":\"Target\",\"type\":\"ForceSkillToCasterWithTargets\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1061805,
+          "targetType": "Target",
+          "type": "ForceSkillToCasterWithTargets"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618TryAddEnhancedDrizzleAttackMark",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0618EnhancedDrizzleAttackDoneMark\",\"tag\":\"Mark\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0618EnhancedDrizzleAttackMark\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0618EnhancedDrizzleAttackDoneMark",
+                "tag": "Mark",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0618EnhancedDrizzleAttackMark"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618EnhancedDrizzleAttackMark",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isRemoveOnDie\":true,\"tag\":\"Mark\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isRemoveOnDie": true,
+              "tag": "Mark",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618EnhancedDrizzleAttackDoneMark",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0618EnhancedDrizzleAttackMark.Mark\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"isRemoveOnDie\":false,\"tag\":\"Mark\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0618EnhancedDrizzleAttackMark.Mark",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "isRemoveOnDie": false,
+              "tag": "Mark",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0618AttackByHealthPointMax1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRateToCookie\":\"$Value1\",\"attackPointRateToNoneCookie\":0,\"damageType\":\"FixedDamage\",\"isApplyAbilityRate\":true,\"type\":\"VictimHealthPointMax\",\"useCritical\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRateToCookie": "$Value1",
+              "attackPointRateToNoneCookie": 0,
+              "damageType": "FixedDamage",
+              "isApplyAbilityRate": true,
+              "type": "VictimHealthPointMax",
+              "useCritical": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.03"
+  },
+  {
+    "id": "Cookie0618AttackByHealthPointMax2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRateToCookie\":\"$Value1\",\"attackPointRateToNoneCookie\":0,\"damageType\":\"FixedDamage\",\"isApplyAbilityRate\":true,\"type\":\"VictimHealthPointMax\",\"useCritical\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRateToCookie": "$Value1",
+              "attackPointRateToNoneCookie": 0,
+              "damageType": "FixedDamage",
+              "isApplyAbilityRate": true,
+              "type": "VictimHealthPointMax",
+              "useCritical": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "Cookie0618EncroachmentOfDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"EncroachmentOfDarkness\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "EncroachmentOfDarkness",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05",
+    "value2": "0.05",
+    "value3": "8",
+    "value4": "3"
+  }
+]

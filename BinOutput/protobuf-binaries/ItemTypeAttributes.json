@@ -1,0 +1,3861 @@
+[
+  {
+    "type": 11,
+    "type__enum": "EventItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.EventItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "이벤트 아이템",
+    "item_category1": "이벤트",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 9,
+    "type__enum": "SummonCoupon",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SummonCoupon"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 1,
+    "stack_quantity": {
+      "int": 99999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "뽑기권",
+    "item_category1": "소모성",
+    "item_category2": "성장"
+  },
+  {
+    "type": 31,
+    "type__enum": "Frame",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Frame"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 3,
+    "stack_quantity": {
+      "int": 1
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "액자",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 25,
+    "type__enum": "ToppingPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ToppingPiece"
+      }
+    },
+    "name__en": "Topping Pieces",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.ToppingPiece"
+      }
+    },
+    "description__en": "A Topping Piece like this one is needed to upgrade your Toppings.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 11,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑 조각",
+    "item_category1": "소모성",
+    "item_category2": "성장"
+  },
+  {
+    "type": 13,
+    "type__enum": "ExpPotion",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ExpPotion"
+      }
+    },
+    "name__en": "EXP Star Jellies",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.ExpPotion"
+      }
+    },
+    "description__en": "Mysterious Star Jellies created from time and experience. Gives Cookies EXP when they eat them.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 12,
+    "stack_quantity": {
+      "int": 99999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "쿠키 경험치 포션",
+    "item_category1": "소모성",
+    "item_category2": "성장",
+    "item_category3": "가중치"
+  },
+  {
+    "type": 30,
+    "type__enum": "GuildExpPotion",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GuildExpPotion"
+      }
+    },
+    "name__en": "Flame of Unity",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.GuildExpPotion"
+      }
+    },
+    "description__en": "The Beacon\\'s flame was divided among the Cookies who stood together to defend the Kingdom. Donate it to your Guild for Guild EXP.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 13,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "길드 경험치 포션",
+    "item_category1": "소모성",
+    "item_category2": "길드",
+    "item_category3": "가중치"
+  },
+  {
+    "type": 21,
+    "type__enum": "Powder",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Powder"
+      }
+    },
+    "name__en": "Skill Powder",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Powder"
+      }
+    },
+    "description__en": "Powder that can upgrade a Cookie\\'s skill.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 14,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "스킬 파우더",
+    "item_category1": "소모성",
+    "item_category2": "성장"
+  },
+  {
+    "type": 15,
+    "type__enum": "TimeReducer",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.TimeReducer"
+      }
+    },
+    "name__en": "Speed-ups",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.TimeReducer"
+      }
+    },
+    "description__en": "You won\\'t need to wait with this nifty item.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 16,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "가속권",
+    "item_category1": "소모성",
+    "item_category2": "왕국",
+    "item_category3": "가중치"
+  },
+  {
+    "type": 32,
+    "type__enum": "CakeTowerPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CakeTowerPiece"
+      }
+    },
+    "name__en": "Chaos Cake Piece",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.CakeTowerPiece"
+      }
+    },
+    "description__en": "A piece of the Chaos Cake baked on the Night of the Witches. Despite the passage of time, this ominous piece looks as good as freshly baked and cut. Collect Chaos Cake Pieces to earn a special landmark!",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 17,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "혼돈의 케이크 파편",
+    "item_category1": "소모성",
+    "item_category2": "재료",
+    "item_category3": "획득"
+  },
+  {
+    "type": 17,
+    "type__enum": "RareMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RareMaterial"
+      }
+    },
+    "name__en": "Aurora Items",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.RareMaterial"
+      }
+    },
+    "description__en": "Rare building materials that emit a brilliant glow: Aurora Pillars, Aurora Bricks, and Aurora Compasses.",
+    "purchasable": true,
+    "storage_id": {
+      "int": 1920480960
+    },
+    "item_type_order": 18,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "희귀 재료",
+    "item_category1": "소모성",
+    "item_category2": "재료",
+    "item_category3": "획득"
+  },
+  {
+    "type": 33,
+    "type__enum": "Ocean_RareMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Ocean_RareMaterial"
+      }
+    },
+    "name__en": "Sea Rarity",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Ocean_RareMaterial"
+      }
+    },
+    "description__en": "Caramel Spyglasses and Map Fragments.",
+    "purchasable": true,
+    "storage_id": {
+      "int": 1920480960
+    },
+    "item_type_order": 19,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "오션 희귀 재료",
+    "item_category1": "소모성",
+    "item_category2": "재료",
+    "item_category3": "획득"
+  },
+  {
+    "type": 4,
+    "type__enum": "Material",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Material"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "purchasable": true,
+    "storage_id": {
+      "int": 1586066974
+    },
+    "item_type_order": 20,
+    "stack_quantity": {
+      "int": 50
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "생산재료 - 1차생산",
+    "item_category1": "소모성",
+    "item_category2": "재료",
+    "item_category3": "생산"
+  },
+  {
+    "type": 5,
+    "type__enum": "Product",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Product"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "purchasable": true,
+    "storage_id": {
+      "int": 1586066974
+    },
+    "item_type_order": 21,
+    "stack_quantity": {
+      "int": 20
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "생산품 - 2차생산",
+    "item_category1": "소모성",
+    "item_category2": "재료",
+    "item_category3": "생산"
+  },
+  {
+    "type": 24,
+    "type__enum": "PopularityGift",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PopularityGift"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "purchasable": true,
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 22,
+    "stack_quantity": {
+      "int": 10
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "인기도 선물",
+    "item_category1": "소모성",
+    "item_category2": "소셜"
+  },
+  {
+    "type": 29,
+    "type__enum": "NameChangingTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.NameChangingTicket"
+      }
+    },
+    "name__en": "Name Change Ticket",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.NameChangingTicket"
+      }
+    },
+    "description__en": "Use this to change the name of your Kingdom!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 99
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "왕국 이름 변경권",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 1,
+    "type__enum": "Coin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Coin"
+      }
+    },
+    "name__en": "Coins",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Coin"
+      }
+    },
+    "description__en": "Shiny and hard currency. But who makes them and where?",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "코인",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 2,
+    "type__enum": "Crystal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Crystal"
+      }
+    },
+    "name__en": "Crystal",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Crystal"
+      }
+    },
+    "description__en": "Mysterious blue Crystals. It feels like they open many possibilities.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "크리스탈",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 156,
+    "type__enum": "Diamond",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Diamond"
+      }
+    },
+    "name__en": "Diamonds",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Diamond"
+      }
+    },
+    "description__en": "These diamonds shine so brilliantly from every angle that they might just be stars plucked straight from the night sky. Just holding one of these would make the entire kingdom jealous!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "다이아몬드",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 3,
+    "type__enum": "Stamina",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Stamina"
+      }
+    },
+    "name__en": "Stamina Jellies",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Stamina"
+      }
+    },
+    "description__en": "A successful adventurer is a well-fed adventurer! Make sure you have enough food before exploring the world.",
+    "purchasable": true,
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "스태미너 젤리",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 6,
+    "type__enum": "Treasure",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Treasure"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "보물",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 7,
+    "type__enum": "KingdomExp",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.KingdomExp"
+      }
+    },
+    "name__en": "Kingdom EXP",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.KingdomExp"
+      }
+    },
+    "description__en": "The proof of your hard work, these points show the stage of your Kingdom\\'s development!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "왕국 경험치",
+    "item_category1": "포인트",
+    "item_category2": "왕국"
+  },
+  {
+    "type": 8,
+    "type__enum": "CookieExp",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieExp"
+      }
+    },
+    "name__en": "Cookie EXP",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.CookieExp"
+      }
+    },
+    "description__en": "An indicator of your Cookies\\' personal growth.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "쿠키 경험치",
+    "item_category1": "포인트",
+    "item_category2": "성장"
+  },
+  {
+    "type": 10,
+    "type__enum": "SoulStone",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SoulStone"
+      }
+    },
+    "name__en": "Soulstone",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.SoulStone"
+      }
+    },
+    "description__en": "Stones that hold a piece of Cookies\\' souls.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "영혼석",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 12,
+    "type__enum": "FriendshipPoint",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.FriendshipPoint"
+      }
+    },
+    "name__en": "Affinity",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.FriendshipPoint"
+      }
+    },
+    "description__en": "Give Likes or gifts to your friends to earn Affinity Points. The higher the number the friendlier you are!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "친밀도",
+    "item_category1": "포인트",
+    "item_category2": "소셜"
+  },
+  {
+    "type": 23,
+    "type__enum": "PopularityPoint",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PopularityPoint"
+      }
+    },
+    "name__en": "Popularity",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.PopularityPoint"
+      }
+    },
+    "description__en": "Give Likes or send gifts to other Kingdoms to earn Prestige Points. It\\'s good to be prestigious!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "인기도",
+    "item_category1": "포인트",
+    "item_category2": "소셜"
+  },
+  {
+    "type": 18,
+    "type__enum": "PvpTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PvpTicket"
+      }
+    },
+    "name__en": "Arena Tickets",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.PvpTicket"
+      }
+    },
+    "description__en": "Sometimes you need to prove your strength. And these tickets give you a formal right to do so!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "PVP 입장권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 19,
+    "type__enum": "PvpResetTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PvpResetTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "PVP 상대 갱신권",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 20,
+    "type__enum": "PvpMedal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PvpMedal"
+      }
+    },
+    "name__en": "Medals of Victory",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.PvpMedal"
+      }
+    },
+    "description__en": "Great accomplishments must be rewarded appropriately! Collect these medals and exchange them for rewards.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "PVP 메달",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 34,
+    "type__enum": "Pearl",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Pearl"
+      }
+    },
+    "name__en": "Pearl",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Pearl"
+      }
+    },
+    "description__en": "Pearls containing all the colors of the sea. A certain trader might pay you with rare goods for these!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "진주",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 22,
+    "type__enum": "Topping",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Topping"
+      }
+    },
+    "name__en": "Toppings",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Topping"
+      }
+    },
+    "description__en": "Toppings with special powers that make Cookies grow even more powerful.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 16,
+    "type__enum": "KingdomPassMissionPoint",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.KingdomPassMissionPoint"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "미션 포인트",
+    "item_category1": "포인트",
+    "item_category2": "왕국"
+  },
+  {
+    "type": 14,
+    "type__enum": "AdventureStar",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.AdventureStar"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "승리의 별",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 26,
+    "type__enum": "StorageBag",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.StorageBag"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "단순 연출용 가방 (사용안함)",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 27,
+    "type__enum": "ProfileImage",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileImage"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "프로필 이미지",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 28,
+    "type__enum": "MileagePoint",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MileagePoint"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "마일리지 포인트",
+    "item_category1": "포인트",
+    "item_category2": "결제"
+  },
+  {
+    "type": 35,
+    "type__enum": "EventDungeonKey",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.EventDungeonKey"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "파워 스니커즈",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 36,
+    "type__enum": "SmashTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SmashTicket"
+      }
+    },
+    "name__en": "Mayhem Tickets",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.SmashTicket"
+      }
+    },
+    "description__en": "Sometimes you need to prove your strength. And these tickets give you a formal right to do so!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "대난투 입장권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 37,
+    "type__enum": "RainbowCrystal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RainbowCrystal"
+      }
+    },
+    "name__en": "Rainbow Crystals",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.RainbowCrystal"
+      }
+    },
+    "description__en": "These glistening gems can help you obtain a costume you want. Time to try out new looks!",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "무지개 결정",
+    "item_category1": "포인트",
+    "item_category2": "결제"
+  },
+  {
+    "type": 38,
+    "type__enum": "RainbowCube",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RainbowCube"
+      }
+    },
+    "name__en": "Rainbow Cubes",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.RainbowCube"
+      }
+    },
+    "description__en": "These magical cubes shine in all colors when held against the light. Collect Rainbow Cubes to obtain Cookie costume from the Costume Gacha.",
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 2,
+    "stack_quantity": {
+      "int": 99999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "무지개 큐브",
+    "item_category1": "소모성",
+    "item_category2": "스킨"
+  },
+  {
+    "type": 39,
+    "type__enum": "Clockwork",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Clockwork"
+      }
+    },
+    "name__en": "Time Jumpers",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Clockwork"
+      }
+    },
+    "description__en": "The Time Jumper is the central part of the Time Balance Department\\'s Time Travel Machine. Use it to speed up completed battles.",
+    "purchasable": true,
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 23,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "빨리감기 태엽장치",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 40,
+    "type__enum": "GuildRelic",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GuildRelic"
+      }
+    },
+    "name__en": "Guild Relics",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.GuildRelic"
+      }
+    },
+    "description__en": "Donate these to the Guild Museum to share the buffs with guildmates and make the Guild more powerful.",
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 24,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "길드 유물",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 41,
+    "type__enum": "CutScene",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CutScene"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "item_type_korean": "컷씬 보상 아이템 (히든)",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 42,
+    "type__enum": "StoryAdventureAP",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.StoryAdventureAP"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "어드벤처 스토리 AP",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 43,
+    "type__enum": "ProfileTitle",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileTitle"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "item_type_korean": "칭호",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 44,
+    "type__enum": "ProfileFrame",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileFrame"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "item_type_korean": "프로필 테두리",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 45,
+    "type__enum": "LightPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.LightPiece"
+      }
+    },
+    "name__en": "Radiant Shards",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.LightPiece"
+      }
+    },
+    "description__en": "Shards of light imbued with the mystical power of ancient heroes.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 10,
+    "stack_quantity": {
+      "int": 99999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "찬란한 빛조각",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 46,
+    "type__enum": "SelectableBox",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SelectableBox"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1408929963
+    },
+    "item_type_order": 5,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "선택형 보상상자",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 48,
+    "type__enum": "MagicCandy",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MagicCandy"
+      }
+    },
+    "name__en": "Magic Candy",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.MagicCandy"
+      }
+    },
+    "description__en": "Special power that contains the souls of Cookies.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "마법사탕",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 47,
+    "type__enum": "SugarStone",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SugarStone"
+      }
+    },
+    "name__en": "Sugar Crystals",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.SugarStone"
+      }
+    },
+    "description__en": "Used for crafting rare items in the Magic Laboratory.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 9,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "설탕결정",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 49,
+    "type__enum": "SoulPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SoulPiece"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 8,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "영혼의 조각",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 50,
+    "type__enum": "MagicCandyMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MagicCandyMaterial"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 7,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "마법사탕 전용 재료",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 51,
+    "type__enum": "BeyondSoulStone",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.BeyondSoulStone"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "초월 영혼석",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 52,
+    "type__enum": "GuildBattleTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GuildBattleTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "길드 토벌전 입장권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 53,
+    "type__enum": "GuildBattleMedal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GuildBattleMedal"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "길드 토벌전 메달",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 54,
+    "type__enum": "BoardAdventureKey",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.BoardAdventureKey"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "블랙펄 보물 상자 열쇠",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 55,
+    "type__enum": "HiddenToken",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.HiddenToken"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "히든 아이템",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 56,
+    "type__enum": "ChargeableItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ChargeableItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 30
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "충전식 입장권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 57,
+    "type__enum": "Acorn",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Acorn"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "다람쥐상점 일반 도토리",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 58,
+    "type__enum": "GoldenAcorn",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GoldenAcorn"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "다람쥐상점 황금 도토리",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 59,
+    "type__enum": "ForcedCookieLevelUpPotion",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ForcedCookieLevelUpPotion"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1408929963
+    },
+    "item_type_order": 4,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "강제 레벨업 아이템",
+    "item_category1": "소모성",
+    "item_category2": "기타",
+    "item_category3": "가중치"
+  },
+  {
+    "type": 60,
+    "type__enum": "CakeDungeonPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CakeDungeonPiece"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "일반 케이크 부스러기",
+    "item_category1": "이벤트",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 61,
+    "type__enum": "SpecialCakeDungeonPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SpecialCakeDungeonPiece"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "빛나는 케이크 부스러기",
+    "item_category1": "이벤트",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 62,
+    "type__enum": "Track",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Track"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "뮤직박스 트랙",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 63,
+    "type__enum": "GachaRateUpPoint",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GachaRateUpPoint"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "뽑기 확률업 포인트",
+    "item_category1": "포인트",
+    "item_category2": "기타"
+  },
+  {
+    "type": 64,
+    "type__enum": "DeliveryTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.DeliveryTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "납품 패스권",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 118,
+    "type__enum": "EventDeliveryTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.EventDeliveryTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "납품권",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 65,
+    "type__enum": "CookieSquad_Buff",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieSquad_Buff"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "인연의 홀 석상 조각",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 66,
+    "type__enum": "SpecialEpisodeCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SpecialEpisodeCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "스페셜 에피소드 전용코인",
+    "item_category1": "소모성",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 67,
+    "type__enum": "CookieGachaItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieGachaItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "스페셜 쿠키용 아이템",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 68,
+    "type__enum": "EventMissionPoint",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.EventMissionPoint"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "미션 포인트",
+    "item_category1": "포인트",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 69,
+    "type__enum": "SocialRaid_Generate_Ticket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SocialRaid_Generate_Ticket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "협력전 발생 티켓",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 70,
+    "type__enum": "SocialRaid_Coin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SocialRaid_Coin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "협력전 코인",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 71,
+    "type__enum": "SocialRaid_Ticket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SocialRaid_Ticket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "협력전 진입 티켓",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 72,
+    "type__enum": "PvpPodiumCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PvpPodiumCoin"
+      }
+    },
+    "name__en": "Victory Coins",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.PvpPodiumCoin"
+      }
+    },
+    "description__en": "Radiant rewards must be rewarded to the fearless! Collect Coins and trade for the pedestal ornament of your wish.",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "PVP 단상코인",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 73,
+    "type__enum": "PvpPodiumPart",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PvpPodiumPart"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "PVP 단상장식",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 74,
+    "type__enum": "JamStone",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.JamStone"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "잼스톤",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 75,
+    "type__enum": "JamStoneMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.JamStoneMaterial"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 6,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "잼스톤 전용 재료",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 76,
+    "type__enum": "RandomDungeonPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RandomDungeonPiece"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "랜덤던전 파편",
+    "item_category1": "이벤트",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 77,
+    "type__enum": "JamStoneDungeonChargeTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.JamStoneDungeonChargeTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1408929963
+    },
+    "item_type_order": 23,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "잼스톤 전용던전 충전권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 78,
+    "type__enum": "InfiniteArtifactMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.InfiniteArtifactMaterial"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "수호의 성전 아티팩트 재료",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 79,
+    "type__enum": "MysticGoldSeasonToken",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MysticGoldSeasonToken"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 2,
+    "stack_quantity": {
+      "int": 99999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "미스틱골드 시즌재화",
+    "item_category1": "포인트",
+    "item_category2": "결제"
+  },
+  {
+    "type": 80,
+    "type__enum": "MysticGoldCrystal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MysticGoldCrystal"
+      }
+    },
+    "name__en": "Brilliant Rainbow Crystals",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.MysticGoldCrystal"
+      }
+    },
+    "description__en": "This special crystal is filled with mystical wishes! Collect them to obtain a Mystic Gold Costume you want!",
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 2,
+    "stack_quantity": {
+      "int": 99999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "미스틱골드 통합재화",
+    "item_category1": "포인트",
+    "item_category2": "결제"
+  },
+  {
+    "type": 81,
+    "type__enum": "DailyDungeonChargeTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.DailyDungeonChargeTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1408929963
+    },
+    "item_type_order": 23,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "현상수배 충전권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 82,
+    "type__enum": "Beascuit",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Beascuit"
+      }
+    },
+    "name__en": "Beascuits",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.Beascuit"
+      }
+    },
+    "description__en": "The crispy texture makes Cookies stronger!",
+    "storage_id": {
+      "int": 1988775790
+    },
+    "stack_quantity": {
+      "int": 1
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "비스킷",
+    "item_category1": "장비",
+    "item_category2": "비스킷"
+  },
+  {
+    "type": 83,
+    "type__enum": "BeascuitReset",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.BeascuitReset"
+      }
+    },
+    "name__en": "Beascuit Dough",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.BeascuitReset"
+      }
+    },
+    "description__en": "This dough-shaped ore is found in the continent of Beast-Yeast and has the power to make Beascuits stronger.",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 25,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "비스킷 재설정",
+    "item_category1": "소모성",
+    "item_category2": "비스킷",
+    "item_category3": "재설정"
+  },
+  {
+    "type": 84,
+    "type__enum": "BeascuitExp",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.BeascuitExp"
+      }
+    },
+    "name__en": "Bites",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.BeascuitExp"
+      }
+    },
+    "description__en": "Use these bites on Beascuits to get EXP!",
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 26,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "비스킷 성장",
+    "item_category1": "소모성",
+    "item_category2": "비스킷",
+    "item_category3": "성장"
+  },
+  {
+    "type": 85,
+    "type__enum": "ProfileBackground",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileBackground"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "프로필 배경",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 86,
+    "type__enum": "ProfileBadge",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileBadge"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "프로필 뱃지",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 116,
+    "type__enum": "PassiveItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.PassiveItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "패시브 아이템",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 87,
+    "type__enum": "SquareEmoji",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareEmoji"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "광장 이모지",
+    "item_category1": "광장",
+    "item_category2": "광장"
+  },
+  {
+    "type": 88,
+    "type__enum": "SquareMotion",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareMotion"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "광장 모션",
+    "item_category1": "광장",
+    "item_category2": "광장"
+  },
+  {
+    "type": 89,
+    "type__enum": "SquareQuestItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareQuestItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "광장 퀘스트 아이템",
+    "item_category1": "광장",
+    "item_category2": "광장"
+  },
+  {
+    "type": 90,
+    "type__enum": "UsableRandomReward",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.UsableRandomReward"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1408929963
+    },
+    "item_type_order": 6,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "랜덤 상자",
+    "item_category1": "랜덤 상자",
+    "item_category2": "랜덤 상자"
+  },
+  {
+    "type": 91,
+    "type__enum": "SquareCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "광장 아이템",
+    "item_category1": "광장",
+    "item_category2": "광장"
+  },
+  {
+    "type": 92,
+    "type__enum": "HeroesHallSlotOpenTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.HeroesHallSlotOpenTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 27,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "찬영신 슬롯 확장권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 93,
+    "type__enum": "BeastRaidCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.BeastRaidCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "비스트레이드 상점 재화",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 94,
+    "type__enum": "CookieLook",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieLook"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1746105336
+    },
+    "item_type_order": 1,
+    "stack_quantity": {
+      "int": 1
+    },
+    "item_type_korean": "마이쿠키 아바타",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 95,
+    "type__enum": "CookieLookDyeing",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieLookDyeing"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 2,
+    "stack_quantity": {
+      "int": 99
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "마이쿠키 염색약",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 96,
+    "type__enum": "CookieLookMixDyeingTool",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieLookMixDyeingTool"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 1,
+    "stack_quantity": {
+      "int": 99
+    },
+    "item_type_korean": "마이쿠키 믹스 염색 도구",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 97,
+    "type__enum": "CookieLookDisassembleNecessaryItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieLookDisassembleNecessaryItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 4,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "마이쿠키 합성 필수 재료",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 98,
+    "type__enum": "CookieLookDisassembleSpecialItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieLookDisassembleSpecialItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 3,
+    "stack_quantity": {
+      "int": 1
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "마이쿠키 합성 특수 재료",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 99,
+    "type__enum": "CookieLookGachaItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieLookGachaItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "마이쿠키 아바타 뽑기 재화",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 100,
+    "type__enum": "AwakeningMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.AwakeningMaterial"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 6,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_sellable": true,
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "각성 신규 성장",
+    "item_category1": "성장",
+    "item_category2": "성장"
+  },
+  {
+    "type": 101,
+    "type__enum": "Awakening",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.Awakening"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "각성 신규 성장",
+    "item_category1": "성장",
+    "item_category2": "성장"
+  },
+  {
+    "type": 102,
+    "type__enum": "AwakeningCookieReward",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.AwakeningCookieReward"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    }
+  },
+  {
+    "type": 103,
+    "type__enum": "RandomDungeonCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RandomDungeonCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "오류 탐사대 상점 코인",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 104,
+    "type__enum": "RandomDungeonEnchantStone",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RandomDungeonEnchantStone"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "오류 탐사대 프로토콜 강화",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 105,
+    "type__enum": "SquareTimeBoost",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareTimeBoost"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "광장 체류 시간 추가",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 106,
+    "type__enum": "SquareGameItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareGameItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "광장 게임 아이템",
+    "item_category1": "이벤트",
+    "item_category2": "이벤트"
+  },
+  {
+    "type": 107,
+    "type__enum": "BeascuitCategoryRerollItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.BeascuitCategoryRerollItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 28,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "비스킷 마법세공 키트",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 108,
+    "type__enum": "ItemForBellOfGlory",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ItemForBellOfGlory"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 29,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "영광의 벨 공물",
+    "item_category1": "소모성",
+    "item_category2": "재화"
+  },
+  {
+    "type": 109,
+    "type__enum": "ArcadePvpTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ArcadePvpTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 30,
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "아케이드 아레나 입장권",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 110,
+    "type__enum": "ArcadePvpCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ArcadePvpCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "아케이드 아레나 상점 재화",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 111,
+    "type__enum": "DisplayOnlyItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.DisplayOnlyItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "연출용 아이템",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 112,
+    "type__enum": "SquareEventItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareEventItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "purchasable": true,
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "광장 이벤트 아이템",
+    "item_category1": "광장",
+    "item_category2": "광장"
+  },
+  {
+    "type": 113,
+    "type__enum": "ForcedCookieSkillLevelUpPotion",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ForcedCookieSkillLevelUpPotion"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1408929963
+    },
+    "item_type_order": 5,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "강제 스킬 레벨업 아이템",
+    "item_category1": "소모성",
+    "item_category2": "기타",
+    "item_category3": "가중치"
+  },
+  {
+    "type": 114,
+    "type__enum": "ProfileCustomCookieBackground",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileCustomCookieBackground"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "item_type_korean": "마이쿠키 배경",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 115,
+    "type__enum": "ProfileCustomCookieSticker",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ProfileCustomCookieSticker"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "item_type_korean": "마이쿠키 스티커",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 117,
+    "type__enum": "SeasonalItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SeasonalItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "기간제 아이템",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 119,
+    "type__enum": "RandomDungeonBugFixReRollTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.RandomDungeonBugFixReRollTicket"
+      }
+    },
+    "name__en": "New Choice Tickets",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "버그 픽스 효과 리셋 아이템",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 120,
+    "type__enum": "ActionRpgGear",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgGear"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 1,
+    "stack_quantity": {
+      "int": 1
+    },
+    "item_type_korean": "마이쿠키 무기",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 121,
+    "type__enum": "ToppingTart",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ToppingTart"
+      }
+    },
+    "name__en": "Topping Tart",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.ToppingTart"
+      }
+    },
+    "description__en": "Equip alongside Toppings to activate set effects to make your Cookies stronger.",
+    "storage_id": {
+      "int": 1831135519
+    },
+    "stack_quantity": {
+      "int": 1
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑 타르트",
+    "item_category1": "장비",
+    "item_category2": "토핑 타르트"
+  },
+  {
+    "type": 122,
+    "type__enum": "MineCraftingMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MineCraftingMaterial"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 30,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "광산 제작소 재료",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 123,
+    "type__enum": "TartEssence",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.TartEssence"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 0
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "타르트 에센스",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 124,
+    "type__enum": "WaitingItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.WaitingItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "배리어 아이템",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 125,
+    "type__enum": "MineExpressTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MineExpressTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "광산탐사티켓",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 126,
+    "type__enum": "SquareSyncItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SquareSyncItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "광장 동기화 아이템",
+    "item_category1": "광장",
+    "item_category2": "광장"
+  },
+  {
+    "type": 127,
+    "type__enum": "ActionRpgGearUpgradeItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgGearUpgradeItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 31,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "마이쿠키 장비 강화 재화",
+    "item_category1": "소모성",
+    "item_category2": "성장"
+  },
+  {
+    "type": 128,
+    "type__enum": "IslandVariableMaterial",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.IslandVariableMaterial"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 33,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "섬꾸미기 바리에이션 데코 재료",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 129,
+    "type__enum": "IslandStructureCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.IslandStructureCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "섬꾸미기 꾸미기코인",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 130,
+    "type__enum": "IslandPresetSlotOpenTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.IslandPresetSlotOpenTicket"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 32,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "섬꾸미기 저장소 슬롯 오픈 티켓",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 131,
+    "type__enum": "ActionRpgFrame",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgFrame"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 2,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "뼈대",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 132,
+    "type__enum": "ActionRpgSeal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgSeal"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 3,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "인장",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 133,
+    "type__enum": "ActionRpgCore",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgCore"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 4,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "정수",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 134,
+    "type__enum": "ActionRpgAccessoryFrame",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgAccessoryFrame"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "item_type_order": 5,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "금속 조각",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 135,
+    "type__enum": "ActionRpgAdventureCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgAdventureCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "어드벤처 코인",
+    "item_category1": "재화",
+    "item_category2": "재료"
+  },
+  {
+    "type": 136,
+    "type__enum": "ActionRpgKnowledgeCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ActionRpgKnowledgeCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "모험기록",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 137,
+    "type__enum": "SynergyToken",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SynergyToken"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "시너지 토큰",
+    "item_category1": "소모성",
+    "item_category2": "재료"
+  },
+  {
+    "type": 138,
+    "type__enum": "DefenseGameUnitLevelUp",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.DefenseGameUnitLevelUp"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "디펜스 게임 레벨 업 아이템",
+    "item_category1": "소모성",
+    "item_category2": "서브게임"
+  },
+  {
+    "type": 139,
+    "type__enum": "QuarryCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.QuarryCoin"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "채굴 코인",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 140,
+    "type__enum": "QuarryItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.QuarryItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "채굴 곡괭이 티켓",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 141,
+    "type__enum": "QuarryMineral",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.QuarryMineral"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "광물",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  },
+  {
+    "type": 142,
+    "type__enum": "StoryTaskGameToken",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.StoryTaskGameToken"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "item_type_korean": "스토리태스크 게임 관계도",
+    "item_category1": "서브게임",
+    "item_category2": "기타"
+  },
+  {
+    "type": 143,
+    "type__enum": "ElementOrb",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ElementOrb"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "속성 오브",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 144,
+    "type__enum": "DefenseGameTower",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.DefenseGameTower"
+      }
+    },
+    "name__en": "Guardian of the Rift Item",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "디펜스 게임 타워 정수 아이템",
+    "item_category1": "서브게임",
+    "item_category2": "기타"
+  },
+  {
+    "type": 145,
+    "type__enum": "EpisodeJournalPiece",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.EpisodeJournalPiece"
+      }
+    },
+    "name__en": "Collection Items",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "대륙탐험일지 수집 아이템",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 146,
+    "type__enum": "WitchRaidCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.WitchRaidCoin"
+      }
+    },
+    "name__en": "Unfathomable Coins",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.WitchRaidCoin"
+      }
+    },
+    "description__en": "Coins used in the Raid: Unfathomable Shop",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "레이드: 식별불가 코인",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 147,
+    "type__enum": "CookieGift",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieGift"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "purchasable": true,
+    "storage_id": {
+      "int": 1586066974
+    },
+    "item_type_order": 23,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "쿠키 선물",
+    "item_category1": "소모성",
+    "item_category2": "재료",
+    "item_category3": "생산"
+  },
+  {
+    "type": 148,
+    "type__enum": "CookieGiftLaboratorySlotItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CookieGiftLaboratorySlotItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 1360609957
+    },
+    "item_type_order": 27,
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "쿠키 선물 생산 건물 슬롯 추가 아이템",
+    "item_category1": "티켓",
+    "item_category2": "티켓"
+  },
+  {
+    "type": 149,
+    "type__enum": "GenericUnlockKey",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.GenericUnlockKey"
+      }
+    },
+    "name__en": "Key Item",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "열쇠 아이템",
+    "item_category1": "기타",
+    "item_category2": "기타"
+  },
+  {
+    "type": 150,
+    "type__enum": "SpecialEpisodeTicket",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.SpecialEpisodeTicket"
+      }
+    },
+    "name__en": "Grandberry Festival Ticket",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "그랜드 베리 페스타 입장권",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 151,
+    "type__enum": "ToppingTartUpgradeItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ToppingTartUpgradeItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 34,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑 타르트 강화 아이템",
+    "item_category1": "소모성",
+    "item_category2": "성장"
+  },
+  {
+    "type": 152,
+    "type__enum": "ToppingTartRankUpItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ToppingTartRankUpItem"
+      }
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "int": 2135009317
+    },
+    "item_type_order": 35,
+    "stack_quantity": {
+      "int": 9999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑 타르트 승급 아이템",
+    "item_category1": "소모성",
+    "item_category2": "성장"
+  },
+  {
+    "type": 153,
+    "type__enum": "VeinCrystal",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.VeinCrystal"
+      }
+    },
+    "name__en": "Radiant Ore Vein Crystals",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 0
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "찬란한 광맥 결정",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 154,
+    "type__enum": "MirrorTopping",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.MirrorTopping"
+      }
+    },
+    "name__en": "Mirror Topping",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.MirrorTopping"
+      }
+    },
+    "description__en": "A Topping that can copy other Toppings",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 155,
+    "type__enum": "ToppingSet",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ToppingSet"
+      }
+    },
+    "name__en": "Topping Set",
+    "description": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Description.ToppingSet"
+      }
+    },
+    "description__en": "An item that lets you use Toppings and Topping Tarts as a set",
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "토핑 세트",
+    "item_category1": "장비",
+    "item_category2": "성장"
+  },
+  {
+    "type": 157,
+    "type__enum": "ChampionsPvpShopCoin",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.ChampionsPvpShopCoin"
+      }
+    },
+    "name__en": "Champion Coin",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "교환소 코인",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 158,
+    "type__enum": "StructureRecipeGachaItem",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.StructureRecipeGachaItem"
+      }
+    },
+    "name__en": "Starlight Island Wandering Merchant Kit Purchase Item",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "no_int": {}
+    },
+    "is_show_quantity_in_reward": true,
+    "is_usable_for_passive_sub_type": true,
+    "item_type_korean": "데코 레시피 뽑기 재화",
+    "item_category1": "재화",
+    "item_category2": "재화"
+  },
+  {
+    "type": 159,
+    "type__enum": "CastleDecreeCard",
+    "name": {
+      "tstring": {
+        "key": "ItemTypeAttribute.Name.CastleDecreeCard"
+      }
+    },
+    "name__en": "Policy Card",
+    "description": {
+      "no_tstring": {}
+    },
+    "storage_id": {
+      "no_int": {}
+    },
+    "stack_quantity": {
+      "int": 999
+    },
+    "is_show_tooltip_holding_amount": true,
+    "is_show_quantity_in_reward": true,
+    "item_type_korean": "왕성 정책 카드",
+    "item_category1": "소모성",
+    "item_category2": "기타"
+  }
+]

@@ -1,0 +1,858 @@
+[
+  {
+    "id": "Cookie0065JsLeaderEffectDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0065JsLeaderEffect\",\"Cookie0065JsLeaderEffectCheckWater\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0065JsLeaderEffect",
+                "Cookie0065JsLeaderEffectCheckWater"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065JsLeaderEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"tag\":\"CriticalDamage\",\"targetElement\":\"Water\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "tag": "CriticalDamage",
+              "targetElement": "Water",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3",
+    "value2": "0.1"
+  },
+  {
+    "id": "Cookie0065JsLeaderEffectCheckWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065JsLeaderEffect2\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065JsLeaderEffect2"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065JsLeaderEffect2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"immediate\":true,\"maxStack\":1,\"tag\":\"Cookie0065JsLeaderEffect2\",\"type\":\"EnhanceAttackDamageToMonster\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "immediate": true,
+              "maxStack": 1,
+              "tag": "Cookie0065JsLeaderEffect2",
+              "type": "EnhanceAttackDamageToMonster",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "Cookie0065Js01InitDelayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0065JsCheckWater\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0065JsCheckWater"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065JsCheckWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065Js01IncreaseAttackPointForWater\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065Js01IncreaseAttackPointForWater"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065Js01IncreaseAttackPointForWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\",\"value1Limit\":\"$Value3\",\"value1StackKey\":\"Water\",\"value1StackValue\":\"$Value2\",\"value1TargetType\":\"Caster\",\"value1Type\":\"AddTeamAllCharacterSkillElementCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1",
+              "value1Limit": "$Value3",
+              "value1StackKey": "Water",
+              "value1StackValue": "$Value2",
+              "value1TargetType": "Caster",
+              "value1Type": "AddTeamAllCharacterSkillElementCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15",
+    "value2": "0.03",
+    "value3": "0.3",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0065Js01ShieldForMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"isRatio\":true,\"type\":\"Shield\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "type": "Shield",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.05"
+  },
+  {
+    "id": "Cookie0065Js01CheckStunResistImmune",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Stun\",\"targetType\":\"Target\",\"type\":\"CheckAbilityReduce\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065Js01StunResistImmuneExtraDamage\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Stun\",\"targetType\":\"Target\",\"type\":\"CheckAbilityResist\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065Js01StunResistImmuneExtraDamage\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Stun",
+                "targetType": "Target",
+                "type": "CheckAbilityReduce"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065Js01StunResistImmuneExtraDamage"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Stun",
+                "targetType": "Target",
+                "type": "CheckAbilityResist"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065Js01StunResistImmuneExtraDamage"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065Js01StunResistImmuneExtraDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect"
+        }
+      ]
+    },
+    "value1": "1.85"
+  },
+  {
+    "id": "Cookie0065Js01IncreaseCriticalDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"CriticalDamage\",\"targetElement\":\"Water\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "CriticalDamage",
+              "targetElement": "Water",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.175",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0065Js01CheckStunResistImmuneExtra",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Stun\",\"targetType\":\"Target\",\"type\":\"CheckAbilityReduce\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065Js01StunResistImmuneExtraDamage\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Stun\",\"targetType\":\"Target\",\"type\":\"CheckAbilityResist\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065Js01StunResistImmuneExtraDamageExtra\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Stun",
+                "targetType": "Target",
+                "type": "CheckAbilityReduce"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065Js01StunResistImmuneExtraDamage"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Stun",
+                "targetType": "Target",
+                "type": "CheckAbilityResist"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065Js01StunResistImmuneExtraDamageExtra"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065Js01StunResistImmuneExtraDamageExtra",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect"
+        }
+      ]
+    },
+    "value1": "1.85"
+  },
+  {
+    "id": "Cookie0065Js01TsunamiAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Water\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"stringValue\":\"event:/se/battle/pc/cookie0065s02/skill3_hit_js\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Water",
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0065s02/skill3_hit_js",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9871",
+    "value2": "0",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0065Js01WaveAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Water\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"stringValue\":\"event:/se/battle/pc/cookie0065s02/skill3_hit_js\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Water",
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0065s02/skill3_hit_js",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.3563",
+    "value2": "0",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0065Js01Stun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"random\":1,\"type\":\"Stun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "random": 1,
+              "type": "Stun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "3",
+    "value3": "3"
+  },
+  {
+    "id": "Cookie0065Js01DecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0065Js01DecreaseDefeneceSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"DecreaseDefencePoint\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065Js01AttackDefenceDecreasePoint\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "DecreaseDefencePoint",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065Js01AttackDefenceDecreasePoint"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065Js01AttackDefenceDecreasePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect"
+        }
+      ]
+    },
+    "value1": "0.3975"
+  },
+  {
+    "id": "Cookie0065Js01EnhanceDamageWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Water",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.25",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0065Js01PlaySubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"rangeSize\":[15],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"subSkill\":[{\"skillId\":1100650209,\"skillLevel\":-1}],\"targetType\":\"Caster\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                15
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "subSkill": [
+            {
+              "skillId": 1100650209,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Caster",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065JsIncreaseSkillPenetrateReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"tag\":\"LeaderEffect\",\"type\":\"IncreaseSkillPenetrateReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "tag": "LeaderEffect",
+              "type": "IncreaseSkillPenetrateReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.35"
+  },
+  {
+    "id": "Cookie0065Js01Silence",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Silence\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Silence",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1.5"
+  },
+  {
+    "id": "Cookie0065Js01VictimHPFixedAttackExtra",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMax\",\"useCritical\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMax",
+              "useCritical": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.04",
+    "value2": "0.635"
+  },
+  {
+    "id": "Cookie0065JsStun2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"random\":1,\"type\":\"Stun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "random": 1,
+              "type": "Stun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0065JsCheckSummoned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckSummoned\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0065JsSummonsAddAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckSummoned"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0065JsSummonsAddAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0065JsSummonsAddAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Water\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Water",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect"
+        }
+      ]
+    },
+    "value1": "4.6634"
+  },
+  {
+    "id": "Cookie0065Stream",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"CookieStreamTrigger\"],\"duration\":\"$Value1\",\"endActionId\":[\"CookieStreamTriggerRemove\"],\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Mark\",\"targetElement\":\"Water\"},\"group\":[{\"ability\":[{\"tag\":\"Stream01\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"tag\":\"Stream02\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "CookieStreamTrigger"
+                ],
+                "duration": "$Value1",
+                "endActionId": [
+                  "CookieStreamTriggerRemove"
+                ],
+                "immediate": true,
+                "maxStack": "$Value4",
+                "resetOnStack": true,
+                "tag": "Mark",
+                "targetElement": "Water"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "Stream01",
+                      "targetElement": "Water",
+                      "type": "EnhanceDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "Stream02",
+                      "type": "DecreaseAttackPoint",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "9",
+    "value2": "0.07",
+    "value3": "0.1",
+    "value4": "1"
+  }
+]

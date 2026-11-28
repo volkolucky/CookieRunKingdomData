@@ -1,0 +1,783 @@
+[
+  {
+    "id": "RelicInfiniteDungeonAttackPointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonDefencePointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.015"
+  },
+  {
+    "id": "RelicInfiniteDungeonHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseHealthPoint\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseHealthPoint",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "RelicInfiniteDungeonCriticalDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "RelicInfiniteDungeonHealRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseHealTakenRate\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseHealTakenRate",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.04"
+  },
+  {
+    "id": "RelicInfiniteDungeonBossDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"EnhanceDamageToBoss\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "EnhanceDamageToBoss",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.04"
+  },
+  {
+    "id": "RelicInfiniteDungeonReserveRevive",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ReserveRevive\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "targetType": "Target",
+          "type": "ReserveRevive"
+        }
+      ]
+    },
+    "value1": "0.4"
+  },
+  {
+    "id": "RelicInfiniteDungeonBlast",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"tag\":\"Reric\",\"type\":\"Blast\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "tag": "Reric",
+              "type": "Blast",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "2"
+  },
+  {
+    "id": "RelicGuildRaidAttackPointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicGuildRaidDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.015"
+  },
+  {
+    "id": "RelicGuildRaidHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseHealthPoint\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseHealthPoint",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "RelicGuildRaidCriticalDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "RelicGuildRaidsShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"isRatio\":false,\"tag\":\"Reric\",\"type\":\"Shield\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "isRatio": false,
+              "tag": "Reric",
+              "type": "Shield",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10000",
+    "value2": "6"
+  },
+  {
+    "id": "RelicGuildRaidSummon",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"attackPointRate\":\"$Value1\",\"canSeveral\":false,\"characterStatDataId\":1380102,\"defencePointRate\":\"$Value2\",\"duration\":\"$Value4\",\"healthPointRate\":\"$Value3\",\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"tag\":\"GuildRaid\",\"teamOffset\":{\"X\":0,\"Y\":-3.75,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"Summon\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "attackPointRate": "$Value1",
+              "canSeveral": false,
+              "characterStatDataId": 1380102,
+              "defencePointRate": "$Value2",
+              "duration": "$Value4",
+              "healthPointRate": "$Value3",
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "tag": "GuildRaid",
+              "teamOffset": {
+                "X": 0,
+                "Y": -3.75,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "Summon"
+        }
+      ]
+    },
+    "value1": "0.25",
+    "value2": "0.06",
+    "value3": "0.04",
+    "value4": "180"
+  },
+  {
+    "id": "RelicGuildRaidMeteo",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1010001,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1010001,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RelicInfiniteDungeonFireArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Fire\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Fire",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonWaterArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Water\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Water",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonPoisonArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Poison\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Poison",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonLightArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Light\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Light",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonEarthArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Earth\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Earth",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonIceArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Ice\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Ice",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonElectricityArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Electricity\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Electricity",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonDarknessArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Darkness\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Darkness",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonChaosArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Chaos\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Chaos",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonIronArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Iron\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Iron",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonGrassArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Grass\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Grass",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonWindArtifactEffectRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"targetElement\":\"Wind\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "targetElement": "Wind",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "RelicInfiniteDungeonIncreaseCriticalRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  }
+]

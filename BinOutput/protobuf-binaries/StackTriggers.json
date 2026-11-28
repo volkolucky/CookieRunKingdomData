@@ -1,0 +1,4393 @@
+[
+  {
+    "id": 9973,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      100.0
+    ],
+    "initial_value": 50.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep4BlackBuff"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1202001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 9977,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      100.0
+    ],
+    "active_count": 2,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeA"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1202001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 9976,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep2PaperStorm"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1202001,
+    "prefab_resource_key": "stacktrigger_info_soul",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 9975,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      120.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11703_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17001,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      120.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11703_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17002,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      110.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17002",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11707_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17003,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      110.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17003",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11704_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17011,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17004",
+          "65",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11709_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17012,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17004",
+          "65",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11709_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17025,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17005",
+          "67",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11702_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17026,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17005",
+          "67",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11702_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17027,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17006",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11705_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 17029,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17006",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11705_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 18014,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "95",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11701_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 18017,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17002",
+          "95",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11707_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 18024,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17009",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11713_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 18029,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17008",
+          "70",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11712_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417001,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      50.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "115",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11703_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417002,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17002",
+          "115",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11707_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417003,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17003",
+          "115",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11704_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417011,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17004",
+          "140",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11709_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417012,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17004",
+          "140",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11709_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417025,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17005",
+          "145",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11702_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417026,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17005",
+          "145",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11702_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417027,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17006",
+          "150",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11705_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 417029,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17006",
+          "150",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11705_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 418014,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "125",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11701_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 418017,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17002",
+          "125",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11707_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 418024,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17009",
+          "110",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11713_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 418029,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17008",
+          "135",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11712_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017001,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      50.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "115",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11703_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017002,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17002",
+          "115",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11707_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017003,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17003",
+          "115",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11704_map_thumbnail",
+    "description_id": 17001,
+    "prefab_resource_key": "stacktrigger_info_attack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017011,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17004",
+          "140",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11709_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017012,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17004",
+          "140",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11709_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017025,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17005",
+          "145",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11702_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017026,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17005",
+          "145",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11702_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017027,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17006",
+          "150",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11705_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1017029,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17006",
+          "150",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11705_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1018014,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17001",
+          "125",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11701_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1018017,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17002",
+          "125",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11707_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1018024,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17009",
+          "110",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11713_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1018029,
+    "stack_trigger_type": 1,
+    "stack_trigger_type__enum": "Spawn",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      15.0
+    ],
+    "active_count": -1,
+    "stack_trigger_values": [
+      {
+        "values": [
+          "level_swarm17008",
+          "135",
+          "20",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m11712_map_thumbnail",
+    "description_id": 17004,
+    "prefab_resource_key": "stacktrigger_info_underattack",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1494724143,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep2PaperStormStory"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1202001,
+    "prefab_resource_key": "stacktrigger_info_soul",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1657788351,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      20.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep2PaperStormNormal"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1202001,
+    "prefab_resource_key": "stacktrigger_info_soul",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1793194334,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep2PaperStormHard"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1202001,
+    "prefab_resource_key": "stacktrigger_info_soul",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2064890055,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      60.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeA"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40313_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1093922971,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      60.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeB"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40314_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1912005099,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      60.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeC"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40315_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2090454563,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      60.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeD"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40316_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1910396560,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeA"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40313_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1708106322,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeB"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40314_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2140072539,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeC"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40315_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1525614239,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeD"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40316_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1949707738,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      20.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeA"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40313_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1981370943,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      20.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeB"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40314_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2005697706,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      20.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeC"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40315_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1514613506,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      20.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep3SummonAsceticTypeD"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "m40316_map_thumbnail",
+    "description_id": 1203001,
+    "prefab_resource_key": "stacktrigger_info_strongwish",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1805569718,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      50.0
+    ],
+    "initial_value": 25.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep4BlackBuff"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2036652090,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      100.0
+    ],
+    "initial_value": 50.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuffNormal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep4BlackBuffNormal"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1478562211,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      150.0
+    ],
+    "initial_value": 35.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuffHard"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep4BlackBuffHard"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1461536701,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      170.0
+    ],
+    "initial_value": 70.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BrBlackBuff_easy"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1151424045,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      170.0
+    ],
+    "initial_value": 70.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BrBlackBuff_normal"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2007691287,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      170.0
+    ],
+    "initial_value": 70.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BrBlackBuff_hard"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1538928556,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      170.0
+    ],
+    "initial_value": 70.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BrBlackBuff_expert"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1253789820,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      210.0
+    ],
+    "initial_value": 70.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep4WhiteBuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BrBlackBuff_master"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1204001,
+    "prefab_resource_key": "stacktrigger_info_blackandwhite",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1749103823,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      18.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "InfiniteDungeonShadowEffectMeteor"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_starfall_skill",
+    "description_id": 1959894831,
+    "prefab_resource_key": "stacktrigger_info_starfall",
+    "prefab_container": "top_infinite"
+  },
+  {
+    "id": 1596242020,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 2,
+    "stack_trigger_condition__enum": "Time",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      0.0,
+      10.0,
+      20.0,
+      40.0,
+      50.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "SmashSeason7MoonTime0"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "SmashSeason7MoonTime10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "SmashSeason7MoonTime20"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "SmashSeason7MoonTime40"
+        ]
+      },
+      {
+        "values": [
+          "None",
+          "-1"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1596242020,
+    "prefab_resource_key": "stacktrigger_info_moonphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1694628360,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      50.0,
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep5PepperSmogStory",
+          "10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep5PepperStormStory",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1580309587,
+    "prefab_resource_key": "stacktrigger_info_pepperground",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2130338247,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      50.0,
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep5PepperSmogNormal",
+          "10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep5PepperStormNormal",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1580309587,
+    "prefab_resource_key": "stacktrigger_info_pepperground",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1522040863,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      50.0,
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep5PepperSmogHard",
+          "10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep5PepperStormHard",
+          "10"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1580309587,
+    "prefab_resource_key": "stacktrigger_info_pepperground",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2147297716,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      280.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      4.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep6RichArmyInvokeStory"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1468813464,
+    "prefab_resource_key": "stacktrigger_info_richarmy",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1692915903,
+    "stack_trigger_type": 4,
+    "stack_trigger_type__enum": "Launch",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid03GaugeSkill02",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1986130855,
+    "prefab_resource_key": "stacktrigger_info_beastraid_earthskill",
+    "prefab_container": "right_beastraid"
+  },
+  {
+    "id": 1717488677,
+    "stack_trigger_type": 4,
+    "stack_trigger_type__enum": "Launch",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid03GaugeSkill01",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1527565660,
+    "prefab_resource_key": "stacktrigger_info_beastraid_waterskill",
+    "prefab_container": "right_beastraid"
+  },
+  {
+    "id": 1085409944,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 2,
+    "stack_trigger_condition__enum": "Time",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      4.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep7TrickInvoke"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1085409944,
+    "prefab_resource_key": "stacktrigger_info_trick",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1704397903,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      60.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04_ChangePatternManually03Delay"
+        ]
+      }
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2003855676,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      27.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "1381075ForceSkillWolfQTECristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04WolfEndStackTriggerCristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid04InvokeKillHealCharacter"
+        ]
+      }
+    ],
+    "target_values": [
+      250000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      2.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04SatisfiedStackTriggerPhaseB"
+        ]
+      }
+    ],
+    "level": 1,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1886638483,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      250000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04HealCoreDamage"
+        ]
+      }
+    ],
+    "level": 1,
+    "thumbnail_key": "m81077_heal_thumbnail",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1135637053,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "target_values": [
+      1381078.0
+    ],
+    "level": 1,
+    "thumbnail_key": "m81077_deal_thumbnail",
+    "description_id": 1508874304,
+    "prefab_resource_key": "stacktrigger_info_hpgauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1098869804,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      60.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04_ChangePatternManually03Delay"
+        ]
+      }
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 2,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1954185282,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      27.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "1381075ForceSkillWolfQTECristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04WolfEndStackTriggerCristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid04InvokeKillHealCharacter"
+        ]
+      }
+    ],
+    "target_values": [
+      1000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      2.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04SatisfiedStackTriggerPhaseB"
+        ]
+      }
+    ],
+    "level": 2,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2047742737,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      1000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04HealCoreDamage"
+        ]
+      }
+    ],
+    "level": 2,
+    "thumbnail_key": "m81077_heal_thumbnail",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1583751259,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "target_values": [
+      1381083.0
+    ],
+    "level": 2,
+    "thumbnail_key": "m81077_deal_thumbnail",
+    "description_id": 1508874304,
+    "prefab_resource_key": "stacktrigger_info_hpgauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1649502513,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      60.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04_ChangePatternManually03Delay"
+        ]
+      }
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 3,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1257361569,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      27.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "1381075ForceSkillWolfQTECristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04WolfEndStackTriggerCristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid04InvokeKillHealCharacter"
+        ]
+      }
+    ],
+    "target_values": [
+      3000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      2.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04SatisfiedStackTriggerPhaseB"
+        ]
+      }
+    ],
+    "level": 3,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2130407301,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      3000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04HealCoreDamage"
+        ]
+      }
+    ],
+    "level": 3,
+    "thumbnail_key": "m81077_heal_thumbnail",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1254588815,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "target_values": [
+      1381088.0
+    ],
+    "level": 3,
+    "thumbnail_key": "m81077_deal_thumbnail",
+    "description_id": 1508874304,
+    "prefab_resource_key": "stacktrigger_info_hpgauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1736098644,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      60.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04_ChangePatternManually03Delay"
+        ]
+      }
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 4,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1682489151,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      27.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "1381075ForceSkillWolfQTECristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04WolfEndStackTriggerCristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid04InvokeKillHealCharacter"
+        ]
+      }
+    ],
+    "target_values": [
+      5000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      2.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04SatisfiedStackTriggerPhaseB"
+        ]
+      }
+    ],
+    "level": 4,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1973970463,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      5000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04HealCoreDamage"
+        ]
+      }
+    ],
+    "level": 4,
+    "thumbnail_key": "m81077_heal_thumbnail",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1284419387,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "target_values": [
+      1381093.0
+    ],
+    "level": 4,
+    "thumbnail_key": "m81077_deal_thumbnail",
+    "description_id": 1508874304,
+    "prefab_resource_key": "stacktrigger_info_hpgauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1795320322,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      60.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04_ChangePatternManually03Delay"
+        ]
+      }
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 5,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1355728516,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      27.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "1381075ForceSkillWolfQTECristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04WolfEndStackTriggerCristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid04InvokeKillHealCharacter"
+        ]
+      }
+    ],
+    "target_values": [
+      25000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      2.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04SatisfiedStackTriggerPhaseB"
+        ]
+      }
+    ],
+    "level": 5,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2040931096,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      30000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04HealCoreDamage"
+        ]
+      }
+    ],
+    "level": 5,
+    "thumbnail_key": "m81077_heal_thumbnail",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1291471768,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "target_values": [
+      1381098.0
+    ],
+    "level": 5,
+    "thumbnail_key": "m81077_deal_thumbnail",
+    "description_id": 1508874304,
+    "prefab_resource_key": "stacktrigger_info_hpgauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1699590845,
+    "stack_trigger_type": 4,
+    "stack_trigger_type__enum": "Launch",
+    "stack_trigger_condition": 2,
+    "stack_trigger_condition__enum": "Time",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      12.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "1381077InitGaugeSkill",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1673227922,
+    "prefab_resource_key": "stacktrigger_info_beastraid_beastraid04skill",
+    "prefab_container": "right_beastraid"
+  },
+  {
+    "id": 1163520692,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      60.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04_ChangePatternManually03Delay"
+        ]
+      }
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 5,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1915774133,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      27.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "1381075ForceSkillWolfQTECristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04WolfEndStackTriggerCristal"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "BeastRaid04InvokeKillHealCharacter"
+        ]
+      }
+    ],
+    "target_values": [
+      30000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      2.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04SatisfiedStackTriggerPhaseB"
+        ]
+      }
+    ],
+    "level": 5,
+    "thumbnail_key": "battle_icon_heal_to_deal_skill",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1681062812,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      36000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      1.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid04HealCoreDamage"
+        ]
+      }
+    ],
+    "level": 5,
+    "thumbnail_key": "m81077_heal_thumbnail",
+    "description_id": 1463674186,
+    "prefab_resource_key": "stacktrigger_info_heal_to_deal_gauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1553036981,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "target_values": [
+      1381091.0
+    ],
+    "level": 5,
+    "thumbnail_key": "m81077_deal_thumbnail",
+    "description_id": 1508874304,
+    "prefab_resource_key": "stacktrigger_info_hpgauge",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1717514797,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      0.0
+    ],
+    "target_values": [
+      140.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep8HopeInvoke",
+          "1349452998"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_hope_skill",
+    "description_id": 1504179903,
+    "prefab_resource_key": "stacktrigger_info_hope",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1504179903,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      0.0
+    ],
+    "target_values": [
+      40.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep8HopeInvoke",
+          "1349452998"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_hope_skill",
+    "description_id": 1504179903,
+    "prefab_resource_key": "stacktrigger_info_hope",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1468937749,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      0.0
+    ],
+    "target_values": [
+      10.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep9HeartBlastInvoke"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_hope_skill",
+    "description_id": 1468937749,
+    "prefab_resource_key": "stacktrigger_info_blast",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2112157103,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      2000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnPoisonStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 1,
+    "description_id": 1881272438,
+    "prefab_resource_key": "stacktrigger_info_poison",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2090104197,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      20.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase1EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 1,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1438065138,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      500000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnIronStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 1,
+    "description_id": 1584836846,
+    "prefab_resource_key": "stacktrigger_info_iron",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1895551136,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      20.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase2EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 1,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2106989689,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      3300000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnPoisonStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 2,
+    "description_id": 1881272438,
+    "prefab_resource_key": "stacktrigger_info_poison",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1646549129,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      20.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase1EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 2,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1940643993,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      1000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnIronStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 2,
+    "description_id": 1584836846,
+    "prefab_resource_key": "stacktrigger_info_iron",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1888289598,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      20.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase2EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 2,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1834752299,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      5000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnPoisonStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 3,
+    "description_id": 1881272438,
+    "prefab_resource_key": "stacktrigger_info_poison",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2095382573,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      20.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase1EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 3,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1714255279,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      1900000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnIronStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 3,
+    "description_id": 1584836846,
+    "prefab_resource_key": "stacktrigger_info_iron",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1450138949,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      20.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase2EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 3,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1941671256,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      10000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnPoisonStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 4,
+    "description_id": 1881272438,
+    "prefab_resource_key": "stacktrigger_info_poison",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1523452322,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      30.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase1EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 4,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1579200170,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      2500000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnIronStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 4,
+    "description_id": 1584836846,
+    "prefab_resource_key": "stacktrigger_info_iron",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1747730393,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      30.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase2EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 4,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1207369997,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      25000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnPoisonStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 5,
+    "description_id": 1881272438,
+    "prefab_resource_key": "stacktrigger_info_poison",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1440461132,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      30.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase1EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 5,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1848295554,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      8000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnIronStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 5,
+    "description_id": 1584836846,
+    "prefab_resource_key": "stacktrigger_info_iron",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1686879835,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      30.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase2EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 5,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1464015500,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      27777938.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnPoisonStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 6,
+    "description_id": 1881272438,
+    "prefab_resource_key": "stacktrigger_info_poison",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1781111484,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      30.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase1EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 6,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1239137048,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      33000000.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05OnIronStackTriggerFull"
+        ]
+      }
+    ],
+    "level": 6,
+    "description_id": 1584836846,
+    "prefab_resource_key": "stacktrigger_info_iron",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1727914336,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      30.0
+    ],
+    "stack_trigger_end_action_values": [
+      {
+        "values": [
+          "TeamB",
+          "BeastRaid05Phase2EndSlothStackTrigger"
+        ]
+      }
+    ],
+    "target_values": [
+      999999999999.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      3.0
+    ],
+    "level": 6,
+    "description_id": 1429496176,
+    "prefab_resource_key": "stacktrigger_info_beastraid_dreamphase",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1443518567,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      180.0
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_beastraid_storm_of_doom",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1883343584,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      180.0
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_beastraid_storm_of_doom",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1523199833,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      170.0
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_beastraid_storm_of_doom",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1518364181,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      155.0
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_beastraid_storm_of_doom",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1155233180,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      155.0
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_beastraid_storm_of_doom",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1979930632,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_end_condition_type": 1,
+    "stack_trigger_end_condition_type__enum": "Time",
+    "stack_trigger_end_condition_values": [
+      155.0
+    ],
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_beastraid_storm_of_doom",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1324589991,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep12KalanamakSummon_Hard"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1542581437,
+    "prefab_resource_key": "stacktrigger_info_kalanamak",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2102260435,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep12KalanamakSummon_Normal"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1542581437,
+    "prefab_resource_key": "stacktrigger_info_kalanamak",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1821877297,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "Bep12KalanamakSummon_Story"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1542581437,
+    "prefab_resource_key": "stacktrigger_info_kalanamak",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1083913672,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 2,
+    "stack_trigger_condition__enum": "Time",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      3.0,
+      6.0,
+      9.0,
+      12.0,
+      15.0,
+      15.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Bep14MagicCircleAddDebuff",
+          "1342925093",
+          "5"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep14MagicCircleAddDebuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep14MagicCircleAddDebuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep14MagicCircleAddDebuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep14MagicCircleAddDebuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Bep14MagicCircleFull"
+        ]
+      }
+    ],
+    "level": 1,
+    "description_id": 1785960601,
+    "prefab_resource_key": "stacktrigger_info_magiccircle",
+    "prefab_container": "timer"
+  },
+  {
+    "id": 1279750290,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      0.0
+    ],
+    "active_count": 1,
+    "action_durations": [
+      0.0
+    ],
+    "level": 1,
+    "description_id": 1799519177,
+    "prefab_resource_key": "stacktrigger_info_witchraid",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1838929632,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      0.0
+    ],
+    "target_values": [
+      99999999.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0
+    ],
+    "level": -1,
+    "prefab_resource_key": "stacktrigger_info_bep15",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1951540685,
+    "stack_trigger_type": 3,
+    "stack_trigger_type__enum": "TwoWayAction",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      100.0
+    ],
+    "initial_value": 30.0,
+    "active_count": -1,
+    "action_durations": [
+      10.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "HonmoonMinDebuff"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "HonmoonMaxBuff"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_paper_skill",
+    "description_id": 1142531560,
+    "prefab_resource_key": "stacktrigger_info_goldbar",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1199561549,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      5.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "ChocoCakeTower_Meteor"
+        ]
+      }
+    ],
+    "level": -1,
+    "thumbnail_key": "battle_icon_starfall_skill",
+    "description_id": 1959894831,
+    "prefab_resource_key": "stacktrigger_info_starfall",
+    "prefab_container": "top_infinite"
+  },
+  {
+    "id": 1792722424,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      100.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      8.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep03ManaVacuumInvokeStackTrigger_Story"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 2060459943,
+    "prefab_resource_key": "stacktrigger_info_tep03",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1417919304,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      50.0
+    ],
+    "initial_value": 30.0,
+    "active_count": -1,
+    "action_durations": [
+      15.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep03ManaVacuumInvokeStackTrigger_Hard"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 2060459943,
+    "prefab_resource_key": "stacktrigger_info_tep03",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1968078549,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      30.0
+    ],
+    "initial_value": 20.0,
+    "active_count": -1,
+    "action_durations": [
+      25.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep04ManaVacuumInvokeStackTrigger_Hard"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 2060459943,
+    "prefab_resource_key": "stacktrigger_info_tep03",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1692202028,
+    "stack_trigger_type": 5,
+    "stack_trigger_type__enum": "Presentation",
+    "stack_trigger_condition": 1,
+    "stack_trigger_condition__enum": "Manual",
+    "action_durations": [
+      11.0,
+      1.333
+    ],
+    "level": -1,
+    "prefab_resource_key": "stacktrigger_info_tep05_draconic",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 2048858534,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "target_values": [
+      50.0,
+      80.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep10PepperSmog",
+          "10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Tep10PepperStorm",
+          "10"
+        ]
+      }
+    ],
+    "level": 1,
+    "description_id": 1563968244,
+    "prefab_resource_key": "stacktrigger_info_pepperground2",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1814981397,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "target_values": [
+      50.0,
+      80.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep10PepperSmog",
+          "10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Tep10PepperStorm",
+          "10"
+        ]
+      }
+    ],
+    "level": 2,
+    "description_id": 1563968244,
+    "prefab_resource_key": "stacktrigger_info_pepperground2",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1785989679,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "target_values": [
+      30.0,
+      50.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep10PepperSmog",
+          "10"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Tep10PepperStorm",
+          "10"
+        ]
+      }
+    ],
+    "level": 3,
+    "description_id": 1563968244,
+    "prefab_resource_key": "stacktrigger_info_pepperground2",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1436069339,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      2.0
+    ],
+    "target_values": [
+      110.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      35.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamA",
+          "Tep9TacitEye"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1677316060,
+    "prefab_resource_key": "stacktrigger_info_tep09",
+    "prefab_container": "top_default"
+  },
+  {
+    "id": 1557190955,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 2,
+    "stack_trigger_condition__enum": "Time",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      37.0
+    ],
+    "active_count": 3,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "ChaosRaid02ReduceDamage1"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1824365072,
+    "prefab_container": "timer"
+  },
+  {
+    "id": 1923794050,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 2,
+    "stack_trigger_condition__enum": "Time",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      45.0
+    ],
+    "active_count": 2,
+    "action_durations": [
+      10.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "TeamB",
+          "ChaosRaid02ReduceDamage1"
+        ]
+      }
+    ],
+    "level": -1,
+    "description_id": 1824365072,
+    "prefab_container": "timer"
+  },
+  {
+    "id": 1281639585,
+    "stack_trigger_type": 2,
+    "stack_trigger_type__enum": "Action",
+    "stack_trigger_condition": 3,
+    "stack_trigger_condition__enum": "ManualAndTime",
+    "stack_trigger_condition_values": [
+      1.0
+    ],
+    "target_values": [
+      0.0,
+      24.0,
+      50.0
+    ],
+    "active_count": -1,
+    "action_durations": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "stack_trigger_values": [
+      {
+        "values": [
+          "None",
+          "-1"
+        ]
+      },
+      {
+        "values": [
+          "TeamA",
+          "Tep13LunarEclipse"
+        ]
+      },
+      {
+        "values": [
+          "None",
+          "-1"
+        ]
+      }
+    ],
+    "level": 1,
+    "prefab_resource_key": "stacktrigger_info_tep13",
+    "prefab_container": "top_default"
+  }
+]

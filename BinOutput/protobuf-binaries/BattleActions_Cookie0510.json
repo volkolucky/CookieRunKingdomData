@@ -1,0 +1,1725 @@
+[
+  {
+    "id": "Cookie0510AkLeaderEffectDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0510Ak01FindIronCookies\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0510Ak01FindIronCookies"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01FindIronCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetActionTag\":\"Iron\",\"targetCounterType\":\"CheckSkillElement\"}],\"stringValue\":\"Cookie0510Ak01LeaderEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetActionTag": "Iron",
+              "targetCounterType": "CheckSkillElement"
+            }
+          ],
+          "stringValue": "Cookie0510Ak01LeaderEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01LeaderEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"limit\":\"$Value3\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseSkillPenetrateReduceDamageByExtraHealthPointRate\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01AttackNearbyEnemies\"],\"type\":\"Tick\",\"updateCondition\":\"TimerOn\",\"value1\":\"$Value4\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510Ak01LeaderHealHappened\",\"type\":\"Trigger\",\"valueEquals\":0},\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01LeaderHeal\",\"Cookie0510Ak01LeaderHealHappened\"],\"tag\":\"Trigger\",\"type\":\"HealthPointRate\",\"value1\":\"$Value5\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "limit": "$Value3",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseSkillPenetrateReduceDamageByExtraHealthPointRate",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01AttackNearbyEnemies"
+              ],
+              "type": "Tick",
+              "updateCondition": "TimerOn",
+              "value1": "$Value4"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510Ak01LeaderHealHappened",
+            "type": "Trigger",
+            "valueEquals": 0
+          },
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01LeaderHeal",
+                "Cookie0510Ak01LeaderHealHappened"
+              ],
+              "tag": "Trigger",
+              "type": "HealthPointRate",
+              "value1": "$Value5"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.01",
+    "value2": "0.01",
+    "value3": "0.125",
+    "value4": "5",
+    "value5": "0.3"
+  },
+  {
+    "id": "Cookie0510Ak01AttackNearbyEnemies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"AttackerHealthPointMax\"}],\"casterType\":\"Target\",\"search\":[{\"rangeSize\":[2],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"targetType\":\"Target\",\"type\":\"Attack\"},{\"casterType\":\"Target\",\"id\":1105100001,\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0510/leadereffect_floorattack_ak01\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "AttackerHealthPointMax"
+            }
+          ],
+          "casterType": "Target",
+          "search": [
+            {
+              "rangeSize": [
+                2
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "casterType": "Target",
+          "id": 1105100001,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0510/leadereffect_floorattack_ak01",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "Cookie0510Ak01LeaderHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckTargetIsCaster\"},\"recoveryInfo\":[{\"type\":\"Absolute\",\"useCritical\":false,\"value1\":\"$Value1\",\"value1TargetType\":\"AttackerStatWithAbility\",\"value1TargetValue\":\"HealthPointMax\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"},{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"type\":\"Absolute\",\"useCritical\":false,\"value1\":\"$Value1\",\"value1TargetType\":\"AttackerStatWithAbility\",\"value1TargetValue\":\"HealthPointMax\"}],\"targetType\":\"Caster\",\"type\":\"Recovery\"},{\"casterType\":\"Caster\",\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckTargetIsCaster\"},\"id\":1105100002,\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"id\":1105100002,\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0510/leadereffect_heal_ak01\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "isNot": true,
+            "targetType": "Target",
+            "type": "CheckTargetIsCaster"
+          },
+          "recoveryInfo": [
+            {
+              "type": "Absolute",
+              "useCritical": false,
+              "value1": "$Value1",
+              "value1TargetType": "AttackerStatWithAbility",
+              "value1TargetValue": "HealthPointMax"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        },
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "type": "Absolute",
+              "useCritical": false,
+              "value1": "$Value1",
+              "value1TargetType": "AttackerStatWithAbility",
+              "value1TargetValue": "HealthPointMax"
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Recovery"
+        },
+        {
+          "casterType": "Caster",
+          "condition": {
+            "isNot": true,
+            "targetType": "Target",
+            "type": "CheckTargetIsCaster"
+          },
+          "id": 1105100002,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1105100002,
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0510/leadereffect_heal_ak01",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "Cookie0510Ak01LeaderHealHappened",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01Init1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0510Ak01GuardianEffect\",\"Cookie0510Ak01SetSkeletonData\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"isNot\":true,\"type\":\"Trigger\",\"valueGreater\":1},\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01SaveConvergenceDamage\",\"Cookie0510Ak01SyncGuardianStack\"],\"resetOnStack\":true,\"tag\":\"Normal\",\"type\":\"UnderAttack\"},{\"condition\":[{\"type\":\"Dot\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01SaveConvergenceDamage\",\"Cookie0510Ak01SyncGuardianStack\"],\"resetOnStack\":true,\"tag\":\"Dot\",\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Ak01Init1\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0510Ak01Guardian",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0510Ak01GuardianEffect",
+                "Cookie0510Ak01SetSkeletonData"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510Ak01Guardian",
+            "isNot": true,
+            "type": "Trigger",
+            "valueGreater": 1
+          },
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01SaveConvergenceDamage",
+                "Cookie0510Ak01SyncGuardianStack"
+              ],
+              "resetOnStack": true,
+              "tag": "Normal",
+              "type": "UnderAttack"
+            },
+            {
+              "condition": [
+                {
+                  "type": "Dot"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01SaveConvergenceDamage",
+                "Cookie0510Ak01SyncGuardianStack"
+              ],
+              "resetOnStack": true,
+              "tag": "Dot",
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Ak01Init1",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01Init2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"isNot\":true,\"type\":\"Trigger\",\"valueGreater\":1},\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01GuardianStack\"],\"resetOnStack\":true,\"tag\":\"ByTime\",\"type\":\"Tick\",\"updateCondition\":\"TimerOn\",\"value1\":\"$Value1\"},{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeCount\":1,\"invokeTarget\":\"Caster\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01InvokeGuardian\"],\"resetOnStack\":true,\"tag\":\"ByHealth\",\"type\":\"HealthPointRate\",\"value1\":\"$Value2\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510Ak01Guardian",
+            "isNot": true,
+            "type": "Trigger",
+            "valueGreater": 1
+          },
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01GuardianStack"
+              ],
+              "resetOnStack": true,
+              "tag": "ByTime",
+              "type": "Tick",
+              "updateCondition": "TimerOn",
+              "value1": "$Value1"
+            },
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeCount": 1,
+              "invokeTarget": "Caster",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01InvokeGuardian"
+              ],
+              "resetOnStack": true,
+              "tag": "ByHealth",
+              "type": "HealthPointRate",
+              "value1": "$Value2"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0.25"
+  },
+  {
+    "id": "Cookie0510Ak01PauseInitTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Ak01Init1\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Ak01Init1",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01ResumeInitTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0510Ak01Init1\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0510Ak01Init1",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01PauseInitTrigger2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Ak01Init2\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Ak01Init2",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01ResumeInitTrigger2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0510Ak01Init2\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0510Ak01Init2",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01SaveConvergenceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Guardian\",\"targetStringValue\":\"DamageToHp\",\"targetType\":\"Target\",\"type\":\"AddStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Guardian",
+          "targetStringValue": "DamageToHp",
+          "targetType": "Target",
+          "type": "AddStorage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01SyncGuardianStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"stringValue\":\"Cookie0510Ak01GuardianStack\",\"stringValues\":[\"DivideByStat\",\"HealthPointMax\"],\"targetStringValue\":\"Guardian\",\"targetType\":\"Target\",\"type\":\"InvokeActionWithDeductStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "stringValue": "Cookie0510Ak01GuardianStack",
+          "stringValues": [
+            "DivideByStat",
+            "HealthPointMax"
+          ],
+          "targetStringValue": "Guardian",
+          "targetType": "Target",
+          "type": "InvokeActionWithDeductStorage"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "Cookie0510Ak01GuardianStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"type\":\"Trigger\",\"valueEquals\":0},\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":\"$Value1\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Cookie0510Ak01GuardianStack\",\"isEqualsCaster\":true,\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0510Ak01ResetGuardianStack\",\"Cookie0510Ak01InvokeGuardian\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510Ak01Guardian",
+            "type": "Trigger",
+            "valueEquals": 0
+          },
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": "$Value1",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Cookie0510Ak01GuardianStack",
+                "isEqualsCaster": true,
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0510Ak01ResetGuardianStack",
+                "Cookie0510Ak01InvokeGuardian"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "Cookie0510Ak01ResetGuardianStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Guardian\",\"targetType\":\"Target\",\"type\":\"ResetStorage\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0510Ak01GuardianStack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Guardian",
+          "targetType": "Target",
+          "type": "ResetStorage"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0510Ak01GuardianStack",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01InvokeGuardian",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"type\":\"Trigger\",\"valueEquals\":0},\"stringValues\":[\"Cookie0510Ak01PauseInitTrigger\",\"Cookie0510Ak01PauseInitTrigger2\",\"Cookie0510Ak01ResetGuardianStack\",\"Cookie0510Ak01GuardianInvincible\",\"Cookie0510Ak01Guardian\",\"Cookie0510Ak01ReserveSkill4\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510Ak01Guardian",
+            "type": "Trigger",
+            "valueEquals": 0
+          },
+          "stringValues": [
+            "Cookie0510Ak01PauseInitTrigger",
+            "Cookie0510Ak01PauseInitTrigger2",
+            "Cookie0510Ak01ResetGuardianStack",
+            "Cookie0510Ak01GuardianInvincible",
+            "Cookie0510Ak01Guardian",
+            "Cookie0510Ak01ReserveSkill4"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01GuardianInvincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5"
+  },
+  {
+    "id": "Cookie0510Ak01Guardian",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"tag\":\"None\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "tag": "None",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01GuardianEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0510Ak01Guardian\",\"targetType\":\"Target\",\"type\":\"MakeSkillButtonEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01SaveGuardianConvergenceDamage\"],\"resetOnStack\":true,\"tag\":\"Normal\",\"type\":\"UnderAttack\"},{\"condition\":[{\"type\":\"Dot\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0510Ak01SaveGuardianConvergenceDamage\"],\"resetOnStack\":true,\"tag\":\"Dot\",\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Ak01Guardian\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0510Ak01Guardian",
+          "targetType": "Target",
+          "type": "MakeSkillButtonEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01SaveGuardianConvergenceDamage"
+              ],
+              "resetOnStack": true,
+              "tag": "Normal",
+              "type": "UnderAttack"
+            },
+            {
+              "condition": [
+                {
+                  "type": "Dot"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510Ak01SaveGuardianConvergenceDamage"
+              ],
+              "resetOnStack": true,
+              "tag": "Dot",
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Ak01Guardian",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01SetSkeletonData",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"guardian\",\"targetType\":\"Target\",\"type\":\"SetSkeletonData\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "guardian",
+          "targetType": "Target",
+          "type": "SetSkeletonData"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01SaveGuardianConvergenceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"FinalAttack\",\"targetStringValue\":\"DamageToHp\",\"targetType\":\"Target\",\"type\":\"AddStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "FinalAttack",
+          "targetStringValue": "DamageToHp",
+          "targetType": "Target",
+          "type": "AddStorage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01ReserveSkill3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    },
+    "value1": "11051003"
+  },
+  {
+    "id": "Cookie0510Ak01FinalAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"AttackerHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "penetrateReduceDamage": "$Value2",
+              "type": "AttackerHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.2487",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0510Ak01ExtraAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"actionAttackPoint\":\"$Value1\",\"attackPointRate\":\"$Value2\",\"attackPointRateCap\":\"$Value3\",\"attackPointTargetType\":\"AttackerStorage\",\"attackPointTargetValue\":\"FinalAttack\",\"capType\":\"AttackerHealthPointMax\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"DivideByActionAttackPoint\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "actionAttackPoint": "$Value1",
+              "attackPointRate": "$Value2",
+              "attackPointRateCap": "$Value3",
+              "attackPointTargetType": "AttackerStorage",
+              "attackPointTargetValue": "FinalAttack",
+              "capType": "AttackerHealthPointMax",
+              "penetrateReduceDamage": "$Value4",
+              "type": "DivideByActionAttackPoint"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "1.55",
+    "value3": "0.4",
+    "value4": "0.4"
+  },
+  {
+    "id": "Cookie0510Ak01ResetStorage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"FinalAttack\",\"targetType\":\"Target\",\"type\":\"ResetStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "FinalAttack",
+          "targetType": "Target",
+          "type": "ResetStorage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01ReserveSkill4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    },
+    "value1": "11051004"
+  },
+  {
+    "id": "Cookie0510Ak01Skill4Effect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":0,\"targetType\":\"Target\",\"type\":\"SetActiveSkillCooltime\"},{\"ability\":[{\"isRatio\":true,\"maxStack\":1,\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": 0,
+          "targetType": "Target",
+          "type": "SetActiveSkillCooltime"
+        },
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "maxStack": 1,
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.4"
+  },
+  {
+    "id": "Cookie0510Ak01Skill4RemoveInvincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0510Ak01GuardianInvincible\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0510Ak01GuardianInvincible",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01SelectConvergence",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0510Ak01RemoveAddBuff\",\"Cookie0510Ak01AddBuffOnGuardian\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0510Ak01AddBuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0510Ak01Guardian",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0510Ak01RemoveAddBuff",
+                "Cookie0510Ak01AddBuffOnGuardian"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0510Ak01AddBuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01AddBuffToAllyCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"ReduceAbilityStat\",\"targetValue\":\"EnhanceDamage\",\"type\":\"ReduceAbilityStat\",\"value1\":\"$Value3\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"ReduceDamageToCritical\",\"type\":\"ReduceDamageToCritical\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "ReduceAbilityStat",
+              "targetValue": "EnhanceDamage",
+              "type": "ReduceAbilityStat",
+              "value1": "$Value3"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "ReduceDamageToCritical",
+              "type": "ReduceDamageToCritical",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "13",
+    "value2": "1",
+    "value3": "0.35",
+    "value4": "0.35"
+  },
+  {
+    "id": "Cookie0510Ak01AddBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"Cookie0510Ak01ResumeInitTrigger\",\"Cookie0510Ak01ResumeGuardianTrigger\",\"Cookie0510ResumeInitTrigger\",\"Cookie0510Ak01AddBuffToAllyCookie\"],\"antiAffectRate\":true,\"antiResist\":true,\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0510Ak01PauseInitTrigger\",\"Cookie0510Ak01PauseGuardianTrigger\",\"Cookie0510PauseInitTrigger\"],\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Main\"},\"group\":[{\"ability\":[{\"ownerEffectType\":\"DamageConvergenceParent_Cookie0510Ak01\",\"tag\":\"convergence\",\"type\":\"DamageConvergenceParent\",\"value1\":\"$Value2\",\"value2\":1},{\"tag\":\"reduce\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "Cookie0510Ak01ResumeInitTrigger",
+                  "Cookie0510Ak01ResumeGuardianTrigger",
+                  "Cookie0510ResumeInitTrigger",
+                  "Cookie0510Ak01AddBuffToAllyCookie"
+                ],
+                "antiAffectRate": true,
+                "antiResist": true,
+                "duration": "$Value1",
+                "endActionId": [
+                  "Cookie0510Ak01PauseInitTrigger",
+                  "Cookie0510Ak01PauseGuardianTrigger",
+                  "Cookie0510PauseInitTrigger"
+                ],
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Main"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "ownerEffectType": "DamageConvergenceParent_Cookie0510Ak01",
+                      "tag": "convergence",
+                      "type": "DamageConvergenceParent",
+                      "value1": "$Value2",
+                      "value2": 1
+                    },
+                    {
+                      "tag": "reduce",
+                      "type": "ReduceTakenDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "13",
+    "value2": "0.45",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0510Ak01RemoveAddBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0510Ak01AddBuff\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0510Ak01AddBuff",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01AddBuffOnGuardian",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"Cookie0510Ak01ResumeGuardianTrigger\",\"Cookie0510ResumeInitTrigger\",\"Cookie0510Ak01AddBuffToAllyCookie\"],\"antiAffectRate\":true,\"antiResist\":true,\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0510Ak01PauseGuardianTrigger\",\"Cookie0510PauseInitTrigger\"],\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Main\"},\"group\":[{\"ability\":[{\"ownerEffectType\":\"DamageConvergenceParent_Cookie0510Ak01\",\"tag\":\"convergence\",\"type\":\"DamageConvergenceParent\",\"value1\":\"$Value2\",\"value2\":1},{\"tag\":\"reduce\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "Cookie0510Ak01ResumeGuardianTrigger",
+                  "Cookie0510ResumeInitTrigger",
+                  "Cookie0510Ak01AddBuffToAllyCookie"
+                ],
+                "antiAffectRate": true,
+                "antiResist": true,
+                "duration": "$Value1",
+                "endActionId": [
+                  "Cookie0510Ak01PauseGuardianTrigger",
+                  "Cookie0510PauseInitTrigger"
+                ],
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Main"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "ownerEffectType": "DamageConvergenceParent_Cookie0510Ak01",
+                      "tag": "convergence",
+                      "type": "DamageConvergenceParent",
+                      "value1": "$Value2",
+                      "value2": 1
+                    },
+                    {
+                      "tag": "reduce",
+                      "type": "ReduceTakenDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.6",
+    "value3": "0.5"
+  },
+  {
+    "id": "Cookie0510Ak01VisualEffectOnGuardian",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510Ak01Guardian\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"count\":1,\"id\":1105100201,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510Ak01Guardian",
+            "targetType": "Caster",
+            "type": "Trigger",
+            "valueGreater": 1
+          },
+          "count": 1,
+          "id": 1105100201,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01PauseGuardianTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Ak01Guardian\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Ak01Guardian",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Ak01ResumeGuardianTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0510Ak01Guardian\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0510Ak01Guardian",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510SetCameraFocusing",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"CameraAddTeamAFocusingCharacter\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "CameraAddTeamAFocusingCharacter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510ResetCameraFocusing",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"CameraRemoveTeamAFocusingCharacter\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "CameraRemoveTeamAFocusingCharacter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"tag\":\"Cookie0510\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"tag\":\"Ancient\",\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"tag\":\"Ancient\",\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0510SaveConvergenceDamage\",\"Cookie0510HollySeedOnHollyBerryEmpty\"],\"resetOnStack\":true,\"tag\":\"Normal\",\"type\":\"UnderAttack\"},{\"condition\":[{\"type\":\"Dot\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0510SaveConvergenceDamage\",\"Cookie0510HollySeedOnHollyBerryEmpty\"],\"resetOnStack\":true,\"tag\":\"Dot\",\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Init\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"ability\":[{\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"resistAntiResist\":true,\"tag\":\"ImmuneToBuff\",\"targetValue\":\"Bep10StickyFullStack.StickyJam\",\"type\":\"ImmuneToDebuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "tag": "Cookie0510",
+              "type": "DecreaseDebuff",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "Ancient",
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "Ancient",
+              "type": "ReduceDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510SaveConvergenceDamage",
+                "Cookie0510HollySeedOnHollyBerryEmpty"
+              ],
+              "resetOnStack": true,
+              "tag": "Normal",
+              "type": "UnderAttack"
+            },
+            {
+              "condition": [
+                {
+                  "type": "Dot"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0510SaveConvergenceDamage",
+                "Cookie0510HollySeedOnHollyBerryEmpty"
+              ],
+              "resetOnStack": true,
+              "tag": "Dot",
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Init",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "resistAntiResist": true,
+              "tag": "ImmuneToBuff",
+              "targetValue": "Bep10StickyFullStack.StickyJam",
+              "type": "ImmuneToDebuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3",
+    "value2": "0.25",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0510PauseInitTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":-1,\"stringValue\":\"Cookie0510Init\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": -1,
+          "stringValue": "Cookie0510Init",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510ResumeInitTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0510Init\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0510Init",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510SaveConvergenceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0510HollyBerry\",\"isEqualsCaster\":true,\"tag\":\"HollyBerry\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"stringValue\":\"HollySeedStack\",\"targetStringValue\":\"DamageToHp\",\"targetType\":\"Target\",\"type\":\"AddStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0510HollyBerry",
+            "isEqualsCaster": true,
+            "tag": "HollyBerry",
+            "targetType": "Target",
+            "type": "Ability",
+            "valueEquals": 0
+          },
+          "stringValue": "HollySeedStack",
+          "targetStringValue": "DamageToHp",
+          "targetType": "Target",
+          "type": "AddStorage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510HollySeedOnHollyBerryEmpty",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0510HollyBerry\",\"isEqualsCaster\":true,\"tag\":\"HollyBerry\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0510SyncHollySeed\",\"Cookie0510CheckHollySeedToHollyBerry\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0510HollyBerry",
+                "isEqualsCaster": true,
+                "tag": "HollyBerry",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0510SyncHollySeed",
+                "Cookie0510CheckHollySeedToHollyBerry"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510SyncHollySeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"stringValue\":\"Cookie0510HollySeed\",\"stringValues\":[\"DivideByStat\",\"HealthPointMax\"],\"targetStringValue\":\"HollySeedStack\",\"targetType\":\"Target\",\"type\":\"InvokeActionWithDeductStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "stringValue": "Cookie0510HollySeed",
+          "stringValues": [
+            "DivideByStat",
+            "HealthPointMax"
+          ],
+          "targetStringValue": "HollySeedStack",
+          "targetType": "Target",
+          "type": "InvokeActionWithDeductStorage"
+        }
+      ]
+    },
+    "value1": "0.0025"
+  },
+  {
+    "id": "Cookie0510HollySeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"tag\":\"HollySeed\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "tag": "HollySeed",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value3": "20"
+  },
+  {
+    "id": "Cookie0510CheckHollySeedToHollyBerry",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Cookie0510HollySeed\",\"isEqualsCaster\":true,\"tag\":\"HollySeed\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":\"$Value1\"}},{\"condition\":{\"actionId\":\"Cookie0510HollyBerry\",\"isEqualsCaster\":true,\"tag\":\"HollyBerry\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0510ClearStorage\",\"Cookie0510RemoveHollySeed\",\"Cookie0510HollyBerry\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Cookie0510HollySeed",
+                "isEqualsCaster": true,
+                "tag": "HollySeed",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": "$Value1"
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0510HollyBerry",
+                "isEqualsCaster": true,
+                "tag": "HollyBerry",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0510ClearStorage",
+                "Cookie0510RemoveHollySeed",
+                "Cookie0510HollyBerry"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "Cookie0510RemoveHollySeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"stringValue\":\"Cookie0510HollySeed.HollySeed\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "stringValue": "Cookie0510HollySeed.HollySeed",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    },
+    "value1": "-1"
+  },
+  {
+    "id": "Cookie0510ClearStorage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"HollySeedStack\",\"targetType\":\"Target\",\"type\":\"ResetStorage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "HollySeedStack",
+          "targetType": "Target",
+          "type": "ResetStorage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510HollyBerry",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"HollyBerry\"},\"group\":[{\"ability\":[{\"tag\":\"reduce\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"},{\"isRatio\":true,\"tag\":\"heal\",\"tick\":\"$Value3\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value4\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "maxStack": 1,
+                "tag": "HollyBerry"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "reduce",
+                      "type": "ReduceDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "isRatio": true,
+                      "tag": "heal",
+                      "tick": "$Value3",
+                      "type": "RecoveryOverTime",
+                      "value1": "$Value4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "1",
+    "value4": "0.015"
+  },
+  {
+    "id": "Cookie0510AddBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0510OnAddConverge\",\"Cookie0510ResumeInitTrigger\"],\"antiResist\":true,\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0510PauseInitTrigger\"],\"immediate\":true,\"type\":\"DamageConvergenceParent\",\"value1\":\"$Value2\",\"value2\":1}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0510OnAddConverge",
+                "Cookie0510ResumeInitTrigger"
+              ],
+              "antiResist": true,
+              "duration": "$Value1",
+              "endActionId": [
+                "Cookie0510PauseInitTrigger"
+              ],
+              "immediate": true,
+              "type": "DamageConvergenceParent",
+              "value1": "$Value2",
+              "value2": 1
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9",
+    "value2": "0.35"
+  },
+  {
+    "id": "Cookie0510OnAddConverge",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceDamageToCritical\",\"type\":\"ReduceDamageToCritical\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceDamageToCritical",
+              "type": "ReduceDamageToCritical",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9",
+    "value2": "0.35"
+  },
+  {
+    "id": "Cookie0510Stun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"random\":1,\"tag\":\"Stun\",\"type\":\"Stun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "random": 1,
+              "tag": "Stun",
+              "type": "Stun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "Cookie0510CheckStunResist",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Stun\",\"targetType\":\"Target\",\"type\":\"CheckAbilityResist\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0510AttackOnResistStun\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Stun",
+                "targetType": "Target",
+                "type": "CheckAbilityResist"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0510AttackOnResistStun"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0510AttackOnResistStun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"penetrateReduceDamage\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "penetrateReduceDamage": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "4.05",
+    "value2": "0.5"
+  }
+]

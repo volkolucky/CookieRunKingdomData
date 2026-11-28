@@ -1,0 +1,874 @@
+[
+  {
+    "id": "Cookie0643FloorPolymorph",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0643TryPolymorph\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0643TryPolymorph",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1.79"
+  },
+  {
+    "id": "Cookie0643TryPolymorph",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"}},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643CheckPolymorph\",\"Cookie0643PolymorphAirborne\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              }
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643CheckPolymorph",
+                "Cookie0643PolymorphAirborne"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0643CheckPolymorph",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0643Cake1\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake2\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake3\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake4\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake1Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake2Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake3Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0643Cake4Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"VolumeRadius\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643RandomCakeBig\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643RandomCake\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake1",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake2",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake3",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake4",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake1Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake2Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake3Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake4Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "VolumeRadius",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643RandomCakeBig"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643RandomCake"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "0.6"
+  },
+  {
+    "id": "Cookie0643PolymorphAirborne",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"tag\":\"Airborne\",\"type\":\"Airborne\",\"useEffect\":false,\"useSoundEffect\":\"false\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "tag": "Airborne",
+              "type": "Airborne",
+              "useEffect": false,
+              "useSoundEffect": "false",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "0.75",
+    "value3": "1.25",
+    "value4": "0"
+  },
+  {
+    "id": "Cookie0643RandomCake",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1,1],\"stringValues\":[\"Cookie0643Cake1\",\"Cookie0643Cake2\",\"Cookie0643Cake3\",\"Cookie0643Cake4\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Cookie0643Cake1",
+            "Cookie0643Cake2",
+            "Cookie0643Cake3",
+            "Cookie0643Cake4"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0643RandomCakeBig",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1,1],\"stringValues\":[\"Cookie0643Cake1Big\",\"Cookie0643Cake2Big\",\"Cookie0643Cake3Big\",\"Cookie0643Cake4Big\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Cookie0643Cake1Big",
+            "Cookie0643Cake2Big",
+            "Cookie0643Cake3Big",
+            "Cookie0643Cake4Big"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0643FriendShipDelayTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0643FriendShipCheck\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0643FriendShipCheck"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0643FriendShipCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643FriendShip\",\"Cookie0643FriendShipToCookie0644\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643FriendShip",
+                "Cookie0643FriendShipToCookie0644"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1747597278"
+  },
+  {
+    "id": "Cookie0643FriendShip",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"tag\":\"Cookie0598InitBuffIcon\",\"type\":\"Buff\"},{\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"tag\":\"IncreaseAttackPointAbsolute\",\"type\":\"IncreaseAttackPointAbsolute\",\"value1\":\"$Value1\"},{\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"tag\":\"IncreaseDefencePointAbsolute\",\"type\":\"IncreaseDefencePointAbsolute\",\"value1\":\"$Value2\"},{\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"IncreaseHealthPointAbsolute\",\"type\":\"IncreaseHealthPointAbsolute\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "Cookie0598InitBuffIcon",
+              "type": "Buff"
+            },
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "tag": "IncreaseAttackPointAbsolute",
+              "type": "IncreaseAttackPointAbsolute",
+              "value1": "$Value1"
+            },
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "tag": "IncreaseDefencePointAbsolute",
+              "type": "IncreaseDefencePointAbsolute",
+              "value1": "$Value2"
+            },
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "IncreaseHealthPointAbsolute",
+              "type": "IncreaseHealthPointAbsolute",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "13200",
+    "value2": "8500",
+    "value3": "17200"
+  },
+  {
+    "id": "Cookie0643FriendShipTo0644",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"tag\":\"Cookie0598InitBuffIcon\",\"type\":\"Buff\"},{\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"tag\":\"IncreaseAttackPointAbsolute\",\"type\":\"IncreaseAttackPointAbsolute\",\"value1\":\"$Value1\"},{\"duration\":9999,\"hideIcon\":true,\"maxStack\":1,\"tag\":\"IncreaseDefencePointAbsolute\",\"type\":\"IncreaseDefencePointAbsolute\",\"value1\":\"$Value2\"},{\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"IncreaseHealthPointAbsolute\",\"type\":\"IncreaseHealthPointAbsolute\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "Cookie0598InitBuffIcon",
+              "type": "Buff"
+            },
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "tag": "IncreaseAttackPointAbsolute",
+              "type": "IncreaseAttackPointAbsolute",
+              "value1": "$Value1"
+            },
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": 1,
+              "tag": "IncreaseDefencePointAbsolute",
+              "type": "IncreaseDefencePointAbsolute",
+              "value1": "$Value2"
+            },
+            {
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "IncreaseHealthPointAbsolute",
+              "type": "IncreaseHealthPointAbsolute",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "13200",
+    "value2": "8500",
+    "value3": "17200"
+  },
+  {
+    "id": "Cookie0643FriendShipToCookie0644",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"FriendsCookie\",\"targetActionTag\":\"Cookie0644Init.Cookie0644\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"Cookie0643FriendShipTo0644\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "FriendsCookie",
+              "targetActionTag": "Cookie0644Init.Cookie0644",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "Cookie0643FriendShipTo0644",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0643FloorAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0643Cake1\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake2\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake3\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake4\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake1Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake2Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake3Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]},{\"condition\":{\"actionId\":\"Cookie0643Cake4Big\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0643ExtraAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake1",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake2",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake3",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake4",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake1Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake2Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake3Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0643Cake4Big",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0643ExtraAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "3.59"
+  },
+  {
+    "id": "Cookie0643ExtraAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"ability\":[{\"duration\":\"$Value2\",\"random\":1,\"type\":\"Stun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "random": 1,
+              "type": "Stun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "6",
+    "value2": "1.5"
+  },
+  {
+    "id": "Cookie0643Cake1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430301",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430302",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430303",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430304",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake1Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430305",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake2Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430306",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake3Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430307",
+    "value3": "1064303",
+    "value4": "1064303"
+  },
+  {
+    "id": "Cookie0643Cake4Big",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"useEffect\":true,\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0643/skill2_polymorph\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "useEffect": true,
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0643/skill2_polymorph",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.9",
+    "value2": "106430308",
+    "value3": "1064303",
+    "value4": "1064303"
+  }
+]

@@ -1,0 +1,2315 @@
+[
+  {
+    "id": "Cookie0231InitOnce",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0231InitOnce\",\"type\":\"Trigger\",\"valueEquals\":0},\"selector\":[{\"condition\":{\"type\":\"TeamRoleAllHealer\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231CheckReviveTreasureCount\",\"Cookie0231SwanPossible\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0231InitOnce",
+            "type": "Trigger",
+            "valueEquals": 0
+          },
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamRoleAllHealer",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231CheckReviveTreasureCount",
+                "Cookie0231SwanPossible"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckReviveTreasureCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"TeamTreasure\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231ReviveCount\",\"Cookie0231ReviveCount\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231ReviveCount\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "TeamTreasure",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231ReviveCount",
+                "Cookie0231ReviveCount"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231ReviveCount"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1760113461"
+  },
+  {
+    "id": "Cookie0231SwanPossible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231ReviveCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"effectActionId\":[\"Cookie0231TeamReviveActivated\",\"Cookie0231OnEffectRevive\",\"Cookie0231CheckSetExceptOnTeamEliminate\",\"Cookie0231CheckTeamExterminated\"],\"immediate\":true,\"maxStack\":\"$Value1\",\"resetOnStack\":true,\"type\":\"ReviveTeam\",\"useEffect\":false,\"value1\":1,\"value2\":0}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "effectActionId": [
+                "Cookie0231TeamReviveActivated",
+                "Cookie0231OnEffectRevive",
+                "Cookie0231CheckSetExceptOnTeamEliminate",
+                "Cookie0231CheckTeamExterminated"
+              ],
+              "immediate": true,
+              "maxStack": "$Value1",
+              "resetOnStack": true,
+              "type": "ReviveTeam",
+              "useEffect": false,
+              "value1": 1,
+              "value2": 0
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "Cookie0231RemoveAllReviveCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231ReviveCount\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231ReviveCount",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231SwanPossible\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetSwanMode\",\"Cookie0231CheckSwanFormImmediateDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231Passive\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"limit\":\"$Value4\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseHealerRecoveryRateByToppingAttackStat\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value5\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"ReduceDamage\",\"value1\":\"$Value6\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value7\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231SwanPossible",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetSwanMode",
+                "Cookie0231CheckSwanFormImmediateDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231Passive"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "limit": "$Value4",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseHealerRecoveryRateByToppingAttackStat",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value5"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "ReduceDamage",
+              "value1": "$Value6"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "ReduceTakenDamage",
+              "value1": "$Value7"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.008",
+    "value3": "0.01",
+    "value4": "0.35",
+    "value5": "0.3",
+    "value6": "0.3",
+    "value7": "0.275"
+  },
+  {
+    "id": "Cookie0231Passive",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "type": "ReduceTakenDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.625"
+  },
+  {
+    "id": "Cookie0231SetDieFlyingFalse",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"SetDieFlying\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "SetDieFlying",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetDieFlyingTrue",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"SetDieFlying\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "SetDieFlying",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetSwanMode",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":2,\"stringValue\":\"Cookie0231\",\"stringValues\":[\"Cookie0231ReviveCount\"],\"targetType\":\"Target\",\"type\":\"MakeSkillButtonEffect\",\"useEffect\":true},{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231OnDie\",\"Cookie0231OnFinallyDie\",\"Cookie0231OnExpulsion\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 2,
+          "stringValue": "Cookie0231",
+          "stringValues": [
+            "Cookie0231ReviveCount"
+          ],
+          "targetType": "Target",
+          "type": "MakeSkillButtonEffect",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231OnDie",
+            "Cookie0231OnFinallyDie",
+            "Cookie0231OnExpulsion"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckSwanFormImmediateDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"nextActionId\":[\"Cookie0231CheckSwanFormImmediate\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "nextActionId": [
+                "Cookie0231CheckSwanFormImmediate"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckSwanFormImmediate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231SetSwanForm\",\"tag\":\"Revive\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0231SetApproachOnRevive\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetSwanFormImmediate\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231SetSwanForm",
+                "tag": "Revive",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231SetApproachOnRevive",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetSwanFormImmediate"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0231CheckOnDie\",\"Cookie0231RemoveLakeEffect\"],\"resetOnStack\":true,\"tag\":\"Trigger\",\"type\":\"BeforeDie\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0231CheckOnDie",
+                "Cookie0231RemoveLakeEffect"
+              ],
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "type": "BeforeDie"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckOnDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"tag\":\"\",\"targetType\":\"Target\",\"type\":\"CheckReviveByTarget\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetDisappearNonFlyingTrue\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckRevive\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetDisappearNonFlyingFalse\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetDisappearNonFlyingTrue\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "tag": "",
+                "targetType": "Target",
+                "type": "CheckReviveByTarget"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetDisappearNonFlyingTrue"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckRevive"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetDisappearNonFlyingFalse"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetDisappearNonFlyingTrue"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetDisappearNonFlyingTrue",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetDisappearPostfix\",\"Cookie0231SetDieFlyingFalse\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetDisappearPostfix",
+            "Cookie0231SetDieFlyingFalse"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetDisappearNonFlyingFalse",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetDieFlyingTrue\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetDieFlyingTrue"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231RemoveOnDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231OnDie\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231OnDie",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetDisappearPostfix",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_disappear\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_disappear",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SwanCheckDisappearPostfix",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231OnSmallSwanTransformStart\",\"tag\":\"Ignore\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SmallSwanDisappearPostfix\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SwanDisappearPostfix\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231OnSmallSwanTransformStart",
+                "tag": "Ignore",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SmallSwanDisappearPostfix"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SwanDisappearPostfix"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SwanDisappearPostfix",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_trans_disappear\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_trans_disappear",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SmallSwanDisappearPostfix",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_trans_small_disappear\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_trans_small_disappear",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231ResetDisappearPostfix",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckSetExceptOnTeamEliminate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Caster\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0231SetExceptOnTeamEliminate\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Caster",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0231SetExceptOnTeamEliminate"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetExceptOnTeamEliminate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"ExceptOnPreventEliminate\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "ExceptOnPreventEliminate"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnFinallyDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"AllyCookieExceptMe\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0231CheckTeamExterminated\"],\"tag\":\"CheckAlmostEliminate\",\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "AllyCookieExceptMe",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0231CheckTeamExterminated"
+              ],
+              "tag": "CheckAlmostEliminate",
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckTeamExterminated",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckRevive\"}},{\"condition\":{\"type\":\"TeamRemainingReviveCount\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Caster\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"type\":\"TeamAliveCharacterCountWithoutNonTarget\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0231RemoveAllReviveCount\",\"Cookie0231RemoveLakeEffect\",\"Cookie0231RemoveOnDie\",\"Cookie0231SwanCheckDisappearPostfix\",\"Cookie0231SetDieFlyingFalse\",\"Cookie0231Kill\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckRevive"
+              }
+            },
+            {
+              "condition": {
+                "type": "TeamRemainingReviveCount",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Caster",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "type": "TeamAliveCharacterCountWithoutNonTarget",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0231RemoveAllReviveCount",
+                "Cookie0231RemoveLakeEffect",
+                "Cookie0231RemoveOnDie",
+                "Cookie0231SwanCheckDisappearPostfix",
+                "Cookie0231SetDieFlyingFalse",
+                "Cookie0231Kill"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231Kill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Kill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Kill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231TeamReviveActivated",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckTargetIsCaster\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231OnReviveByMe\"]},{\"condition\":{\"targetType\":\"Caster\",\"type\":\"CheckTransform\"}},{\"condition\":{\"actionId\":\"Cookie0231SwanTrigger\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0231SelectSmallSwanFormSkill\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0231SetSwanForm\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"targetType\":\"Caster\",\"type\":\"CheckAlive\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231OnRevive\"]},{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Caster\",\"type\":\"CheckIsRevived\"}},{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Caster\",\"type\":\"Ability\",\"valueGreater\":1}},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231OnRevive\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckTargetIsCaster"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231OnReviveByMe"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Caster",
+                "type": "CheckTransform"
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231SwanTrigger",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231SelectSmallSwanFormSkill",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231SetSwanForm",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Caster",
+                "type": "CheckAlive"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231OnRevive"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Caster",
+                "type": "CheckIsRevived"
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Caster",
+                "type": "Ability",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231OnRevive"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231CheckReviveByOthers",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231ReviveForMe\",\"targetType\":\"Target\",\"type\":\"CheckIsRevived\"}},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231ResetDisappearPostfix\",\"Cookie0231ReviveByOthers\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveForMe",
+                "targetType": "Target",
+                "type": "CheckIsRevived"
+              }
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231ResetDisappearPostfix",
+                "Cookie0231ReviveByOthers"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231ReviveByOthers",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0231SetDieFlyingFalse\"],\"tag\":\"Revive\",\"type\":\"Revive\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0231SetDieFlyingFalse"
+              ],
+              "tag": "Revive",
+              "type": "Revive"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnEffectRevive",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231InitOnce\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231OnEffectReviveShield\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231InitOnce",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231OnEffectReviveShield"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnEffectReviveShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"OnRevive\",\"type\":\"Shield\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"id\":1023104,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "OnRevive",
+              "type": "Shield",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "id": 1023104,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0231OnRevive",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetSwanForm\",\"Cookie0231Kill\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetSwanForm",
+            "Cookie0231Kill"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnReviveByMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetSwanFormByMe\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetSwanFormByMe"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnExpulsion",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0231RemoveAllTriggers\",\"Cookie0231ResetCookieCardHpBar\",\"Cookie0231RemoveLakeEffect\"],\"resetOnStack\":true,\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0231RemoveAllTriggers",
+                "Cookie0231ResetCookieCardHpBar",
+                "Cookie0231RemoveLakeEffect"
+              ],
+              "resetOnStack": true,
+              "tag": "Expulsion",
+              "type": "Expulsion"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231RemoveAllTriggers",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231ReviveCount\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":true},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231SwanPossible\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231InitOnce\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231OnDie\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231OnFinallyDie\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231ReviveCount",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231SwanPossible",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231InitOnce",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231OnDie",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231OnFinallyDie",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231LightOfBlessing",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"LightBuff\",\"type\":\"LightOfBlessing\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "LightBuff",
+              "type": "LightOfBlessing",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.1",
+    "value3": "0.15",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0231FeatherBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value6\",\"resetOnStack\":true,\"tag\":\"Main\"},\"group\":[{\"ability\":[{\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"},{\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value3\"},{\"tag\":\"ReduceDamageToCritical\",\"type\":\"ReduceDamageToCritical\",\"value1\":\"$Value4\"},{\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value5\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": "$Value6",
+                "resetOnStack": true,
+                "tag": "Main"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "ReduceDamage",
+                      "type": "ReduceDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "ReduceTakenDamage",
+                      "type": "ReduceTakenDamage",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "tag": "ReduceDamageToCritical",
+                      "type": "ReduceDamageToCritical",
+                      "value1": "$Value4"
+                    },
+                    {
+                      "tag": "IncreaseAttackPoint",
+                      "type": "IncreaseAttackPoint",
+                      "value1": "$Value5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.1",
+    "value3": "0.26",
+    "value4": "0.175",
+    "value5": "0.45",
+    "value6": "1"
+  },
+  {
+    "id": "Cookie0231FeatherHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"isDot\":true,\"type\":\"AttackPoint\",\"value1\":\"$Value1\",\"value1TargetType\":\"None\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"},{\"ability\":[{\"hideText\":true,\"immediate\":true,\"isRatio\":true,\"tag\":\"Main\",\"type\":\"Recovery\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "isDot": true,
+              "type": "AttackPoint",
+              "value1": "$Value1",
+              "value1TargetType": "None"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        },
+        {
+          "ability": [
+            {
+              "hideText": true,
+              "immediate": true,
+              "isRatio": true,
+              "tag": "Main",
+              "type": "Recovery",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3854",
+    "value2": "0.0128"
+  },
+  {
+    "id": "Cookie0231SetSwanForm",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_disappear\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"},{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetDieFlyingFalse\",\"Cookie0231ReviveForMe\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0231SetApproachOnRevive\",\"Cookie0231SetSwanFormSkill\",\"Cookie0231SetDieFlyingFalse\"],\"tag\":\"Revive\",\"type\":\"Revive\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":1023105,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_disappear",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        },
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetDieFlyingFalse",
+            "Cookie0231ReviveForMe"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0231SetApproachOnRevive",
+                "Cookie0231SetSwanFormSkill",
+                "Cookie0231SetDieFlyingFalse"
+              ],
+              "tag": "Revive",
+              "type": "Revive"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1023105,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetSwanFormByMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetDisappearNonFlyingTrue\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetApproachOnRevive\",\"Cookie0231SetSwanFormSkill\",\"Cookie0231SetDieFlyingFalse\",\"Cookie0231SetCookieCardHpBar\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":1023105,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetDisappearNonFlyingTrue"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetApproachOnRevive",
+            "Cookie0231SetSwanFormSkill",
+            "Cookie0231SetDieFlyingFalse",
+            "Cookie0231SetCookieCardHpBar"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1023105,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetApproachOnRevive",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"canAttack\":false,\"canMove\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Approach\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "canAttack": false,
+              "canMove": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Approach"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.125"
+  },
+  {
+    "id": "Cookie0231SetCookieCardHpBar",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"gauge\":[{\"alwaysShowHpBar\":false,\"replaceHpBar\":false,\"type\":\"Cookie0231\"}],\"targetType\":\"Target\",\"type\":\"SetGauge\"},{\"casterType\":\"Caster\",\"stringValue\":\"cookie0231_swan_card\",\"targetType\":\"Target\",\"type\":\"ChangeCookieCardIcon\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "gauge": [
+            {
+              "alwaysShowHpBar": false,
+              "replaceHpBar": false,
+              "type": "Cookie0231"
+            }
+          ],
+          "targetType": "Target",
+          "type": "SetGauge"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "cookie0231_swan_card",
+          "targetType": "Target",
+          "type": "ChangeCookieCardIcon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231ResetCookieCardHpBar",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"\",\"targetType\":\"Target\",\"type\":\"ChangeCookieCardIcon\"},{\"casterType\":\"Caster\",\"gauge\":[{\"type\":\"Default\"}],\"targetType\":\"Target\",\"type\":\"SetGauge\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "",
+          "targetType": "Target",
+          "type": "ChangeCookieCardIcon"
+        },
+        {
+          "casterType": "Caster",
+          "gauge": [
+            {
+              "type": "Default"
+            }
+          ],
+          "targetType": "Target",
+          "type": "SetGauge"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231ReviveForMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Others\",\"duration\":1,\"effectActionId\":[\"Cookie0231CheckSetExceptOnTeamEliminate\",\"Cookie0231CheckTeamExterminated\"],\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Revive\",\"useEffect\":false,\"value1\":1,\"value2\":0}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": 1,
+              "effectActionId": [
+                "Cookie0231CheckSetExceptOnTeamEliminate",
+                "Cookie0231CheckTeamExterminated"
+              ],
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Revive",
+              "useEffect": false,
+              "value1": 1,
+              "value2": 0
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetSwanFormImmediate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_disappear\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"SetDieFlying\",\"useEffect\":false},{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0231SetApproachOnRevive\",\"Cookie0231SetSwanFormSkill\",\"Cookie0231SetCookieCardHpBar\",\"Cookie0231SetExceptOnTeamEliminate\",\"Cookie0231CheckTeamExterminated\",\"Cookie0231BlockActiveSkill\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_disappear",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "SetDieFlying",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0231SetApproachOnRevive",
+            "Cookie0231SetSwanFormSkill",
+            "Cookie0231SetCookieCardHpBar",
+            "Cookie0231SetExceptOnTeamEliminate",
+            "Cookie0231CheckTeamExterminated",
+            "Cookie0231BlockActiveSkill"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetSwanFormImmediateAfter",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_disappear\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_disappear",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetSwanFormSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    },
+    "value1": "1023103"
+  },
+  {
+    "id": "Cookie0231OnSwanTransformStart",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0231SetCookieCardHpBar\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231SetApproachOnRevive\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":true},{\"ability\":[{\"canMove\":true,\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Ignore\",\"type\":\"Approach\",\"value1\":0.1},{\"category\":\"Others\",\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"BlockActiveSkill\",\"type\":\"BlockActiveSkill\",\"useEffect\":true,\"value1\":0.1}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":102310303,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":102310305,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"singleValue\":0,\"targetType\":\"Target\",\"type\":\"SetActiveSkillCooltime\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0231SetCookieCardHpBar",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231SetApproachOnRevive",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": true
+        },
+        {
+          "ability": [
+            {
+              "canMove": true,
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Ignore",
+              "type": "Approach",
+              "value1": 0.1
+            },
+            {
+              "category": "Others",
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "BlockActiveSkill",
+              "type": "BlockActiveSkill",
+              "useEffect": true,
+              "value1": 0.1
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 102310303,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 102310305,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "singleValue": 0,
+          "targetType": "Target",
+          "type": "SetActiveSkillCooltime"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231LakeTargetCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231InitOnce\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231LakeHealDelay\",\"Cookie0231LakeBuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231InitOnce",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231LakeHealDelay",
+                "Cookie0231LakeBuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231LakeHealDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"maxStack\":1,\"nextActionId\":[\"Cookie0231LakeHeal\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0231LakeHeal"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "Cookie0231LakeHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"isDot\":true,\"type\":\"AttackPoint\",\"value1\":\"$Value1\",\"value1TargetType\":\"None\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"},{\"ability\":[{\"hideText\":true,\"immediate\":true,\"isRatio\":true,\"tag\":\"Main\",\"type\":\"Recovery\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "isDot": true,
+              "type": "AttackPoint",
+              "value1": "$Value1",
+              "value1TargetType": "None"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        },
+        {
+          "ability": [
+            {
+              "hideText": true,
+              "immediate": true,
+              "isRatio": true,
+              "tag": "Main",
+              "type": "Recovery",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.4271",
+    "value2": "0.008"
+  },
+  {
+    "id": "Cookie0231LakeBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Main\",\"visualEffectId\":1023106},\"group\":[{\"ability\":[{\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"},{\"tag\":\"IncreaseBuff\",\"type\":\"IncreaseBuff\",\"value1\":\"$Value4\"},{\"tag\":\"DecreaseDebuff\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value5\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": "$Value2",
+                "resetOnStack": true,
+                "tag": "Main",
+                "visualEffectId": 1023106
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "ReduceDamage",
+                      "type": "ReduceDamage",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "tag": "IncreaseBuff",
+                      "type": "IncreaseBuff",
+                      "value1": "$Value4"
+                    },
+                    {
+                      "tag": "DecreaseDebuff",
+                      "type": "DecreaseDebuff",
+                      "value1": "$Value5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.35",
+    "value4": "0.175",
+    "value5": "0.25"
+  },
+  {
+    "id": "Cookie0231DeleteLakeBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231LakeBuff\",\"targetScopeType\":\"Ally\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231LakeBuff",
+          "targetScopeType": "Ally",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231LakeEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "1023103"
+  },
+  {
+    "id": "Cookie0231RemoveLakeEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"id\":1023103,\"stringValue\":\"Cookie0231LakeEffect\",\"targetType\":\"Target\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "id": 1023103,
+          "stringValue": "Cookie0231LakeEffect",
+          "targetType": "Target",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnSwanTransformEnd",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231OnSwanTransformStart\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":true},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231ReviveCount\",\"targetType\":\"Caster\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231BlockActiveSkill\",\"Cookie0231SelectSmallSwanFormSkill\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231PlaySkill4\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":102310304,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231OnSwanTransformStart",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231ReviveCount",
+                "targetType": "Caster",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231BlockActiveSkill",
+                "Cookie0231SelectSmallSwanFormSkill"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231PlaySkill4"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 102310304,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231PlaySkill4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    },
+    "value1": "1023104"
+  },
+  {
+    "id": "Cookie0231OnPlaySkill4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":0,\"targetType\":\"Target\",\"type\":\"SetActiveSkillCooltime\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0231ResetCookieCardHpBar\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": 0,
+          "targetType": "Target",
+          "type": "SetActiveSkillCooltime"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0231ResetCookieCardHpBar",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231AddResistTypeHardCC",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"HardCC\",\"targetType\":\"Target\",\"type\":\"AddResistType\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "HardCC",
+          "targetType": "Target",
+          "type": "AddResistType"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231RemoveResistTypeHardCC",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"HardCC\",\"targetType\":\"Target\",\"type\":\"RemoveResistType\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "HardCC",
+          "targetType": "Target",
+          "type": "RemoveResistType"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231BlockActiveSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Others\",\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"BlockActiveSkill\",\"type\":\"BlockActiveSkill\",\"useEffect\":true,\"value1\":0.1}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "BlockActiveSkill",
+              "type": "BlockActiveSkill",
+              "useEffect": true,
+              "value1": 0.1
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SelectSmallSwanFormSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231SelectSmallSwanFormSkill\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetSmallSwanFormSkillNext\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231SetSmallSwanFormSkill\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0231CheckTeamExterminated\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231SelectSmallSwanFormSkill",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetSmallSwanFormSkillNext"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231SetSmallSwanFormSkill"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0231CheckTeamExterminated",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231SetSmallSwanFormSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    },
+    "value1": "1023105"
+  },
+  {
+    "id": "Cookie0231SetSmallSwanFormSkillNext",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    },
+    "value1": "1023107"
+  },
+  {
+    "id": "Cookie0231OnSmallSwanTransformStart",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"_small\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0231SetCookieCardHpBar\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"ability\":[{\"canMove\":true,\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Ignore\",\"type\":\"Approach\"},{\"category\":\"Others\",\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"BlockActiveSkill\",\"type\":\"BlockActiveSkill\",\"useEffect\":true,\"value1\":0.1}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "_small",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0231SetCookieCardHpBar",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "ability": [
+            {
+              "canMove": true,
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Ignore",
+              "type": "Approach"
+            },
+            {
+              "category": "Others",
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "BlockActiveSkill",
+              "type": "BlockActiveSkill",
+              "useEffect": true,
+              "value1": 0.1
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231FinalProtectionTargetCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0231InitOnce\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0231FinalProtection\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0231InitOnce",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0231FinalProtection"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231FinalProtection",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"tag\":\"Main\",\"tick\":\"$Value2\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"count\":\"$Value4\",\"hideText\":true,\"immediate\":true,\"type\":\"RemoveDebuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "tag": "Main",
+              "tick": "$Value2",
+              "type": "RecoveryOverTime",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "count": "$Value4",
+              "hideText": true,
+              "immediate": true,
+              "type": "RemoveDebuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9",
+    "value2": "0.1",
+    "value3": "0.03",
+    "value4": "-1"
+  },
+  {
+    "id": "Cookie0231SwanTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"tag\":\"Swan\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "tag": "Swan",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231OnSmallSwanTransformEnd",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"\",\"targetType\":\"Target\",\"type\":\"SetAnimationPostfix\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0231OnSmallSwanTransformStart\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":true},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0231SetSwanFormImmediateAfter\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "",
+          "targetType": "Target",
+          "type": "SetAnimationPostfix"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0231OnSmallSwanTransformStart",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": true
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0231SetSwanFormImmediateAfter",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0231PlaySkill6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    },
+    "value1": "1023106"
+  }
+]

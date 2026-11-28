@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1201521512,
+    "order": 1,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1201521512"
+      }
+    },
+    "random_touch_dialog__en": "Don\\'t fear the sea.\nUs Cookies can\nhandle anything!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1201521512"
+      }
+    },
+    "get_cookie_dialog_opening__en": "The coat doesn\\'t\nmake me a captain,\nit\\'s all about respect!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0567/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1201521512"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "It\\'s CAPTAIN \nCaviar Cookie \nto the likes of you!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0567/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1201521512"
+      }
+    },
+    "random_loading_dialog__en": "The coat doesn\\'t\nmake me a captain,\nit\\'s all about respect!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1201521512"
+      }
+    },
+    "random_battle_dialog__en": "Crash into \\'em like a maelstrom!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0567/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1201521512"
+      }
+    },
+    "upgrade_dialog__en": "HA HA!\nSmooth sailing\nfrom here on out.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1201521512"
+      }
+    },
+    "random_levelup_dialog__en": "Star Jellies, eh? A bit bland for my taste, but not bad!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1201521512"
+      }
+    },
+    "random_victory_dialog__en": "HA HA!\nWho do we got next?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0567/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1201521512"
+      }
+    },
+    "random_lose_dialog__en": "Is everyone\nsafe and dry?!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0567/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0567/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0567/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0567/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0567/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1201521512"
+      }
+    },
+    "castle_king_assign_dialog__en": "Whether it\\'s King or Captain, I\\'ll lead the way just the same! Everyone, get ready to set sail!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1201521512"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "A Retainer? Aye, but you\\'ll still call me Captain!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1201521512"
+      }
+    },
+    "castle_touch_dialog__en": "Wanna join the Salty Shark crew? We\\'re recruiting at the castle, too!"
+  },
+  {
+    "dialog_id": 1370136000,
+    "order": 2,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1370136000"
+      }
+    },
+    "random_touch_dialog__en": "Wanna join the crew?\nThen welcome aboard!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1370136000"
+      }
+    },
+    "random_loading_dialog__en": "Dealin with something?\nThen tell me! I\\'m with ya\n\\'til the end of the line.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1370136000"
+      }
+    },
+    "random_battle_dialog__en": "Batten down the hatches!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0567/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1370136000"
+      }
+    },
+    "upgrade_dialog__en": "Weigh anchor\nand hoist the mizzen!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1370136000"
+      }
+    },
+    "random_levelup_dialog__en": "Gotta have strong sea legs to defend the waters!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1370136000"
+      }
+    },
+    "random_victory_dialog__en": "That was a fine\nvictory, mates!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0567/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1370136000"
+      }
+    },
+    "random_lose_dialog__en": "Get back up...!\nWe got a Republic\nto defend!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0567/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1370136000"
+      }
+    },
+    "castle_touch_dialog__en": "A castle that doesn\\'t sway... Oddly enough, it\\'s making me seasick."
+  },
+  {
+    "dialog_id": 1305772211,
+    "order": 3,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1305772211"
+      }
+    },
+    "random_touch_dialog__en": "We\\'re sailors!\nOf course\nwe get drenched.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1305772211"
+      }
+    },
+    "random_loading_dialog__en": "The crew calls me\nCaptain \\'cause\nthey know I got\ntheir backs!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1305772211"
+      }
+    },
+    "random_battle_dialog__en": "General quarters! All hands to your battle stations!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0567/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1305772211"
+      }
+    },
+    "upgrade_dialog__en": "Leave cowardice\nand fear on shore!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1305772211"
+      }
+    },
+    "random_levelup_dialog__en": "Let\\'s sail all across Earthbread, mates!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1305772211"
+      }
+    },
+    "random_victory_dialog__en": "All o\\' y\\'all deserve\na feast for this win!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0567/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1305772211"
+      }
+    },
+    "random_lose_dialog__en": "Escort the injured\nto the infirmary...!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0567/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1305772211"
+      }
+    },
+    "castle_touch_dialog__en": "Want some salt on that banquet food? Have a taste of the sea!"
+  },
+  {
+    "dialog_id": 1695210961,
+    "order": 4,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1695210961"
+      }
+    },
+    "random_touch_dialog__en": "Don\\'t hassle \nabout what \nlandlubbers think.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1695210961"
+      }
+    },
+    "random_loading_dialog__en": "Lotsa Cookies call\nthe sea their home.\nI\\'m one of \\'em!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1695210961"
+      }
+    },
+    "random_battle_dialog__en": "So ya wanna test the waters, eh?!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0567/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1695210961"
+      }
+    },
+    "upgrade_dialog__en": "Ya feel that?\nThe salty sea breeze!\nAhh!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1695210961"
+      }
+    },
+    "random_levelup_dialog__en": "If ya love somethin\\', ya gotta be willing to protect it!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1815583199,
+    "order": 5,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1815583199"
+      }
+    },
+    "random_touch_dialog__en": "When at sea, \nalways gotta keep\nyour wits about you!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1815583199"
+      }
+    },
+    "random_loading_dialog__en": "The Republic\\'s\ndrenched in politics\nand honeyed words... BAH!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1815583199"
+      }
+    },
+    "random_battle_dialog__en": "Outta my way ya sardine-faced pelican!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0567/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1815583199"
+      }
+    },
+    "upgrade_dialog__en": "Captain Caviar Cookie,\nat your service!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1815583199"
+      }
+    },
+    "random_levelup_dialog__en": "Ain\\'t no maelstrom we can\\'t handle!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1235141957,
+    "order": 6,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1235141957"
+      }
+    },
+    "random_touch_dialog__en": "The seas ain\\'t so\nrough! It\\'s just water\nand wind, mate.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1235141957"
+      }
+    },
+    "random_loading_dialog__en": "Always keep sharp\nat sea, otherwise it\\'ll\noverwhelm ya.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1235141957"
+      }
+    },
+    "upgrade_dialog__en": "No waters are\ntoo treacherous\nfor my crew!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_11",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1235141957"
+      }
+    },
+    "random_levelup_dialog__en": "The seas await!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1959373765,
+    "order": 7,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1959373765"
+      }
+    },
+    "random_touch_dialog__en": "Seawater dries quick,\nbut your dough might\nget a bit salty, ha ha!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1959373765"
+      }
+    },
+    "random_loading_dialog__en": "Ain\\'t nothing more \nscary than an old\ngrudge, mate...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1959373765"
+      }
+    },
+    "upgrade_dialog__en": "Ya feel that?\nThe salty sea breeze!\nAhh!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1959373765"
+      }
+    },
+    "random_levelup_dialog__en": "C\\'mon! Give this old sea dog a real fight!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1171971332,
+    "order": 8,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1171971332"
+      }
+    },
+    "random_touch_dialog__en": "Where\\'d all these\nsugary landlubbers\ncome from?!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1171971332"
+      }
+    },
+    "random_loading_dialog__en": "The Salty Shark\\'s\ncrew has learned a lot.\nA few years back\nthey were... Hmm.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1171971332"
+      }
+    },
+    "upgrade_dialog__en": "Leave cowardice\nand fear on shore!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1171971332"
+      }
+    },
+    "random_levelup_dialog__en": "Have I ever told ya \\'bout that time I rode a shark into battle?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0567/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1815099758,
+    "order": 9,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1815099758"
+      }
+    },
+    "random_touch_dialog__en": "Get ready to set sail!\nTo waters no Cookie\nhas gone before!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1815099758"
+      }
+    },
+    "random_loading_dialog__en": "Sailing to the\nDuskgloom Sea?\nYou\\'re either a hardy\nsailor or a soggy fool!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1815099758"
+      }
+    },
+    "upgrade_dialog__en": "Captain Caviar Cookie,\nat your service!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1705867963,
+    "order": 10,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1705867963"
+      }
+    },
+    "random_touch_dialog__en": "If ya got something\nto do, just get it over with!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1705867963"
+      }
+    },
+    "random_loading_dialog__en": "The Elders can yap\nall they want. My job\\'s\nsimple: defendin\\'\nthe Republic!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0567/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1705867963"
+      }
+    },
+    "upgrade_dialog__en": "It\\'s not just my voyage.\nIt\\'s OUR voyage!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0567/upgrade/upgrade_14",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1250623226,
+    "order": 11,
+    "cookie_id": 1665866433,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1665866433,
+      "rows": 1,
+      "name_en": "Captain Caviar Cookie",
+      "resource_key": "cookie0567"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1250623226"
+      }
+    },
+    "random_touch_dialog__en": "Responsible\nand hardy, are ya?\nThen you\\'re okay\nin my book!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0567/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

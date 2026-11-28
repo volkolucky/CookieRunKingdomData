@@ -1,0 +1,4543 @@
+[
+  {
+    "id": "StarTower01_FireElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_WaterElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "3.3",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_IronElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_PoisonElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1.7",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_GrassElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Grass\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Grass\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Grass",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Grass",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_IceElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Ice\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Ice\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Ice",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Ice",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1.2",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_ElectricityElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_ChaosElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_WindElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_LightElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "3",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_DarknessElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.2",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_EarthElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Earth\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Earth\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Earth",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Earth",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "3.3",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"type\":\"ReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "type": "ReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.8"
+  },
+  {
+    "id": "StarTower01_EnhanceAttackDamageTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"StarTower01_EnhanceAttackDamage\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "StarTower01_EnhanceAttackDamage"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "StarTower01_EnhanceAttackDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "9999",
+    "value3": "1"
+  },
+  {
+    "id": "StarTower01_Burn",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":8106023,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[3],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"ability\":[{\"antiResist\":false,\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"damageType\":\"FixedDamage\",\"element\":\"Fire\",\"useCritical\":false,\"useRandomDamage\":false}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 8106023,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                3
+              ],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": false,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "damageType": "FixedDamage",
+                  "element": "Fire",
+                  "useCritical": false,
+                  "useRandomDamage": false
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "1",
+    "value3": "0.05",
+    "value4": "20"
+  },
+  {
+    "id": "StarTower01_EnemyEnhanceDotDamageTaken",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":999999,\"type\":\"EnhanceDotDamageTaken\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 999999,
+              "type": "EnhanceDotDamageTaken",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "StarTower01_ReduceDamagePauseOnStun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"hideText\":false,\"type\":\"ReduceDamagePauseOnStun\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideText": false,
+              "type": "ReduceDamagePauseOnStun",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.95",
+    "value2": "5"
+  },
+  {
+    "id": "StarTower01_StunTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"StarTower01_Stun\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "StarTower01_Stun"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "StarTower01_Stun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"random\":1,\"type\":\"Stun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "random": 1,
+              "type": "Stun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "StarTower01_MonsterReduceDamageToNonCritical",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"resetOnStack\":true,\"tag\":\"Ability1\",\"type\":\"ReduceDamageToNonCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"OriginOpponentMasterCharacter\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "resetOnStack": true,
+              "tag": "Ability1",
+              "type": "ReduceDamageToNonCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "OriginOpponentMasterCharacter",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.4"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackSpeedPerTimePeriod",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":\"$Value2\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": "$Value2",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "20"
+  },
+  {
+    "id": "StarTower01_BlockRecovery",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"tag\":\"BlockRecovery\",\"type\":\"BlockRecovery\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "tag": "BlockRecovery",
+              "type": "BlockRecovery"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "StarTower01_OnAttack_Fear",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"type\":\"Fear\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "type": "Fear",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.1"
+  },
+  {
+    "id": "StarTower01_FixedDamage_Attack_Delayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"StarTower01_FixedDamage\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "StarTower01_FixedDamage"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "StarTower01_FixedDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":830013,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[-3.75],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":1.4,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"StarTower01_FixedDamage_Attack\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"stringValue\":\"event:/se/battle/npc/m83001/skill2\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 830013,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                -3.75
+              ],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 1.4,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "StarTower01_FixedDamage_Attack"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/npc/m83001/skill2",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_FixedDamage_Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Backmost\",\"conditionValues\":[1],\"rangeSize\":[99],\"rangeType\":\"Circle\",\"scopeType\":\"Ally\"}],\"stringValue\":\"StarTower01_FixedDamage_Attack_FindTarget\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"singleValues\":[10,1,0.2,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Backmost",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                99
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Ally"
+            }
+          ],
+          "stringValue": "StarTower01_FixedDamage_Attack_FindTarget",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "singleValues": [
+            10,
+            1,
+            0.2,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_FixedDamage_Attack_FindTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeOffset\":[-3,0,0],\"rangeSize\":[8],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeOffset": [
+                -3,
+                0,
+                0
+              ],
+              "rangeSize": [
+                8
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "StarTower01_OnAttack_DecreasHealthPoint_Trigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"StarTower01_OnAttack_DecreasHealthPoint\"],\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "StarTower01_OnAttack_DecreasHealthPoint"
+              ],
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_OnAttack_DecreasHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"isRatio\":true,\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "isRatio": true,
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Fire",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Water",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Earth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Earth\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Earth",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Ice",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Ice\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Ice",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Electricity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Wind",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Iron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Grass",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Grass\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Grass",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Poison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Light",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Darkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_OverrideAttackElement_Chaos",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"OverrideAttackElement\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "OverrideAttackElement"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_ResistKnockback",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"tag\":\"ResistKnockback\",\"type\":\"ResistKnockback\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "tag": "ResistKnockback",
+              "type": "ResistKnockback"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "StarTower01_Synergy_PenetrateReduceDamageToAllyCheckWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_Synergy_PenetrateReduceDamageToAlly\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_Synergy_PenetrateReduceDamageToAlly"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_PenetrateReduceDamageToAlly",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseSkillPenetrateReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseSkillPenetrateReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "StarTower01_Synergy_IncreaseAttackPoint_Earth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Earth\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Earth",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_Synergy_Revive",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"type\":\"Revive\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"cooldown\":99999,\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "Revive",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "cooldown": 99999,
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "StarTower01_Synergy_IncreaseAttackSpeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.8"
+  },
+  {
+    "id": "StarTower01_Synergy_EnemyEnhanceDotDamageTaken",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":999999,\"type\":\"EnhanceDotDamageTaken\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 999999,
+              "type": "EnhanceDotDamageTaken",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "StarTower01_Synergy_Summon_SnowFairy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1412504,\"duration\":\"$Value1\",\"level\":1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"tag\":\"StarTower01\",\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1412504,
+              "duration": "$Value1",
+              "level": 1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "tag": "StarTower01",
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "StarTower01_Synergy_CriticalChance_CriticalDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.4",
+    "value2": "0.5"
+  },
+  {
+    "id": "StarTower01_Synergy_IncreaseAttackPoint_Iron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_Synergy_IncreaseAttackPoint_Chaos",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_Synergy_Check_Darkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_Synergy_IncreaseAttackPoint_Darkness\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_Synergy_IncreaseAttackPoint_Darkness"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Synergy_IncreaseAttackPoint_Darkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_Synergy_ResistFear",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"ResetResistTypeGroup\"},{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"SetResistTypeGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "ResetResistTypeGroup"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "SetResistTypeGroup"
+        }
+      ]
+    },
+    "value1": "1555067421"
+  },
+  {
+    "id": "StarTower01_Synergy_IncreaseAttackPoint_light",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"targetElement\":\"Light\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "targetElement": "Light",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_Synergy_ResistStun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"resetOnStack\":true,\"type\":\"ResistStun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "resetOnStack": true,
+              "type": "ResistStun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "StarTower01_Star_Bonus",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"IncreaseAttackPointMultiplierToElementAttack\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "IncreaseAttackPointMultiplierToElementAttack",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "1",
+    "value3": "1.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Fire",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Water",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Iron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Poison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Grass",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Grass\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Grass",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Ice",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Ice\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Ice",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Electricity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Chaos",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Wind",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Light",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Darkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"targetElement\":\"Darkness\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "targetElement": "Darkness",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Earth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Earth\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Earth",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_AddFireWeaknessTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Victim\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"nextActionId\":[\"StarTower01_AddFireWeakness\"],\"type\":\"HealthPointRate\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Victim",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "nextActionId": [
+                "StarTower01_AddFireWeakness"
+              ],
+              "type": "HealthPointRate",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_AddFireWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":9999,\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": 9999,
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1",
+    "value2": "0.1"
+  },
+  {
+    "id": "StarTower01_Shield_Check_Water",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_Shield\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_Shield"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Shield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"duration\":9998,\"hideText\":true,\"isRatio\":true,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Shield\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "duration": 9998,
+              "hideText": true,
+              "isRatio": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Shield",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_Check_Iron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkLeaderEffect\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkLeaderEffect"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_EnhanceDotDamageTaken",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"EnhanceDotDamageTaken\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "EnhanceDotDamageTaken",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.6"
+  },
+  {
+    "id": "StarTower01_Check_Grass",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkLeaderEffect\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkLeaderEffect"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Ice",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkLeaderEffect\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkLeaderEffect"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Electricity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Electricity\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_Critical\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Electricity",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_Critical"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Critical",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3",
+    "value2": "1"
+  },
+  {
+    "id": "StarTower01_Check_Chaos",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkLeaderEffect\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkLeaderEffect"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Wind",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Wind\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_IncreaseAttackPointByStatIncreaseAttackSpeedRate\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Wind",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_IncreaseAttackPointByStatIncreaseAttackSpeedRate"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPointByStatIncreaseAttackSpeedRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"limit\":\"$Value3\",\"maxStack\":1,\"tag\":\"IncreaseAttackPointByStatIncreaseAttackSpeedRate\",\"type\":\"IncreaseAttackPointByStatIncreaseAttackSpeedRate\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "limit": "$Value3",
+              "maxStack": 1,
+              "tag": "IncreaseAttackPointByStatIncreaseAttackSpeedRate",
+              "type": "IncreaseAttackPointByStatIncreaseAttackSpeedRate",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.035",
+    "value2": "0.1",
+    "value3": "0.5"
+  },
+  {
+    "id": "StarTower01_Check_Light",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Light\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseAttackSpeed\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Light",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseAttackSpeed"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_TeamIncreaseAttackSpeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "StarTower01_Check_Earth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Earth\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_EnhanceAttackDamageToMonsterByExtraHealthPointRate\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Earth",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_EnhanceAttackDamageToMonsterByExtraHealthPointRate"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_EnhanceAttackDamageToMonsterByExtraHealthPointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"EnhanceAttackDamageToMonsterByExtraHealthPointRate\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "EnhanceAttackDamageToMonsterByExtraHealthPointRate",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01",
+    "value2": "0.01"
+  },
+  {
+    "id": "StarTower01_SummonCannon1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1412502,\"duration\":\"$Value1\",\"level\":1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1412502,
+              "duration": "$Value1",
+              "level": 1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "StarTower01_SummonCannon2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1412503,\"duration\":\"$Value1\",\"level\":1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"tag\":\"Bossrush\",\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1412503,
+              "duration": "$Value1",
+              "level": 1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "tag": "Bossrush",
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "StarTower01_CheckDecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"DecreaseDefencePoint\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_AttackIfVictimDefenceDecreasePoint\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "DecreaseDefencePoint",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_AttackIfVictimDefenceDecreasePoint"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_AttackIfVictimDefenceDecreasePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "StarTower01_Cookie0508AkLeaderEffectDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"StarTower01_Cookie0508AkLeaderEffectCheck\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "StarTower01_Cookie0508AkLeaderEffectCheck"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Cookie0508AkLeaderEffectCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_Cookie0508AkLeaderEffect\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_Cookie0508AkLeaderEffect"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Cookie0508AkLeaderEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"limit\":\"$Value3\",\"maxStack\":1,\"tag\":\"DarkAbsorption1\",\"targetScope\":\"Cookie\",\"targetValue\":\"EncroachmentOfDarkness\",\"type\":\"DarkAbsorption\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"},{\"antiResist\":true,\"duration\":9999,\"limit\":\"$Value6\",\"maxStack\":1,\"tag\":\"DarkAbsorption2\",\"targetScope\":\"NoneCookie\",\"targetValue\":\"EncroachmentOfDarkness\",\"type\":\"DarkAbsorption\",\"value1\":\"$Value4\",\"value2\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "limit": "$Value3",
+              "maxStack": 1,
+              "tag": "DarkAbsorption1",
+              "targetScope": "Cookie",
+              "targetValue": "EncroachmentOfDarkness",
+              "type": "DarkAbsorption",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "limit": "$Value6",
+              "maxStack": 1,
+              "tag": "DarkAbsorption2",
+              "targetScope": "NoneCookie",
+              "targetValue": "EncroachmentOfDarkness",
+              "type": "DarkAbsorption",
+              "value1": "$Value4",
+              "value2": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02",
+    "value2": "0.005",
+    "value3": "0.1",
+    "value4": "0.025",
+    "value5": "0.005",
+    "value6": "0.1"
+  },
+  {
+    "id": "StarTower01_Check_Darkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_IncreaseAttackPoint_Darkness_byStarUpgrade\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_IncreaseAttackPoint_Darkness_byStarUpgrade"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint_Darkness_byStarUpgrade",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "StarTower01_Cookie0509AkRestrain",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0509Ak01RestrainEndEffect\"],\"maxStack\":1,\"ownerEffectType\":\"None\",\"random\":1,\"resetOnStack\":true,\"resistActionId\":[\"Cookie0509Ak01RestrainEndEffect\"],\"tag\":\"Restrain\",\"type\":\"Restrain\",\"visualEffectId\":1050902}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0509/skill2_vine\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "endActionId": [
+                "Cookie0509Ak01RestrainEndEffect"
+              ],
+              "maxStack": 1,
+              "ownerEffectType": "None",
+              "random": 1,
+              "resetOnStack": true,
+              "resistActionId": [
+                "Cookie0509Ak01RestrainEndEffect"
+              ],
+              "tag": "Restrain",
+              "type": "Restrain",
+              "visualEffectId": 1050902
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0509/skill2_vine",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "2.5"
+  },
+  {
+    "id": "StarTower01_Treasure5002Attack_PlaySubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":142504101,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 142504101,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Treasure5002Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Ice\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Ice",
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_Treasure5002Freeze",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResistLevel2\":true,\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"element\":\"Ice\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":false,\"type\":\"Freeze\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResistLevel2": true,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2",
+                  "element": "Ice"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": false,
+              "type": "Freeze"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0.15"
+  },
+  {
+    "id": "StarTower01_Treasure5002AddFrost",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"resetOnStack\":true,\"type\":\"Frost\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "resetOnStack": true,
+              "type": "Frost",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "16",
+    "value2": "0.05",
+    "value3": "1"
+  },
+  {
+    "id": "StarTower01_IncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "StarTowerAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"duration\":9999,\"effectActionId\":[\"StarTowerAngerEffect\"],\"type\":\"Anger\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "duration": 9999,
+              "effectActionId": [
+                "StarTowerAngerEffect"
+              ],
+              "type": "Anger",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "30",
+    "value2": "10"
+  },
+  {
+    "id": "StarTowerAngerEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "StarTower01_FireElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_WaterElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "3.3",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_PoisonElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1.7",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_GrassElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Grass\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Grass",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_ElectricityElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_WindElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.5",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_LightElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "3",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_DarknessElementWeakness_Boss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.2",
+    "value3": "0.4"
+  },
+  {
+    "id": "StarTower01_FireElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_WaterElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_IronElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_PoisonElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_GrassElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Grass\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Grass",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_IceElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Ice\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Ice",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_ElectricityElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_ChaosElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_WindElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_LightElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_DarknessElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_EarthElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Earth\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Earth",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_NormalElementReduceDamageNoPenetration",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Normal\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Normal",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "StarTower01_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"DecreaseCooltime\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "DecreaseCooltime",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "StarTower01_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "StarTower01_Check_Fire_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Fire\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Fire",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Fire_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Fire\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Fire",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Water_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Water_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Earth_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Earth\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Earth",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Earth_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Earth\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Earth",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Wind_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Wind\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Wind",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Wind_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Wind\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Wind",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Poison_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Poison\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Poison",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Poison_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Poison\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Poison",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Ice_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Ice\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Ice",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Ice_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Ice\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Ice",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Electricity_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Electricity\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Electricity",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Electricity_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Electricity\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Electricity",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Iron_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Iron\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Iron",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Iron_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Iron\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Iron",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Chaos_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Chaos\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Chaos",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Chaos_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Chaos\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Chaos",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Darkness_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Derkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Derkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Darkness_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Derkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Derkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Light_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Light\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Light",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Light_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Light\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Light",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Grass_TeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Grass\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamDecreaseCooltime\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Grass",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamDecreaseCooltime"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "StarTower01_Check_Grass_TeamIncreaseCriticalChance",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Grass\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"StarTower01_TeamIncreaseCriticalChance\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Grass",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "StarTower01_TeamIncreaseCriticalChance"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  }
+]

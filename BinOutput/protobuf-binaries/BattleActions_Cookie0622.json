@@ -1,0 +1,602 @@
+[
+  {
+    "id": "Cookie0622Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106220203,\"skillLevel\":-1},{\"skillId\":106220204,\"skillLevel\":-1},{\"skillId\":106220205,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0622CheckTeam2\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106220203,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106220204,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106220205,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0622CheckTeam2"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0622NormaAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Poison\",\"type\":\"Attacker\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":false,\"tag\":\"Poisoned\",\"tick\":\"$Value2\",\"type\":\"Poisoned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Poison",
+                  "type": "Attacker"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": false,
+              "tag": "Poisoned",
+              "tick": "$Value2",
+              "type": "Poisoned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0622SkillAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateCap\":\"$Value4\",\"attackPointTargetType\":\"VictimAbilityCount\",\"attackPointTargetValue\":\"Poisoned\",\"element\":\"Poison\",\"type\":\"Attacker\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":false,\"tag\":\"Poisoned\",\"tick\":\"$Value2\",\"type\":\"Poisoned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"condition\":{\"targetType\":\"Caster\",\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value5\"},\"stringValue\":\"Cookie0622ExtraPoisoned\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "attackPointRateCap": "$Value4",
+                  "attackPointTargetType": "VictimAbilityCount",
+                  "attackPointTargetValue": "Poisoned",
+                  "element": "Poison",
+                  "type": "Attacker"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": false,
+              "tag": "Poisoned",
+              "tick": "$Value2",
+              "type": "Poisoned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "condition": {
+            "targetType": "Caster",
+            "type": "TeamAllCharacterInGroup",
+            "value": "$Value5"
+          },
+          "stringValue": "Cookie0622ExtraPoisoned",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.3",
+    "value3": "0.0707",
+    "value4": "15",
+    "value5": "1759078288"
+  },
+  {
+    "id": "Cookie0622ExtraPoisoned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Poison\",\"isNormalAttack\":true,\"type\":\"Attacker\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":false,\"tag\":\"Poisoned\",\"tick\":\"$Value2\",\"type\":\"Poisoned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Poison",
+                  "isNormalAttack": true,
+                  "type": "Attacker"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": false,
+              "tag": "Poisoned",
+              "tick": "$Value2",
+              "type": "Poisoned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.2",
+    "value3": "0.7062"
+  },
+  {
+    "id": "Cookie0622IncreaseDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"IncreaseDebuff\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "IncreaseDebuff",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.25",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0622DecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value5\",\"resetOnStack\":true,\"tag\":\"DecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\",\"value1Limit\":\"$Value4\",\"value1StackKey\":\"Poison\",\"value1StackValue\":\"$Value3\",\"value1TargetType\":\"Caster\",\"value1Type\":\"AddTeamAllCharacterSkillElementCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value5",
+              "resetOnStack": true,
+              "tag": "DecreaseDefencePoint",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2",
+              "value1Limit": "$Value4",
+              "value1StackKey": "Poison",
+              "value1StackValue": "$Value3",
+              "value1TargetType": "Caster",
+              "value1Type": "AddTeamAllCharacterSkillElementCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.1",
+    "value3": "0.2",
+    "value4": "0.8",
+    "value5": "1"
+  },
+  {
+    "id": "Cookie0622Heal2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"type\":\"AttackPoint\",\"value1\":\"$Value1\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "type": "AttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        }
+      ]
+    },
+    "value1": "1.6777"
+  },
+  {
+    "id": "Cookie0622CheckTeam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TargetCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0622Heal2\"]}],\"targetScopeType\":\"AllyCookieExceptMe\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TargetCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0622Heal2"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookieExceptMe",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1759078288"
+  },
+  {
+    "id": "Cookie0622CheckBuffResist",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"IncreaseAttackPoint\",\"isNot\":true,\"type\":\"CheckAbilityResist\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0622IncreaseAttackPointPoison\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "IncreaseAttackPoint",
+                "isNot": true,
+                "type": "CheckAbilityResist"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0622IncreaseAttackPointPoison"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0622SkillEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1062202,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1062202,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0622EnhanceDamagePoison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Poison\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Poison",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.25",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0622CheckPoison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Poison\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0622Heal\",\"Cookie0622ReduceDamage\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Poison",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0622Heal",
+                "Cookie0622ReduceDamage"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0622Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"type\":\"AttackPoint\",\"value1\":\"$Value1\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "type": "AttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        }
+      ]
+    },
+    "value1": "1.035"
+  },
+  {
+    "id": "Cookie0622ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.25",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0622CheckTeam2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TargetCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0622CheckCandyApple\"]}],\"targetScopeType\":\"AllyCookieExceptMe\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TargetCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0622CheckCandyApple"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookieExceptMe",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1759078288"
+  },
+  {
+    "id": "Cookie0622CheckCandyApple",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TargetCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0622AddTrigger\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TargetCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0622AddTrigger"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1595612699"
+  },
+  {
+    "id": "Cookie0622AddTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"type\":\"Normal\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"nextActionId\":[\"Cookie0622Knockback\"],\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "type": "Normal"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0622Knockback"
+              ],
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0622Knockback",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Knockback\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Knockback",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "1.5"
+  },
+  {
+    "id": "Cookie0622IncreaseAttackPointPoison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Poison\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Poison",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.35",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0622RemoveIncreaseAttackPointPoison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0622IncreaseAttackPointPoison\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0622IncreaseAttackPointPoison",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  }
+]

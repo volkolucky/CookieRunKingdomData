@@ -1,0 +1,742 @@
+[
+  {
+    "id": "Cookie0569",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0569Mark\"],\"type\":\"Delay\"},{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0569RemoveMark\"],\"targetActionTag\":\"disappear\",\"type\":\"Animation\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0569Mark"
+              ],
+              "type": "Delay"
+            },
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0569RemoveMark"
+              ],
+              "targetActionTag": "disappear",
+              "type": "Animation"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569Mark",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":999999,\"maxStack\":1,\"type\":\"Buff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"id\":1056906,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 999999,
+              "maxStack": 1,
+              "type": "Buff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1056906,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569RemoveMark",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569Mark.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569Mark.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569NormalDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"DefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "DefencePoint",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "2",
+    "value3": "0.075",
+    "value4": "0.05"
+  },
+  {
+    "id": "Cookie0569SkillDice",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0569EnchantFail\",\"isEqualsCaster\":true,\"targetType\":\"Target\",\"targetValue\":\"$Value2\",\"type\":\"RandomWithIncreaseBuffAndTriggerStack\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569ClearEnchantFail\",\"Cookie0569InvokeSkillBlackPearlShell\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569InvokeSkillByState\",\"Cookie0569EnchantFail\",\"Cookie0569ChangeSkillState\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0569EnchantFail",
+                "isEqualsCaster": true,
+                "targetType": "Target",
+                "targetValue": "$Value2",
+                "type": "RandomWithIncreaseBuffAndTriggerStack",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569ClearEnchantFail",
+                "Cookie0569InvokeSkillBlackPearlShell"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569InvokeSkillByState",
+                "Cookie0569EnchantFail",
+                "Cookie0569ChangeSkillState"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "0.1",
+    "value2": "0.15"
+  },
+  {
+    "id": "Cookie0569InvokeSkillBlackPearlShell",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1056902,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0569GiveSkillBlackPearlShell\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1056902,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0569GiveSkillBlackPearlShell"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.35"
+  },
+  {
+    "id": "Cookie0569GiveSkillBlackPearlShell",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillBlackPearlShell\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillBlackPearlShell\",\"targetScopeType\":\"AllyExceptMe\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillBlackPearlShell",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillBlackPearlShell",
+          "targetScopeType": "AllyExceptMe",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569EffectSkillBlackPearlShell",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"tag\":\"Buff\",\"type\":\"IncreaseBuff\",\"value1\":\"$Value6\"},{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"tag\":\"AttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value7\"},{\"duration\":\"$Value3\",\"immediate\":true,\"isRatio\":false,\"tag\":\"Heal\",\"tick\":\"$Value4\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0569/blaclpearlshell\",\"targetType\":\"Target\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "tag": "Buff",
+              "type": "IncreaseBuff",
+              "value1": "$Value6"
+            },
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "tag": "AttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value7"
+            },
+            {
+              "duration": "$Value3",
+              "immediate": true,
+              "isRatio": false,
+              "tag": "Heal",
+              "tick": "$Value4",
+              "type": "RecoveryOverTime",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0569/blaclpearlshell",
+          "targetType": "Target",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "-1",
+    "value3": "7",
+    "value4": "1",
+    "value5": "0.1093",
+    "value6": "0.15",
+    "value7": "0.25"
+  },
+  {
+    "id": "Cookie0569ClearEnchantFail",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0569EnchantFail\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0569EnchantFail",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569EnchantFail",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":\"$Value1\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": "$Value1",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "-1"
+  },
+  {
+    "id": "Cookie0569InvokeSkillByState",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0569SkillState\",\"isEqualsCaster\":true,\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569InvokeSkillAnchor\"]},{\"condition\":{\"actionId\":\"Cookie0569SkillState\",\"isEqualsCaster\":true,\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569InvokeSkillPirateSword\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569InvokeSkillSiren\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0569SkillState",
+                "isEqualsCaster": true,
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569InvokeSkillAnchor"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0569SkillState",
+                "isEqualsCaster": true,
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569InvokeSkillPirateSword"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569InvokeSkillSiren"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569InvokeSkillSiren",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1056903,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0569GiveSkillSiren\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1056903,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0569GiveSkillSiren"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.35"
+  },
+  {
+    "id": "Cookie0569GiveSkillSiren",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillSiren\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillSiren\",\"targetScopeType\":\"AllyExceptMe\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillSiren",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillSiren",
+          "targetScopeType": "AllyExceptMe",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569EffectSkillSiren",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"tag\":\"Buff\",\"type\":\"IncreaseBuff\",\"value1\":\"$Value3\"},{\"immediate\":true,\"type\":\"Recovery\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0569/normal\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "tag": "Buff",
+              "type": "IncreaseBuff",
+              "value1": "$Value3"
+            },
+            {
+              "immediate": true,
+              "type": "Recovery",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0569/normal",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "-1",
+    "value3": "0.15",
+    "value4": "0.4354"
+  },
+  {
+    "id": "Cookie0569InvokeSkillPirateSword",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1056904,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0569GiveSkillPirateSword\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1056904,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0569GiveSkillPirateSword"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.35"
+  },
+  {
+    "id": "Cookie0569GiveSkillPirateSword",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillPirateSword\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillPirateSword\",\"targetScopeType\":\"AllyExceptMe\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillPirateSword",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillPirateSword",
+          "targetScopeType": "AllyExceptMe",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569EffectSkillPirateSword",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"tag\":\"AttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value3\"},{\"immediate\":true,\"type\":\"Recovery\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0569/normal\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "tag": "AttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value3"
+            },
+            {
+              "immediate": true,
+              "type": "Recovery",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0569/normal",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "-1",
+    "value3": "0.1",
+    "value4": "0.4354"
+  },
+  {
+    "id": "Cookie0569InvokeSkillAnchor",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1056905,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0569GiveSkillAnchor\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1056905,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0569GiveSkillAnchor"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.35"
+  },
+  {
+    "id": "Cookie0569GiveSkillAnchor",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillAnchor\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0569EffectSkillAnchor\",\"targetScopeType\":\"AllyExceptMe\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillAnchor",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0569EffectSkillAnchor",
+          "targetScopeType": "AllyExceptMe",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569EffectSkillAnchor",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"tag\":\"DefencePoint\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value3\"},{\"immediate\":true,\"type\":\"Recovery\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0569/normal\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "tag": "DefencePoint",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value3"
+            },
+            {
+              "immediate": true,
+              "type": "Recovery",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0569/normal",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "-1",
+    "value3": "0.15",
+    "value4": "0.4354"
+  },
+  {
+    "id": "Cookie0569ChangeSkillState",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0569SkillState\",\"isEqualsCaster\":true,\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569ClearSkillState\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0569SkillState\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0569SkillState",
+                "isEqualsCaster": true,
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569ClearSkillState"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0569SkillState"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569ClearSkillState",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0569SkillState\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0569SkillState",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0569SkillState",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":99,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 99,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  }
+]

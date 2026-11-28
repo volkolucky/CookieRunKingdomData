@@ -1,0 +1,488 @@
+[
+  {
+    "type": 1,
+    "type__enum": "IncreasedIslandShipMovingHpRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedIslandShipMovingHpRatio"
+      }
+    },
+    "desc__en": "Durability lost to movement {color_start}+{0}%{color_end}"
+  },
+  {
+    "type": 2,
+    "type__enum": "DecreasedIslandShipMovingHpRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedIslandShipMovingHpRatio"
+      }
+    },
+    "desc__en": "Durability lost to movement {color_start}-{0}%{color_end}"
+  },
+  {
+    "type": 3,
+    "type__enum": "IncreasedVoyageQuestCoinRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedVoyageQuestCoinRatio"
+      }
+    },
+    "desc__en": "Trade Coins from Trade Requests {color_start}+{0}%{color_end}"
+  },
+  {
+    "type": 4,
+    "type__enum": "IncreasedVoyageQuestRewardRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedVoyageQuestRewardRatio"
+      }
+    },
+    "desc__en": "Rewards from Trade Requests {color_start}+{0}%{color_end}"
+  },
+  {
+    "type": 5,
+    "type__enum": "IncreasedStandardPriceRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedStandardPriceRatio"
+      }
+    },
+    "desc__en": "Market price for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 6,
+    "type__enum": "IncreasedStandardPriceRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedStandardPriceRatio_ItemType"
+      }
+    },
+    "desc__en": "Market price for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 7,
+    "type__enum": "DecreasedStandardPriceRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedStandardPriceRatio"
+      }
+    },
+    "desc__en": "Market price for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 8,
+    "type__enum": "DecreasedStandardPriceRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedStandardPriceRatio_ItemType"
+      }
+    },
+    "desc__en": "Market price for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 9,
+    "type__enum": "IncreasedPurchasePriceRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedPurchasePriceRatio"
+      }
+    },
+    "desc__en": "Purchase cost for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 10,
+    "type__enum": "IncreasedPurchasePriceRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedPurchasePriceRatio_ItemType"
+      }
+    },
+    "desc__en": "Purchase cost for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 11,
+    "type__enum": "DecreasedPurchasePriceRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedPurchasePriceRatio"
+      }
+    },
+    "desc__en": "Purchase cost for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 12,
+    "type__enum": "DecreasedPurchasePriceRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedPurchasePriceRatio_ItemType"
+      }
+    },
+    "desc__en": "Purchase cost for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 13,
+    "type__enum": "IncreasedSellingPriceRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedSellingPriceRatio"
+      }
+    },
+    "desc__en": "Selling price for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 14,
+    "type__enum": "IncreasedSellingPriceRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedSellingPriceRatio_ItemType"
+      }
+    },
+    "desc__en": "Selling price for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 15,
+    "type__enum": "DecreasedSellingPriceRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedSellingPriceRatio"
+      }
+    },
+    "desc__en": "Selling price for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 16,
+    "type__enum": "DecreasedSellingPriceRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedSellingPriceRatio_ItemType"
+      }
+    },
+    "desc__en": "Selling price for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 17,
+    "type__enum": "IncreasedStockRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedStockRatio"
+      }
+    },
+    "desc__en": "Stock for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 18,
+    "type__enum": "IncreasedStockRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedStockRatio_ItemType"
+      }
+    },
+    "desc__en": "Stock for {3} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 19,
+    "type__enum": "DecreasedStockRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedStockRatio"
+      }
+    },
+    "desc__en": "Stock for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      169
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemId"
+    ]
+  },
+  {
+    "type": 20,
+    "type__enum": "DecreasedStockRatio_ItemType",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedStockRatio_ItemType"
+      }
+    },
+    "desc__en": "Stock for {3} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      167,
+      168,
+      170
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageTargetIslandType",
+      "VoyageObjectId",
+      "VoyageItemTypeId"
+    ]
+  },
+  {
+    "type": 21,
+    "type__enum": "IncreasedDamageRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedDamageRatio"
+      }
+    },
+    "desc__en": "Durability lost to {1} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      168
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageObjectId"
+    ]
+  },
+  {
+    "type": 22,
+    "type__enum": "DecreasedDamageRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedDamageRatio"
+      }
+    },
+    "desc__en": "Durability lost to {1} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      168
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageObjectId"
+    ]
+  },
+  {
+    "type": 23,
+    "type__enum": "IncreasedCoinLossRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedCoinLossRatio"
+      }
+    },
+    "desc__en": "Trade Coin lost to {1} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      168
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageObjectId"
+    ]
+  },
+  {
+    "type": 24,
+    "type__enum": "DecreasedCoinLossRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedCoinLossRatio"
+      }
+    },
+    "desc__en": "Trade Coin lost to {1} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      168
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageObjectId"
+    ]
+  },
+  {
+    "type": 25,
+    "type__enum": "IncreasedHpRecoveryRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedHpRecoveryRatio"
+      }
+    },
+    "desc__en": "Durability gain from {1} {color_start}+{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      168
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageObjectId"
+    ]
+  },
+  {
+    "type": 26,
+    "type__enum": "DecreasedHpRecoveryRatio",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedHpRecoveryRatio"
+      }
+    },
+    "desc__en": "Durability gain from {1} {color_start}-{0}%{color_end}",
+    "sub_type_game_data_parameter_type": [
+      168
+    ],
+    "sub_type_game_data_parameter_type__enum": [
+      "VoyageObjectId"
+    ]
+  },
+  {
+    "type": 27,
+    "type__enum": "IncreasedHpPoint",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedHpPoint"
+      }
+    },
+    "desc__en": "Durability {color_start}+{0}{color_end}"
+  },
+  {
+    "type": 28,
+    "type__enum": "DecreasedHpPoint",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.DecreasedHpPoint"
+      }
+    },
+    "desc__en": "Durability {color_start}-{0}{color_end}"
+  },
+  {
+    "type": 29,
+    "type__enum": "IncreasedMovingRadius",
+    "desc": {
+      "tstring": {
+        "key": "VoyagePassive.IncreasedMovingRadius"
+      }
+    },
+    "desc__en": "Ship movement range {color_start}+{0} {0:sp:tile/tiles}{color_end}"
+  }
+]

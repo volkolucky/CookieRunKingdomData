@@ -1,0 +1,5075 @@
+[
+  {
+    "id": "1390084Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"tag\":\"1390084\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "tag": "1390084",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidVFXSandStorm",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":90084,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 90084,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidRemoveVFXSandStorm",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidVFXSandStorm\",\"targetType\":\"Target\",\"type\":\"RemoveVisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidVFXSandStorm",
+          "targetType": "Target",
+          "type": "RemoveVisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidEffectSkillId01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":90084,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 90084,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidReduceTakenDamage01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "ChaosRaidReduceTakenDamage02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "ChaosRaidReduceTakenDamage03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "ChaosRaidReduceTakenDamage04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.2"
+  },
+  {
+    "id": "ChaosRaidBGSeason02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":90081,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 90081,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidBGSeason03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":90082,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 90082,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidBGSeason04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":90083,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 90083,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidPauseBattleTeamA",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Attack\",\"targetType\":\"Target\",\"type\":\"PauseBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Attack",
+          "targetType": "Target",
+          "type": "PauseBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidResumeBattleTeamA",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"ResumeBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "ResumeBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidInvincibleForFly",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidRemoveInvincibleForFly",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidInvincibleForFly\",\"targetType\":\"Caster\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidInvincibleForFly",
+          "targetType": "Caster",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidCookieDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiAffectRate\":true,\"antiAnchor\":true,\"antiReduceEffect\":true,\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"},{\"antiAffectRate\":true,\"antiAnchor\":true,\"antiReduceEffect\":true,\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseCriticalChance\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiAnchor": true,
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "ReduceAttackDamage",
+              "value1": "$Value2"
+            },
+            {
+              "antiAffectRate": true,
+              "antiAnchor": true,
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseCriticalChance",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.85",
+    "value3": "0.9",
+    "value6": "0.1",
+    "value7": "10"
+  },
+  {
+    "id": "ChaosRaidSummonedIncreaseAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseSummonLifetime\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseSummonLifetime",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1.5",
+    "value2": "5",
+    "value3": "2"
+  },
+  {
+    "id": "ChaosRaidDebuffGroup",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":10,\"resetOnStack\":false,\"tag\":\"ChaosRaidDebuffGroup\",\"visualEffectId\":106050204},\"group\":[{\"ability\":[{\"resetOnStack\":false,\"type\":\"DecreaseMoveSpeed\",\"value1\":\"$Value2\"},{\"hideIcon\":false,\"tag\":\"IncreaseDebuff\",\"type\":\"IncreaseDebuff\",\"value1\":\"$Value3\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value5\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useRandomDamage\":false,\"useStatistics\":false}],\"duration\":\"$Value2\",\"tick\":\"$Value4\",\"type\":\"Bleeding\",\"value1\":\"$Value6\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "maxStack": 10,
+                "resetOnStack": false,
+                "tag": "ChaosRaidDebuffGroup",
+                "visualEffectId": 106050204
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "resetOnStack": false,
+                      "type": "DecreaseMoveSpeed",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "hideIcon": false,
+                      "tag": "IncreaseDebuff",
+                      "type": "IncreaseDebuff",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "attackInfo": [
+                        {
+                          "attackPointRate": "$Value5",
+                          "damageType": "FixedDamage",
+                          "type": "VictimHealthPointMaxWithoutDamageCap",
+                          "useRandomDamage": false,
+                          "useStatistics": false
+                        }
+                      ],
+                      "duration": "$Value2",
+                      "tick": "$Value4",
+                      "type": "Bleeding",
+                      "value1": "$Value6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.1",
+    "value3": "0.1",
+    "value4": "1",
+    "value5": "0.04",
+    "value6": "0.1"
+  },
+  {
+    "id": "ChaosRaidAllElementReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":false,\"targetElement\":\"All\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": false,
+              "targetElement": "All",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChaosRaidNpcHpTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Victim\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"ChaosRaidNpcRecoveryOnHealthPointRate\"],\"type\":\"HealthPoint\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Victim",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "ChaosRaidNpcRecoveryOnHealthPointRate"
+              ],
+              "type": "HealthPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "80000"
+  },
+  {
+    "id": "ChaosRaidNpcRecoveryOnHealthPointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"isRatio\":true,\"tag\":\"Heal\",\"tick\":\"$Value2\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "isRatio": true,
+              "tag": "Heal",
+              "tick": "$Value2",
+              "type": "RecoveryOverTime",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "0.4"
+  },
+  {
+    "id": "ChaosRaidEnhanceDotDamageTaken",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"condition\":[{\"targets\":[\"Bleeding\"],\"type\":\"AbilityType\"}],\"duration\":9999,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isApplyAbilityRate\":false,\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"ChaosRaidEnhanceDotDamage\"],\"resetOnStack\":true,\"stateCount\":0,\"tag\":\"InitAbility\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "condition": [
+                {
+                  "targets": [
+                    "Bleeding"
+                  ],
+                  "type": "AbilityType"
+                }
+              ],
+              "duration": 9999,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isApplyAbilityRate": false,
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "ChaosRaidEnhanceDotDamage"
+              ],
+              "resetOnStack": true,
+              "stateCount": 0,
+              "tag": "InitAbility",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "ChaosRaidEnhanceDotDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "2"
+  },
+  {
+    "id": "ChaosRaid02QTE01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowUserActionGame"
+        }
+      ]
+    },
+    "value1": "801"
+  },
+  {
+    "id": "HideChaosRaid02QTE01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"HideUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "HideUserActionGame"
+        }
+      ]
+    },
+    "value1": "801"
+  },
+  {
+    "id": "ChaosRaid02QTEName01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ShowBossSkillName\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "targetType": "Target",
+          "type": "ShowBossSkillName"
+        }
+      ]
+    },
+    "value1": "9009304"
+  },
+  {
+    "id": "ChaosRaid02PauseBattleTeamAAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Attack\",\"targetType\":\"Target\",\"type\":\"PauseBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Attack",
+          "targetType": "Target",
+          "type": "PauseBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02PauseBattleTeamA",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"ownerEffectType\":\"None\",\"resetOnStack\":true,\"tag\":\"Invincible\",\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"PauseBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "ownerEffectType": "None",
+              "resetOnStack": true,
+              "tag": "Invincible",
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "PauseBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ResumeBattleTeamA",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02PauseBattleTeamA\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"BeastRaid05_PauseSkillCooltimeSkill.PauseSkillCooltime\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"ResumeBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02PauseBattleTeamA",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "BeastRaid05_PauseSkillCooltimeSkill.PauseSkillCooltime",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "ResumeBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02OnHitGameLeftButtonDown",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1],\"stringValues\":[\"ChaosRaid02BarrierHitEffect01\",\"ChaosRaid02BarrierHitEffect02\",\"ChaosRaid02BarrierHitEffect03\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "ChaosRaid02BarrierHitEffect01",
+            "ChaosRaid02BarrierHitEffect02",
+            "ChaosRaid02BarrierHitEffect03"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02BarrierHitEffect01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":9008701,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 9008701,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02BarrierHitEffect02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":9008702,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 9008702,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02BarrierHitEffect03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":9008703,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 9008703,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02PauseSkillCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"hideIcon\":true,\"hideText\":true,\"maxStack\":-1,\"tag\":\"PauseSkillCooltime\",\"type\":\"PauseSkillCooltime\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": -1,
+              "tag": "PauseSkillCooltime",
+              "type": "PauseSkillCooltime"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02RemovePauseSkillCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02PauseSkillCooltime.PauseSkillCooltime\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02PauseSkillCooltime.PauseSkillCooltime",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02PauseSkillCooltimeSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"maxStack\":-1,\"tag\":\"PauseSkillCooltime\",\"type\":\"PauseSkillCooltime\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "maxStack": -1,
+              "tag": "PauseSkillCooltime",
+              "type": "PauseSkillCooltime"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02StartUserActionGameGroup",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"tag\":\"Invincible\",\"type\":\"Invincible\",\"useEffect\":true}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"ability\":[{\"canAttack\":true,\"canMove\":true,\"duration\":9998,\"isHideShadow\":false,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Approach\",\"useEffect\":false}],\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Enemy\",\"targetActionTag\":\"Approach\",\"targetCounterIsNot\":true,\"targetCounterType\":\"AbilityByType\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"ChaosRaid02HideUserActionGameHit\",\"ChaosRaid02OnEndUserActionGameGroup\"],\"tag\":\"OnExpired\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValues\":[\"ChaosRaid02ShowUserActionGameHit\",\"ChaosRaid02PauseBattleTeamAAttack\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "tag": "Invincible",
+              "type": "Invincible",
+              "useEffect": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "canAttack": true,
+              "canMove": true,
+              "duration": 9998,
+              "isHideShadow": false,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Approach",
+              "useEffect": false
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Enemy",
+              "targetActionTag": "Approach",
+              "targetCounterIsNot": true,
+              "targetCounterType": "AbilityByType"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "ChaosRaid02HideUserActionGameHit",
+                "ChaosRaid02OnEndUserActionGameGroup"
+              ],
+              "tag": "OnExpired",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "ChaosRaid02ShowUserActionGameHit",
+            "ChaosRaid02PauseBattleTeamAAttack"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value3": "7.3"
+  },
+  {
+    "id": "ChaosRaid02ShowUserActionGameHit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowUserActionGame"
+        }
+      ]
+    },
+    "value1": "9009350"
+  },
+  {
+    "id": "ChaosRaid02HideUserActionGameHit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"HideUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "HideUserActionGame"
+        }
+      ]
+    },
+    "value1": "9009350"
+  },
+  {
+    "id": "ChaosRaid02OnHitGameButtonDown",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":\"$Value1\",\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"ChaosRaid02OnHitGameButtonDown\",\"tag\":\"Stack\",\"type\":\"Trigger\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaid02HideUserActionGameHit\",\"ChaosRaid02OnEndUserActionGameGroup\",\"ChaosRaid02OnSuccessUserActionGameGroup\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": "$Value1",
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "ChaosRaid02OnHitGameButtonDown",
+                "tag": "Stack",
+                "type": "Trigger",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaid02HideUserActionGameHit",
+                "ChaosRaid02OnEndUserActionGameGroup",
+                "ChaosRaid02OnSuccessUserActionGameGroup"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "ChaosRaid02OnEndUserActionGameGroup",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02StartUserActionGameGroup\",\"targetType\":\"Caster\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02StartUserActionGameGroup\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Caster\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02OnHitGameButtonDown\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"stringValues\":[\"ChaosRaid02ResumeBattleTeamA\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02StartUserActionGameGroup",
+          "targetType": "Caster",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02StartUserActionGameGroup",
+          "targetScopeType": "Enemy",
+          "targetType": "Caster",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02OnHitGameButtonDown",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "ChaosRaid02ResumeBattleTeamA"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02OnSuccessUserActionGameGroup",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value6\",\"type\":\"ShowCommentDialog\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02StartUserActionGameGroup.OnExpired\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementNormal\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementLight\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementEarth\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementDarkness\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementGrass\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementWater\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementPoison\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementFire\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementElectricity\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementIce\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementWind\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementIron\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementChaos\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02ReduceDamage1\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementIron\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementLight\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementFire\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementChaos\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementEarth\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementDarkness\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementPoison\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementElectricity\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementWater\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementIce\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementWind\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElementGrass\",\"targetType\":\"CasterOpponentMasterCharacter\",\"type\":\"RemoveTrigger\"},{\"ability\":[{\"category\":\"Others\",\"duration\":9998,\"maxStack\":1,\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value6",
+          "type": "ShowCommentDialog"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02StartUserActionGameGroup.OnExpired",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementNormal",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementLight",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementEarth",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementDarkness",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementGrass",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementWater",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementPoison",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementFire",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementElectricity",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementIce",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementWind",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementIron",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementChaos",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02ReduceDamage1",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementIron",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementLight",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementFire",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementChaos",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementEarth",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementDarkness",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementPoison",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementElectricity",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementWater",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementIce",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementWind",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElementGrass",
+          "targetType": "CasterOpponentMasterCharacter",
+          "type": "RemoveTrigger"
+        },
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": 9998,
+              "maxStack": 1,
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "30",
+    "value2": "0.5",
+    "value3": "1",
+    "value4": "0.2",
+    "value6": "1648019542"
+  },
+  {
+    "id": "ChaosRaid02Phase2Delay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ForceSkillPhase2\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ForceSkillPhase2"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "55.4"
+  },
+  {
+    "id": "ChaosRaid02Phase3Delay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ForceSkillPhase3\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ForceSkillPhase3"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "40"
+  },
+  {
+    "id": "ChaosRaid02Phase4Delay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ChangePatternManually04\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ChangePatternManually04"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "ChaosRaid02ChangePatternManually02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":1,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 1,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ForceSkillPhase3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":9009352,\"targetType\":\"Target\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 9009352,
+          "targetType": "Target",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ChangePatternManually03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":2,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 2,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ChangePatternManually04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":3,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 3,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ChangePatternManually05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":4,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 4,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ReduceDamage1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":2,\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 2,
+              "type": "ReduceTakenDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.4"
+  },
+  {
+    "id": "ChaosRaid02ForceSkillPhase2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":9009351,\"targetType\":\"Target\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 9009351,
+          "targetType": "Target",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02AddBuff01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "ChaosRaid02AddBuff02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.07"
+  },
+  {
+    "id": "ChaosRaid02AddBuff03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "ChaosRaidPendraDebuffGroup",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":20,\"resetOnStack\":false,\"tag\":\"ChaosRaidPendraDebuffGroup\",\"visualEffectId\":106050204},\"group\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":false,\"tag\":\"ReduceAttackDamage\",\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value4\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"tick\":\"$Value3\",\"type\":\"Burned\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "maxStack": 20,
+                "resetOnStack": false,
+                "tag": "ChaosRaidPendraDebuffGroup",
+                "visualEffectId": 106050204
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "antiReduceEffect": true,
+                      "antiResist": true,
+                      "duration": "$Value1",
+                      "hideIcon": false,
+                      "tag": "ReduceAttackDamage",
+                      "type": "ReduceAttackDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "attackInfo": [
+                        {
+                          "attackPointRate": "$Value4",
+                          "element": "Fire"
+                        }
+                      ],
+                      "duration": "$Value1",
+                      "tick": "$Value3",
+                      "type": "Burned"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.01",
+    "value3": "1",
+    "value4": "0.02"
+  },
+  {
+    "id": "ChaosRaidElementNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"resetOnStack\":true,\"tag\":\"ChaosRaidElementNormal\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"All\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog05\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "resetOnStack": true,
+              "tag": "ChaosRaidElementNormal",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "All",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog05"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "0.7",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementIron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementIron\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90087,90099]}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Iron\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Iron\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementIron",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90087,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Iron",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Iron",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementLight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementLight\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Light\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90093,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Light\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementLight",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Light",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90093,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Light",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementFire",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementFire\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90092,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Fire\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Fire\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementFire",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90092,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Fire",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Fire",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementEarth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementEarth\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Earth\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90089,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Earth\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementEarth",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Earth",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90089,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Earth",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementChaos",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementChaos\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Chaos\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90088,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Chaos\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementChaos",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Chaos",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90088,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Chaos",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementGrass",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementGrass\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90091,90099]}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Grass\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Grass\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementGrass",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90091,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Grass",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Grass",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementDarkness\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Darkness\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90098,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Darkness\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementDarkness",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Darkness",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90098,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Darkness",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementPoison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementPoison\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Poison\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90094,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Poison\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementPoison",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Poison",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90094,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Poison",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementElectricity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementElectricity\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Electricity\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90097,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Electricity\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementElectricity",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Electricity",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90097,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Electricity",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementWater\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"resetOnStack\":true,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90095,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Water\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementWater",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Water",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "resetOnStack": true,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90095,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Water",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementIce",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementIce\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Ice\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90090,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Ice\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementIce",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Ice",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90090,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Ice",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidElementWind",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"ChaosRaidElementWind\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Others\",\"duration\":9998,\"elementOperatorType\":\"Except\",\"immediate\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Wind\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":10,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[90096,90099]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":9999,\"maxStack\":2,\"resetOnStack\":true,\"targetElement\":\"Wind\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "ChaosRaidElementWind",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Others",
+              "duration": 9998,
+              "elementOperatorType": "Except",
+              "immediate": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Wind",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 10,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                90096,
+                90099
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 2,
+              "resetOnStack": true,
+              "targetElement": "Wind",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "6",
+    "value4": "2"
+  },
+  {
+    "id": "ChaosRaidFireIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidFireIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidFireIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidFireIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidFireIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1732015691",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidFireIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidFireIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidFireIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidFireIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidFireIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Fire\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidFireIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Fire",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1732015691",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidEarthIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidEarthIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidEarthIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidEarthIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidEarthIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1763447688",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidEarthIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidEarthIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidEarthIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidEarthIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidEarthIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Earth\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidEarthIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Earth",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1763447688",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidDarknessIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidDarknessIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidDarknessIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidDarknessIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidDarknessIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1139587643",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidDarknessIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidDarknessIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidDarknessIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidDarknessIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidDarknessIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Darkness\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidDarknessIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Darkness",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1139587643",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidGrassIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidGrassIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidGrassIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidGrassIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidGrassIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1389186672",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidGrassIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidGrassIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidGrassIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidGrassIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidGrassIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Grass\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidGrassIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Grass",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1389186672",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidLightIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidLightIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidLightIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidLightIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidLightIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1140943512",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidLightIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidLightIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidLightIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidLightIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidLightIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Light\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidLightIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Light",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1140943512",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidWaterIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidWaterIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidWaterIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidWaterIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidWaterIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1112728704",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidWaterIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidWaterIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidWaterIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidWaterIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidWaterIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Water\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidWaterIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Water",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1112728704",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidChaosIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidChaosIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidChaosIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidChaosIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidChaosIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "2009082477",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidChaosIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidChaosIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidChaosIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidChaosIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidChaosIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Chaos\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidChaosIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Chaos",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2009082477",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidWindIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidWindIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidWindIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidWindIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidWindIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1600144333",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidWindIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidWindIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidWindIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidWindIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidWindIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Wind\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidWindIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Wind",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1600144333",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidPoisonIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidPoisonIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidPoisonIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidPoisonIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidPoisonIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1848693963",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidPoisonIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidPoisonIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidPoisonIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidPoisonIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidPoisonIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Poison\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidPoisonIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Poison",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1848693963",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidElectricityIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidElectricityIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidElectricityIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidElectricityIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidElectricityIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1396175689",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidElectricityIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElectricityIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElectricityIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidElectricityIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidElectricityIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Electricity\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidElectricityIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Electricity",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1396175689",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidIronIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidIronIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidIronIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidIronIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidIronIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1478418803",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidIronIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidIronIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidIronIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidIronIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidIronIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Iron\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidIronIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Iron",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1478418803",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaidIceIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterGroupCount\",\"value\":\"$Value1\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidIceIncreaseAttackPointInvoke\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChaosRaidIceIncreaseAttackPointRemove\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterGroupCount",
+                "value": "$Value1",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidIceIncreaseAttackPointInvoke"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChaosRaidIceIncreaseAttackPointRemove"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "2012311594",
+    "value2": "3"
+  },
+  {
+    "id": "ChaosRaidIceIncreaseAttackPointRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidIceIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidIceIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaidIceIncreaseAttackPointInvoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaidIceIncreaseAttackPointInvoke\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint\",\"targetElement\":\"Ice\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"value1StackId\":\"$Value1\",\"value1Type\":\"TeamAllCharacterGroupCount\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaidIceIncreaseAttackPointInvoke",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint",
+              "targetElement": "Ice",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "value1StackId": "$Value1",
+              "value1Type": "TeamAllCharacterGroupCount"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2012311594",
+    "value2": "0.15"
+  },
+  {
+    "id": "ChaosRaid02Phase2DelayEasy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ForceSkillPhase2\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ForceSkillPhase2"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "60"
+  },
+  {
+    "id": "ChaosRaid02Phase4DelayEasy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02ChangePatternManually03\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02ChangePatternManually03"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "45"
+  },
+  {
+    "id": "ChaosRaid02BossInfoBlock",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"battle_bossinfoblock_chaosraid\",\"targetType\":\"Caster\",\"type\":\"SetCustomBossInfoBlockResourceKey\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "battle_bossinfoblock_chaosraid",
+          "targetType": "Caster",
+          "type": "SetCustomBossInfoBlockResourceKey"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02StopStackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"StopStackTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "StopStackTrigger"
+        }
+      ]
+    },
+    "value1": "1557190955"
+  },
+  {
+    "id": "ChaosRaid02ResetStackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ResetStackTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ResetStackTrigger"
+        }
+      ]
+    },
+    "value1": "1557190955"
+  },
+  {
+    "id": "ChaosRaid02ResumeStackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ResumeStackTrigger\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"targetType\":\"Target\",\"type\":\"ResumeStackTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "ResumeStackTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "targetType": "Target",
+          "type": "ResumeStackTrigger"
+        }
+      ]
+    },
+    "value1": "1557190955",
+    "value2": "0"
+  },
+  {
+    "id": "ChaosRaid02StartInvincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":16,\"isRatio\":true,\"maxStack\":1,\"tag\":\"Invincible\",\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 16,
+              "isRatio": true,
+              "maxStack": 1,
+              "tag": "Invincible",
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ChangePattern",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"isRatio\":true,\"maxStack\":10,\"tag\":\"Invincible\",\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "isRatio": true,
+              "maxStack": 10,
+              "tag": "Invincible",
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02RemoveChangePattern",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02ChangePattern\",\"targetType\":\"Caster\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02ChangePattern",
+          "targetType": "Caster",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02Skill02Invincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":3,\"isRatio\":true,\"maxStack\":1,\"resetOnStack\":false,\"tag\":\"Invincible\",\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 3,
+              "isRatio": true,
+              "maxStack": 1,
+              "resetOnStack": false,
+              "tag": "Invincible",
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02CheckMostDamagedElement",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"CheckMostDamagedElement\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "CheckMostDamagedElement",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "40"
+  },
+  {
+    "id": "ChaosRaid02CheckMostDamagedElement2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"CheckMostDamagedElement\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "CheckMostDamagedElement",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "40"
+  },
+  {
+    "id": "ChaosRaid02InvokeMostDamagedElementAction",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"ChaosRaidElementNormal\",\"ChaosRaidElementLight\",\"ChaosRaidElementEarth\",\"ChaosRaidElementDarkness\",\"ChaosRaidElementGrass\",\"ChaosRaidElementWater\",\"ChaosRaidElementPoison\",\"ChaosRaidElementFire\",\"ChaosRaidElementElectricity\",\"ChaosRaidElementIce\",\"ChaosRaidElementWind\",\"ChaosRaidElementIron\",\"ChaosRaidElementChaos\"],\"targetType\":\"Target\",\"type\":\"InvokeMostDamagedElementAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "ChaosRaidElementNormal",
+            "ChaosRaidElementLight",
+            "ChaosRaidElementEarth",
+            "ChaosRaidElementDarkness",
+            "ChaosRaidElementGrass",
+            "ChaosRaidElementWater",
+            "ChaosRaidElementPoison",
+            "ChaosRaidElementFire",
+            "ChaosRaidElementElectricity",
+            "ChaosRaidElementIce",
+            "ChaosRaidElementWind",
+            "ChaosRaidElementIron",
+            "ChaosRaidElementChaos"
+          ],
+          "targetType": "Target",
+          "type": "InvokeMostDamagedElementAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02RemoveCheckMostDamagedElement",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02CheckMostDamagedElement\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02CheckMostDamagedElement",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02RemoveCheckMostDamagedElement2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChaosRaid02CheckMostDamagedElement2\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChaosRaid02CheckMostDamagedElement2",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02InvokeMostDamagedElementAction2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"ChaosRaidElementNormal\",\"ChaosRaidElementLight\",\"ChaosRaidElementEarth\",\"ChaosRaidElementDarkness\",\"ChaosRaidElementGrass\",\"ChaosRaidElementWater\",\"ChaosRaidElementPoison\",\"ChaosRaidElementFire\",\"ChaosRaidElementElectricity\",\"ChaosRaidElementIce\",\"ChaosRaidElementWind\",\"ChaosRaidElementIron\",\"ChaosRaidElementChaos\"],\"targetType\":\"Target\",\"type\":\"InvokeMostDamagedElementAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "ChaosRaidElementNormal",
+            "ChaosRaidElementLight",
+            "ChaosRaidElementEarth",
+            "ChaosRaidElementDarkness",
+            "ChaosRaidElementGrass",
+            "ChaosRaidElementWater",
+            "ChaosRaidElementPoison",
+            "ChaosRaidElementFire",
+            "ChaosRaidElementElectricity",
+            "ChaosRaidElementIce",
+            "ChaosRaidElementWind",
+            "ChaosRaidElementIron",
+            "ChaosRaidElementChaos"
+          ],
+          "targetType": "Target",
+          "type": "InvokeMostDamagedElementAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"ChaosRaid02Phase3Trigger\",\"tag\":\"Phase2Marker\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":\"0\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog01Actual\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "ChaosRaid02Phase3Trigger",
+                "tag": "Phase2Marker",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": "0"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog01Actual"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1340921609"
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1862358187"
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "2109963582"
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"ChaosRaid02Phase3Trigger\",\"tag\":\"Phase2Marker\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":\"0\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"ChaosRaid02ShowCommentDialog02Actual\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "ChaosRaid02Phase3Trigger",
+                "tag": "Phase2Marker",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": "0"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "ChaosRaid02ShowCommentDialog02Actual"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "2121303518"
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog06",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1341492410"
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog01Actual",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1340921609"
+  },
+  {
+    "id": "ChaosRaid02ShowCommentDialog02Actual",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "2121303518"
+  },
+  {
+    "id": "ChaosRaid02SummonTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"9998\",\"isRemoveOnDie\":true,\"tag\":\"SummonWaveMarker\",\"type\":\"Manual\"},{\"duration\":\"9998\",\"from\":\"Me\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02SummonTriggerAction\"],\"tag\":\"SummonWaveDieCheck\",\"type\":\"DieOrExpired\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "9998",
+              "isRemoveOnDie": true,
+              "tag": "SummonWaveMarker",
+              "type": "Manual"
+            },
+            {
+              "duration": "9998",
+              "from": "Me",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02SummonTriggerAction"
+              ],
+              "tag": "SummonWaveDieCheck",
+              "type": "DieOrExpired"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02SummonTriggerAction",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetScopeType\":\"MySummonedCharacters\",\"targetType\":\"CasterSummoner\",\"type\":\"TargetCount\",\"valueEquals\":0},\"invokeCaster\":\"CasterSummoner\",\"invokeTarget\":\"CasterSummoner\",\"nextActionId\":[\"ChaosRaid02ChangePatternManually04\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetScopeType": "MySummonedCharacters",
+                "targetType": "CasterSummoner",
+                "type": "TargetCount",
+                "valueEquals": 0
+              },
+              "invokeCaster": "CasterSummoner",
+              "invokeTarget": "CasterSummoner",
+              "nextActionId": [
+                "ChaosRaid02ChangePatternManually04"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02SummonWithOwnStat01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[2,-2,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":\"$Value2\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                2,
+                -2,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": "$Value2",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "13900872",
+    "value2": "30"
+  },
+  {
+    "id": "ChaosRaid02SummonWithOwnStat02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-2,-2,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":\"$Value2\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -2,
+                -2,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": "$Value2",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "13900872",
+    "value2": "30"
+  },
+  {
+    "id": "ChaosRaid02SummonWithOwnStat03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[2,0,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":\"$Value2\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                2,
+                0,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": "$Value2",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "13900872",
+    "value2": "30"
+  },
+  {
+    "id": "ChaosRaid02SummonWithOwnStat04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-2,0,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":\"$Value2\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -2,
+                0,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": "$Value2",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "13900872",
+    "value2": "30"
+  },
+  {
+    "id": "ChaosRaid02SummonWithOwnStat05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[4,-4,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":\"$Value2\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                4,
+                -4,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": "$Value2",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "13900871",
+    "value2": "30"
+  },
+  {
+    "id": "ChaosRaid02SummonWithOwnStat06",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-4,-4,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":\"$Value2\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -4,
+                -4,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": "$Value2",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "13900871",
+    "value2": "30"
+  },
+  {
+    "id": "ChaosRaid02SummonDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"ChaosRaid02SummonWithOwnStat01\",\"ChaosRaid02SummonWithOwnStat02\",\"ChaosRaid02SummonWithOwnStat03\",\"ChaosRaid02SummonWithOwnStat04\",\"ChaosRaid02SummonWithOwnStat05\",\"ChaosRaid02SummonWithOwnStat06\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "ChaosRaid02SummonWithOwnStat01",
+                "ChaosRaid02SummonWithOwnStat02",
+                "ChaosRaid02SummonWithOwnStat03",
+                "ChaosRaid02SummonWithOwnStat04",
+                "ChaosRaid02SummonWithOwnStat05",
+                "ChaosRaid02SummonWithOwnStat06"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "ChaosRaid02TopMessage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[0,4],\"stringValue\":\"ChaosRaid.TopMessage.Phase3\",\"targetType\":\"Target\",\"type\":\"ShowTopMessage\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            0,
+            4
+          ],
+          "stringValue": "ChaosRaid.TopMessage.Phase3",
+          "targetType": "Target",
+          "type": "ShowTopMessage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02Phase3Trigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"9998\",\"tag\":\"Phase2Marker\",\"type\":\"Manual\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "9998",
+              "tag": "Phase2Marker",
+              "type": "Manual"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChaosRaid02AllElementalReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"ReduceDamage\",\"targetElement\":\"All\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "ReduceDamage",
+              "targetElement": "All",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.35",
+    "value3": "1"
+  }
+]

@@ -1,0 +1,937 @@
+[
+  {
+    "stat_group_id": 1772284850,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1772284850"
+      }
+    },
+    "description__en": "Ally Cookies: DMG Taken -{0}",
+    "calc_type": 2,
+    "calc_type__enum": "Multiply"
+  },
+  {
+    "stat_group_id": 2109232892,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2109232892"
+      }
+    },
+    "description__en": "Ally Cookies: ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1801177033,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1801177033"
+      }
+    },
+    "description__en": "Ally Cookies: HP +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1342459412,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1342459412"
+      }
+    },
+    "description__en": "Ally Cookies: CRIT% +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1209531351,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1209531351"
+      }
+    },
+    "description__en": "Ally Cookies: CRIT DMG +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1803223535,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1803223535"
+      }
+    },
+    "description__en": "Ally Cookies: ATK SPD +{0}, Cooldown -{1}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1523813769,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1523813769"
+      }
+    },
+    "description__en": "Ally Cookies: Healing +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2055991726,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2055991726"
+      }
+    },
+    "description__en": "DMG to Bosses +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1476750420,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1476750420"
+      }
+    },
+    "description__en": "Ally Cookies: Periodic DMG +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1401432112,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1401432112"
+      }
+    },
+    "description__en": "Ally Cookies: Amplify Buff +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2015912395,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2015912395"
+      }
+    },
+    "description__en": "Ally Cookies: Debuff Resist +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1903740412,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1903740412"
+      }
+    },
+    "description__en": "Ally Cookies: MOV SPD +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1226996269,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1226996269"
+      }
+    },
+    "description__en": "Revives the first fallen Cookie with {0} HP.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1549646514,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1549646514"
+      }
+    },
+    "description__en": "Grants a Shield of {1} every {0} sec when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1787995031,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1787995031"
+      }
+    },
+    "description__en": "Increases ATK by {0}, HP by {1}, CRIT% by {2}, and reduces Cooldown by {3}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1915404186,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1915404186"
+      }
+    },
+    "description__en": "On attack, has a {0} chance to inflict Burn for {1} sec ({2} of ATK per sec).",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1153372963,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1153372963"
+      }
+    },
+    "description__en": "Summons 1 Chariot that inflicts Stun for {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1906865919,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1906865919"
+      }
+    },
+    "description__en": "Summons a ★5A Lv.100 Angel Cookie for 60 sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1575558164,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1575558164"
+      }
+    },
+    "description__en": "Summons a Bone Dragon Hatchling that taunts enemies for {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1308175363,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1308175363"
+      }
+    },
+    "description__en": "Summons 1 giant Prune Jelly that inflicts periodic damage for {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1489100700,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1489100700"
+      }
+    },
+    "description__en": "Summons 1 giant Snow Spirit that inflicts Freeze for {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1409316190,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1409316190"
+      }
+    },
+    "description__en": "Summons 4 giant Jackals that inflict Knockback for {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2140441859,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2140441859"
+      }
+    },
+    "description__en": "Summons 1 giant Pompon that inflicts Silence for {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1533449323,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1533449323"
+      }
+    },
+    "description__en": "Summons Lv.{0} Pitaya Dragon Cookie when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1750476981,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1750476981"
+      }
+    },
+    "description__en": "Gain the Lv. 12 effect of Seamstress\\'s Pin Cushion Treasure",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1153751768,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1153751768"
+      }
+    },
+    "description__en": "Gain the Lv. 12 effect of the Vial of Raging Dunes Treasure",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1553900838,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1553900838"
+      }
+    },
+    "description__en": "Spawns 1 random summoned creature.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1362192859,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1362192859"
+      }
+    },
+    "description__en": "Resets Skill Cooldowns at the start of battle and every {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1249838036,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1249838036"
+      }
+    },
+    "description__en": "When taking fatal damage, grants Immortality for {1} sec ({0} {0:sp:time/times} per Cookie).",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1811350404,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1811350404"
+      }
+    },
+    "description__en": "Grants Dark Cacao Cookie\\'s Rally Effect when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1834320166,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1834320166"
+      }
+    },
+    "description__en": "Grants Golden Cheese Cookie\\'s Rally Effect when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2066771523,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2066771523"
+      }
+    },
+    "description__en": "Grants Hollyberry Cookie\\'s Rally Effect when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1179270197,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1179270197"
+      }
+    },
+    "description__en": "Grants Pure Vanilla Cookie\\'s Rally Effect when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1378353801,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1378353801"
+      }
+    },
+    "description__en": "Grants White Lily Cookie\\'s Rally Effect when used.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1735025255,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1735025255"
+      }
+    },
+    "description__en": "Ally Cookies: Darkness-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1133518259,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1133518259"
+      }
+    },
+    "description__en": "Ally Cookies: Light-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2086102791,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2086102791"
+      }
+    },
+    "description__en": "Ally Cookies: Fire-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1673139242,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1673139242"
+      }
+    },
+    "description__en": "Ally Cookies: Water-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1101209200,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1101209200"
+      }
+    },
+    "description__en": "Ally Cookies: Electricity-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1756823187,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1756823187"
+      }
+    },
+    "description__en": "Ally Cookies: Grass-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1192141576,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1192141576"
+      }
+    },
+    "description__en": "Ally Cookies: Wind-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1394780920,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1394780920"
+      }
+    },
+    "description__en": "Ally Cookies: Chaos-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1238129067,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1238129067"
+      }
+    },
+    "description__en": "Ally Cookies: Earth-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1950475163,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1950475163"
+      }
+    },
+    "description__en": "Ally Cookies: Steel-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1706641959,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1706641959"
+      }
+    },
+    "description__en": "Ally Cookies: Poison-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1123720114,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1123720114"
+      }
+    },
+    "description__en": "Ally Cookies: Ice-type ATK +{0}",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1408587105,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1408587105"
+      }
+    },
+    "description__en": "For this battle, grants the Electricity Element to allied Cookies and increases Electric-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2029973067,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2029973067"
+      }
+    },
+    "description__en": "For this battle, grants the Fire Element to allied Cookies and increases Fire-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1792907823,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1792907823"
+      }
+    },
+    "description__en": "For this battle, grants the Poison Element to allied Cookies and increases Poison-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1341458305,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1341458305"
+      }
+    },
+    "description__en": "For this battle, grants the Earth Element to allied Cookies and increases Earth-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1558557806,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1558557806"
+      }
+    },
+    "description__en": "For this battle, grants the Grass Element to allied Cookies and increases Grass-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1371287604,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1371287604"
+      }
+    },
+    "description__en": "For this battle, grants the Light Element to allied Cookies and increases Light-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2046729918,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2046729918"
+      }
+    },
+    "description__en": "For this battle, grants the Ice Element to allied Cookies and increases Ice-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1340911221,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1340911221"
+      }
+    },
+    "description__en": "For this battle, grants the Chaos Element to allied Cookies and increases Chaos-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1992728304,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1992728304"
+      }
+    },
+    "description__en": "For this battle, grants the Water Element to allied Cookies and increases Water-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1263301546,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1263301546"
+      }
+    },
+    "description__en": "For this battle, grants the Darkness Element to allied Cookies and increases Darkness-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1581917064,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1581917064"
+      }
+    },
+    "description__en": "For this battle, grants the Steel Element to allied Cookies and increases Steel-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1163355707,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1163355707"
+      }
+    },
+    "description__en": "For this battle, grants the Wind Element to allied Cookies and increases Wind-type DMG by {0}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1524350020,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1524350020"
+      }
+    },
+    "description__en": "Reveal the identity of 1 Rift of Oblivion Node.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1946951193,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1946951193"
+      }
+    },
+    "description__en": "Ally Cookies: immune to Stun",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1617785901,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1617785901"
+      }
+    },
+    "description__en": "On attack, has a {0} chance to inflict Poison for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2023194277,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2023194277"
+      }
+    },
+    "description__en": "Allied Cookies\\' CRIT attacks have a {0} chance to summon lightning.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1126011056,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1126011056"
+      }
+    },
+    "description__en": "When an allied Cookie is attacked, has a {0} chance to inflict Freeze on the attacker for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2003479383,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2003479383"
+      }
+    },
+    "description__en": "When an allied Cookie is attacked, has a {0} chance to inflict Sleep on the attacker for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1788590583,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1788590583"
+      }
+    },
+    "description__en": "On attack, has a {0} chance to inflict Fear for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1803955396,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1803955396"
+      }
+    },
+    "description__en": "For {0} sec after battle starts, reduces all allied Cookies\\' DMG taken by {1} and restores {2} of Max HP every sec. Excess healing is converted to a Shield.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1875094923,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1875094923"
+      }
+    },
+    "description__en": "Reduces the Skill Cooldown of Cookies who defeat an enemy by {0} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1101712717,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1101712717"
+      }
+    },
+    "description__en": "All allied Cookies deal {0} increased DMG to Stunned enemies.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1690784637,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1690784637"
+      }
+    },
+    "description__en": "When an allied Cookie falls, restores {0} of the remaining allies\\' HP, increases ATK by {1} (stacks up to {2}), and Shackles the nearest enemy for {3} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1756706126,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1756706126"
+      }
+    },
+    "description__en": "When an enemy with Burn, Poison, or Bleed is defeated, the effect spreads to 2 nearby enemies.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 2102847077,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.2102847077"
+      }
+    },
+    "description__en": "On attack, has a {0} chance to inflict Zap for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1759448583,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1759448583"
+      }
+    },
+    "description__en": "Increases allied summons\\' duration by {0} and reduces their DMG taken by {1}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1861110547,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1861110547"
+      }
+    },
+    "description__en": "Allied Cookies\\' attacks have a {0} chance to inflict Stun for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1743126543,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1743126543"
+      }
+    },
+    "description__en": "The first time an allied Cookie takes fatal damage in each battle, that Cookie becomes Immortal for {0} sec. Then, all allied Cookies are cleansed of harmful effects and their HP is restored by {1}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1330612210,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1330612210"
+      }
+    },
+    "description__en": "Every {0} sec after battle starts, all allied Cookies gain {1} ATK and HP (up to {2} stacks). At max stage, DMG taken is reduced by {3}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1140429020,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1140429020"
+      }
+    },
+    "description__en": "Reduces all allied Cookies\\' DMG taken by {0}. When attacked, has a {1} chance to inflict Fear and reduce the attacker\\'s ATK for {2} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1720038660,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1720038660"
+      }
+    },
+    "description__en": "For each recommended Cookie deployed, reduces all allied Cookies\\' ATK by {0} and Cooldown by {1}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1580406307,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1580406307"
+      }
+    },
+    "description__en": "A meteor falls at the start of battle and every 20 sec after.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1521366121,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1521366121"
+      }
+    },
+    "description__en": "All allied Cookies become Enraged for {0} sec, then fall. ATK +{1}, ATK SPD +{2}, HP +{3}, DMG taken -{4}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1397373015,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1397373015"
+      }
+    },
+    "description__en": "Allied Cookies\\' attacks have a {0} chance to reduce enemies\\' ATK SPD by {2} for {1} sec.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1194834137,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1194834137"
+      }
+    },
+    "description__en": "Increases Epic Cookies\\' ATK by {0} and HP by {1}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1927556979,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1927556979"
+      }
+    },
+    "description__en": "If 4 or more deployed Cookies share the same type, increases ATK of all allied Cookies by {0} and reduces DMG taken by {1}.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1882416950,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1882416950"
+      }
+    },
+    "description__en": "For each deployed Typeless Cookie, increases all allied Cookies\\' buff effects by {0} (max {1}).",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1516965411,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1516965411"
+      }
+    },
+    "description__en": "While held: Negates the first incapacitating effect (Stun, Freeze, Sleep, etc.) each Cookie receives in each battle.",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  },
+  {
+    "stat_group_id": 1301142169,
+    "description": {
+      "tstring": {
+        "key": "MazeDungeonRelicStatGroup.Description.1301142169"
+      }
+    },
+    "description__en": "While held: When an allied Cookie is attacked, has a {0} chance to drop a fork (inflicts area damage, launches enemies into the air for {1} sec).",
+    "calc_type": 1,
+    "calc_type__enum": "Sum"
+  }
+]

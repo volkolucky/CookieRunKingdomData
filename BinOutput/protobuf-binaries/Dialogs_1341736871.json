@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1432023972,
+    "order": 1,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1432023972"
+      }
+    },
+    "random_touch_dialog__en": "I think I\\'m getting \nthe hang of magic!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1432023972"
+      }
+    },
+    "get_cookie_dialog_opening__en": "I want to use \nmy magic to help \nall Cookies!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0048/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1432023972"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "I\\'m a real \nwizard now!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0048/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1432023972"
+      }
+    },
+    "random_loading_dialog__en": "I want to use \nmy magic to help \nall Cookies!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1432023972"
+      }
+    },
+    "random_battle_dialog__en": "I\\'ll give it my best shot!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0048/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1432023972"
+      }
+    },
+    "upgrade_dialog__en": "I study magic \nevery single day!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1432023972"
+      }
+    },
+    "random_levelup_dialog__en": "Failing isn\\'t always \na bad thing, hehe!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1432023972"
+      }
+    },
+    "random_victory_dialog__en": "OH! I did it?!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0048/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1432023972"
+      }
+    },
+    "random_lose_dialog__en": "Oh no... \nI messed up again...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0048/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0048/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0048/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0048/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0048/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1432023972"
+      }
+    },
+    "castle_king_assign_dialog__en": "I\\'m a King? Then I\\'ll be a King who never gives up, even after making mistakes!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1432023972"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "I\\'m a Retainer now! If you need magic, just call on me!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1432023972"
+      }
+    },
+    "castle_touch_dialog__en": "Crownus enormous! Hup! Oops... That\\'s too big..."
+  },
+  {
+    "dialog_id": 1594094756,
+    "order": 2,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1594094756"
+      }
+    },
+    "random_touch_dialog__en": "Hmm...\nWhat am I doing wrong\nthis time...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1594094756"
+      }
+    },
+    "random_loading_dialog__en": "The spell is out\nof control! \nPhew! It\\'s stopped...!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1594094756"
+      }
+    },
+    "random_battle_dialog__en": "I won\\'t give up!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0048/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1594094756"
+      }
+    },
+    "upgrade_dialog__en": "This place is so \ndifferent from school!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1594094756"
+      }
+    },
+    "random_levelup_dialog__en": "I couldn\\'t have \ndone it without you!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1594094756"
+      }
+    },
+    "random_victory_dialog__en": "Hooray! \nLooks like I\\'ve gotten \nthe hang of this!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0048/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1594094756"
+      }
+    },
+    "random_lose_dialog__en": "Oops...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0048/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1594094756"
+      }
+    },
+    "castle_touch_dialog__en": "Jellius Extremus! Now the Great Hall is full of Jellies!"
+  },
+  {
+    "dialog_id": 1773474965,
+    "order": 3,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1773474965"
+      }
+    },
+    "random_touch_dialog__en": "I\\'d like to make \ngood memories here, \nin the Kingdom!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1773474965"
+      }
+    },
+    "random_loading_dialog__en": "Can\\'t study when\nyou\\'re hungry!\nWant a cream puff?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1773474965"
+      }
+    },
+    "random_battle_dialog__en": "I\\'m a bit nervous...!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0048/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1773474965"
+      }
+    },
+    "upgrade_dialog__en": "I can keep going!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1773474965"
+      }
+    },
+    "random_levelup_dialog__en": "A wizard should always \nhelp Cookies in need!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1773474965"
+      }
+    },
+    "random_victory_dialog__en": "You have a REAL\nwizard here! Ahem...",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0048/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1773474965"
+      }
+    },
+    "random_lose_dialog__en": "Let me try again!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0048/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1773474965"
+      }
+    },
+    "castle_touch_dialog__en": "I\\'ll light the corridor candles with magic! Hup!"
+  },
+  {
+    "dialog_id": 2102763242,
+    "order": 4,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2102763242"
+      }
+    },
+    "random_touch_dialog__en": "Let\\'s visit \nthe Magic City\ntogether one day!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2102763242"
+      }
+    },
+    "random_loading_dialog__en": "I can do this!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2102763242"
+      }
+    },
+    "random_battle_dialog__en": "Together, we can succeed!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0048/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2102763242"
+      }
+    },
+    "upgrade_dialog__en": "I... think I get it now...!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2102763242"
+      }
+    },
+    "random_levelup_dialog__en": "I can conjure\nmore Jellies now!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1346639249,
+    "order": 5,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1346639249"
+      }
+    },
+    "random_touch_dialog__en": "Have I finally become\na real wizard?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1346639249"
+      }
+    },
+    "random_loading_dialog__en": "The world is so much\nlarger than described \nin books!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1346639249"
+      }
+    },
+    "random_battle_dialog__en": "We can do this...!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0048/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1346639249"
+      }
+    },
+    "upgrade_dialog__en": "Me?\nAn \\\"experienced\nwizard\\\"?! Whoah...!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1346639249"
+      }
+    },
+    "random_levelup_dialog__en": "The more magic I learn, \nthe less I seem to know...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1199578261,
+    "order": 6,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1199578261"
+      }
+    },
+    "random_touch_dialog__en": "Jellius Ex... Extremus!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1199578261"
+      }
+    },
+    "random_loading_dialog__en": "There\\'s so much\nmagic in the world!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1199578261"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m going to be a strong,\nresponsible Cookie!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1199578261"
+      }
+    },
+    "random_levelup_dialog__en": "I think I can handle\nalmost anything now...!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2035299356,
+    "order": 7,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2035299356"
+      }
+    },
+    "random_touch_dialog__en": "Jellius... EXTREMUS! \nEww, rotten Jellies...!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2035299356"
+      }
+    },
+    "random_loading_dialog__en": "Crescent Moon \nMagic is dangerous...!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2035299356"
+      }
+    },
+    "upgrade_dialog__en": "I can keep going!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2035299356"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'m thinking about \na new spell...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1676560985,
+    "order": 8,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1676560985"
+      }
+    },
+    "random_touch_dialog__en": "There! Perfect!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1676560985"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m familiar with\nfailure... but it\\'s\nnever a great feeling.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1676560985"
+      }
+    },
+    "upgrade_dialog__en": "I study magic \nevery single day!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1676560985"
+      }
+    },
+    "random_levelup_dialog__en": "You can count on me!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0048/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1625813907,
+    "order": 9,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1625813907"
+      }
+    },
+    "random_touch_dialog__en": "I\\'m not afraid \nof failure anymore!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1625813907"
+      }
+    },
+    "random_loading_dialog__en": "Failure is just a stepping\nstone to success!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1625813907"
+      }
+    },
+    "upgrade_dialog__en": "Me?\nAn \\\"experienced\nwizard\\\"?! Whoah...!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2091250014,
+    "order": 10,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2091250014"
+      }
+    },
+    "random_touch_dialog__en": "Together, \nnothing is impossible!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2091250014"
+      }
+    },
+    "random_loading_dialog__en": "There\\'s a teacher\nI really respect. \nI\\'ll introduce you someday!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0048/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2091250014"
+      }
+    },
+    "upgrade_dialog__en": "There were times\nI wanted to give up... \nbut I did it!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0048/upgrade/upgrade_14",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1085775687,
+    "order": 11,
+    "cookie_id": 1634347329,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1634347329,
+      "rows": 1,
+      "name_en": "Cream Puff Cookie",
+      "resource_key": "cookie0048"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1085775687"
+      }
+    },
+    "random_touch_dialog__en": "Today is going \nto be a good day!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0048/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

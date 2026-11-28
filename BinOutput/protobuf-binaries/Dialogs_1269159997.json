@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 2027439439,
+    "order": 1,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2027439439"
+      }
+    },
+    "random_touch_dialog__en": "I\\'m busy...\nBig time... Heh...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.2027439439"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Pheh...\nMhe he heh.",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0110/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.2027439439"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Heh? Go away...!\nMheh...",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0110/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2027439439"
+      }
+    },
+    "random_loading_dialog__en": "Pheh...\nMhe he heh.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2027439439"
+      }
+    },
+    "random_battle_dialog__en": "Khe he he... I\\'ll show you!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0110/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2027439439"
+      }
+    },
+    "upgrade_dialog__en": "\\\"Missing ingredient!\\\"\nI don\\'t care...!\nMhe heh...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2027439439"
+      }
+    },
+    "random_levelup_dialog__en": "I feel... better! Mhe heh!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2027439439"
+      }
+    },
+    "random_victory_dialog__en": "So easy...! Heh...",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0110/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2027439439"
+      }
+    },
+    "random_lose_dialog__en": "Gah...! Don\\'t laugh...! NO!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0110/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0110/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0110/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0110/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0110/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.2027439439"
+      }
+    },
+    "castle_king_assign_dialog__en": "Ha! Me, King? He he... You\\'re all going to regret this!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.2027439439"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "A Retainer? Heh heh... I\\'ll take care of everything before the King even knows!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2027439439"
+      }
+    },
+    "castle_touch_dialog__en": "Hee hee... How about a thumbtack on the throne? Just kidding... Maybe!"
+  },
+  {
+    "dialog_id": 2106251816,
+    "order": 2,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2106251816"
+      }
+    },
+    "random_touch_dialog__en": "He heh...\nNo no no, \nthis will get them livid...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2106251816"
+      }
+    },
+    "random_loading_dialog__en": "Mhe heh he...\nHee hee...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2106251816"
+      }
+    },
+    "random_battle_dialog__en": "Heh... Do you think you can handle... me?!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0110/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2106251816"
+      }
+    },
+    "upgrade_dialog__en": "They laughed at me...\nNow, they will see...\nHe heh...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2106251816"
+      }
+    },
+    "random_levelup_dialog__en": "Oooh! Excellent! Mhe heh!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2106251816"
+      }
+    },
+    "random_victory_dialog__en": "Heh... Bet they\\'re so angry...",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0110/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2106251816"
+      }
+    },
+    "random_lose_dialog__en": "Ghhh... I hate it!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0110/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2106251816"
+      }
+    },
+    "castle_touch_dialog__en": "Guess who ate the strawberry on top of the banquet cake? Eh heh he!"
+  },
+  {
+    "dialog_id": 1250493078,
+    "order": 3,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1250493078"
+      }
+    },
+    "random_touch_dialog__en": "Hmpf!\nI\\'ll show you...!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1250493078"
+      }
+    },
+    "random_loading_dialog__en": "Ha ha hah...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1250493078"
+      }
+    },
+    "random_battle_dialog__en": "Mhe heh... Flee!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0110/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1250493078"
+      }
+    },
+    "upgrade_dialog__en": "Just you wait...\nI\\'ll show you all!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1250493078"
+      }
+    },
+    "random_levelup_dialog__en": "Heh... Everyone... Underestimated me...!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1250493078"
+      }
+    },
+    "random_victory_dialog__en": "Mheh... It was... glorious!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0110/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1250493078"
+      }
+    },
+    "random_lose_dialog__en": "Grr... Like a fool...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0110/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1250493078"
+      }
+    },
+    "castle_touch_dialog__en": "I saw everything from behind that pillar in the corridor... Hee hee!"
+  },
+  {
+    "dialog_id": 1138751992,
+    "order": 4,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1138751992"
+      }
+    },
+    "random_touch_dialog__en": "He heh...\nFoolish...\nAll of them!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1138751992"
+      }
+    },
+    "random_loading_dialog__en": "Hee hee heeh...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1138751992"
+      }
+    },
+    "random_battle_dialog__en": "He heh... Foolish creatures...!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0110/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1138751992"
+      }
+    },
+    "upgrade_dialog__en": "He heh...\nIt\\'s not enough...!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1138751992"
+      }
+    },
+    "random_levelup_dialog__en": "He heh! Did you see? Did you?! Heh...!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2035734701,
+    "order": 5,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2035734701"
+      }
+    },
+    "random_touch_dialog__en": "Pheh...\nThey have no idea,\nohh, no idea!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2035734701"
+      }
+    },
+    "random_loading_dialog__en": "Hmmmph!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2035734701"
+      }
+    },
+    "random_battle_dialog__en": "O ho hoh...! Let\\'s see... what you\\'re made of!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0110/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2035734701"
+      }
+    },
+    "upgrade_dialog__en": "Heh... heh! \nCan you feel\nmy power...?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2035734701"
+      }
+    },
+    "random_levelup_dialog__en": "He he heh! Ha hah!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1453435527,
+    "order": 6,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1453435527"
+      }
+    },
+    "random_touch_dialog__en": "He heh...\nWouldn\\'t you\nlike to know...!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1453435527"
+      }
+    },
+    "random_loading_dialog__en": "Heh...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1453435527"
+      }
+    },
+    "upgrade_dialog__en": "My tea leaf...\nWill make me strong!\nMhe he he...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1453435527"
+      }
+    },
+    "random_levelup_dialog__en": "He heh...! More...! More strength!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1726977226,
+    "order": 7,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1726977226"
+      }
+    },
+    "random_touch_dialog__en": "Mhe heh...\nCan\\'t figure it out\non your own...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1726977226"
+      }
+    },
+    "random_loading_dialog__en": "Hah!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1726977226"
+      }
+    },
+    "upgrade_dialog__en": "Tea seeds...\nDangerous, \nso dangerous! Heh...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1726977226"
+      }
+    },
+    "random_levelup_dialog__en": "Mhe heh... Now, they will see...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1673103802,
+    "order": 8,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1673103802"
+      }
+    },
+    "random_touch_dialog__en": "Do you wish\nto see my power...?\nMheh...!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1673103802"
+      }
+    },
+    "random_loading_dialog__en": "Mhee hee hee...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1673103802"
+      }
+    },
+    "upgrade_dialog__en": "Yes... I can feel\nthe power of the\ntea leaves stirring...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1673103802"
+      }
+    },
+    "random_levelup_dialog__en": "I will show you all... You hear?! I will! Heh...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0110/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1482069319,
+    "order": 9,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1482069319"
+      }
+    },
+    "random_touch_dialog__en": "He heh...\nThey will see,\nthey will all see...!!!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1482069319"
+      }
+    },
+    "random_loading_dialog__en": "Pshhh!\nHya hya hyah...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1482069319"
+      }
+    },
+    "upgrade_dialog__en": "The power of tea...\nShall be mine...! Heh!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1100972176,
+    "order": 10,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1100972176"
+      }
+    },
+    "random_touch_dialog__en": "Regret...\nSomeday... Heh.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1100972176"
+      }
+    },
+    "random_loading_dialog__en": "Eh he heh!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0110/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1100972176"
+      }
+    },
+    "upgrade_dialog__en": "Khe he he...\nDark... Bitter...\nAll mine!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0110/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1411977464,
+    "order": 11,
+    "cookie_id": 1262103679,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1262103679,
+      "rows": 1,
+      "name_en": "Matcha Cookie",
+      "resource_key": "cookie0110"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1411977464"
+      }
+    },
+    "random_touch_dialog__en": "The darker,\nthe better... \nMhe heh.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0110/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

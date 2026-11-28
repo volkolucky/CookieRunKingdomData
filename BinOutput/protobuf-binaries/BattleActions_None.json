@@ -1,0 +1,4035 @@
+[
+  {
+    "id": "LabInfiniteDungeonAttackPointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "LabInfiniteDungeonDefencePointRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.015"
+  },
+  {
+    "id": "LabInfiniteDungeonHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"tag\":\"Reric\",\"type\":\"IncreaseHealthPoint\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "Reric",
+              "type": "IncreaseHealthPoint",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "AllElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"All\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "All",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "FireElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "PoisonElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "LightElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WaterElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "ElectricityElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "DarknessElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WeaknessActivator_sample",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "5",
+    "value3": "0.5",
+    "value4": "12",
+    "value5": "5",
+    "value6": "-5"
+  },
+  {
+    "id": "ReflectDebuffBurn",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"BurnAddDebuffOnUnderAttack\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "BurnAddDebuffOnUnderAttack"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "BurnAddDebuffOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"tag\":\"BurnAddDebuffOnUnderAttack\",\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Fire"
+                }
+              ],
+              "duration": "$Value1",
+              "tag": "BurnAddDebuffOnUnderAttack",
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "4",
+    "value2": "1",
+    "value3": "0.3"
+  },
+  {
+    "id": "ReflectDebuffDecreaseHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"DecreaseHealthPointPlaySubSkillOnUnderAttack\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "DecreaseHealthPointPlaySubSkillOnUnderAttack"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "DecreaseHealthPointAddDebuffOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"isRatio\":true,\"tag\":\"DecreaseHealthPointAddDebuffOnUnderAttack\",\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "isRatio": true,
+              "tag": "DecreaseHealthPointAddDebuffOnUnderAttack",
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "DecreaseHealthPointPlaySubSkillOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":510453,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 510453,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Skill510822",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Magma\",\"targetElement\":\"Fire\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "Magma",
+              "targetElement": "Fire",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.2",
+    "value3": "3"
+  },
+  {
+    "id": "SpecialEpisodeReduceDamageToNonCritical",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"hideText\":false,\"type\":\"ReduceDamageToNonCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideText": false,
+              "type": "ReduceDamageToNonCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.95"
+  },
+  {
+    "id": "TauntedStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Taunted\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Taunted",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "5"
+  },
+  {
+    "id": "StunStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Stun\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Stun",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "RestrainStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Restrain\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Restrain",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "SilenceStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Silence\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Silence",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "CharmStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Charm\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Charm",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "HookStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"CharmHook\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "CharmHook",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "FreezeStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Freeze\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Freeze",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "DecreaseHealthPointStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"DecreaseHealthPoint\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "DecreaseHealthPoint",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "LightPrisonStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"LightPrison\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "LightPrison",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "OvercurrentStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Overcurrent\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Overcurrent",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "SleepStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Sleep\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Sleep",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "PolymorphStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Polymorph\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Polymorph",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "FrostStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Frost\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Frost",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "FearStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Fear\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Fear",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "ElectrocuteStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Electrocute\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Electrocute",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "BleedingStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Bleeding\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Bleeding",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "DecreaseRecoveryStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"DecreaseRecovery\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "DecreaseRecovery",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "DamageIncreaseStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"EnhanceDamage\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "EnhanceDamage",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "WeaknessActivator_5_50_20",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "5",
+    "value3": "1.5",
+    "value4": "14",
+    "value5": "5",
+    "value6": "-10"
+  },
+  {
+    "id": "ReflectDamageAddDebuffOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"tag\":\"ReflectDamageAddDebuffOnUnderAttack\",\"type\":\"Reflect\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "tag": "ReflectDamageAddDebuffOnUnderAttack",
+              "type": "Reflect",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "MagmaDebuffForMonster",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Magma\",\"targetElement\":\"Fire\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "Magma",
+              "targetElement": "Fire",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.2",
+    "value3": "3"
+  },
+  {
+    "id": "ReduceDamageToNonCriticalInit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"hideText\":false,\"type\":\"ReduceDamageToNonCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideText": false,
+              "type": "ReduceDamageToNonCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.95"
+  },
+  {
+    "id": "FireElementWeakness25",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.25"
+  },
+  {
+    "id": "PoisonElementWeakness25",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.25"
+  },
+  {
+    "id": "LightElementWeakness25",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.25"
+  },
+  {
+    "id": "FireElementWeakness100",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1"
+  },
+  {
+    "id": "PoisonElementWeakness100",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1"
+  },
+  {
+    "id": "LightElementWeakness100",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1"
+  },
+  {
+    "id": "FireElementWeakness75",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.75"
+  },
+  {
+    "id": "PoisonElementWeakness75",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Poison\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Poison",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.75"
+  },
+  {
+    "id": "LightElementWeakness75",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.75"
+  },
+  {
+    "id": "ElectricityElementWeakness75",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Electricity\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Electricity",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.75"
+  },
+  {
+    "id": "WeaknessActivator_5_150_20",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "6",
+    "value3": "2",
+    "value4": "22",
+    "value5": "5",
+    "value6": "-10"
+  },
+  {
+    "id": "SocialRaidSeason2ConditionalDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"CasterOpponentMasterCharacter\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"TeamRoleHealer\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SocialRaidSeason2AddDebuff\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"TeamRoleSupporter\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SocialRaidSeason2AddDebuff\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"TeamRaritySpecial\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SocialRaidSeason2AddDebuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "CasterOpponentMasterCharacter",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "TeamRoleHealer",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SocialRaidSeason2AddDebuff"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "TeamRoleSupporter",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SocialRaidSeason2AddDebuff"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "TeamRaritySpecial",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SocialRaidSeason2AddDebuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "SocialRaidSeason2AddDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseRecovery\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseShield\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseRecovery",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseShield",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.95",
+    "value3": "0.95"
+  },
+  {
+    "id": "SocialRaidSeason2OnLeftButtonDown",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"rangeOffset\":[-15,0,0],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"SocialRaidSeason2PlaySubSkillForKnockback\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "rangeOffset": [
+                -15,
+                0,
+                0
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "SocialRaidSeason2PlaySubSkillForKnockback",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2"
+  },
+  {
+    "id": "SocialRaidSeason2OnRightButtonDown",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"rangeOffset\":[-15,0,0],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"SocialRaidSeason2PlaySubSkillForKnockback\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "rangeOffset": [
+                -15,
+                0,
+                0
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "SocialRaidSeason2PlaySubSkillForKnockback",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2"
+  },
+  {
+    "id": "SocialRaidSeason2ShowUserActionGame",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowUserActionGame"
+        }
+      ]
+    },
+    "value1": "1000"
+  },
+  {
+    "id": "SocialRaidSeason2HideUserActionGame",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1000,\"targetType\":\"Caster\",\"type\":\"HideUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1000,
+          "targetType": "Caster",
+          "type": "HideUserActionGame"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SocialRaidSeason2PlaySubSkillForKnockback",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":81017905,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 81017905,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2"
+  },
+  {
+    "id": "SocialRaidSeason2MarkToRangeOuterCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"rangeOffset\":[-15,0,0],\"rangeSize\":[3],\"rangeType\":\"Circle\",\"scopeType\":\"EnemyCookie\"}],\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Mark\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"SocialRaidSeason2CheckRangeOuterCookies\",\"targetScopeType\":\"EnemyCookie\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SocialRaidSeason2MarkToRangeOuterCookies.Mark\",\"targetScopeType\":\"EnemyCookie\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "rangeOffset": [
+                -15,
+                0,
+                0
+              ],
+              "rangeSize": [
+                3
+              ],
+              "rangeType": "Circle",
+              "scopeType": "EnemyCookie"
+            }
+          ],
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Mark",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "SocialRaidSeason2CheckRangeOuterCookies",
+          "targetScopeType": "EnemyCookie",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SocialRaidSeason2MarkToRangeOuterCookies.Mark",
+          "targetScopeType": "EnemyCookie",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SocialRaidSeason2CheckRangeOuterCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"SocialRaidSeason2MarkToRangeOuterCookies\",\"tag\":\"Mark\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SocialRaidSeason2BuffToRangeOuterCookies\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "SocialRaidSeason2MarkToRangeOuterCookies",
+                "tag": "Mark",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SocialRaidSeason2BuffToRangeOuterCookies"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SocialRaidSeason2BuffToRangeOuterCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":-1,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"isRatio\":true,\"type\":\"Recovery\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": -1,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "isRatio": true,
+              "type": "Recovery",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.25",
+    "value3": "0.3"
+  },
+  {
+    "id": "SocialRaidSeason3ReduceAttackDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"ReduceAttackDamage\",\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "ReduceAttackDamage",
+              "type": "ReduceAttackDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5",
+    "value3": "1"
+  },
+  {
+    "id": "SpecialEpisodeHotTimeNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"tag\":\"AttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"Defence\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "AttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "Defence",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3",
+    "value2": "0.3"
+  },
+  {
+    "id": "SpecialEpisodeHotTimeHard",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"tag\":\"AttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"Defence\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "AttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "Defence",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1",
+    "value2": "0.1"
+  },
+  {
+    "id": "CourageInfiniteDungeonBlast",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"tag\":\"Reric\",\"type\":\"Blast\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "tag": "Reric",
+              "type": "Blast",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "2"
+  },
+  {
+    "id": "SpecialEpisodeHotTimeCommon",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"AttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"Defence\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "AttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "Defence",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3",
+    "value2": "0.3"
+  },
+  {
+    "id": "UnionWarMeteo",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1010014,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1010015,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1010016,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1010017,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1010014,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1010015,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1010016,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1010017,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "UnionWarSummonCookie0594",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamFront\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1390033,\"duration\":\"$Value1\",\"grade\":\"$Value3\",\"level\":\"$Value2\",\"offset\":{\"X\":0,\"Y\":1.5,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":1.5,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamFront",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1390033,
+              "duration": "$Value1",
+              "grade": "$Value3",
+              "level": "$Value2",
+              "offset": {
+                "X": 0,
+                "Y": 1.5,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 1.5,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "-1",
+    "value2": "30",
+    "value3": "0"
+  },
+  {
+    "id": "UnionWarSummonFairyKnight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamFront\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1390028,\"duration\":\"$Value1\",\"grade\":\"$Value3\",\"level\":\"$Value2\",\"offset\":{\"X\":0,\"Y\":1.5,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":1.5,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamFront",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1390028,
+              "duration": "$Value1",
+              "grade": "$Value3",
+              "level": "$Value2",
+              "offset": {
+                "X": 0,
+                "Y": 1.5,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 1.5,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "-1",
+    "value2": "30",
+    "value3": "0"
+  },
+  {
+    "id": "UnionWarSummonFairyPriest",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[-1],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1390029,\"duration\":\"$Value1\",\"grade\":\"$Value3\",\"level\":\"$Value2\",\"tactics\":{\"locationType\":\"Line\",\"offset\":{\"X\":1,\"Y\":0,\"Z\":0},\"repeatStart\":\"$Value4\",\"repeatType\":\"None\"},\"teamOffset\":{\"X\":0,\"Y\":-1,\"Z\":0},\"teamOffsetType\":\"BackmostCookieYZ\"}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [
+                -1
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1390029,
+              "duration": "$Value1",
+              "grade": "$Value3",
+              "level": "$Value2",
+              "tactics": {
+                "locationType": "Line",
+                "offset": {
+                  "X": 1,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "repeatStart": "$Value4",
+                "repeatType": "None"
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": -1,
+                "Z": 0
+              },
+              "teamOffsetType": "BackmostCookieYZ"
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "-1",
+    "value2": "30",
+    "value3": "0",
+    "value4": "1"
+  },
+  {
+    "id": "UnionWarIncreaseAttackPointAbsolute",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":\"true\",\"duration\":9999,\"hideIcon\":\"true\",\"hideText\":\"true\",\"type\":\"IncreaseAttackPointAbsolute\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": "true",
+              "duration": 9999,
+              "hideIcon": "true",
+              "hideText": "true",
+              "type": "IncreaseAttackPointAbsolute",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5000"
+  },
+  {
+    "id": "UnionWarBossEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.025"
+  },
+  {
+    "id": "UnionWarCookie0595OnTransformEnd",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":900334,\"targetType\":\"Target\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 900334,
+          "targetType": "Target",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "UnionWarTeamExtraDamagePerAttackSpeedIncrease",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"ExtraDamagePerAttackSpeedIncrease\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "ExtraDamagePerAttackSpeedIncrease",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "UnionWarTeamIncreaseAttackSpeedPerTimePeriod",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":false,\"hideText\":false,\"maxStack\":\"$Value2\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": false,
+              "hideText": false,
+              "maxStack": "$Value2",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1",
+    "value2": "10"
+  },
+  {
+    "id": "UnionWarTeamDecreaseCooltime",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"DecreaseCooltime\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "DecreaseCooltime",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.6"
+  },
+  {
+    "id": "UnionWarBossStateIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.05"
+  },
+  {
+    "id": "UnionWarBossStateDecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.05"
+  },
+  {
+    "id": "UnionWarBossStateDecreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.05"
+  },
+  {
+    "id": "UnionWarBossStateEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.02"
+  },
+  {
+    "id": "TowerNormalAttackDebuffTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"condition\":[{\"type\":\"Normal\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Victim\",\"invokeTarget\":\"Attacker\",\"isPassive\":true,\"nextActionId\":[\"TowerNormalAttackDebuffStack\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "type": "Normal"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Victim",
+              "invokeTarget": "Attacker",
+              "isPassive": true,
+              "nextActionId": [
+                "TowerNormalAttackDebuffStack"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TowerNormalAttackDebuffStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"isRemoveOnDie\":true,\"maxStack\":\"$Value2\",\"tag\":\"Stack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"TowerNormalAttackDebuffStack\",\"tag\":\"Stack\",\"type\":\"Trigger\",\"valueEquals\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"TowerNormalAttackDebuff\",\"TowerRemoveNormalAttackDebuffStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "isRemoveOnDie": true,
+              "maxStack": "$Value2",
+              "tag": "Stack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "TowerNormalAttackDebuffStack",
+                "tag": "Stack",
+                "type": "Trigger",
+                "valueEquals": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "TowerNormalAttackDebuff",
+                "TowerRemoveNormalAttackDebuffStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "7",
+    "value2": "15"
+  },
+  {
+    "id": "TowerNormalAttackDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"DecreaseAttackPoint\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"DecreaseAttackSpeed\",\"type\":\"DecreaseAttackSpeed\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "DecreaseAttackPoint",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "DecreaseAttackSpeed",
+              "type": "DecreaseAttackSpeed",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "2",
+    "value3": "3",
+    "value4": "1"
+  },
+  {
+    "id": "TowerRemoveNormalAttackDebuffStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"TowerNormalAttackDebuffStack.Stack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "TowerNormalAttackDebuffStack.Stack",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "SpecialEpisode5ShowUserActionGame",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowUserActionGame"
+        }
+      ]
+    },
+    "value1": "1000"
+  },
+  {
+    "id": "SpecialEpisode5HideUserActionGame",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1000,\"targetType\":\"Caster\",\"type\":\"HideUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1000,
+          "targetType": "Caster",
+          "type": "HideUserActionGame"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SpecialEpisode5MarkToRangeInnerCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"rangeOffset\":[-15,0,0],\"rangeSize\":[3],\"rangeType\":\"Circle\",\"scopeType\":\"EnemyCookie\"}],\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Mark\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"SpecialEpisode5CheckRangeInnerCookies\",\"targetScopeType\":\"EnemyCookie\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SpecialEpisode5MarkToRangeInnerCookies.Mark\",\"targetScopeType\":\"EnemyCookie\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "rangeOffset": [
+                -15,
+                0,
+                0
+              ],
+              "rangeSize": [
+                3
+              ],
+              "rangeType": "Circle",
+              "scopeType": "EnemyCookie"
+            }
+          ],
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Mark",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "SpecialEpisode5CheckRangeInnerCookies",
+          "targetScopeType": "EnemyCookie",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SpecialEpisode5MarkToRangeInnerCookies.Mark",
+          "targetScopeType": "EnemyCookie",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SpecialEpisode5CheckRangeInnerCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"SpecialEpisode5MarkToRangeInnerCookies\",\"tag\":\"Mark\",\"type\":\"Trigger\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SpecialEpisode5DeBuffToRangeInnerCookies\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "SpecialEpisode5MarkToRangeInnerCookies",
+                "tag": "Mark",
+                "type": "Trigger",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SpecialEpisode5DeBuffToRangeInnerCookies"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SpecialEpisode5DeBuffToRangeInnerCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.125"
+  },
+  {
+    "id": "SpecialEpisode5MonsterBarrier",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"count\":\"$Value2\",\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"id\":116112,\"tag\":\"Barrier\",\"type\":\"Barrier\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "count": "$Value2",
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "id": 116112,
+              "tag": "Barrier",
+              "type": "Barrier",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "15"
+  },
+  {
+    "id": "Nothing",
+    "action_json": {
+      "json_text": "{\"commands\":[]}"
+    },
+    "action_json__json": {
+      "commands": []
+    }
+  },
+  {
+    "id": "MonsterMutation01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"tag\":\"EpisodeLandMutation\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "EpisodeLandMutation",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "SpecialEpisode06ReduceDamageToNonCritical_Story",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"hideText\":false,\"type\":\"ReduceDamageToNonCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideText": false,
+              "type": "ReduceDamageToNonCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "SpecialEpisode06ReduceDamageToNonCritical_Normal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"hideText\":false,\"type\":\"ReduceDamageToNonCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideText": false,
+              "type": "ReduceDamageToNonCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "SpecialEpisode06ReduceDamageToNonCritical_Hard",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"hideText\":false,\"type\":\"ReduceDamageToNonCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "hideText": false,
+              "type": "ReduceDamageToNonCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.95"
+  },
+  {
+    "id": "ChangeElementReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Fire\",\"targetElement\":\"Fire\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Water\",\"targetElement\":\"Water\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value2\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Earth\",\"targetElement\":\"Earth\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Electricity\",\"targetElement\":\"Electricity\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value4\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Darkness\",\"targetElement\":\"Darkness\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value5\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Light\",\"targetElement\":\"Light\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value6\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Poison\",\"targetElement\":\"Poison\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value7\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Ice\",\"targetElement\":\"Ice\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value8\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Wind\",\"targetElement\":\"Wind\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value9\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Normal\",\"targetElement\":\"Normal\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value10\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Grass\",\"targetElement\":\"Grass\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value10\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Iron\",\"targetElement\":\"Iron\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value10\"},{\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Chaos\",\"targetElement\":\"Chaos\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value10\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Fire",
+              "targetElement": "Fire",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Water",
+              "targetElement": "Water",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value2"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Earth",
+              "targetElement": "Earth",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Electricity",
+              "targetElement": "Electricity",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value4"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Darkness",
+              "targetElement": "Darkness",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value5"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Light",
+              "targetElement": "Light",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value6"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Poison",
+              "targetElement": "Poison",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value7"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Ice",
+              "targetElement": "Ice",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value8"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Wind",
+              "targetElement": "Wind",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value9"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Normal",
+              "targetElement": "Normal",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value10"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Grass",
+              "targetElement": "Grass",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value10"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Iron",
+              "targetElement": "Iron",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value10"
+            },
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Chaos",
+              "targetElement": "Chaos",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value10"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9",
+    "value2": "0.9",
+    "value3": "0.9",
+    "value4": "0.9",
+    "value5": "0.9",
+    "value6": "0.9",
+    "value7": "0.9",
+    "value8": "0.9",
+    "value9": "0.9",
+    "value10": "0.9"
+  },
+  {
+    "id": "AddElementChangeEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "1051"
+  },
+  {
+    "id": "ChanllegeHandcapIncreaseHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"immediate\":true,\"type\":\"IncreaseHealthPoint\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "immediate": true,
+              "type": "IncreaseHealthPoint",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "ChanllegeHandcapEnhanceAttackDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"immediate\":true,\"type\":\"EnhanceAttackDamage\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "immediate": true,
+              "type": "EnhanceAttackDamage",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "ChanllegeHandcapReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"immediate\":true,\"type\":\"ReduceTakenDamage\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "immediate": true,
+              "type": "ReduceTakenDamage",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "ChanllegeHandcapIncreaseAttackSpeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"immediate\":true,\"type\":\"IncreaseAttackSpeed\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "immediate": true,
+              "type": "IncreaseAttackSpeed",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "ChanllegeHandcapEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"immediate\":true,\"type\":\"EnhanceDamage\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "immediate": true,
+              "type": "EnhanceDamage",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "ChanllegeHandcapDecreaseHealthPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"immediate\":true,\"isRatio\":true,\"maxStack\":-1,\"type\":\"DecreaseHealthPoint\",\"useEffect\":true,\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "immediate": true,
+              "isRatio": true,
+              "maxStack": -1,
+              "type": "DecreaseHealthPoint",
+              "useEffect": true,
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "1511058SummonWithOwnStat",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511043,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat01\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511043,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.3,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat02\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511043,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.6,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat03\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511043,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.9,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat04\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511043,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat01",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511043,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.3,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat02",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511043,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.6,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat03",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511043,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.9,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat04",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "1511074SummonWithOwnStat",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511046,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0.6,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat01\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511046,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.3,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat02\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511046,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.6,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat03\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511046,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0.3,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat04\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511046,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0.6,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat01",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511046,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.3,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat02",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511046,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.6,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat03",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511046,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0.3,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat04",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "Skill151106701SummonWithOwnStat",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511059,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat01\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511063,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.3,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat02\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511059,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.6,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat03\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"},{\"casterType\":\"Caster\",\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1511063,\"duration\":\"$Value1\",\"grade\":0,\"level\":-1,\"offset\":{\"X\":-0.9,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"tag\":\"SummonWithOwnStat04\",\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511059,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat01",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511063,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.3,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat02",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511059,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.6,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat03",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        },
+        {
+          "casterType": "Caster",
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1511063,
+              "duration": "$Value1",
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": -0.9,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "tag": "SummonWithOwnStat04",
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "DecreaseDefencePointStatusWeakness_100_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"DecreaseDefencePoint\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "DecreaseDefencePoint",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "2"
+  },
+  {
+    "id": "HideWitchRaidQTE01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"HideUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "HideUserActionGame"
+        }
+      ]
+    },
+    "value1": "701"
+  },
+  {
+    "id": "HideWitchRaidQTE02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"HideUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "HideUserActionGame"
+        }
+      ]
+    },
+    "value1": "702"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Fire",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Fire\",\"targetElement\":\"Fire\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Fire",
+              "targetElement": "Fire",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Water",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Water\",\"targetElement\":\"Water\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Water",
+              "targetElement": "Water",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Earth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Earth\",\"targetElement\":\"Earth\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Earth",
+              "targetElement": "Earth",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Electricity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Electricity\",\"targetElement\":\"Electricity\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Electricity",
+              "targetElement": "Electricity",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Darkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Darkness\",\"targetElement\":\"Darkness\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Darkness",
+              "targetElement": "Darkness",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Light",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Light\",\"targetElement\":\"Light\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Light",
+              "targetElement": "Light",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Poison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Poison\",\"targetElement\":\"Poison\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Poison",
+              "targetElement": "Poison",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Ice",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Ice\",\"targetElement\":\"Ice\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Ice",
+              "targetElement": "Ice",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Wind",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Wind\",\"targetElement\":\"Wind\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Wind",
+              "targetElement": "Wind",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Normal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Normal\",\"targetElement\":\"Normal\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Normal",
+              "targetElement": "Normal",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Grass",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Grass\",\"targetElement\":\"Grass\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Grass",
+              "targetElement": "Grass",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Iron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Iron\",\"targetElement\":\"Iron\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Iron",
+              "targetElement": "Iron",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "ChangeElementReduceDamage_Chaos",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ChangeElementReduceDamage_Chaos\",\"targetElement\":\"Chaos\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ChangeElementReduceDamage_Chaos",
+              "targetElement": "Chaos",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "WeaknessActivator_1390088",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "8",
+    "value3": "5",
+    "value4": "70",
+    "value5": "0.7",
+    "value6": "-30"
+  },
+  {
+    "id": "MonsterWeightInit2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"MonsterWeightInit\",\"type\":\"IncreaseMass\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "MonsterWeightInit",
+              "type": "IncreaseMass",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2"
+  }
+]

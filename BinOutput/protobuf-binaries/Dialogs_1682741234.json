@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1091700798,
+    "order": 1,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1091700798"
+      }
+    },
+    "random_touch_dialog__en": "Ah! May I have\nyour attention?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1091700798"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Very well.\nLet it be violence \nif you so prefer.",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0659/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1091700798"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "May I borrow\nyour shadow for a bit?\nMany thanks!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0659/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1091700798"
+      }
+    },
+    "random_loading_dialog__en": "Very well.\nLet it be violence \nif you so prefer.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1091700798"
+      }
+    },
+    "random_battle_dialog__en": "Let us skip the pleasantries and get straight to the point.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0659/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1091700798"
+      }
+    },
+    "upgrade_dialog__en": "Why thank you!\nYou won\\'t regret\nthis, I\\'m sure.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1091700798"
+      }
+    },
+    "random_levelup_dialog__en": "Excellent! A broader stage!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1091700798"
+      }
+    },
+    "random_victory_dialog__en": "Ah, I hope you enjoyed this little show.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0659/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1091700798"
+      }
+    },
+    "random_lose_dialog__en": "Hm? Was the light not bright enough...?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0659/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0659/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0659/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0659/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0659/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1091700798"
+      }
+    },
+    "castle_king_assign_dialog__en": "He he, a throne...? Who knew my shadows would rise so high?",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1091700798"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "I\\'ll serve you like your very own shadow! Just turn around, and you\\'ll find me!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1091700798"
+      }
+    },
+    "castle_touch_dialog__en": "Shadow Realm greetings are disallowed here? As a gentleman, I shall try to restrain myself."
+  },
+  {
+    "dialog_id": 1386729268,
+    "order": 2,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1386729268"
+      }
+    },
+    "random_touch_dialog__en": "The ruler of this\nrealm has quite\nthe taste, indeed!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1386729268"
+      }
+    },
+    "random_loading_dialog__en": "I shall have you\nwitness the world\\'s\nfinest shadowplay!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1386729268"
+      }
+    },
+    "random_battle_dialog__en": "Wherever there is light, there are shadows.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0659/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1386729268"
+      }
+    },
+    "upgrade_dialog__en": "Shape, direction—\nshadows obey my\nevery whim.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1386729268"
+      }
+    },
+    "random_levelup_dialog__en": "Hmm! A greater finesse!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1386729268"
+      }
+    },
+    "random_victory_dialog__en": "Well? What do you think?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0659/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1386729268"
+      }
+    },
+    "random_lose_dialog__en": "I\\'m not accustomed to such a... cold reception.",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0659/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1386729268"
+      }
+    },
+    "castle_touch_dialog__en": "A crown... I\\'d better keep it safe before someone gets their hands on it!"
+  },
+  {
+    "dialog_id": 1979202398,
+    "order": 3,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1979202398"
+      }
+    },
+    "random_touch_dialog__en": "Heh, step into\nmy shadow.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1979202398"
+      }
+    },
+    "random_loading_dialog__en": "Wherever the light\ncasts a shadow\nis my stage!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1979202398"
+      }
+    },
+    "random_battle_dialog__en": "I doubt you can touch me. But I welcome you to try.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0659/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1979202398"
+      }
+    },
+    "upgrade_dialog__en": "This makes \nfor a much finer\nsilhouette.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1979202398"
+      }
+    },
+    "random_levelup_dialog__en": "Ooh, it begs for an encore!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1979202398"
+      }
+    },
+    "random_victory_dialog__en": "Ahh, a shadowplay for the ages! He heh.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0659/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1979202398"
+      }
+    },
+    "random_lose_dialog__en": "Yes yes... Stay tuned for my next show and all that...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0659/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1979202398"
+      }
+    },
+    "castle_touch_dialog__en": "I\\'ve been on my very best behavior here. See? My chip is working just fine!"
+  },
+  {
+    "dialog_id": 1675175099,
+    "order": 4,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1675175099"
+      }
+    },
+    "random_touch_dialog__en": "Is this how you \ntreat a gentleman?\nSuch crude manners.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1675175099"
+      }
+    },
+    "random_loading_dialog__en": "Forget all troubles\nand enjoy\nthe moment!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1675175099"
+      }
+    },
+    "random_battle_dialog__en": "Do I see a shadow hanging over you?",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0659/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1675175099"
+      }
+    },
+    "upgrade_dialog__en": "These hands\nonce bent timelines.\nQuite remarkable,\ndon\\'t you think?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1675175099"
+      }
+    },
+    "random_levelup_dialog__en": "The spotlight will be mine!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1246239482,
+    "order": 5,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1246239482"
+      }
+    },
+    "random_touch_dialog__en": "Ah, you saw\nright through my\ndark heart.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1246239482"
+      }
+    },
+    "random_loading_dialog__en": "The lights, the music...\nImpeccable!\nShall we begin?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1246239482"
+      }
+    },
+    "random_battle_dialog__en": "I offer you an elegant escape. You would be wise to accept.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0659/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1246239482"
+      }
+    },
+    "upgrade_dialog__en": "No one shall best\nme at my craft now.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1246239482"
+      }
+    },
+    "random_levelup_dialog__en": "The shadows are deepening.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1563382367,
+    "order": 6,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1563382367"
+      }
+    },
+    "random_touch_dialog__en": "Everyone has a\npredetermined role.\nBut which one\nis a shadow\\'s...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1563382367"
+      }
+    },
+    "random_loading_dialog__en": "I implore you:\ntry not to lose your\nway in the shadows.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1563382367"
+      }
+    },
+    "upgrade_dialog__en": "Allow me to demonstrate\ntrue finesse.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1563382367"
+      }
+    },
+    "random_levelup_dialog__en": "He heh. Follow me into the shadows. If you can.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1571769806,
+    "order": 7,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1571769806"
+      }
+    },
+    "random_touch_dialog__en": "My shadow is a\ndoor to another \ntimeline... he heh.\nOf course, I jest!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1571769806"
+      }
+    },
+    "random_loading_dialog__en": "As a gentleman,\nI would hate to see\nmy opponents hurt.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1571769806"
+      }
+    },
+    "upgrade_dialog__en": "You won\\'t escape\nmy shadow.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1571769806"
+      }
+    },
+    "random_levelup_dialog__en": "Get ready for an even finer show.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1540768103,
+    "order": 8,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1540768103"
+      }
+    },
+    "random_touch_dialog__en": "What shadow is\nafraid of the light, hmm?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1540768103"
+      }
+    },
+    "random_loading_dialog__en": "My my! No need\nto try so hard!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1540768103"
+      }
+    },
+    "upgrade_dialog__en": "You are about \nto witness my\nShadow Realm!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1540768103"
+      }
+    },
+    "random_levelup_dialog__en": "Can you escape the shadow\\'s embrace?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0659/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1971007739,
+    "order": 9,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1971007739"
+      }
+    },
+    "random_touch_dialog__en": "This chip...\nThis blasted chip...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1971007739"
+      }
+    },
+    "random_loading_dialog__en": "Shadows bend to\nmy will. Still think \nyou can catch me?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1971007739"
+      }
+    },
+    "upgrade_dialog__en": "Presence, posture, poise.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1948938901,
+    "order": 10,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1948938901"
+      }
+    },
+    "random_touch_dialog__en": "Hmm... I was\na tad too curious,\nthat\\'s all!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1948938901"
+      }
+    },
+    "random_loading_dialog__en": "Well, shall we?\nWe are both Cookies\nof culture, after all.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0659/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1948938901"
+      }
+    },
+    "upgrade_dialog__en": "A gentleman\\'s manners\nare always impeccable.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0659/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1582179385,
+    "order": 11,
+    "cookie_id": 1352778723,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1352778723,
+      "rows": 1,
+      "name_en": "Time Shadow Cookie",
+      "resource_key": "cookie0659"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1582179385"
+      }
+    },
+    "random_touch_dialog__en": "Please hold \nthe applause \nuntil the finale!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0659/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

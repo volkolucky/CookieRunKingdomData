@@ -1,0 +1,4782 @@
+[
+  {
+    "id": "Cookie0604M",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"tag\":\"None\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "tag": "None",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MInit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604MCheckAlreadyCatacombAnger\"],\"tag\":\"Update\",\"type\":\"Update\"},{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604MRemoveCatacombWrathEnemy\",\"Cookie0604MRemoveCatacombReady\",\"Cookie0604MRemoveCatacombWrathReserve\"],\"tag\":\"JustDie\",\"type\":\"Die\"},{\"condition\":[{\"isNot\":true,\"type\":\"HasReviveChance\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604MInvokeRemoveCatacombAnger\",\"Cookie0604MResetCatacombAngerStack\",\"Cookie0604MRemoveReservePunishment\",\"Cookie0604MRemoveCatacombWrathEnemy\",\"Cookie0604MRemoveCatacombReady\",\"Cookie0604MRemoveCatacombWrathReserve\",\"Cookie0604MRemoveInit\"],\"tag\":\"Die\",\"type\":\"FinallyDie\"},{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604MInvokeRemoveCatacombAnger\",\"Cookie0604MResetCatacombAngerStack\",\"Cookie0604MRemoveReservePunishment\",\"Cookie0604MRemoveCatacombWrathEnemy\",\"Cookie0604MRemoveCatacombReady\",\"Cookie0604MRemoveCatacombWrathReserve\",\"Cookie0604MRemoveInit\"],\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MCheckAlreadyCatacombAnger"
+              ],
+              "tag": "Update",
+              "type": "Update"
+            },
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MRemoveCatacombWrathEnemy",
+                "Cookie0604MRemoveCatacombReady",
+                "Cookie0604MRemoveCatacombWrathReserve"
+              ],
+              "tag": "JustDie",
+              "type": "Die"
+            },
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "HasReviveChance"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MInvokeRemoveCatacombAnger",
+                "Cookie0604MResetCatacombAngerStack",
+                "Cookie0604MRemoveReservePunishment",
+                "Cookie0604MRemoveCatacombWrathEnemy",
+                "Cookie0604MRemoveCatacombReady",
+                "Cookie0604MRemoveCatacombWrathReserve",
+                "Cookie0604MRemoveInit"
+              ],
+              "tag": "Die",
+              "type": "FinallyDie"
+            },
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MInvokeRemoveCatacombAnger",
+                "Cookie0604MResetCatacombAngerStack",
+                "Cookie0604MRemoveReservePunishment",
+                "Cookie0604MRemoveCatacombWrathEnemy",
+                "Cookie0604MRemoveCatacombReady",
+                "Cookie0604MRemoveCatacombWrathReserve",
+                "Cookie0604MRemoveInit"
+              ],
+              "tag": "Expulsion",
+              "type": "Expulsion"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveInit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MInit\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MInit",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCheckAlreadyCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombAngerRemover\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MPauseInitUpdate\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MCheckCatacombAngerTarget\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombAngerRemover",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MPauseInitUpdate"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MCheckCatacombAngerTarget"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCheckCatacombAngerTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValues\":[\"Cookie0604MPauseInitUpdate\",\"Cookie0604MCatacombPending\",\"Cookie0604MCatacombAngerDelay\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValues": [
+            "Cookie0604MPauseInitUpdate",
+            "Cookie0604MCatacombPending",
+            "Cookie0604MCatacombAngerDelay"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MPauseInitUpdate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MInit.Update\",\"targetType\":\"Caster\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MInit.Update",
+          "targetType": "Caster",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MResumeInitUpdate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MInit.Update\",\"targetType\":\"Caster\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MInit.Update",
+          "targetType": "Caster",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombPending",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"tag\":\"Pending\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "tag": "Pending",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombPending",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombPending\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombPending",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombAngerDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604MFindCatacombAngerTarget\",\"Cookie0604MResumeInitUpdateIfStillPending\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MFindCatacombAngerTarget",
+                "Cookie0604MResumeInitUpdateIfStillPending"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Cookie0604MFindCatacombAngerTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[99],\"limitType\":\"Value\",\"limitValue\":\"1\",\"priorityType\":\"CookieShapeFirstExcludeNonTarget\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0604M.None\",\"targetCounterIsNot\":true,\"targetCounterType\":\"Trigger\"},{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[1],\"priorityType\":\"CookieShapeFirstExcludeNonTarget\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValues\":[\"Cookie0604MCatacombAnger\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                99
+              ],
+              "limitType": "Value",
+              "limitValue": "1",
+              "priorityType": "CookieShapeFirstExcludeNonTarget",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0604M.None",
+              "targetCounterIsNot": true,
+              "targetCounterType": "Trigger"
+            },
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                1
+              ],
+              "priorityType": "CookieShapeFirstExcludeNonTarget",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValues": [
+            "Cookie0604MCatacombAnger"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MResumeInitUpdateIfStillPending",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombPending\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0604MResumeInitUpdate\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombPending",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0604MResumeInitUpdate"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"Cookie0604MCatacombAngerRemover\",\"Cookie0604MPauseIfCatacombWrath\",\"Cookie0604MRemoveCatacombPending\"],\"antiResistLevel2\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Main\",\"visualEffectId\":106040203},\"group\":[{\"ability\":[{\"tag\":\"CD-\",\"type\":\"DecreaseCooldownRecoverySpeed\",\"value1\":\"$Value1\"},{\"tag\":\"DMG-\",\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"}],\"trigger\":[{\"antiResist\":true,\"invokeCaster\":\"Caster\",\"invokeCount\":\"$Value4\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604MTryCatacombAngerStack\"],\"tag\":\"Tick\",\"type\":\"Tick\",\"value1\":\"$Value3\"},{\"antiResist\":true,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeCount\":\"$Value5\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604MTryCatacombAngerStack\"],\"tag\":\"ActiveSkill\",\"type\":\"ActiveSkill\"},{\"antiResist\":true,\"invokeCaster\":\"Caster\",\"invokeCount\":\"$Value6\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604MTryCatacombAngerStack\"],\"tag\":\"MoonExplosion\",\"targetActionTag\":\"Cookie0604MMoonExplosion\",\"type\":\"Manual\"},{\"antiResist\":true,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604MRemoveCatacombAnger\",\"Cookie0604MRemoveCatacombAngerRemover\",\"Cookie0604MCatacombAngerImmediate\"],\"tag\":\"DieExpired\",\"type\":\"DieOrExpired\"},{\"antiResist\":true,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604MRemoveCatacombAnger\",\"Cookie0604MRemoveCatacombAngerRemover\",\"Cookie0604MCatacombAngerImmediate\"],\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/catacombs\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "Cookie0604MCatacombAngerRemover",
+                  "Cookie0604MPauseIfCatacombWrath",
+                  "Cookie0604MRemoveCatacombPending"
+                ],
+                "antiResistLevel2": true,
+                "duration": 9999,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Main",
+                "visualEffectId": 106040203
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "CD-",
+                      "type": "DecreaseCooldownRecoverySpeed",
+                      "value1": "$Value1"
+                    },
+                    {
+                      "tag": "DMG-",
+                      "type": "ReduceAttackDamage",
+                      "value1": "$Value2"
+                    }
+                  ],
+                  "trigger": [
+                    {
+                      "antiResist": true,
+                      "invokeCaster": "Caster",
+                      "invokeCount": "$Value4",
+                      "invokeTarget": "Owner",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604MTryCatacombAngerStack"
+                      ],
+                      "tag": "Tick",
+                      "type": "Tick",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "antiResist": true,
+                      "from": "Me",
+                      "invokeCaster": "Caster",
+                      "invokeCount": "$Value5",
+                      "invokeTarget": "Owner",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604MTryCatacombAngerStack"
+                      ],
+                      "tag": "ActiveSkill",
+                      "type": "ActiveSkill"
+                    },
+                    {
+                      "antiResist": true,
+                      "invokeCaster": "Caster",
+                      "invokeCount": "$Value6",
+                      "invokeTarget": "Owner",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604MTryCatacombAngerStack"
+                      ],
+                      "tag": "MoonExplosion",
+                      "targetActionTag": "Cookie0604MMoonExplosion",
+                      "type": "Manual"
+                    },
+                    {
+                      "antiResist": true,
+                      "from": "Me",
+                      "invokeCaster": "Caster",
+                      "invokeTarget": "Invoker",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604MRemoveCatacombAnger",
+                        "Cookie0604MRemoveCatacombAngerRemover",
+                        "Cookie0604MCatacombAngerImmediate"
+                      ],
+                      "tag": "DieExpired",
+                      "type": "DieOrExpired"
+                    },
+                    {
+                      "antiResist": true,
+                      "from": "Me",
+                      "invokeCaster": "Caster",
+                      "invokeTarget": "Invoker",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604MRemoveCatacombAnger",
+                        "Cookie0604MRemoveCatacombAngerRemover",
+                        "Cookie0604MCatacombAngerImmediate"
+                      ],
+                      "tag": "Expulsion",
+                      "type": "Expulsion"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/catacombs",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.25",
+    "value2": "0.25",
+    "value3": "1",
+    "value4": "1",
+    "value5": "3",
+    "value6": "4"
+  },
+  {
+    "id": "Cookie0604MInvokeRemoveCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger\",\"targetType\":\"Caster\",\"type\":\"InvokeManualTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger",
+          "targetType": "Caster",
+          "type": "InvokeManualTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombAngerRemover",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Caster\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0604MRemoveCatacombAnger\",\"Cookie0604MResetCatacombAngerStack\"],\"resetOnStack\":true,\"tag\":\"Trigger\",\"targetActionTag\":\"Cookie0604MCatacombAnger\",\"type\":\"Manual\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Caster",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MRemoveCatacombAnger",
+                "Cookie0604MResetCatacombAngerStack"
+              ],
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "targetActionTag": "Cookie0604MCatacombAnger",
+              "type": "Manual"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombAngerRemover",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombAngerRemover\",\"targetType\":\"Caster\",\"type\":\"RemoveAbilityAndTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombAngerRemover",
+          "targetType": "Caster",
+          "type": "RemoveAbilityAndTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombAnger\",\"targetType\":\"Target\",\"type\":\"RemoveAbilityAndTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombAnger",
+          "targetType": "Target",
+          "type": "RemoveAbilityAndTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombAngerImmediate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0604MCatacombPending\",\"Cookie0604MFindCatacombAngerTarget\",\"Cookie0604MResumeInitUpdateIfStillPending\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0604MCatacombPending",
+            "Cookie0604MFindCatacombAngerTarget",
+            "Cookie0604MResumeInitUpdateIfStillPending"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MPauseIfCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombWrath\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MPauseCatacombAnger\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombWrath",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MPauseCatacombAnger"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MPauseCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Others\",\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Pause\",\"targetValue\":\"Cookie0604MCatacombAnger\",\"type\":\"PauseAbility\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger.Tick\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger.ActiveSkill\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger.MoonExplosion\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MReservePunishment\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Pause",
+              "targetValue": "Cookie0604MCatacombAnger",
+              "type": "PauseAbility"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger.Tick",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger.ActiveSkill",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger.MoonExplosion",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MReservePunishment",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MResumeCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MPauseCatacombAnger\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger.Tick\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger.ActiveSkill\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombAnger.MoonExplosion\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MReservePunishment\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/catacombs\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MPauseCatacombAnger",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger.Tick",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger.ActiveSkill",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombAnger.MoonExplosion",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MReservePunishment",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/catacombs",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MTryCatacombAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombWrath\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MCatacombAngerStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombWrath",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MCatacombAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":\"$Value1\",\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombAngerStack\",\"type\":\"Trigger\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MReservePunishment\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": "$Value1",
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombAngerStack",
+                "type": "Trigger",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MReservePunishment"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "Cookie0604MReservePunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0604MPunishmentCheckTargetable\"],\"resetOnStack\":true,\"tag\":\"Trigger\",\"type\":\"Update\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MPunishmentCheckTargetable"
+              ],
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "type": "Update"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MPunishmentCheckTargetable",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"CheckTargetable\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MRemoveReservePunishment\",\"Cookie0604MPunishment\",\"Cookie0604MResetCatacombAngerStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "CheckTargetable"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MRemoveReservePunishment",
+                "Cookie0604MPunishment",
+                "Cookie0604MResetCatacombAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveReservePunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MReservePunishment\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MReservePunishment",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MPunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value5\",\"maxStack\":\"$Value6\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Tag\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":106040205,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3\",\"type\":\"PlayEventSound\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3_hit\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value5",
+              "maxStack": "$Value6",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Tag",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 106040205,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3",
+          "type": "PlayEventSound"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3_hit",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "0.1",
+    "value3": "0.5",
+    "value4": "0.35",
+    "value5": "1.5",
+    "value6": "1"
+  },
+  {
+    "id": "Cookie0604MResetCatacombAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombAngerStack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombAngerStack",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MPrepareCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0604MCatacombWrathHappened\",\"type\":\"Trigger\",\"valueEquals\":0},\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Ally\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604MCheckCatacombWrathPossible\"],\"resetOnStack\":true,\"tag\":\"On70%\",\"type\":\"TeamHealthPointRate\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0604MCatacombWrathHappened",
+            "type": "Trigger",
+            "valueEquals": 0
+          },
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Ally",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MCheckCatacombWrathPossible"
+              ],
+              "resetOnStack": true,
+              "tag": "On70%",
+              "type": "TeamHealthPointRate",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.7"
+  },
+  {
+    "id": "Cookie0604MCheckCatacombWrathPossible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombWrathReady\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0604MCatacombWrathReady\",\"Cookie0604MFindCatacombWrathTarget\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0604MCatacombWrathReserve\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombWrathReady",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0604MCatacombWrathReady",
+                "Cookie0604MFindCatacombWrathTarget"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0604MCatacombWrathReserve"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombWrathReady",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":15414242,\"targetType\":\"Target\",\"type\":\"ReserveSkill\"},{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombWrathHappened\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Trigger\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 15414242,
+          "targetType": "Target",
+          "type": "ReserveSkill"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombWrathHappened",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Cookie0604MCatacombWrathHappened",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":-1,\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": -1,
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MFindCatacombWrathTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[7],\"limitType\":\"Value\",\"limitValue\":\"7\",\"priorityType\":\"CookieShapeFirstExcludeNonTarget\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"},{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[1],\"priorityType\":\"CookieShapeFirstExcludeNonTarget\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValues\":[\"Cookie0604MCatacombWrath\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                7
+              ],
+              "limitType": "Value",
+              "limitValue": "7",
+              "priorityType": "CookieShapeFirstExcludeNonTarget",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            },
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                1
+              ],
+              "priorityType": "CookieShapeFirstExcludeNonTarget",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValues": [
+            "Cookie0604MCatacombWrath"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "7"
+  },
+  {
+    "id": "Cookie0604MCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0604MCatacombWrathPunishment\",\"Cookie0604MRemoveCatacombWrath\"],\"resetOnStack\":true,\"tag\":\"Wrath\",\"targetActionTag\":\"CatacombWrathPunishment\",\"type\":\"Manual\",\"visualEffectId\":[106040204]},{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0604MCatacombWrathPunishment\",\"Cookie0604MRemoveCatacombWrath\",\"Cookie0604MResumeCatacombAnger\"],\"tag\":\"Delay\",\"type\":\"Delay\"},{\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0604MRemoveCatacombWrath\",\"Cookie0604MResumeCatacombAnger\"],\"tag\":\"DieOrExpired\",\"type\":\"DieOrExpired\"},{\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0604MRemoveCatacombWrath\",\"Cookie0604MResumeCatacombAnger\"],\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MPauseCatacombAnger\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombDelayAfterWrath\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill2_mood\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604MCatacombWrathPunishment",
+                "Cookie0604MRemoveCatacombWrath"
+              ],
+              "resetOnStack": true,
+              "tag": "Wrath",
+              "targetActionTag": "CatacombWrathPunishment",
+              "type": "Manual",
+              "visualEffectId": [
+                106040204
+              ]
+            },
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0604MCatacombWrathPunishment",
+                "Cookie0604MRemoveCatacombWrath",
+                "Cookie0604MResumeCatacombAnger"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            },
+            {
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0604MRemoveCatacombWrath",
+                "Cookie0604MResumeCatacombAnger"
+              ],
+              "tag": "DieOrExpired",
+              "type": "DieOrExpired"
+            },
+            {
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0604MRemoveCatacombWrath",
+                "Cookie0604MResumeCatacombAnger"
+              ],
+              "tag": "Expulsion",
+              "type": "Expulsion"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MPauseCatacombAnger",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombDelayAfterWrath",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill2_mood",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "Cookie0604MCatacombDelayAfterWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0604MResumeCatacombAnger\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0604MResumeCatacombAnger"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "2.5"
+  },
+  {
+    "id": "Cookie0604MCatacombWrathPunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0604MCatacombWrathPunishmentDamage\",\"Cookie0604MCatacombWrathPunishmentInstantKill\",\"Cookie0604MCatacombWrathPunishmentDamage\",\"Cookie0604MCatacombWrathPunishmentInstantKill\",\"Cookie0604MCatacombWrathPunishmentDamage\",\"Cookie0604MCatacombWrathPunishmentInstantKill\",\"Cookie0604MCatacombWrathPunishmentDamageToCookie\",\"Cookie0604MCatacombWrathPunishmentInstantKill\",\"Cookie0604MCatacombWrathPunishmentDamageToCookie\",\"Cookie0604MCatacombWrathPunishmentInstantKill\",\"Cookie0604MCatacombWrathPunishmentDamageToCookie\",\"Cookie0604MCatacombWrathPunishmentInstantKill\",\"Cookie0604MCatacombWrathPunishmentDamageToNonCookie\",\"Cookie0604MCatacombWrathPunishmentDamageToNonCookie\",\"Cookie0604MCatacombWrathPunishmentDamageToNonCookie\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Tag\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":106040205,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3\",\"type\":\"PlayEventSound\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3_hit\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0604MCatacombWrathPunishmentDamage",
+            "Cookie0604MCatacombWrathPunishmentInstantKill",
+            "Cookie0604MCatacombWrathPunishmentDamage",
+            "Cookie0604MCatacombWrathPunishmentInstantKill",
+            "Cookie0604MCatacombWrathPunishmentDamage",
+            "Cookie0604MCatacombWrathPunishmentInstantKill",
+            "Cookie0604MCatacombWrathPunishmentDamageToCookie",
+            "Cookie0604MCatacombWrathPunishmentInstantKill",
+            "Cookie0604MCatacombWrathPunishmentDamageToCookie",
+            "Cookie0604MCatacombWrathPunishmentInstantKill",
+            "Cookie0604MCatacombWrathPunishmentDamageToCookie",
+            "Cookie0604MCatacombWrathPunishmentInstantKill",
+            "Cookie0604MCatacombWrathPunishmentDamageToNonCookie",
+            "Cookie0604MCatacombWrathPunishmentDamageToNonCookie",
+            "Cookie0604MCatacombWrathPunishmentDamageToNonCookie"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Tag",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 106040205,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3",
+          "type": "PlayEventSound"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3_hit",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "1",
+    "value3": "0.035"
+  },
+  {
+    "id": "Cookie0604MCatacombWrathPunishmentDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0604MCatacombWrathPunishmentDamageToCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0604MCatacombWrathPunishmentDamageToNonCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0604MCatacombWrathPunishmentInstantKill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"actionAttackPoint\":\"$Value2\",\"attackPointRate\":1,\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"criticalDamage\":1,\"damageType\":\"QteDamage\",\"forceCritical\":true,\"isSplitBattleText\":true,\"textType\":\"InstantKillTeamB\",\"type\":\"MultiplyByActionAttackPoint\",\"useCritical\":true,\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Caster\",\"condition\":{\"type\":\"HealthPointRate\",\"valueLess\":\"$Value1\"},\"targetType\":\"Target\",\"type\":\"Attack\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"HealthPointRate\",\"valueLess\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MExecutionSound\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "actionAttackPoint": "$Value2",
+              "attackPointRate": 1,
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "criticalDamage": 1,
+              "damageType": "QteDamage",
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "textType": "InstantKillTeamB",
+              "type": "MultiplyByActionAttackPoint",
+              "useCritical": true,
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Caster",
+          "condition": {
+            "type": "HealthPointRate",
+            "valueLess": "$Value1"
+          },
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "HealthPointRate",
+                "valueLess": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MExecutionSound"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "0.001",
+    "value2": "9999999"
+  },
+  {
+    "id": "Cookie0604MExecutionSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3_execution\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3_execution",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombWrath\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombWrath",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombWrathEnemy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombWrath\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MCatacombDelayAfterWrath\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombWrath",
+          "targetScopeType": "Enemy",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MCatacombDelayAfterWrath",
+          "targetScopeType": "Enemy",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombReady",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombWrathReady\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombWrathReady",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCatacombWrathReserve",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":-1,\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": -1,
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MTryReserveNewCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombWrathReserve\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MRemoveCatacombWrathReserveByOne\",\"Cookie0604MCatacombWrathReady\",\"Cookie0604MFindCatacombWrathTarget\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombWrathReserve",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MRemoveCatacombWrathReserveByOne",
+                "Cookie0604MCatacombWrathReady",
+                "Cookie0604MFindCatacombWrathTarget"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombWrathReserveByOne",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"Cookie0604MCatacombWrathReserve\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "Cookie0604MCatacombWrathReserve",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MRemoveCatacombWrathReserve",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604MCatacombWrathReserve\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604MCatacombWrathReserve",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MForgottenFreedom",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Main\"},\"group\":[{\"ability\":[{\"effectActionId\":[\"Cookie0604MOnCooldownBlockIncreaseResisted\"],\"tag\":\"ResistCD\",\"type\":\"ResistCooldownBlockIncrease\"},{\"tag\":\"Debuff-\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value1\"},{\"tag\":\"IncreaseHp\",\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value2\"},{\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": 9999,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Main"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "effectActionId": [
+                        "Cookie0604MOnCooldownBlockIncreaseResisted"
+                      ],
+                      "tag": "ResistCD",
+                      "type": "ResistCooldownBlockIncrease"
+                    },
+                    {
+                      "tag": "Debuff-",
+                      "type": "DecreaseDebuff",
+                      "value1": "$Value1"
+                    },
+                    {
+                      "tag": "IncreaseHp",
+                      "type": "IncreaseHealthPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "ReduceDamage",
+                      "type": "ReduceDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "0.35",
+    "value2": "0.35",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0604MOnCooldownBlockIncreaseResisted",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"CdSpd+\",\"type\":\"IncreaseCooldownRecoverySpeed\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"isRatio\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Shield\",\"type\":\"Shield\",\"value1\":\"$Value4\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"ReduceDmg\",\"type\":\"ReduceDamage\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "CdSpd+",
+              "type": "IncreaseCooldownRecoverySpeed",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "Shield",
+              "type": "Shield",
+              "value1": "$Value4"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "ReduceDmg",
+              "type": "ReduceDamage",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.25",
+    "value4": "0.2",
+    "value5": "0.15"
+  },
+  {
+    "id": "Cookie0604MDarkMoonBuffToMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.225",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0604MNoxBlackSaltDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Silence\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Silence",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value4": "2.5"
+  },
+  {
+    "id": "Cookie0604MOnEndNoxBlackSaltDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "ReduceAttackDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.25"
+  },
+  {
+    "id": "Cookie0604MMoonSlicingDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "0.05",
+    "value3": "1",
+    "value4": "0.4"
+  },
+  {
+    "id": "Cookie0604MMoonSlicingStiff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Stiff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "Stiff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "15",
+    "value4": "0.4"
+  },
+  {
+    "id": "Cookie0604MMoonExplosionDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "0.05",
+    "value3": "0.5",
+    "value4": "0.4"
+  },
+  {
+    "id": "Cookie0604MEncroachmentOfDarknessSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MEncroachmentOfDarkness\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MEncroachmentOfDarkness"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MEncroachmentOfDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"EncroachmentOfDarkness\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "EncroachmentOfDarkness",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05",
+    "value2": "0.05",
+    "value3": "8",
+    "value4": "3"
+  },
+  {
+    "id": "Cookie0604MOnLastMoonExplosion",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MMoonExplosion\",\"targetType\":\"Target\",\"type\":\"InvokeManualTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"CatacombWrathPunishment\",\"targetType\":\"Target\",\"type\":\"InvokeManualTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MMoonExplosion",
+          "targetType": "Target",
+          "type": "InvokeManualTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CatacombWrathPunishment",
+          "targetType": "Target",
+          "type": "InvokeManualTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MSelectMoonVisualEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombWrathReady\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MMoonVisualEffectAnger\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MMoonVisualEffectNormal\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombWrathReady",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MMoonVisualEffectAnger"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MMoonVisualEffectNormal"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MMoonVisualEffectNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "106040201"
+  },
+  {
+    "id": "Cookie0604MMoonVisualEffectAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "106040202"
+  },
+  {
+    "id": "Cookie0604MSelectMoonSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604MCatacombWrathReady\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MMoonSoundAnger\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MMoonSoundNormal\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604MCatacombWrathReady",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MMoonSoundAnger"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MMoonSoundNormal"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MMoonSoundNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill2\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill2",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MMoonSoundAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill2_wrath\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill2_wrath",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MCameraFocus",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"cameraControl\":[{\"type\":\"FocusTargetsWithIgnoringZ\"},{\"type\":\"SetTargetOffset\",\"values\":[\"$Value1\",\"$Value2\",0]},{\"type\":\"SetTargetWidth\",\"values\":[\"$Value3\"]},{\"type\":\"SetMoveSmoothTime\",\"values\":[\"$Value4\"]},{\"type\":\"SetWidthSmoothTime\",\"values\":[\"$Value5\"]},{\"delay\":1.65,\"type\":\"AddTargetOffset\",\"values\":[\"$Value6\",\"$Value7\",0]},{\"delay\":1.65,\"type\":\"SetTargetWidth\",\"values\":[\"$Value8\"]},{\"delay\":5,\"type\":\"Wait\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"SetCameraControl\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "cameraControl": [
+            {
+              "type": "FocusTargetsWithIgnoringZ"
+            },
+            {
+              "type": "SetTargetOffset",
+              "values": [
+                "$Value1",
+                "$Value2",
+                0
+              ]
+            },
+            {
+              "type": "SetTargetWidth",
+              "values": [
+                "$Value3"
+              ]
+            },
+            {
+              "type": "SetMoveSmoothTime",
+              "values": [
+                "$Value4"
+              ]
+            },
+            {
+              "type": "SetWidthSmoothTime",
+              "values": [
+                "$Value5"
+              ]
+            },
+            {
+              "delay": 1.65,
+              "type": "AddTargetOffset",
+              "values": [
+                "$Value6",
+                "$Value7",
+                0
+              ]
+            },
+            {
+              "delay": 1.65,
+              "type": "SetTargetWidth",
+              "values": [
+                "$Value8"
+              ]
+            },
+            {
+              "delay": 5,
+              "type": "Wait"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "SetCameraControl"
+        }
+      ]
+    },
+    "value1": "-8",
+    "value2": "-1",
+    "value3": "3000",
+    "value4": "0.5",
+    "value5": "0.5",
+    "value6": "-2",
+    "value7": "0",
+    "value8": "3900"
+  },
+  {
+    "id": "Cookie0604TryReserveNewCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombWrathReserve\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604RemoveCatacombWrathReserveByOne\",\"Cookie0604CatacombWrathReady\",\"Cookie0604FindCatacombWrathTarget\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombWrathReserve",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604RemoveCatacombWrathReserveByOne",
+                "Cookie0604CatacombWrathReady",
+                "Cookie0604FindCatacombWrathTarget"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombWrathReserveByOne",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"Cookie0604CatacombWrathReserve\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "Cookie0604CatacombWrathReserve",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604DarkMoonBuffToMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.225",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0604NoxBlackSaltDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Silence\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Silence",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value4": "2.5"
+  },
+  {
+    "id": "Cookie0604OnEndNoxBlackSaltDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "ReduceAttackDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.25"
+  },
+  {
+    "id": "Cookie0604MoonSlicingDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2.0604",
+    "value2": "0.255",
+    "value3": "4.2734",
+    "value4": "0.4"
+  },
+  {
+    "id": "Cookie0604MoonSlicingStiff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Stiff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "Stiff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1",
+    "value3": "15",
+    "value4": "0.4"
+  },
+  {
+    "id": "Cookie0604EncroachmentOfDarknessSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604EncroachmentOfDarkness\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604EncroachmentOfDarkness"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604EncroachmentOfDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"EncroachmentOfDarkness\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "EncroachmentOfDarkness",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05",
+    "value2": "0.05",
+    "value3": "8",
+    "value4": "3"
+  },
+  {
+    "id": "Cookie0604OnLastMoonExplosion",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604MoonExplosion\",\"targetType\":\"Target\",\"type\":\"InvokeManualTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"CatacombWrathPunishment\",\"targetType\":\"Target\",\"type\":\"InvokeManualTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604MoonExplosion",
+          "targetType": "Target",
+          "type": "InvokeManualTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CatacombWrathPunishment",
+          "targetType": "Target",
+          "type": "InvokeManualTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604SelectMoonVisualEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombWrathReady\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MoonVisualEffectAnger\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MoonVisualEffectNormal\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombWrathReady",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MoonVisualEffectAnger"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MoonVisualEffectNormal"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MoonVisualEffectNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "106040201"
+  },
+  {
+    "id": "Cookie0604MoonVisualEffectAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "106040202"
+  },
+  {
+    "id": "Cookie0604SelectMoonSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombWrathReady\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MoonSoundAnger\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604MoonSoundNormal\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombWrathReady",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MoonSoundAnger"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604MoonSoundNormal"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MoonSoundNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill2\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill2",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604MoonSoundAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill2_wrath\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill2_wrath",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CameraFocus",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"cameraControl\":[{\"type\":\"FocusTargetsWithIgnoringZ\"},{\"type\":\"SetTargetOffset\",\"values\":[\"$Value1\",\"$Value2\",0]},{\"type\":\"SetTargetWidth\",\"values\":[\"$Value3\"]},{\"type\":\"SetMoveSmoothTime\",\"values\":[\"$Value4\"]},{\"type\":\"SetWidthSmoothTime\",\"values\":[\"$Value5\"]},{\"delay\":1.65,\"type\":\"AddTargetOffset\",\"values\":[\"$Value6\",\"$Value7\",0]},{\"delay\":1.65,\"type\":\"SetTargetWidth\",\"values\":[\"$Value8\"]},{\"delay\":5,\"type\":\"Wait\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"SetCameraControl\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "cameraControl": [
+            {
+              "type": "FocusTargetsWithIgnoringZ"
+            },
+            {
+              "type": "SetTargetOffset",
+              "values": [
+                "$Value1",
+                "$Value2",
+                0
+              ]
+            },
+            {
+              "type": "SetTargetWidth",
+              "values": [
+                "$Value3"
+              ]
+            },
+            {
+              "type": "SetMoveSmoothTime",
+              "values": [
+                "$Value4"
+              ]
+            },
+            {
+              "type": "SetWidthSmoothTime",
+              "values": [
+                "$Value5"
+              ]
+            },
+            {
+              "delay": 1.65,
+              "type": "AddTargetOffset",
+              "values": [
+                "$Value6",
+                "$Value7",
+                0
+              ]
+            },
+            {
+              "delay": 1.65,
+              "type": "SetTargetWidth",
+              "values": [
+                "$Value8"
+              ]
+            },
+            {
+              "delay": 5,
+              "type": "Wait"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "SetCameraControl"
+        }
+      ]
+    },
+    "value1": "-8",
+    "value2": "-1",
+    "value3": "3000",
+    "value4": "0.5",
+    "value5": "0.5",
+    "value6": "-2",
+    "value7": "0",
+    "value8": "3900"
+  },
+  {
+    "id": "Cookie0604",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"tag\":\"None\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "tag": "None",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604CheckAlreadyCatacombAnger\"],\"tag\":\"Update\",\"type\":\"Update\"},{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604RemoveCatacombWrathEnemy\",\"Cookie0604RemoveCatacombReady\",\"Cookie0604RemoveCatacombWrathReserve\"],\"tag\":\"JustDie\",\"type\":\"Die\"},{\"condition\":[{\"isNot\":true,\"type\":\"HasReviveChance\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604InvokeRemoveCatacombAnger\",\"Cookie0604ResetCatacombAngerStack\",\"Cookie0604RemoveReservePunishment\",\"Cookie0604RemoveCatacombWrathEnemy\",\"Cookie0604RemoveCatacombReady\",\"Cookie0604RemoveCatacombWrathReserve\",\"Cookie0604RemoveInit\"],\"tag\":\"Die\",\"type\":\"FinallyDie\"},{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604InvokeRemoveCatacombAnger\",\"Cookie0604ResetCatacombAngerStack\",\"Cookie0604RemoveReservePunishment\",\"Cookie0604RemoveCatacombWrathEnemy\",\"Cookie0604RemoveCatacombReady\",\"Cookie0604RemoveCatacombWrathReserve\",\"Cookie0604RemoveInit\"],\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604CheckAlreadyCatacombAnger"
+              ],
+              "tag": "Update",
+              "type": "Update"
+            },
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604RemoveCatacombWrathEnemy",
+                "Cookie0604RemoveCatacombReady",
+                "Cookie0604RemoveCatacombWrathReserve"
+              ],
+              "tag": "JustDie",
+              "type": "Die"
+            },
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "HasReviveChance"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604InvokeRemoveCatacombAnger",
+                "Cookie0604ResetCatacombAngerStack",
+                "Cookie0604RemoveReservePunishment",
+                "Cookie0604RemoveCatacombWrathEnemy",
+                "Cookie0604RemoveCatacombReady",
+                "Cookie0604RemoveCatacombWrathReserve",
+                "Cookie0604RemoveInit"
+              ],
+              "tag": "Die",
+              "type": "FinallyDie"
+            },
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604InvokeRemoveCatacombAnger",
+                "Cookie0604ResetCatacombAngerStack",
+                "Cookie0604RemoveReservePunishment",
+                "Cookie0604RemoveCatacombWrathEnemy",
+                "Cookie0604RemoveCatacombReady",
+                "Cookie0604RemoveCatacombWrathReserve",
+                "Cookie0604RemoveInit"
+              ],
+              "tag": "Expulsion",
+              "type": "Expulsion"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveInit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604Init\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604Init",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CheckAlreadyCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombAngerRemover\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604PauseInitUpdate\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604CheckCatacombAngerTarget\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombAngerRemover",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604PauseInitUpdate"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604CheckCatacombAngerTarget"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CheckCatacombAngerTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValues\":[\"Cookie0604PauseInitUpdate\",\"Cookie0604CatacombPending\",\"Cookie0604CatacombAngerDelay\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValues": [
+            "Cookie0604PauseInitUpdate",
+            "Cookie0604CatacombPending",
+            "Cookie0604CatacombAngerDelay"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604PauseInitUpdate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604Init.Update\",\"targetType\":\"Caster\",\"type\":\"PauseTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604Init.Update",
+          "targetType": "Caster",
+          "type": "PauseTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604ResumeInitUpdate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604Init.Update\",\"targetType\":\"Caster\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604Init.Update",
+          "targetType": "Caster",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombPending",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"tag\":\"Pending\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "tag": "Pending",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombPending",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombPending\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombPending",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombAngerDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604FindCatacombAngerTarget\",\"Cookie0604ResumeInitUpdateIfStillPending\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604FindCatacombAngerTarget",
+                "Cookie0604ResumeInitUpdateIfStillPending"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Cookie0604FindCatacombAngerTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[99],\"limitType\":\"Value\",\"limitValue\":\"1\",\"priorityType\":\"CookieShapeFirstExcludeNonTargetFromData\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0604.None\",\"targetCounterIsNot\":true,\"targetCounterType\":\"Trigger\"},{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[1],\"priorityType\":\"CookieShapeFirstExcludeNonTargetFromData\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValues\":[\"Cookie0604CatacombAnger\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                99
+              ],
+              "limitType": "Value",
+              "limitValue": "1",
+              "priorityType": "CookieShapeFirstExcludeNonTargetFromData",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0604.None",
+              "targetCounterIsNot": true,
+              "targetCounterType": "Trigger"
+            },
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                1
+              ],
+              "priorityType": "CookieShapeFirstExcludeNonTargetFromData",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValues": [
+            "Cookie0604CatacombAnger"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604ResumeInitUpdateIfStillPending",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombPending\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0604ResumeInitUpdate\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombPending",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0604ResumeInitUpdate"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"Cookie0604CatacombAngerRemover\",\"Cookie0604PauseIfCatacombWrath\",\"Cookie0604RemoveCatacombPending\"],\"antiResistLevel2\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Main\",\"visualEffectId\":106040203},\"group\":[{\"ability\":[{\"tag\":\"CD-\",\"type\":\"DecreaseCooldownRecoverySpeed\",\"value1\":\"$Value1\"},{\"tag\":\"DMG-\",\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"}],\"trigger\":[{\"antiResist\":true,\"invokeCaster\":\"Caster\",\"invokeCount\":\"$Value4\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604TryCatacombAngerStack\"],\"tag\":\"Tick\",\"type\":\"Tick\",\"value1\":\"$Value3\"},{\"antiResist\":true,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeCount\":\"$Value5\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604TryCatacombAngerStack\"],\"tag\":\"ActiveSkill\",\"type\":\"ActiveSkill\"},{\"antiResist\":true,\"invokeCaster\":\"Caster\",\"invokeCount\":\"$Value6\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604TryCatacombAngerStack\"],\"tag\":\"MoonExplosion\",\"targetActionTag\":\"Cookie0604MoonExplosion\",\"type\":\"Manual\"},{\"antiResist\":true,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604RemoveCatacombAnger\",\"Cookie0604RemoveCatacombAngerRemover\",\"Cookie0604CatacombAngerImmediate\"],\"tag\":\"DieExpired\",\"type\":\"DieOrExpired\"},{\"antiResist\":true,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"nextActionId\":[\"Cookie0604RemoveCatacombAnger\",\"Cookie0604RemoveCatacombAngerRemover\",\"Cookie0604CatacombAngerImmediate\"],\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/catacombs\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "Cookie0604CatacombAngerRemover",
+                  "Cookie0604PauseIfCatacombWrath",
+                  "Cookie0604RemoveCatacombPending"
+                ],
+                "antiResistLevel2": true,
+                "duration": 9999,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Main",
+                "visualEffectId": 106040203
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "CD-",
+                      "type": "DecreaseCooldownRecoverySpeed",
+                      "value1": "$Value1"
+                    },
+                    {
+                      "tag": "DMG-",
+                      "type": "ReduceAttackDamage",
+                      "value1": "$Value2"
+                    }
+                  ],
+                  "trigger": [
+                    {
+                      "antiResist": true,
+                      "invokeCaster": "Caster",
+                      "invokeCount": "$Value4",
+                      "invokeTarget": "Owner",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604TryCatacombAngerStack"
+                      ],
+                      "tag": "Tick",
+                      "type": "Tick",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "antiResist": true,
+                      "from": "Me",
+                      "invokeCaster": "Caster",
+                      "invokeCount": "$Value5",
+                      "invokeTarget": "Owner",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604TryCatacombAngerStack"
+                      ],
+                      "tag": "ActiveSkill",
+                      "type": "ActiveSkill"
+                    },
+                    {
+                      "antiResist": true,
+                      "invokeCaster": "Caster",
+                      "invokeCount": "$Value6",
+                      "invokeTarget": "Owner",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604TryCatacombAngerStack"
+                      ],
+                      "tag": "MoonExplosion",
+                      "targetActionTag": "Cookie0604MoonExplosion",
+                      "type": "Manual"
+                    },
+                    {
+                      "antiResist": true,
+                      "from": "Me",
+                      "invokeCaster": "Caster",
+                      "invokeTarget": "Invoker",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604RemoveCatacombAnger",
+                        "Cookie0604RemoveCatacombAngerRemover",
+                        "Cookie0604CatacombAngerImmediate"
+                      ],
+                      "tag": "DieExpired",
+                      "type": "DieOrExpired"
+                    },
+                    {
+                      "antiResist": true,
+                      "from": "Me",
+                      "invokeCaster": "Caster",
+                      "invokeTarget": "Invoker",
+                      "isPassive": true,
+                      "nextActionId": [
+                        "Cookie0604RemoveCatacombAnger",
+                        "Cookie0604RemoveCatacombAngerRemover",
+                        "Cookie0604CatacombAngerImmediate"
+                      ],
+                      "tag": "Expulsion",
+                      "type": "Expulsion"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/catacombs",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.25",
+    "value2": "0.25",
+    "value3": "1",
+    "value4": "1",
+    "value5": "3",
+    "value6": "4"
+  },
+  {
+    "id": "Cookie0604InvokeRemoveCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger\",\"targetType\":\"Caster\",\"type\":\"InvokeManualTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger",
+          "targetType": "Caster",
+          "type": "InvokeManualTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombAngerRemover",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Caster\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0604RemoveCatacombAnger\",\"Cookie0604ResetCatacombAngerStack\"],\"resetOnStack\":true,\"tag\":\"Trigger\",\"targetActionTag\":\"Cookie0604CatacombAnger\",\"type\":\"Manual\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Caster",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604RemoveCatacombAnger",
+                "Cookie0604ResetCatacombAngerStack"
+              ],
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "targetActionTag": "Cookie0604CatacombAnger",
+              "type": "Manual"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombAngerRemover",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombAngerRemover\",\"targetType\":\"Caster\",\"type\":\"RemoveAbilityAndTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombAngerRemover",
+          "targetType": "Caster",
+          "type": "RemoveAbilityAndTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombAnger\",\"targetType\":\"Target\",\"type\":\"RemoveAbilityAndTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombAnger",
+          "targetType": "Target",
+          "type": "RemoveAbilityAndTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombAngerImmediate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0604CatacombPending\",\"Cookie0604FindCatacombAngerTarget\",\"Cookie0604ResumeInitUpdateIfStillPending\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0604CatacombPending",
+            "Cookie0604FindCatacombAngerTarget",
+            "Cookie0604ResumeInitUpdateIfStillPending"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604PauseIfCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombWrath\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604PauseCatacombAnger\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombWrath",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604PauseCatacombAnger"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604PauseCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Others\",\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Pause\",\"targetValue\":\"Cookie0604CatacombAnger\",\"type\":\"PauseAbility\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger.Tick\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger.ActiveSkill\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger.MoonExplosion\",\"targetType\":\"Target\",\"type\":\"PauseTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604ReservePunishment\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Pause",
+              "targetValue": "Cookie0604CatacombAnger",
+              "type": "PauseAbility"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger.Tick",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger.ActiveSkill",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger.MoonExplosion",
+          "targetType": "Target",
+          "type": "PauseTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604ReservePunishment",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604ResumeCatacombAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604PauseCatacombAnger\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger.Tick\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger.ActiveSkill\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombAnger.MoonExplosion\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604ReservePunishment\",\"targetType\":\"Target\",\"type\":\"ResumeTrigger\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/catacombs\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604PauseCatacombAnger",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger.Tick",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger.ActiveSkill",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombAnger.MoonExplosion",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604ReservePunishment",
+          "targetType": "Target",
+          "type": "ResumeTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/catacombs",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604TryCatacombAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombWrath\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604CatacombAngerStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombWrath",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604CatacombAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":\"$Value1\",\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombAngerStack\",\"type\":\"Trigger\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604ReservePunishment\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": "$Value1",
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombAngerStack",
+                "type": "Trigger",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604ReservePunishment"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "7"
+  },
+  {
+    "id": "Cookie0604ReservePunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0604PunishmentCheckTargetable\"],\"resetOnStack\":true,\"tag\":\"Trigger\",\"type\":\"Update\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604PunishmentCheckTargetable"
+              ],
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "type": "Update"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604PunishmentCheckTargetable",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"CheckTargetable\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604RemoveReservePunishment\",\"Cookie0604Punishment\",\"Cookie0604ResetCatacombAngerStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "CheckTargetable"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604RemoveReservePunishment",
+                "Cookie0604Punishment",
+                "Cookie0604ResetCatacombAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveReservePunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604ReservePunishment\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604ReservePunishment",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604Punishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value5\",\"maxStack\":\"$Value6\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Tag\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":106040205,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3\",\"type\":\"PlayEventSound\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3_hit\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value5",
+              "maxStack": "$Value6",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Tag",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 106040205,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3",
+          "type": "PlayEventSound"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3_hit",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.8985",
+    "value2": "0.35",
+    "value3": "2.735",
+    "value4": "0.35",
+    "value5": "1.5",
+    "value6": "1"
+  },
+  {
+    "id": "Cookie0604ResetCatacombAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombAngerStack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombAngerStack",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604PrepareCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"actionId\":\"Cookie0604CatacombWrathHappened\",\"type\":\"Trigger\",\"valueEquals\":0},\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Ally\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0604CheckCatacombWrathPossible\"],\"resetOnStack\":true,\"tag\":\"On70%\",\"type\":\"TeamHealthPointRate\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "actionId": "Cookie0604CatacombWrathHappened",
+            "type": "Trigger",
+            "valueEquals": 0
+          },
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Ally",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604CheckCatacombWrathPossible"
+              ],
+              "resetOnStack": true,
+              "tag": "On70%",
+              "type": "TeamHealthPointRate",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.7"
+  },
+  {
+    "id": "Cookie0604CheckCatacombWrathPossible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0604CatacombWrathReady\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0604CatacombWrathReady\",\"Cookie0604FindCatacombWrathTarget\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0604CatacombWrathReserve\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0604CatacombWrathReady",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0604CatacombWrathReady",
+                "Cookie0604FindCatacombWrathTarget"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0604CatacombWrathReserve"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombWrathReady",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":0,\"targetType\":\"Caster\",\"type\":\"SetActiveSkillCooltime\"},{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Invincible\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombWrathHappened\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Trigger\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": 0,
+          "targetType": "Caster",
+          "type": "SetActiveSkillCooltime"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Invincible"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombWrathHappened",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Cookie0604CatacombWrathHappened",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":-1,\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": -1,
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604FindCatacombWrathTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[7],\"limitType\":\"Value\",\"limitValue\":\"7\",\"priorityType\":\"CookieShapeFirstExcludeNonTargetFromData\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"},{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[1],\"priorityType\":\"CookieShapeFirstExcludeNonTargetFromData\",\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValues\":[\"Cookie0604CatacombWrath\"],\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                7
+              ],
+              "limitType": "Value",
+              "limitValue": "7",
+              "priorityType": "CookieShapeFirstExcludeNonTargetFromData",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            },
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                1
+              ],
+              "priorityType": "CookieShapeFirstExcludeNonTargetFromData",
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValues": [
+            "Cookie0604CatacombWrath"
+          ],
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "7"
+  },
+  {
+    "id": "Cookie0604CatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0604CatacombWrathPunishment\",\"Cookie0604RemoveCatacombWrath\"],\"resetOnStack\":true,\"tag\":\"Wrath\",\"targetActionTag\":\"CatacombWrathPunishment\",\"type\":\"Manual\",\"visualEffectId\":[106040204]},{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0604CatacombWrathPunishment\",\"Cookie0604RemoveCatacombWrath\",\"Cookie0604ResumeCatacombAnger\"],\"tag\":\"Delay\",\"type\":\"Delay\"},{\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0604RemoveCatacombWrath\",\"Cookie0604ResumeCatacombAnger\"],\"tag\":\"DieOrExpired\",\"type\":\"DieOrExpired\"},{\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0604RemoveCatacombWrath\",\"Cookie0604ResumeCatacombAnger\"],\"tag\":\"Expulsion\",\"type\":\"Expulsion\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604PauseCatacombAnger\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombDelayAfterWrath\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill2_mood\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0604CatacombWrathPunishment",
+                "Cookie0604RemoveCatacombWrath"
+              ],
+              "resetOnStack": true,
+              "tag": "Wrath",
+              "targetActionTag": "CatacombWrathPunishment",
+              "type": "Manual",
+              "visualEffectId": [
+                106040204
+              ]
+            },
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0604CatacombWrathPunishment",
+                "Cookie0604RemoveCatacombWrath",
+                "Cookie0604ResumeCatacombAnger"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            },
+            {
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0604RemoveCatacombWrath",
+                "Cookie0604ResumeCatacombAnger"
+              ],
+              "tag": "DieOrExpired",
+              "type": "DieOrExpired"
+            },
+            {
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0604RemoveCatacombWrath",
+                "Cookie0604ResumeCatacombAnger"
+              ],
+              "tag": "Expulsion",
+              "type": "Expulsion"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604PauseCatacombAnger",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombDelayAfterWrath",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill2_mood",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "Cookie0604CatacombDelayAfterWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0604ResumeCatacombAnger\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0604ResumeCatacombAnger"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "2.5"
+  },
+  {
+    "id": "Cookie0604CatacombWrathPunishment",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValues\":[\"Cookie0604CatacombWrathPunishmentDamage\",\"Cookie0604CatacombWrathPunishmentInstantKill\",\"Cookie0604CatacombWrathPunishmentDamage\",\"Cookie0604CatacombWrathPunishmentInstantKill\",\"Cookie0604CatacombWrathPunishmentDamage\",\"Cookie0604CatacombWrathPunishmentInstantKill\",\"Cookie0604CatacombWrathPunishmentDamageToCookie\",\"Cookie0604CatacombWrathPunishmentInstantKill\",\"Cookie0604CatacombWrathPunishmentDamageToCookie\",\"Cookie0604CatacombWrathPunishmentInstantKill\",\"Cookie0604CatacombWrathPunishmentDamageToCookie\",\"Cookie0604CatacombWrathPunishmentInstantKill\",\"Cookie0604CatacombWrathPunishmentDamageToNonCookie\",\"Cookie0604CatacombWrathPunishmentDamageToNonCookie\",\"Cookie0604CatacombWrathPunishmentDamageToNonCookie\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"random\":1,\"resetOnStack\":true,\"tag\":\"Tag\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":106040205,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3\",\"type\":\"PlayEventSound\"},{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3_hit\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValues": [
+            "Cookie0604CatacombWrathPunishmentDamage",
+            "Cookie0604CatacombWrathPunishmentInstantKill",
+            "Cookie0604CatacombWrathPunishmentDamage",
+            "Cookie0604CatacombWrathPunishmentInstantKill",
+            "Cookie0604CatacombWrathPunishmentDamage",
+            "Cookie0604CatacombWrathPunishmentInstantKill",
+            "Cookie0604CatacombWrathPunishmentDamageToCookie",
+            "Cookie0604CatacombWrathPunishmentInstantKill",
+            "Cookie0604CatacombWrathPunishmentDamageToCookie",
+            "Cookie0604CatacombWrathPunishmentInstantKill",
+            "Cookie0604CatacombWrathPunishmentDamageToCookie",
+            "Cookie0604CatacombWrathPunishmentInstantKill",
+            "Cookie0604CatacombWrathPunishmentDamageToNonCookie",
+            "Cookie0604CatacombWrathPunishmentDamageToNonCookie",
+            "Cookie0604CatacombWrathPunishmentDamageToNonCookie"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "Tag",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 106040205,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3",
+          "type": "PlayEventSound"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3_hit",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1.5",
+    "value2": "1",
+    "value3": "0.035"
+  },
+  {
+    "id": "Cookie0604CatacombWrathPunishmentDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "4.8045",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0604CatacombWrathPunishmentDamageToCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.45",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0604CatacombWrathPunishmentDamageToNonCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value2",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "3.25",
+    "value2": "0.4"
+  },
+  {
+    "id": "Cookie0604CatacombWrathPunishmentInstantKill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"actionAttackPoint\":\"$Value2\",\"attackPointRate\":1,\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"criticalDamage\":1,\"damageType\":\"QteDamage\",\"forceCritical\":true,\"isSplitBattleText\":true,\"textType\":\"InstantKillTeamB\",\"type\":\"MultiplyByActionAttackPoint\",\"useCritical\":true,\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Caster\",\"condition\":{\"type\":\"HealthPointRate\",\"valueLess\":\"$Value1\"},\"targetType\":\"Target\",\"type\":\"Attack\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"HealthPointRate\",\"valueLess\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0604ExecutionSound\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "actionAttackPoint": "$Value2",
+              "attackPointRate": 1,
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "criticalDamage": 1,
+              "damageType": "QteDamage",
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "textType": "InstantKillTeamB",
+              "type": "MultiplyByActionAttackPoint",
+              "useCritical": true,
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Caster",
+          "condition": {
+            "type": "HealthPointRate",
+            "valueLess": "$Value1"
+          },
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "HealthPointRate",
+                "valueLess": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0604ExecutionSound"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "0.035",
+    "value2": "9999999"
+  },
+  {
+    "id": "Cookie0604ExecutionSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0604/skill3_execution\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0604/skill3_execution",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombWrath",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombWrath\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombWrath",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombWrathEnemy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombWrath\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0604CatacombDelayAfterWrath\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombWrath",
+          "targetScopeType": "Enemy",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0604CatacombDelayAfterWrath",
+          "targetScopeType": "Enemy",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombReady",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombWrathReady\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombWrathReady",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604CatacombWrathReserve",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":-1,\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": -1,
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604RemoveCatacombWrathReserve",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0604CatacombWrathReserve\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":true}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0604CatacombWrathReserve",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0604ForgottenFreedom",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Main\"},\"group\":[{\"ability\":[{\"effectActionId\":[\"Cookie0604OnCooldownBlockIncreaseResisted\"],\"tag\":\"ResistCD\",\"type\":\"ResistCooldownBlockIncrease\"},{\"tag\":\"Debuff-\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value1\"},{\"tag\":\"IncreaseHp\",\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value2\"},{\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": 9999,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Main"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "effectActionId": [
+                        "Cookie0604OnCooldownBlockIncreaseResisted"
+                      ],
+                      "tag": "ResistCD",
+                      "type": "ResistCooldownBlockIncrease"
+                    },
+                    {
+                      "tag": "Debuff-",
+                      "type": "DecreaseDebuff",
+                      "value1": "$Value1"
+                    },
+                    {
+                      "tag": "IncreaseHp",
+                      "type": "IncreaseHealthPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "ReduceDamage",
+                      "type": "ReduceDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "0.35",
+    "value2": "0.35",
+    "value3": "0.35"
+  },
+  {
+    "id": "Cookie0604OnCooldownBlockIncreaseResisted",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"CdSpd+\",\"type\":\"IncreaseCooldownRecoverySpeed\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"isRatio\":true,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Shield\",\"type\":\"Shield\",\"value1\":\"$Value4\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"ReduceDmg\",\"type\":\"ReduceDamage\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "CdSpd+",
+              "type": "IncreaseCooldownRecoverySpeed",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "Shield",
+              "type": "Shield",
+              "value1": "$Value4"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "ReduceDmg",
+              "type": "ReduceDamage",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.25",
+    "value4": "0.2",
+    "value5": "0.15"
+  },
+  {
+    "id": "Cookie0604MoonExplosionDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"penetrateReduceDamage\":\"$Value4\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"element\":\"Darkness\",\"penetrateReduceDamage\":\"$Value4\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "penetrateReduceDamage": "$Value4",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "element": "Darkness",
+              "penetrateReduceDamage": "$Value4",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.8831",
+    "value2": "0.25",
+    "value3": "1.8315",
+    "value4": "0.4"
+  }
+]

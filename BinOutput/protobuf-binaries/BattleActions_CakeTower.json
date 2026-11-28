@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "TryAddSpore_1_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveSporeTimer\",\"tag\":\"RemoveSporeTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveSporeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToCookieShape_1_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToExcludeCookieShape_1_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveSporeTimer",
+                "tag": "RemoveSporeTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveSporeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToCookieShape_1_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToExcludeCookieShape_1_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddSporeToCookieShape_1_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "1"
+  },
+  {
+    "id": "AddSporeToExcludeCookieShape_1_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToExcludeCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToExcludeCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "1"
+  },
+  {
+    "id": "TryAddSpore_5_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveSporeTimer\",\"tag\":\"RemoveSporeTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveSporeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToCookieShape_5_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToExcludeCookieShape_5_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveSporeTimer",
+                "tag": "RemoveSporeTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveSporeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToCookieShape_5_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToExcludeCookieShape_5_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddSporeToCookieShape_5_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "5"
+  },
+  {
+    "id": "AddSporeToExcludeCookieShape_5_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToExcludeCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToExcludeCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "5"
+  },
+  {
+    "id": "TryAddSpore_7_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveSporeTimer\",\"tag\":\"RemoveSporeTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveSporeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToCookieShape_7_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToExcludeCookieShape_7_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveSporeTimer",
+                "tag": "RemoveSporeTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveSporeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToCookieShape_7_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToExcludeCookieShape_7_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddSporeToCookieShape_7_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "7"
+  },
+  {
+    "id": "AddSporeToExcludeCookieShape_7_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToExcludeCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToExcludeCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "7"
+  },
+  {
+    "id": "TryAddSpore_10_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveSporeTimer\",\"tag\":\"RemoveSporeTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveSporeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToCookieShape_10_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToExcludeCookieShape_10_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveSporeTimer",
+                "tag": "RemoveSporeTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveSporeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToCookieShape_10_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToExcludeCookieShape_10_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddSporeToCookieShape_10_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10"
+  },
+  {
+    "id": "AddSporeToExcludeCookieShape_10_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToExcludeCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToExcludeCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10"
+  },
+  {
+    "id": "CheckSporeMaxStackToCookie_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Spore\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnSporeMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Spore",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnSporeMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "CheckSporeMaxStackToExcludeCookie_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Spore\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnSporeMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Spore",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnSporeMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "20"
+  },
+  {
+    "id": "CakeTowerSpreadSporeOnMushroomizedFinish",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"AllyCookie\"}],\"stringValue\":\"CakeTowerSelectTarget\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "stringValue": "CakeTowerSelectTarget",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CakeTowerSelectTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Bep1LandRule\",\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckStatResistType\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"CakeTowerAddMushroomizedTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Bep1LandRule",
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckStatResistType"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "CakeTowerAddMushroomizedTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CakeTowerAddMushroomizedTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"CakeTowerOnEndMushroomized\"],\"targetActionTag\":\"Mushroomized\",\"type\":\"ExpireAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "CakeTowerOnEndMushroomized"
+              ],
+              "targetActionTag": "Mushroomized",
+              "type": "ExpireAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CakeTowerOnEndMushroomized",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"maxStack\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"stringValue\":\"CakeTowerSpreadSpore\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "maxStack": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CakeTowerSpreadSpore",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10"
+  },
+  {
+    "id": "CakeTowerSpreadSpore",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeSize\":[4],\"rangeType\":\"Circle\",\"scopeType\":\"Friends\"}],\"stringValue\":\"TryAddSpore_4_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeSize": [
+                4
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Friends"
+            }
+          ],
+          "stringValue": "TryAddSpore_4_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TryAddSpore_4_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveSporeTimer\",\"tag\":\"RemoveSporeTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveSporeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToCookieShape_4_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Mushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeMushroomized\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddSporeToExcludeCookieShape_4_CakeTower\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveSporeTimer",
+                "tag": "RemoveSporeTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveSporeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToCookieShape_4_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Mushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeMushroomized",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddSporeToExcludeCookieShape_4_CakeTower"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddSporeToCookieShape_4_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "4"
+  },
+  {
+    "id": "AddSporeToExcludeCookieShape_4_CakeTower",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"repeatCount\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Spore\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"stringValue\":\"CheckSporeMaxStackToExcludeCookie_CakeTower\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "repeatCount": "$Value2",
+              "resetOnStack": true,
+              "type": "Spore"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "CheckSporeMaxStackToExcludeCookie_CakeTower",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "4"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptElectricity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Electricity\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Electricity",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptFrie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Fire\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Fire",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Water\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Water",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptWind",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Wind\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Wind",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptEarth",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Earth\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Earth",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Darkness\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Darkness",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptIce",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Ice\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Ice",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptIron",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Iron\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Iron",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptLight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Light\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Light",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTowerReduceDamageExceptPoison",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"tag\":\"Effect\",\"targetElement\":\"Poison\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "tag": "Effect",
+              "targetElement": "Poison",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "CakeTower_FixedDamage_Attack_Delayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"CakeTower_FixedDamage\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "CakeTower_FixedDamage"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "60"
+  },
+  {
+    "id": "CakeTower_FixedDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":830013,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[-3.75],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":1.4,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"CakeTower_FixedDamage_Attack\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"stringValue\":\"event:/se/battle/npc/m83001/skill2\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 830013,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                -3.75
+              ],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 1.4,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "CakeTower_FixedDamage_Attack"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/npc/m83001/skill2",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CakeTower_FixedDamage_Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Backmost\",\"conditionValues\":[1],\"rangeSize\":[99],\"rangeType\":\"Circle\",\"scopeType\":\"Ally\"}],\"stringValue\":\"CakeTower_FixedDamage_Attack_FindTarget\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"singleValues\":[10,1,0.2,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Backmost",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                99
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Ally"
+            }
+          ],
+          "stringValue": "CakeTower_FixedDamage_Attack_FindTarget",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "singleValues": [
+            10,
+            1,
+            0.2,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CakeTower_FixedDamage_Attack_FindTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeOffset\":[-3,0,0],\"rangeSize\":[8],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeOffset": [
+                -3,
+                0,
+                0
+              ],
+              "rangeSize": [
+                8
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "CakeTower_EnhanceAttackDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"immediate\":true,\"maxStack\":10,\"tag\":\"CakeTowerEnhanceAttackDamage\",\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "immediate": true,
+              "maxStack": 10,
+              "tag": "CakeTowerEnhanceAttackDamage",
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "CakeTower_DecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"immediate\":true,\"maxStack\":10,\"tag\":\"CakeTowerDecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "immediate": true,
+              "maxStack": 10,
+              "tag": "CakeTowerDecreaseDefencePoint",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "CakeTower_1390057AddBleeding",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":false,\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":1,\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMax\",\"useCritical\":false}],\"duration\":\"$Value1\",\"maxStack\":99,\"tick\":\"$Value2\",\"type\":\"Bleeding\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": false,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "attackPointRateToCookie": 1,
+                  "attackPointRateToNoneCookie": 1,
+                  "damageType": "FixedDamage",
+                  "type": "VictimHealthPointMax",
+                  "useCritical": false
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": 99,
+              "tick": "$Value2",
+              "type": "Bleeding",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "1",
+    "value3": "0.01",
+    "value4": "0.05"
+  },
+  {
+    "id": "CakeTower_1601139Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"CakeTower_1601139DecreaseHealthPointAddDebuffOnUnderAttack\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "CakeTower_1601139DecreaseHealthPointAddDebuffOnUnderAttack"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CakeTower_1601139DecreaseHealthPointAddDebuffOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"isRatio\":true,\"tag\":\"DecreaseHealthPointAddDebuffOnUnderAttack\",\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "tag": "DecreaseHealthPointAddDebuffOnUnderAttack",
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.01"
+  }
+]

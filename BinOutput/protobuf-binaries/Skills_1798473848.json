@@ -1,0 +1,6303 @@
+[
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 8010201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 8010201,
+    "projectile_offset": {
+      "y": 3.0,
+      "z": 2.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 10.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.367,
+    "close_duration": 0.01,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.633
+    ],
+    "sight_radius": 12.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -6.0
+    },
+    "range_size": [
+      12.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0529/sheep_attack"
+    ],
+    "sound_event_timings": [
+      0.5333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 8010202,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 1,
+    "projectile_id": 8010202,
+    "projectile_offset": {
+      "y": 3.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 1,
+    "find_target_radius": 10.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "run_duration": 0.5,
+    "close_duration": 1.2,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill2_end",
+    "time_keys": [
+      0.125
+    ],
+    "sight_radius": 12.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -6.0
+    },
+    "range_size": [
+      12.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      15.0,
+      0.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0529/sheep_attack"
+    ],
+    "sound_event_timings": [
+      0.5333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 801051,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 8010201,
+    "projectile_offset": {
+      "y": 3.0,
+      "z": 2.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 10.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.367,
+    "close_duration": 0.01,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.633
+    ],
+    "sight_radius": 12.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -6.0
+    },
+    "range_size": [
+      12.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0529/sheep_attack"
+    ],
+    "sound_event_timings": [
+      0.5333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 801052,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 1,
+    "projectile_id": 8010202,
+    "projectile_offset": {
+      "y": 3.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 1,
+    "find_target_radius": 10.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "run_duration": 0.5,
+    "close_duration": 1.2,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill2_end",
+    "time_keys": [
+      0.125
+    ],
+    "sight_radius": 12.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -6.0
+    },
+    "range_size": [
+      12.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      15.0,
+      0.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0529/sheep_attack"
+    ],
+    "sound_event_timings": [
+      0.5333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 800011,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.800011"
+      }
+    },
+    "name__en": "Red Dragon\\'s Scales",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.800011"
+      }
+    },
+    "desc__en": "Red Velvet Dragon reflects damage back to the attacker.",
+    "data_index": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 7,
+    "activate_type__enum": "Passive",
+    "cost": 999,
+    "cooltime": 999.0,
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m80001_monster_passive_skill",
+    "animation_name": "skill1",
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 800012,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.800012"
+      }
+    },
+    "name__en": "Shred",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.800012"
+      }
+    },
+    "desc__en": "Attacks and stuns the Cookies with its giant claws.",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "start_duration": 0.5,
+    "close_duration": 0.8,
+    "time_scale": 1.0,
+    "skill_resource_key": "m80001_monster_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.15
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      1.0,
+      1.0
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.5
+    ],
+    "sight_radius": 20.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -9.0
+    },
+    "range_size": [
+      18.0,
+      10.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m80001/attack"
+    ],
+    "sound_event_timings": [
+      0.3666666667
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      10.0,
+      10.0,
+      0.5,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800012,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 800013,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.800013"
+      }
+    },
+    "name__en": "Ravage",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.800013"
+      }
+    },
+    "desc__en": "Attacks and stuns the Cookies with its sharp fangs.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 1,
+    "find_target_radius": 20.0,
+    "start_duration": 1.167,
+    "close_duration": 1.2,
+    "time_scale": 1.0,
+    "skill_resource_key": "m80001_monster_skill2",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.2
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      1.0,
+      1.0
+    ],
+    "animation_name": "skill2",
+    "time_keys": [
+      1.167
+    ],
+    "sight_radius": 20.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -9.0
+    },
+    "range_size": [
+      18.0,
+      10.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m80001/skill1"
+    ],
+    "sound_event_timings": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      10.0,
+      10.0,
+      0.5,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800013,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 800014,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.800014"
+      }
+    },
+    "name__en": "Red Velvet Wraith",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.800014"
+      }
+    },
+    "desc__en": "Red Velvet Dragon summons two Red Velvet Wraiths.",
+    "data_index": 3,
+    "priority": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 20.0,
+    "start_duration": 1.2,
+    "close_duration": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m80001_monster_skill3",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill3",
+    "time_keys": [
+      1.2
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      10.0
+    ],
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m80001/skill2"
+    ],
+    "sound_event_timings": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001401,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001401"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1380001SummonWithOwnStat01"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001402,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001402"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1380001SummonWithOwnStat02"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001403,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001403"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001403.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      4.5,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001404,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001404"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001403.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      -4.5,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001405,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001405"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001404.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.0
+    ],
+    "delays": [
+      0.7
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      4.5,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001406,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001406"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001404.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.0
+    ],
+    "delays": [
+      0.7
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      -4.5,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 800015,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.800015"
+      }
+    },
+    "name__en": "Dragon Breath",
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      800015.0,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.800015"
+      }
+    },
+    "desc__en": "Expels dragon fire at the Cookies in front.",
+    "data_index": 4,
+    "priority": 4,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 4,
+    "find_target_radius": 20.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 5.0,
+    "start_duration": 1.167,
+    "close_duration": 2.5,
+    "time_scale": 1.0,
+    "skill_resource_key": "m80001_monster_skill4",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      3.5
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.0,
+      0.2
+    ],
+    "animation_name": "skill4",
+    "time_keys": [
+      1.167
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "sound_event_paths": [
+      "event:/se/battle/npc/m80001/skill3"
+    ],
+    "sound_event_timings": [
+      0.1
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001501,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001501"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 308,
+    "skill_class_type__enum": "CameraZoom",
+    "skill_class_parameter": [
+      4500.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800015,
+    "animation_name": "skill4",
+    "time_keys": [
+      1.167
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001502,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001502"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 308,
+    "skill_class_type__enum": "CameraZoom",
+    "skill_class_parameter": [
+      4000.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 14,
+    "activate_type__enum": "OnSkillCleanUp",
+    "time_scale": 1.0,
+    "parent_skill_id": 800015,
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 800016,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.800016"
+      }
+    },
+    "name__en": "Red Velvet Meteorites",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      6.0,
+      0.1,
+      0.3,
+      0.5,
+      2.0,
+      -2.0,
+      -2.0,
+      0.0,
+      2.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.800016"
+      }
+    },
+    "desc__en": "Red Velvet Meteorites fall from the sky, stunning all the Cookies.",
+    "data_index": 5,
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 20.0,
+    "start_duration": 1.333,
+    "close_duration": 0.5,
+    "time_scale": 1.0,
+    "skill_resource_key": "m80001_monster_skill5",
+    "magic_stat_type1": 200031,
+    "magic_stat_type1__enum": "Skill_NextSkillId",
+    "value1": [
+      800015.0
+    ],
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m80001/skill4_ready1"
+    ],
+    "sound_event_timings": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001601,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001601"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      800016.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.35
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.3
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      3.0,
+      1.0
+    ],
+    "parent_skill_id": 800016,
+    "next_skill_ids": [
+      80001604
+    ],
+    "next_skill_ids__ref": [
+      {
+        "table": "Skills",
+        "key": "id",
+        "id": 80001604,
+        "rows": 1
+      }
+    ],
+    "animation_name": "skill5",
+    "time_keys": [
+      0.2
+    ],
+    "delays": [
+      0.9
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {
+      "y": -5.0,
+      "z": 20.0
+    },
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      2.0,
+      -2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001602,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001602"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      800016.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.35
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.3
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      3.0,
+      1.0
+    ],
+    "parent_skill_id": 800016,
+    "next_skill_ids": [
+      80001604
+    ],
+    "next_skill_ids__ref": [
+      {
+        "table": "Skills",
+        "key": "id",
+        "id": 80001604,
+        "rows": 1
+      }
+    ],
+    "animation_name": "skill5",
+    "time_keys": [
+      0.2
+    ],
+    "delays": [
+      1.1
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {
+      "y": -5.0,
+      "z": 20.0
+    },
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      -2.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001603,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001603"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      800016.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.35
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.3
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      3.0,
+      1.0
+    ],
+    "parent_skill_id": 800016,
+    "next_skill_ids": [
+      80001604
+    ],
+    "next_skill_ids__ref": [
+      {
+        "table": "Skills",
+        "key": "id",
+        "id": 80001604,
+        "rows": 1
+      }
+    ],
+    "animation_name": "skill5",
+    "time_keys": [
+      0.2
+    ],
+    "delays": [
+      1.3
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {
+      "y": -5.0,
+      "z": 20.0
+    },
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      2.0,
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001604,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001604"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001405.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 60,
+    "search_condition_type__enum": "OnFloorEnd_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001605,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001605"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001406.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.2
+    ],
+    "delays": [
+      0.1
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      2.0,
+      -2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001606,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001606"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001406.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.2
+    ],
+    "delays": [
+      0.3
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      -2.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 80001607,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.80001607"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      80001406.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 800016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.2
+    ],
+    "delays": [
+      0.5
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      2.0,
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 801011,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.801011"
+      }
+    },
+    "name__en": "",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 2.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "start_duration": 0.533,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.0,
+      0.15
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.533
+    ],
+    "sight_radius": 2.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      5.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      2.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m10503/attack"
+    ],
+    "sound_event_timings": [
+      0.3
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830011,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830011"
+      }
+    },
+    "name__en": "Destiny: Reversal",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830011"
+      }
+    },
+    "desc__en": "Gains immunity from all debuffs, including periodic damage effects. Whenever the Avatar of Destiny receives a debuff, it gains a stack of Reversal (periodic damage does not trigger this effect). Each stack of Reversal increases the Avatar\\'s ATK and DMG Resist. Once Reversal stacks 3 times, Destiny: Reversal is triggered, dealing damage to your entire team proportional to their Max HP and stunning them.",
+    "data_index": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 7,
+    "activate_type__enum": "Passive",
+    "cost": 999,
+    "cooltime": 999.0,
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m83001_passive1",
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m83001/passive"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830012,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830012"
+      }
+    },
+    "name__en": "Destiny: Realization",
+    "skill_class_type": 174,
+    "skill_class_type__enum": "Attack_DelayProjectile",
+    "skill_class_parameter": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      830012.0,
+      -1.0,
+      -3.0,
+      2.0,
+      4.0,
+      0.0,
+      0.0,
+      830012.0,
+      -1.0,
+      3.0,
+      2.0,
+      4.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830012"
+      }
+    },
+    "desc__en": "Deals damage to the two nearest members of your team (targets Cookies first) equal to a portion of the Avatar of Destiny\\'s ATK plus True Damage equal to 20% of the target\\'s Max HP. The targets become stunned.",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.0,
+    "close_duration": 1.333,
+    "time_scale": 1.2,
+    "skill_resource_key": "m83001_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.05
+    ],
+    "magic_stat_type2": 200009,
+    "magic_stat_type2__enum": "Skill_Stun",
+    "value2": [
+      3.0,
+      1.0
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      2.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m83001/skill1"
+    ],
+    "sound_event_timings": [
+      0.9
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001201,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001201"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      50.0,
+      5.0,
+      0.1,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.0,
+    "close_duration": 1.333,
+    "time_scale": 1.2,
+    "parent_skill_id": 830012,
+    "animation_name": "skill1",
+    "time_keys": [
+      2.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001202,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001202"
+      }
+    },
+    "name__en": "Destiny: Realization",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.0,
+    "close_duration": 1.333,
+    "time_scale": 1.2,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200035,
+    "magic_stat_type2__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value2": [
+      0.2
+    ],
+    "magic_stat_type3": 200043,
+    "magic_stat_type3__enum": "Skill_FixedDamage",
+    "parent_skill_id": 830012,
+    "animation_name": "skill1",
+    "time_keys": [
+      2.0
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830013,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830013"
+      }
+    },
+    "name__en": "Destiny: Doom",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830013"
+      }
+    },
+    "desc__en": "Targets the nearest member of your team (targets Cookies first) and, after some time, deals True Damage equal to 100% of the target\\'s Max HP.",
+    "data_index": 2,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.0,
+    "close_duration": 2.1,
+    "time_scale": 1.2,
+    "skill_resource_key": "m83001_skill2",
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m83001/skill2"
+    ],
+    "sound_event_timings": [
+      1.4
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      830013.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830013,
+    "animation_name": "skill2",
+    "time_keys": [
+      1.0
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001302,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 83001301,
+    "delays": [
+      1.6
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill",
+    "search_condition_values": [
+      1.0
+    ],
+    "actions": [
+      "GuildBoss1383001FixedDamage"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001303,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001303"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      5.0,
+      10.0,
+      1.2,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.0,
+    "close_duration": 1.3,
+    "time_scale": 1.2,
+    "parent_skill_id": 830013,
+    "animation_name": "skill2",
+    "time_keys": [
+      1.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001304,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001304"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.0,
+    "close_duration": 1.3,
+    "time_scale": 1.2,
+    "parent_skill_id": 830013,
+    "animation_name": "skill2",
+    "time_keys": [
+      2.8
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001305,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001305"
+      }
+    },
+    "skill_class_type": 308,
+    "skill_class_type__enum": "CameraZoom",
+    "skill_class_parameter": [
+      3700.0,
+      1.35,
+      0.22,
+      0.05
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "run_duration": 8.888,
+    "close_duration": 1.167,
+    "time_scale": 1.0,
+    "parent_skill_id": 830013,
+    "animation_name": "skill2",
+    "time_keys": [
+      0.9
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830014,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830014"
+      }
+    },
+    "name__en": "Destiny: Oblivion",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830014"
+      }
+    },
+    "desc__en": "The Avatar of Destiny\\'s incandescent wings spread wide, dealing damage to your entire team equal to the Avatar\\'s ATK plus True Damage equal to 35% of each Cookie\\'s Max HP, and silencing them.",
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 1,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 999.0,
+    "start_duration": 1.666,
+    "close_duration": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m83001_skill3",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m83001/skill3"
+    ],
+    "sound_event_timings": [
+      1.566
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001401,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 999.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.035
+    ],
+    "parent_skill_id": 830014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.666
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001402,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 257,
+    "skill_class_type__enum": "Debuff_Silence",
+    "skill_class_parameter": [
+      2.5,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 999.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.15
+    ],
+    "parent_skill_id": 830014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.666
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001403,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      830014.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830014,
+    "animation_name": "skill3",
+    "time_keys": [
+      0.866
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001404,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001404"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      5.0,
+      5.0,
+      0.5,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.666,
+    "close_duration": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830014,
+    "animation_name": "skill3",
+    "time_keys": [
+      0.1
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001405,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001405"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      15.0,
+      5.0,
+      0.0,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.666,
+    "close_duration": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.7
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001406,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001406"
+      }
+    },
+    "name__en": "Destiny: Oblivion",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 999.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200035,
+    "magic_stat_type2__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value2": [
+      0.35
+    ],
+    "magic_stat_type3": 200043,
+    "magic_stat_type3__enum": "Skill_FixedDamage",
+    "parent_skill_id": 830014,
+    "animation_name": "skill3",
+    "time_keys": [
+      1.7
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830015,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830015"
+      }
+    },
+    "name__en": "Destiny: Punishment",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830015"
+      }
+    },
+    "desc__en": "A column of light descends from the sky, moving slowly towards its destination. Targets affected by the light suffer from reduced MOV SPD and Burns.",
+    "data_index": 4,
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.1,
+    "run_duration": 8.888,
+    "close_duration": 1.167,
+    "time_scale": 1.0,
+    "skill_resource_key": "m83001_skill4",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      4.0
+    ],
+    "sight_radius": 20.0,
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m83001/skill4"
+    ],
+    "sound_event_timings": [
+      0.1
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001501,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      8300151.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 4,
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      10.0
+    ],
+    "parent_skill_id": 830015,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      0.5
+    ],
+    "damage_weight": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001506,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 260,
+    "skill_class_type__enum": "Debuff_DecreaseMoveSpeed",
+    "skill_class_parameter": [
+      3.0,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 4,
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 83001501,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 57,
+    "search_condition_type__enum": "OnFloorEnter_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001511,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 255,
+    "skill_class_type__enum": "Debuff_Burn",
+    "skill_class_parameter": [
+      4.0,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 4,
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 83001501,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 57,
+    "search_condition_type__enum": "OnFloorEnter_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001516,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      8300154.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830015,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      1.5
+    ],
+    "range_offset": {},
+    "offset": {
+      "y": 12.75
+    },
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001517,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      8300155.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830015,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      10.5
+    ],
+    "range_offset": {},
+    "offset": {
+      "y": 12.75
+    },
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001518,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001518"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      10.0,
+      15.0,
+      0.1,
+      9.9
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "run_duration": 8.888,
+    "close_duration": 1.167,
+    "time_scale": 1.0,
+    "parent_skill_id": 830015,
+    "animation_name": "skill4_loop",
+    "time_keys": [
+      0.4
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001519,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001519"
+      }
+    },
+    "skill_class_type": 308,
+    "skill_class_type__enum": "CameraZoom",
+    "skill_class_parameter": [
+      5000.0,
+      1.5,
+      7.5,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "run_duration": 8.888,
+    "close_duration": 1.167,
+    "time_scale": 1.0,
+    "parent_skill_id": 830015,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001520,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      8300152.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830015,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      10.5
+    ],
+    "range_offset": {},
+    "offset": {
+      "y": 12.5
+    },
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830016,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830016"
+      }
+    },
+    "name__en": "Destiny: Hindrance",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830016"
+      }
+    },
+    "desc__en": "Drops 5 Stones of Destiny, dealing damage. Each Stone deals area damage and knocks back the targets. The Stones are Indestructible, receiving one 1 point of DMG with each hit and being immune to indirect damage.",
+    "battle_description_id": 830016,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 830016,
+      "rows": 1
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 4,
+    "find_target_radius": 20.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.4,
+    "close_duration": 2.3,
+    "time_scale": 1.0,
+    "skill_resource_key": "m83001_skill5",
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      2.0
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m83001/skill5"
+    ],
+    "sound_event_timings": [
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001601,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      1.833
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      1.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1383001SummonWithOwnStat01"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001602,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      2.133
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      1.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1383001SummonWithOwnStat02"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001603,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      2.433
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      1.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1383001SummonWithOwnStat03"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001604,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      2.733
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      1.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1383001SummonWithOwnStat04"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001605,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      3.033
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      1.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "GuildBoss1383001SummonWithOwnStat05"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001606,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      2.0,
+      0.3
+    ],
+    "magic_stat_type3": 200035,
+    "magic_stat_type3__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value3": [
+      0.05
+    ],
+    "magic_stat_type4": 200043,
+    "magic_stat_type4__enum": "Skill_FixedDamage",
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      1.2,
+      1.0
+    ],
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      1.933
+    ],
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -5.0
+    },
+    "range_size": [
+      4.0,
+      8.0,
+      0.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001607,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      2.0,
+      0.3
+    ],
+    "magic_stat_type3": 200035,
+    "magic_stat_type3__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value3": [
+      0.05
+    ],
+    "magic_stat_type4": 200043,
+    "magic_stat_type4__enum": "Skill_FixedDamage",
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      0.9,
+      1.0
+    ],
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      2.233
+    ],
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -7.0
+    },
+    "range_size": [
+      4.0,
+      8.0,
+      0.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001608,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      2.0,
+      0.3
+    ],
+    "magic_stat_type3": 200035,
+    "magic_stat_type3__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value3": [
+      0.05
+    ],
+    "magic_stat_type4": 200043,
+    "magic_stat_type4__enum": "Skill_FixedDamage",
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      0.6,
+      1.0
+    ],
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      2.533
+    ],
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -9.0
+    },
+    "range_size": [
+      4.0,
+      8.0,
+      0.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001609,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      2.0,
+      0.3
+    ],
+    "magic_stat_type3": 200035,
+    "magic_stat_type3__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value3": [
+      0.05
+    ],
+    "magic_stat_type4": 200043,
+    "magic_stat_type4__enum": "Skill_FixedDamage",
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      0.3,
+      1.0
+    ],
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      2.833
+    ],
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -11.0
+    },
+    "range_size": [
+      4.0,
+      8.0,
+      0.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001610,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      2.0,
+      0.3
+    ],
+    "magic_stat_type3": 200035,
+    "magic_stat_type3__enum": "Skill_AddDamage_MaxHealthPointRate",
+    "value3": [
+      0.05
+    ],
+    "magic_stat_type4": 200043,
+    "magic_stat_type4__enum": "Skill_FixedDamage",
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "delays": [
+      3.133
+    ],
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -13.0
+    },
+    "range_size": [
+      4.0,
+      8.0,
+      0.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001611,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001611"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.4,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      2.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001612,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001612"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.4,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      2.5
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001613,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001613"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.4,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      2.8
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001614,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001614"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.4,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      3.1
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001615,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001615"
+      }
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.4,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      3.4
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83001616,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83001616"
+      }
+    },
+    "skill_class_type": 308,
+    "skill_class_type__enum": "CameraZoom",
+    "skill_class_parameter": [
+      5300.0,
+      0.5,
+      3.0,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "run_duration": 8.888,
+    "close_duration": 1.167,
+    "time_scale": 1.0,
+    "parent_skill_id": 830016,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830017,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830017"
+      }
+    },
+    "name__en": "Destiny: Weakness",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830017"
+      }
+    },
+    "desc__en": "The Avatar of Destiny\\'s aura spreads, inflicting more damage.",
+    "data_index": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 7,
+    "activate_type__enum": "Passive",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m83001_skill6",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830021,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830021"
+      }
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.5,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "skill_resource_key": "m820001_skill4",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill4",
+    "time_keys": [
+      0.6
+    ],
+    "sight_radius": 12.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      3.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830109,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830109"
+      }
+    },
+    "name__en": "Chill of the Abyss",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830109"
+      }
+    },
+    "desc__en": "Gains immunity from all debuffs except for Burn, Explosive Burn, Vampiric Bite, and becomes highly resistant to damage.",
+    "data_index": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 7,
+    "activate_type__enum": "Passive",
+    "cost": 999,
+    "cooltime": 999.0,
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m11392_passive1",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830110,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830110"
+      }
+    },
+    "name__en": "Abyssal Hive",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830110"
+      }
+    },
+    "desc__en": "Creates blobs of Licorice Ooze. The boss will also receive the same amount of damage the summoned Licorice Ooze blobs receive. The blobs receive more damage when incapacitated, but are immune to periodic damage, Injury, and other damage-amplifying effects.",
+    "data_index": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 7,
+    "activate_type__enum": "Passive",
+    "cost": 999,
+    "cooltime": 999.0,
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m11392_passive2",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830111,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830111"
+      }
+    },
+    "name__en": "Claws of Licorice",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830111"
+      }
+    },
+    "desc__en": "Swings its claws to attack enemies, dealing damage and inflicting Corruption.",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 5.0,
+    "start_duration": 0.6,
+    "close_duration": 1.733,
+    "time_scale": 0.8,
+    "skill_resource_key": "m11392_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.6
+    ],
+    "sight_radius": 50.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      50.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      5.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/skill1"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011101,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 271,
+    "skill_class_type__enum": "Debuff_DamageOverTime",
+    "skill_class_parameter": [
+      0.0,
+      0.5,
+      0.006,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830111,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 52,
+    "search_condition_type__enum": "OnAttack_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011102,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.1,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830111,
+    "animation_name": "skill1",
+    "time_keys": [
+      0.6
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830112,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830112"
+      }
+    },
+    "name__en": "Abyssal Missile",
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "skill_class_parameter": [
+      0.0,
+      0.0,
+      4.0,
+      4.0,
+      4.0,
+      5.0,
+      4.0,
+      8.0,
+      4.0,
+      4.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830112"
+      }
+    },
+    "desc__en": "Spits venom to attack enemies and deal damage. The blobs of venom will result in a field of venom that deals periodic damage. The ATK SPD and MOV SPD of targets will be reduced as well.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_id": 113132,
+    "projectile_offset": {
+      "y": 6.0,
+      "z": 4.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 1,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 2.167,
+    "close_duration": 1.133,
+    "time_scale": 1.2,
+    "skill_resource_key": "m11392_skill2",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.75
+    ],
+    "animation_name": "skill2",
+    "time_keys": [
+      2.167
+    ],
+    "sight_radius": 50.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      50.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/skill2_ready",
+      "event:/se/battle/npc/m11392/skill2_damage"
+    ],
+    "sound_event_timings": [
+      0.0,
+      2.1
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      11313201.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 9,
+    "activate_type__enum": "OnArrived",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.4
+    ],
+    "magic_stat_type3": 200008,
+    "magic_stat_type3__enum": "Skill_AirborneWeakDistanceHeightDuration",
+    "value3": [
+      0.0,
+      0.5,
+      0.05
+    ],
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830112,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 72,
+    "search_condition_type__enum": "Position_OnArrive_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011202,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      10.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830112,
+    "animation_name": "skill2",
+    "time_keys": [
+      2.167
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011203,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      50.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830112,
+    "animation_name": "skill2",
+    "time_keys": [
+      3.067
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011204,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 247,
+    "skill_class_type__enum": "Debuff_DecreaseAttackSpeed",
+    "skill_class_parameter": [
+      10.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 9,
+    "activate_type__enum": "OnArrived",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830112,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011205,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 260,
+    "skill_class_type__enum": "Debuff_DecreaseMoveSpeed",
+    "skill_class_parameter": [
+      10.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 9,
+    "activate_type__enum": "OnArrived",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830112,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830113,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830113"
+      }
+    },
+    "name__en": "Sticky Venom",
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "skill_class_parameter": [
+      0.0,
+      0.0,
+      4.0,
+      4.0,
+      4.0,
+      5.0,
+      4.0,
+      8.0,
+      4.0,
+      4.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830113"
+      }
+    },
+    "desc__en": "Spits venom, dealing damage and stunning targets.",
+    "data_index": 3,
+    "priority": 3,
+    "projectile_id": 113133,
+    "projectile_offset": {
+      "y": 6.0,
+      "z": 4.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 2.333,
+    "close_duration": 1.0,
+    "time_scale": 1.2,
+    "skill_resource_key": "m11392_skill3",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.75
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      3.0,
+      1.0
+    ],
+    "animation_name": "skill3",
+    "time_keys": [
+      2.333
+    ],
+    "sight_radius": 50.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      50.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      2.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/skill3_ready",
+      "event:/se/battle/npc/m11392/skill3_damage"
+    ],
+    "sound_event_timings": [
+      0.0,
+      2.3
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      10.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830113,
+    "animation_name": "skill3",
+    "time_keys": [
+      2.333
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011302,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      50.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830113,
+    "animation_name": "skill3",
+    "time_keys": [
+      3.233
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830114,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830114"
+      }
+    },
+    "name__en": "Devour",
+    "skill_class_type": 186,
+    "skill_class_type__enum": "Swallow",
+    "skill_class_parameter": [
+      830115.0,
+      0.0,
+      18.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830114"
+      }
+    },
+    "desc__en": "Devours the target with the highest Max HP (targets Cookies first). The devoured target cannot participate in the battle and, after a given period of time, is spit out, suffering true damage equal to 5% of their Max HP.",
+    "data_index": 4,
+    "priority": 4,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 5,
+    "find_target_radius": 20.0,
+    "target_priority_type": 6,
+    "target_priority_type__enum": "OnlyCookieShape",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 5.0,
+    "start_duration": 0.666,
+    "run_duration": 2.2,
+    "close_duration": 0.5,
+    "time_scale": 1.0,
+    "skill_resource_key": "m11392_skill4",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      2.0
+    ],
+    "animation_name": "skill4",
+    "time_keys": [
+      0.666
+    ],
+    "sight_radius": 50.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      50.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 34,
+    "search_condition_type__enum": "Character_HealthPointMaxWithAbility_Highest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/skill4_ready"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011401,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      10.0,
+      5.0,
+      0.1,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830114,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.666
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011402,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      50.0,
+      3.0,
+      0.3,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830114,
+    "animation_name": "skill4",
+    "time_keys": [
+      1.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830115,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830115"
+      }
+    },
+    "skill_class_type": 187,
+    "skill_class_type__enum": "Spit",
+    "skill_class_parameter": [
+      830114.0,
+      0.0,
+      4.0,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 5,
+    "priority": 7,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 999,
+    "find_target_radius": 20.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.4,
+    "close_duration": 0.833,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200031,
+    "magic_stat_type1__enum": "Skill_NextSkillId",
+    "value1": [
+      113131.0
+    ],
+    "animation_name": "skill5",
+    "time_keys": [
+      0.4
+    ],
+    "sight_radius": 50.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      50.0
+    ],
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/skill4_end"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011500,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.83011500"
+      }
+    },
+    "name__en": "Abyssal Hive",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200009,
+    "magic_stat_type2__enum": "Skill_Stun",
+    "value2": [
+      3.0,
+      1.0
+    ],
+    "magic_stat_type4": 200008,
+    "magic_stat_type4__enum": "Skill_AirborneWeakDistanceHeightDuration",
+    "value4": [
+      1.5,
+      2.0,
+      1.0
+    ],
+    "parent_skill_id": 830115,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011501,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      70.0,
+      5.0,
+      0.2,
+      0.7
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.5,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830115,
+    "animation_name": "skill5",
+    "time_keys": [
+      0.4
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011502,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830115,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill",
+    "actions": [
+      "GuildBoss1383011FixedDamage"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830117,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.830117"
+      }
+    },
+    "name__en": "Poisonous Breath",
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.830117"
+      }
+    },
+    "desc__en": "Emits poisonous breath, dealing damage to all enemies. Hit targets suffer from Corruption and reduced Healing.",
+    "data_index": 6,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 20.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.8,
+    "close_duration": 2.2,
+    "time_scale": 1.0,
+    "skill_resource_key": "m11392_skill6",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.2
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      5.0
+    ],
+    "animation_name": "skill6",
+    "time_keys": [
+      0.8,
+      0.9,
+      1.0,
+      1.2,
+      1.4
+    ],
+    "sight_radius": 50.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -12.0
+    },
+    "range_size": [
+      24.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/skill5"
+    ],
+    "sound_event_timings": [
+      0.8
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011701,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      20.0,
+      20.0,
+      0.1,
+      2.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 2.0,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830117,
+    "animation_name": "skill6",
+    "time_keys": [
+      0.8
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011702,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      3.0,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830117,
+    "animation_name": "skill6",
+    "time_keys": [
+      0.8
+    ],
+    "sight_radius": 50.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -12.0
+    },
+    "range_size": [
+      24.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011703,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      3.0,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830117,
+    "animation_name": "skill6",
+    "time_keys": [
+      0.8
+    ],
+    "sight_radius": 30.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -12.0
+    },
+    "range_size": [
+      24.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011704,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830117,
+    "animation_name": "skill6",
+    "time_keys": [
+      0.8
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "actions": [
+      "GuildBoss1383011DamageOverTime"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011705,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      10.0,
+      0.15
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 6,
+    "priority": 6,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.833,
+    "close_duration": 1.5,
+    "time_scale": 0.7,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830117,
+    "animation_name": "skill6",
+    "time_keys": [
+      0.8
+    ],
+    "sight_radius": 30.0,
+    "range_type": 2,
+    "range_type__enum": "Rect",
+    "range_offset": {
+      "x": -12.0
+    },
+    "range_size": [
+      24.0,
+      8.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830118,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_id": 830118,
+    "projectile_offset": {
+      "x": 2.0,
+      "z": 5.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 17,
+    "activate_type__enum": "BattleAction",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "sight_radius": 12.0,
+    "range_offset": {},
+    "offset": {
+      "x": 2.0,
+      "y": 5.0
+    },
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/passive2"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011801,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 9,
+    "activate_type__enum": "OnArrived",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830118,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 72,
+    "search_condition_type__enum": "Position_OnArrive_Parent_Skill",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/passive2"
+    ],
+    "sound_event_timings": [
+      0.0
+    ],
+    "actions": [
+      "GuildBoss1383011SummonWithOwnStat01"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011802,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      830118.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830118,
+    "range_offset": {},
+    "offset": {
+      "x": 2.0,
+      "z": 5.0
+    },
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830119,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_id": 830118,
+    "projectile_offset": {
+      "x": -2.0,
+      "z": 5.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 17,
+    "activate_type__enum": "BattleAction",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "sight_radius": 12.0,
+    "range_offset": {},
+    "offset": {
+      "x": -2.0,
+      "y": 5.0
+    },
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "search_condition_type": 65,
+    "search_condition_type__enum": "Position_Offset",
+    "search_condition_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/passive2"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011901,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 9,
+    "activate_type__enum": "OnArrived",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830119,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 72,
+    "search_condition_type__enum": "Position_OnArrive_Parent_Skill",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11392/passive2"
+    ],
+    "sound_event_timings": [
+      0.0
+    ],
+    "actions": [
+      "GuildBoss1383011SummonWithOwnStat02"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 83011902,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      830118.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "cookie_id": 1383011,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1383011,
+      "rows": 1,
+      "name_en": "Living Abyss",
+      "resource_key": "m11392"
+    },
+    "parent_skill_id": 830119,
+    "range_offset": {},
+    "offset": {
+      "x": -2.0,
+      "z": 5.0
+    },
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 830121,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 113101,
+    "projectile_offset": {
+      "y": 1.0,
+      "z": 1.0
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.5,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.6
+    ],
+    "sight_radius": 1.5,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      1.5
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m11310/skill1"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 1385001,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.1385001"
+      }
+    },
+    "name__en": "Cogfall",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.1385001"
+      }
+    },
+    "desc__en": "Drops a cogwheel from above and deals damage to the nearest 2 targets (targets Cookies first).",
+    "data_index": 1,
+    "priority": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 22,
+    "activate_type__enum": "Sequential",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "start_duration": 2.667,
+    "time_scale": 1.0,
+    "skill_resource_key": "m85001_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "sound_event_paths": [
+      "event:/se/battle/npc/m85001/skill1"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500101,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      138500101.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "parent_skill_id": 1385001,
+    "animation_name": "skill1",
+    "time_keys": [
+      1.8
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500102,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      138500102.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.7
+    ],
+    "parent_skill_id": 1385001,
+    "animation_name": "skill1",
+    "time_keys": [
+      2.3
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      2.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/npc/m85001/skill1_hit"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 1385002,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.1385002"
+      }
+    },
+    "name__en": "Magnetic Burst",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.1385002"
+      }
+    },
+    "desc__en": "Attacks by pulling in nearby metal objects with powerful magnetism, then attacks. Targets hit by the objects take damage.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 22,
+    "activate_type__enum": "Sequential",
+    "cost": 2,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 99.0,
+    "start_duration": 2.667,
+    "time_scale": 1.0,
+    "skill_resource_key": "m85001_skill2",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "sound_event_paths": [
+      "event:/se/battle/npc/m85001/skill2"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.25
+    ],
+    "parent_skill_id": 1385002,
+    "animation_name": "skill2",
+    "time_keys": [
+      0.4,
+      0.8,
+      1.2,
+      1.6
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500202,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.7
+    ],
+    "parent_skill_id": 1385002,
+    "animation_name": "skill2",
+    "time_keys": [
+      2.65
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 1385003,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.1385003"
+      }
+    },
+    "name__en": "Earth Strike",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.1385003"
+      }
+    },
+    "desc__en": "The Machine-God gathers power, striking down the ground, dealing True Damage equal to 50% of the target\\'s Max HP and knocking them into the air. Targets hit are inflicted with Stun.",
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 22,
+    "activate_type__enum": "Sequential",
+    "cost": 4,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 99.0,
+    "start_duration": 2.667,
+    "run_duration": 0.5,
+    "close_duration": 2.667,
+    "time_scale": 1.0,
+    "skill_resource_key": "m85001_skill3",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "sound_event_paths": [
+      "event:/se/battle/npc/m85001/skill3"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200009,
+    "magic_stat_type2__enum": "Skill_Stun",
+    "value2": [
+      3.0,
+      1.0
+    ],
+    "magic_stat_type3": 200008,
+    "magic_stat_type3__enum": "Skill_AirborneWeakDistanceHeightDuration",
+    "value3": [
+      0.0,
+      3.0,
+      1.5
+    ],
+    "magic_stat_type4": 200036,
+    "magic_stat_type4__enum": "Skill_AddDamage_MaxHealthPointRate_WithoutDamageCap",
+    "value4": [
+      0.5
+    ],
+    "magic_stat_type5": 200043,
+    "magic_stat_type5__enum": "Skill_FixedDamage",
+    "magic_stat_type6": 200055,
+    "magic_stat_type6__enum": "Skill_DisableRandomDamage",
+    "magic_stat_type7": 200044,
+    "magic_stat_type7__enum": "Skill_NoneCritical",
+    "parent_skill_id": 1385003,
+    "animation_name": "skill3",
+    "time_keys": [
+      2.3
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500302,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      30.0,
+      1.0,
+      1.2,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "start_duration": 2.667,
+    "run_duration": 0.5,
+    "close_duration": 2.667,
+    "time_scale": 1.0,
+    "parent_skill_id": 1385003,
+    "animation_name": "skill3",
+    "time_keys": [
+      0.3
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500303,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      50.0,
+      5.0,
+      0.2,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 3,
+    "priority": 3,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "start_duration": 2.667,
+    "run_duration": 0.5,
+    "close_duration": 2.667,
+    "time_scale": 1.0,
+    "parent_skill_id": 1385003,
+    "animation_name": "skill3",
+    "time_keys": [
+      2.1
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 1385004,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.1385004"
+      }
+    },
+    "name__en": "Wrath of the Machine-God",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.1385004"
+      }
+    },
+    "desc__en": "Gathers negative ions in the air to release a powerful electric shockwave. Targets hit are inflicted with Zap and Stun.",
+    "data_index": 4,
+    "priority": 4,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 22,
+    "activate_type__enum": "Sequential",
+    "cost": 6,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 99.0,
+    "start_duration": 2.667,
+    "time_scale": 1.0,
+    "skill_resource_key": "m85001_skill4",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "sound_event_paths": [
+      "event:/se/battle/npc/m85001/skill4"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500401,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.4
+    ],
+    "parent_skill_id": 1385004,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.3,
+      0.6,
+      0.9,
+      1.2
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500402,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200009,
+    "magic_stat_type2__enum": "Skill_Stun",
+    "value2": [
+      4.0,
+      1.0
+    ],
+    "parent_skill_id": 1385004,
+    "animation_name": "skill4",
+    "time_keys": [
+      2.0
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "actions": [
+      "1385001Overcurrent"
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500403,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 307,
+    "skill_class_type__enum": "ShakeEffect",
+    "skill_class_parameter": [
+      50.0,
+      3.0,
+      1.3,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 4,
+    "priority": 4,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "start_duration": 2.667,
+    "time_scale": 1.0,
+    "parent_skill_id": 1385004,
+    "animation_name": "skill4",
+    "time_keys": [
+      0.3
+    ],
+    "range_offset": {},
+    "offset": {},
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 1385005,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.1385005"
+      }
+    },
+    "name__en": "Double Gear Slash",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.1385005"
+      }
+    },
+    "desc__en": "Attacks by rolling 2 large cogwheels. Targets hit are inflicted with Knockback and take damage.",
+    "data_index": 5,
+    "priority": 5,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 22,
+    "activate_type__enum": "Sequential",
+    "cost": 8,
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 99.0,
+    "start_duration": 2.667,
+    "time_scale": 1.0,
+    "skill_resource_key": "m85001_skill5",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      20.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "sound_event_paths": [
+      "event:/se/battle/npc/m85001/skill5"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500501,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.7
+    ],
+    "parent_skill_id": 1385005,
+    "animation_name": "skill5",
+    "time_keys": [
+      1.2
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      25.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 138500502,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "find_target_radius": 20.0,
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200067,
+    "magic_stat_type2__enum": "Skill_KnockbackByRangeFromAttackPosition",
+    "value2": [
+      5.0,
+      1.5,
+      0.0,
+      25.0,
+      0.002
+    ],
+    "parent_skill_id": 1385005,
+    "animation_name": "skill5",
+    "time_keys": [
+      1.2
+    ],
+    "sight_radius": 20.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      25.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1798473848,
+    "id": 1385006,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.1385006"
+      }
+    },
+    "name__en": "Unstable Engineering",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "skill_class_parameter": [
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.1385006"
+      }
+    },
+    "desc__en": "The core power components revolve around the Machine-God of the Eternal Void, synced directly to its main body so that any damage taken is transferred to it. The main body is prioritized for attacking.\n\nBoth the Machine-God and its core components are made Immune to all debuffs by a high-voltage defense circuit. However, the circuit is vulnerable to water and will combust upon contact with it.",
+    "data_index": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 7,
+    "activate_type__enum": "Passive",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m85001_passive1",
+    "range_offset": {},
+    "offset": {}
+  }
+]

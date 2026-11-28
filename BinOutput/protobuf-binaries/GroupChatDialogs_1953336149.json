@@ -1,0 +1,62 @@
+[
+  {
+    "group_chat_id": 1953336149,
+    "step": 1,
+    "cookie_id": 1750965384,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1750965384,
+      "rows": 1,
+      "name_en": "Pure Vanilla Cookie",
+      "resource_key": "cookie0506"
+    },
+    "description": {
+      "tstring": {
+        "key": "GroupChatDialog.1953336149.1750965384.1"
+      }
+    },
+    "description__en": "Who knows? We might\nbecome good friends\nwith the local Cookies.",
+    "transform_description": {
+      "no_tstring": {}
+    },
+    "maintain_time": {
+      "no_float": {}
+    },
+    "map_resource_key": "cookie_speech_balloon",
+    "front_cookie_animation": [
+      "talk"
+    ],
+    "back_cookie_animation": [
+      "talk_back"
+    ]
+  },
+  {
+    "group_chat_id": 1953336149,
+    "step": 1,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "description": {
+      "no_tstring": {}
+    },
+    "transform_description": {
+      "no_tstring": {}
+    },
+    "maintain_time": {
+      "no_float": {}
+    },
+    "front_cookie_animation": [
+      "idle"
+    ],
+    "back_cookie_animation": [
+      "idle_back"
+    ]
+  }
+]

@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1347016765,
+    "order": 1,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1347016765"
+      }
+    },
+    "random_touch_dialog__en": "I\\'ll have you know,\nI\\'m from a fine\nlineage of Haetae!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1347016765"
+      }
+    },
+    "get_cookie_dialog_opening__en": "La la la!\nTake a guess at who\nowns this empty temple!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0611/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1347016765"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "It is I, Cloud Haetae\nCookie, guardian\nof the Ivory Pagoda!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0611/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1347016765"
+      }
+    },
+    "random_loading_dialog__en": "La la la!\nTake a guess at who\nowns this empty temple!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1347016765"
+      }
+    },
+    "random_battle_dialog__en": "RAWR! I\\'ll scratch you!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0611/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1347016765"
+      }
+    },
+    "upgrade_dialog__en": "No one will be able\nto overlook my\nstrength any longer!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1347016765"
+      }
+    },
+    "random_levelup_dialog__en": "Wow! I feel\nstronger somehow!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1347016765"
+      }
+    },
+    "random_victory_dialog__en": "Now you see just how\nstrong Haetaes are!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0611/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1347016765"
+      }
+    },
+    "random_lose_dialog__en": "Your strength\nexceeds mine,\nmy liege...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0611/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0611/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0611/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0611/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0611/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1347016765"
+      }
+    },
+    "castle_king_assign_dialog__en": "I\\'m a King?! Hehe... Now you have to call me liege!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1347016765"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "Your Haetae Retainer has arrived! Grrr! Begone, bad luck! Out past the castle gates!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1347016765"
+      }
+    },
+    "castle_touch_dialog__en": "I call dibs on the spot next to the throne! ... Can I nap here?"
+  },
+  {
+    "dialog_id": 1916494055,
+    "order": 2,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1916494055"
+      }
+    },
+    "random_touch_dialog__en": "The Ivory Pagoda \nis my old \nstomping grounds!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1916494055"
+      }
+    },
+    "random_loading_dialog__en": "Haetae claws\nare sharp,\nyou know!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1916494055"
+      }
+    },
+    "random_battle_dialog__en": "I\\'m all warmed up, watch out!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0611/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1916494055"
+      }
+    },
+    "upgrade_dialog__en": "My true strength\nonly comes out\nwhen I transform!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1916494055"
+      }
+    },
+    "random_levelup_dialog__en": "RAWRRR!\nI look scary, right?!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1916494055"
+      }
+    },
+    "random_victory_dialog__en": "Hehe! Kneel before me!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0611/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1916494055"
+      }
+    },
+    "random_lose_dialog__en": "He he... My liege...!\nYou\\'re stronger\nthan I thought!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0611/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1916494055"
+      }
+    },
+    "castle_touch_dialog__en": "Grrrr! You\\'re here for a royal audience, right? Anything suspicious, and I\\'ll bark!"
+  },
+  {
+    "dialog_id": 2141362513,
+    "order": 3,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2141362513"
+      }
+    },
+    "random_touch_dialog__en": "Mystic Flour Cookie\\'s\nhead scratches\nare the best!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2141362513"
+      }
+    },
+    "random_loading_dialog__en": "*CHOMP*\nThis Haetae bites!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2141362513"
+      }
+    },
+    "random_battle_dialog__en": "Hehe, get a taste of these sharp claws!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0611/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2141362513"
+      }
+    },
+    "upgrade_dialog__en": "You must always\nkeep the Ivory Pagoda\nsparkling clean!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2141362513"
+      }
+    },
+    "random_levelup_dialog__en": "Haetaes are very\nsacred beings,\nyou know!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2141362513"
+      }
+    },
+    "random_victory_dialog__en": "RAWR!\nWhat do you think?\nScary, right?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0611/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2141362513"
+      }
+    },
+    "random_lose_dialog__en": "My liege, please\nshow mercy!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0611/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2141362513"
+      }
+    },
+    "castle_touch_dialog__en": "I\\'ll race to the end of the corridor and back! ... I can\\'t? Hmph."
+  },
+  {
+    "dialog_id": 1833028583,
+    "order": 4,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1833028583"
+      }
+    },
+    "random_touch_dialog__en": "I love a good pet\nwhen I\\'m \nfeeling down!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1833028583"
+      }
+    },
+    "random_loading_dialog__en": "I can fight off\nflames easily!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1833028583"
+      }
+    },
+    "random_battle_dialog__en": "Grrrrr... RAWR!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0611/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1833028583"
+      }
+    },
+    "upgrade_dialog__en": "Uhm... You\\'ll need\nmy permission to\nvisit the Ivory Pagoda\nfrom now on!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1833028583"
+      }
+    },
+    "random_levelup_dialog__en": "I want to show my new,\nstronger self to\nMystic Flour Cookie!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1602501334,
+    "order": 5,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1602501334"
+      }
+    },
+    "random_touch_dialog__en": "Grr, bark bark!\nWho goes there?!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1602501334"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m a HAETAE! \nNot just some\npuppy or tiger!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1602501334"
+      }
+    },
+    "random_battle_dialog__en": "What should I attack first?!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0611/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1602501334"
+      }
+    },
+    "upgrade_dialog__en": "Would you like to\nhear of Mystic Flour\nCookie\\'s devotion?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1602501334"
+      }
+    },
+    "random_levelup_dialog__en": "Let\\'s keep the temple\nspick and span!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1561576786,
+    "order": 6,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1561576786"
+      }
+    },
+    "random_touch_dialog__en": "You must earn \nyour title!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1561576786"
+      }
+    },
+    "random_loading_dialog__en": "Mystic Flour Cookie\nwill protect us all!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1561576786"
+      }
+    },
+    "upgrade_dialog__en": "My claws are\neven sharper now!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1561576786"
+      }
+    },
+    "random_levelup_dialog__en": "I wouldn\\'t mind my mane\nbeing a bit more fluffy!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1980086579,
+    "order": 7,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1980086579"
+      }
+    },
+    "random_touch_dialog__en": "I am the guardian\nof Mystic Flour\nCookie\\'s territory!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1980086579"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m not scared!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1980086579"
+      }
+    },
+    "upgrade_dialog__en": "I protect Mystic\nFlour Cookie!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1980086579"
+      }
+    },
+    "random_levelup_dialog__en": "I must relay the teachings\nof Mystic Flour Cookie!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1371715329,
+    "order": 8,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1371715329"
+      }
+    },
+    "random_touch_dialog__en": "Grrr! Back off,\nintruders!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1371715329"
+      }
+    },
+    "random_loading_dialog__en": "I can always get out\nof a sticky situation!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1371715329"
+      }
+    },
+    "upgrade_dialog__en": "Oooh! Someone\\'s lit\nan incense stick for me!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1371715329"
+      }
+    },
+    "random_levelup_dialog__en": "Just entrust the\nIvory Pagoda to me!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0611/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2090710507,
+    "order": 9,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2090710507"
+      }
+    },
+    "random_touch_dialog__en": "You\\'re BIG! Uh...\nHello, my liege?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2090710507"
+      }
+    },
+    "random_loading_dialog__en": "Hehe, the full force\nof my roar would\nknock everyone over!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2090710507"
+      }
+    },
+    "upgrade_dialog__en": "Welcome to the mystic\nIvory Pagoda!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2103643584,
+    "order": 10,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2103643584"
+      }
+    },
+    "random_touch_dialog__en": "Hehehe, want to see\nme transform?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2103643584"
+      }
+    },
+    "random_loading_dialog__en": "Do you want to\ntry a white bun?\nIt\\'ll melt all your\nworries away!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0611/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2103643584"
+      }
+    },
+    "upgrade_dialog__en": "He he... I see you, too,\nwish to know Mystic\nFlour Cookie\\'s\ntrue purpose...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0611/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2046490185,
+    "order": 11,
+    "cookie_id": 1375717969,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1375717969,
+      "rows": 1,
+      "name_en": "Cloud Haetae Cookie",
+      "resource_key": "cookie0611"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2046490185"
+      }
+    },
+    "random_touch_dialog__en": "Come visit the\nIvory Pagoda\nand make a wish!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0611/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

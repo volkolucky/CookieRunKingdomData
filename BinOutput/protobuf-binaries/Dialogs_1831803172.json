@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 2000444777,
+    "order": 1,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2000444777"
+      }
+    },
+    "random_touch_dialog__en": "Hello! My friend!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.2000444777"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Friendship! \nWhat a magical word!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0591/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.2000444777"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Will you be\nmy friend?",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0591/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2000444777"
+      }
+    },
+    "random_loading_dialog__en": "Friendship! \nWhat a magical word!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2000444777"
+      }
+    },
+    "random_battle_dialog__en": "RAWR! How was that? Super scary, right?",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0591/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2000444777"
+      }
+    },
+    "upgrade_dialog__en": "Look at this! \nI\\'m even\nstronger now!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2000444777"
+      }
+    },
+    "random_levelup_dialog__en": "WOW! I just got stronger!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2000444777"
+      }
+    },
+    "random_victory_dialog__en": "I won!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0591/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2000444777"
+      }
+    },
+    "random_lose_dialog__en": "Aww...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0591/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0591/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0591/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0591/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0591/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.2000444777"
+      }
+    },
+    "castle_king_assign_dialog__en": "I\\'m the King?! Then... Can I make all the Cookies in the kingdom my friends?",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.2000444777"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "I\\'m a Retainer now! That means I can walk arm in arm with the King, right?",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2000444777"
+      }
+    },
+    "castle_touch_dialog__en": "Oops! I touched the throne, and now it\\'s frozen solid! Sorry!"
+  },
+  {
+    "dialog_id": 1559105188,
+    "order": 2,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1559105188"
+      }
+    },
+    "random_touch_dialog__en": "I heard there\\'re\nother frosty\nCookies here!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1559105188"
+      }
+    },
+    "random_loading_dialog__en": "I\\'ll always fight \nto protect my friends!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1559105188"
+      }
+    },
+    "random_battle_dialog__en": "Yetis are powerful!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0591/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1559105188"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ll use my strength \nto protect my friends!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1559105188"
+      }
+    },
+    "random_levelup_dialog__en": "My icicles glisten even brighter now!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1559105188"
+      }
+    },
+    "random_victory_dialog__en": "I protect!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0591/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1559105188"
+      }
+    },
+    "random_lose_dialog__en": "I\\'m sorry, friend...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0591/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1559105188"
+      }
+    },
+    "castle_touch_dialog__en": "It\\'s so warm in the castle, I\\'m leaving puddles for footprints."
+  },
+  {
+    "dialog_id": 2006027604,
+    "order": 3,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2006027604"
+      }
+    },
+    "random_touch_dialog__en": "So what should \nwe do today?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2006027604"
+      }
+    },
+    "random_loading_dialog__en": "Nothing will\nharm you with\nme around!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2006027604"
+      }
+    },
+    "random_battle_dialog__en": "I\\'ll do my best in battle!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0591/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2006027604"
+      }
+    },
+    "upgrade_dialog__en": "Wow, my icicles \nare even frostier\nthan before!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2006027604"
+      }
+    },
+    "random_levelup_dialog__en": "Now I can protect even more of my friends!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2006027604"
+      }
+    },
+    "random_victory_dialog__en": "Can we play now?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0591/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2006027604"
+      }
+    },
+    "random_lose_dialog__en": "Heh, no biggie!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0591/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2006027604"
+      }
+    },
+    "castle_touch_dialog__en": "You\\'re spiky too, crown! Let\\'s be friends!"
+  },
+  {
+    "dialog_id": 1359880158,
+    "order": 4,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1359880158"
+      }
+    },
+    "random_touch_dialog__en": "Yetis are big\nand spiky!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1359880158"
+      }
+    },
+    "random_loading_dialog__en": "Don\\'t worry, \nmy friend!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1359880158"
+      }
+    },
+    "random_battle_dialog__en": "A giant yeti, that\\'s my true form!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0591/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1359880158"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ll be able \nto help even more\nof my friends!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1359880158"
+      }
+    },
+    "random_levelup_dialog__en": "I can be even stronger!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1581926810,
+    "order": 5,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1581926810"
+      }
+    },
+    "random_touch_dialog__en": "Have you ever \nseen the snow?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1581926810"
+      }
+    },
+    "random_loading_dialog__en": "Yetis are \nsuper strong!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1581926810"
+      }
+    },
+    "random_battle_dialog__en": "Just trust me!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0591/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1581926810"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ll show you \nthe strength\nof a yeti!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1581926810"
+      }
+    },
+    "random_levelup_dialog__en": "He he he! I\\'m pretty cool, right?!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2063288127,
+    "order": 6,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2063288127"
+      }
+    },
+    "random_touch_dialog__en": "I think I... make\nthe other Cookies\nfeel cold...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2063288127"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m stronger\nthan you think!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2063288127"
+      }
+    },
+    "upgrade_dialog__en": "The strength of\na yeti and a Cookie\ncombined!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2063288127"
+      }
+    },
+    "random_levelup_dialog__en": "Everyone, get behind me! I\\'ll protect you!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1614029008,
+    "order": 7,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1614029008"
+      }
+    },
+    "random_touch_dialog__en": "Let\\'s walk \narm in arm!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1614029008"
+      }
+    },
+    "random_loading_dialog__en": "I\\'ll take care \nof things!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1614029008"
+      }
+    },
+    "upgrade_dialog__en": "A freezing winter \nwind follows me \nwherever I go!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1614029008"
+      }
+    },
+    "random_levelup_dialog__en": "Let\\'s have even more fun together!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1431581517,
+    "order": 8,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1431581517"
+      }
+    },
+    "random_touch_dialog__en": "I\\'m so happy \nI\\'ve made \nnew friends!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1431581517"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m ready!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1431581517"
+      }
+    },
+    "upgrade_dialog__en": "Once just an icicle\nin a cave, \nlook at me now!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1431581517"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'m as strong as can be!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0591/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1630285226,
+    "order": 9,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1630285226"
+      }
+    },
+    "random_touch_dialog__en": "I\\'ve never seen\nflowers before!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1630285226"
+      }
+    },
+    "random_loading_dialog__en": "Let\\'s hang \nout later!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1630285226"
+      }
+    },
+    "upgrade_dialog__en": "What? My icy\nspikes are too sharp? \nI\\'ll make ‘em rounder...!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1894431180,
+    "order": 10,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1894431180"
+      }
+    },
+    "random_touch_dialog__en": "I wish we\\'d have\na heavy snowfall!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1894431180"
+      }
+    },
+    "random_loading_dialog__en": "Friends look\nafter each other,\nright?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0591/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1894431180"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m the strongest \nin the snowy mountains!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0591/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1299097651,
+    "order": 11,
+    "cookie_id": 2025056947,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2025056947,
+      "rows": 1,
+      "name_en": "Icicle Yeti Cookie",
+      "resource_key": "cookie0591"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1299097651"
+      }
+    },
+    "random_touch_dialog__en": "You\\'ll spend\nwinter with me\nthis year, right?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0591/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

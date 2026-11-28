@@ -1,0 +1,951 @@
+[
+  {
+    "dialog_id": 2074935152,
+    "order": 1,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2074935152"
+      }
+    },
+    "random_touch_dialog__en": "Adventures await!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/default/default_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.2074935152"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "A whole new world\nto explore!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0038/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2074935152"
+      }
+    },
+    "random_loading_dialog__en": "Hmm, \nwhat do we have here?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2074935152"
+      }
+    },
+    "random_battle_dialog__en": "That\\'s all they\\'ve got?!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0038/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2074935152"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ll be the greatest\nadventurer ever!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2074935152"
+      }
+    },
+    "random_levelup_dialog__en": "I can\\'t stand\nbeing curious!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2074935152"
+      }
+    },
+    "random_victory_dialog__en": "And that\\'s that!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0038/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2074935152"
+      }
+    },
+    "random_lose_dialog__en": "There\\'s still so\nmuch to explore...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0038/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0038/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0038/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0038/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0038/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.2074935152"
+      }
+    },
+    "castle_king_assign_dialog__en": "I\\'ve become King?! Alright, my next adventure is to explore this castle!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.2074935152"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "A Retainer? Count me in! Wherever you\\'re headed, I\\'ll lead the way—no map needed!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2074935152"
+      }
+    },
+    "castle_touch_dialog__en": "Hear that? The wall behind the throne sounds different when I knock! I\\'m onto something!"
+  },
+  {
+    "dialog_id": 1896009931,
+    "order": 2,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1896009931"
+      }
+    },
+    "random_touch_dialog__en": "Good day!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1896009931"
+      }
+    },
+    "random_loading_dialog__en": "A brand-new map!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1896009931"
+      }
+    },
+    "random_battle_dialog__en": "Great! Challenge accepted!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0038/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1896009931"
+      }
+    },
+    "upgrade_dialog__en": "Leave the map\nreading to me!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1896009931"
+      }
+    },
+    "random_levelup_dialog__en": "Ready for an\nadventure!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1896009931"
+      }
+    },
+    "random_victory_dialog__en": "I\\'m more than\njust agile!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0038/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1896009931"
+      }
+    },
+    "random_lose_dialog__en": "We can\\'t\nstop now...!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0038/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1896009931"
+      }
+    },
+    "castle_touch_dialog__en": "Heard any Cookies talking about treasures at the banquet?"
+  },
+  {
+    "dialog_id": 1683523773,
+    "order": 3,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1683523773"
+      }
+    },
+    "random_touch_dialog__en": "Perfect day for\nan adventure!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1683523773"
+      }
+    },
+    "random_loading_dialog__en": "It\\'s time for \nan epic adventure!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1683523773"
+      }
+    },
+    "random_battle_dialog__en": "No time to waste here!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0038/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1683523773"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m off!\nDon\\'t look for me,\nha ha ha ha!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1683523773"
+      }
+    },
+    "random_levelup_dialog__en": "The more experience,\nthe less packing!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1683523773"
+      }
+    },
+    "random_victory_dialog__en": "You didn\\'t think\nwe\\'d lose, right?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0038/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1683523773"
+      }
+    },
+    "random_lose_dialog__en": "Let\\'s get back\ninto the game!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0038/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1683523773"
+      }
+    },
+    "castle_touch_dialog__en": "I\\'ve already mapped every corridor in this castle!"
+  },
+  {
+    "dialog_id": 1769988894,
+    "order": 4,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1769988894"
+      }
+    },
+    "random_touch_dialog__en": "Pleased to meet you!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1769988894"
+      }
+    },
+    "random_loading_dialog__en": "I\\'ll take you to \nplaces no Cookie \nhas ever been!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1769988894"
+      }
+    },
+    "random_battle_dialog__en": "Forward, friends! Beyond the horizon!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0038/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1769988894"
+      }
+    },
+    "upgrade_dialog__en": "My gut is telling me\nto go this way!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_12",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1769988894"
+      }
+    },
+    "random_levelup_dialog__en": "Cookies are applauding\nto our latest adventure!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2058185525,
+    "order": 5,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2058185525"
+      }
+    },
+    "random_touch_dialog__en": "Shh! You didn\\'t see me!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2058185525"
+      }
+    },
+    "random_loading_dialog__en": "\\\"Hidden treasures\\\" ya say? Count me in!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2058185525"
+      }
+    },
+    "random_battle_dialog__en": "I got some tricks up my sleeve!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0038/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2058185525"
+      }
+    },
+    "upgrade_dialog__en": "New discoveries can\nopen new opportunities!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_14",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2058185525"
+      }
+    },
+    "random_levelup_dialog__en": "I can find dangerous\ntraps in a heartbeat now!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1951517224,
+    "order": 6,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1951517224"
+      }
+    },
+    "random_touch_dialog__en": "Do you wish to\nenroll in my\nadventure crew?!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1951517224"
+      }
+    },
+    "random_loading_dialog__en": "Time to explore!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1951517224"
+      }
+    },
+    "upgrade_dialog__en": "Good Jelly! \nThis has gotta be\na treasure map!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1951517224"
+      }
+    },
+    "random_levelup_dialog__en": "It\\'s all about\nexperience!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1188631997,
+    "order": 7,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1188631997"
+      }
+    },
+    "random_touch_dialog__en": "Did someone say...\n\\\"adventure?\\\"",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1188631997"
+      }
+    },
+    "random_loading_dialog__en": "The world is\nlike a blank page!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1188631997"
+      }
+    },
+    "upgrade_dialog__en": "New discoveries can\nopen new opportunities!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_14",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1188631997"
+      }
+    },
+    "random_levelup_dialog__en": "Is it my turn in\nthe spotlight?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1962750884,
+    "order": 8,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1962750884"
+      }
+    },
+    "random_touch_dialog__en": "Heard any\nintriguing rumors?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1962750884"
+      }
+    },
+    "random_loading_dialog__en": "Curse of the Ruins?\nNonsense!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1962750884"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ll be the greatest\nadventurer ever!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1962750884"
+      }
+    },
+    "random_levelup_dialog__en": "Adventuring takes\nkeen senses and guts!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0038/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1557753509,
+    "order": 9,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1557753509"
+      }
+    },
+    "random_touch_dialog__en": "Great! I was\nabout to get bored!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1557753509"
+      }
+    },
+    "random_loading_dialog__en": "Hmm, how curious!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1557753509"
+      }
+    },
+    "upgrade_dialog__en": "My gut is telling me\nto go this way!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_12",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1188963028,
+    "order": 10,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1188963028"
+      }
+    },
+    "random_touch_dialog__en": "My next expedition\nis going to be epic!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1188963028"
+      }
+    },
+    "random_loading_dialog__en": "Gah! Stupid map!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0038/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1188963028"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m itching\nfor adventure!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0038/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1174448094,
+    "order": 11,
+    "cookie_id": 1867454349,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1867454349,
+      "rows": 1,
+      "name_en": "Adventurer Cookie",
+      "resource_key": "cookie0038"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1174448094"
+      }
+    },
+    "random_touch_dialog__en": "You find any hidden \ntreasure lately?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0038/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

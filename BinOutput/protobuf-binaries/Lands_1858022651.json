@@ -1,0 +1,56 @@
+[
+  {
+    "split_binary_group_id": 1858022651,
+    "id": 9205001,
+    "stage_type": 33,
+    "stage_type__enum": "StarTowerBoss",
+    "land_name": {
+      "tstring": {
+        "key": "Land.LandName.9205001"
+      }
+    },
+    "land_name__en": "Starspire: Cake Witch",
+    "increase_level": 125,
+    "recommendation_power": 50,
+    "level_design_resource_key": "level_startower05001",
+    "decoration_resource_key": "deco_startower05001",
+    "require_item_id": {
+      "int": 1406991719
+    },
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 5,
+    "bgm_event_path": "event:/music/common/bgm_battle_startower_dealmeter_01",
+    "battle_ready_background_resource_key": "map_star_tower_ready_back",
+    "land_ability_ids": [
+      8009,
+      8010,
+      8011
+    ],
+    "team_setting_background_resource_key": "map_star_tower_ready_back",
+    "is_use_clockwork": true,
+    "require_clockwork": 1,
+    "adjust_spec_id": {
+      "int": 2120952895
+    },
+    "fixed_team_preset_id": {
+      "no_int": {}
+    },
+    "episode_id": {
+      "no_int": {}
+    },
+    "land_story_id": {
+      "no_int": {}
+    },
+    "alert_boss_bgm_event_path": "event:/music/common/bgm_battle_startower_dealmeter_01",
+    "override_result_team_preset_id": {
+      "no_int": {}
+    }
+  }
+]

@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 2020796770,
+    "order": 1,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2020796770"
+      }
+    },
+    "random_touch_dialog__en": "If you spot any \nmonsters, you let me\nknow, okay?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.2020796770"
+      }
+    },
+    "get_cookie_dialog_opening__en": "The power of the tribe\nlies in this spear...!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0197/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.2020796770"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Stand strong and\nfight for our village!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0197/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2020796770"
+      }
+    },
+    "random_loading_dialog__en": "The power of the tribe\nlies in this spear...!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2020796770"
+      }
+    },
+    "random_battle_dialog__en": "I\\'ll never back down!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0197/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2020796770"
+      }
+    },
+    "upgrade_dialog__en": "The will to protect\nhas brought me here!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2020796770"
+      }
+    },
+    "random_levelup_dialog__en": "More strength to protect!\nWhat can be better?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2020796770"
+      }
+    },
+    "random_victory_dialog__en": "As long as I\\'m holding\nmy spear, I\\'ll never lose!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0197/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2020796770"
+      }
+    },
+    "random_lose_dialog__en": "We might\\'ve lost today,\nbut we will come back tomorrow!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0197/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0197/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0197/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0197/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0197/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.2020796770"
+      }
+    },
+    "castle_king_assign_dialog__en": "Becoming King will not stop me from fighting on the front lines! Everyone, get behind me!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.2020796770"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "My spear will guard the throne! Just call, and I\\'ll be there!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2020796770"
+      }
+    },
+    "castle_touch_dialog__en": "If you spot any monsters at the castle gates, you let me know right away, okay?"
+  },
+  {
+    "dialog_id": 1451837231,
+    "order": 2,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1451837231"
+      }
+    },
+    "random_touch_dialog__en": "I got this spear\non my birthday!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1451837231"
+      }
+    },
+    "random_loading_dialog__en": "Always ready\nto fight!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1451837231"
+      }
+    },
+    "random_battle_dialog__en": "Stop me if you can!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0197/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1451837231"
+      }
+    },
+    "upgrade_dialog__en": "Might and duty\nalways go hand in hand.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1451837231"
+      }
+    },
+    "random_levelup_dialog__en": "Got a bit stronger!\nOur village has nothing to fear!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1451837231"
+      }
+    },
+    "random_victory_dialog__en": "There\\'s nothing\nwe can\\'t achieve!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0197/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1451837231"
+      }
+    },
+    "random_lose_dialog__en": "Still more Cookies\nto protect...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0197/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1451837231"
+      }
+    },
+    "castle_touch_dialog__en": "This spear means just as much to me as my crown."
+  },
+  {
+    "dialog_id": 1504661557,
+    "order": 3,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1504661557"
+      }
+    },
+    "random_touch_dialog__en": "The monster \ndamaged your house?!\nI\\'ll fix it!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1504661557"
+      }
+    },
+    "random_loading_dialog__en": "If rocks block \nour way, let\\'s turn \nthem into rubble!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1504661557"
+      }
+    },
+    "random_battle_dialog__en": "Don\\'t be afraid—I\\'ll protect you!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0197/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1504661557"
+      }
+    },
+    "upgrade_dialog__en": "I can\\'t let my \ntribe down!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1504661557"
+      }
+    },
+    "random_levelup_dialog__en": "Tenacity never fails!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1504661557"
+      }
+    },
+    "random_victory_dialog__en": "That\\'s the Rambutan Tribe \nfor you!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0197/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1504661557"
+      }
+    },
+    "random_lose_dialog__en": "No... We mustn\\'t give up!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0197/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1504661557"
+      }
+    },
+    "castle_touch_dialog__en": "Any cracks in the castle walls? Just say the word! I\\'ll fix them!"
+  },
+  {
+    "dialog_id": 1606724715,
+    "order": 4,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1606724715"
+      }
+    },
+    "random_touch_dialog__en": "I\\'ll never give up!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1606724715"
+      }
+    },
+    "random_loading_dialog__en": "When trouble comes,\nit\\'s the leader\\'s duty\nto respond!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1606724715"
+      }
+    },
+    "random_battle_dialog__en": "This spear has never seen defeat!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0197/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1606724715"
+      }
+    },
+    "upgrade_dialog__en": "No storm will crush\nmy spirit, I\\'m sure!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1606724715"
+      }
+    },
+    "random_levelup_dialog__en": "This spear holds \nthe strength of our tribe!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1362232804,
+    "order": 5,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1362232804"
+      }
+    },
+    "random_touch_dialog__en": "Don\\'t hesitate to \nask for my help!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1362232804"
+      }
+    },
+    "random_loading_dialog__en": "Even the rough\nsqualls from the sea\nwon\\'t stop me!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1362232804"
+      }
+    },
+    "random_battle_dialog__en": "I swear on my name—as long as I\\'m here, you\\'ll be safe!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0197/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1362232804"
+      }
+    },
+    "upgrade_dialog__en": "It\\'s my duty to protect\nthe tribe\\'s tomorrow!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1362232804"
+      }
+    },
+    "random_levelup_dialog__en": "That\\'s where daily\npractice gets you!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2095929238,
+    "order": 6,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2095929238"
+      }
+    },
+    "random_touch_dialog__en": "Everyone!\nHide behind me!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2095929238"
+      }
+    },
+    "random_loading_dialog__en": "My spear never \nmisses—trained night\nand day for this!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2095929238"
+      }
+    },
+    "upgrade_dialog__en": "I wonder where\nmy path will lead me!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2095929238"
+      }
+    },
+    "random_levelup_dialog__en": "My tribe is waiting\nfor me!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1398450903,
+    "order": 7,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1398450903"
+      }
+    },
+    "random_touch_dialog__en": "I\\'ll do anything\nto protect our tribe!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1398450903"
+      }
+    },
+    "random_loading_dialog__en": "My spear and no fear!\nThat\\'s how \nI protect our tribe!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1398450903"
+      }
+    },
+    "upgrade_dialog__en": "If rocks block my\npath, I\\'ll crush them!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1398450903"
+      }
+    },
+    "random_levelup_dialog__en": "The will to protect\nis the greatest strength!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1786071209,
+    "order": 8,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1786071209"
+      }
+    },
+    "random_touch_dialog__en": "Our tribe is\nunder my protection!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1786071209"
+      }
+    },
+    "random_loading_dialog__en": "There is no obstacle\ntenacity won\\'t \nhelp us overcome!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1786071209"
+      }
+    },
+    "upgrade_dialog__en": "There\\'s so much\nin our village that\nI wish to protect!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1786071209"
+      }
+    },
+    "random_levelup_dialog__en": "Honesty never\nbetrays you!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0197/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1204468963,
+    "order": 9,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1204468963"
+      }
+    },
+    "random_touch_dialog__en": "Sweat it out—\nhelps clear your head!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1204468963"
+      }
+    },
+    "random_loading_dialog__en": "Get ready to see\nthe might of the\nRambutan Tribe!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1204468963"
+      }
+    },
+    "upgrade_dialog__en": "The rambutan\nholds great power\nbeneath its shell.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1380521074,
+    "order": 10,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1380521074"
+      }
+    },
+    "random_touch_dialog__en": "It\\'s enough for me\nto see my tribe smile!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1380521074"
+      }
+    },
+    "random_loading_dialog__en": "I stand ready to\nprotect my tribe,\nas steady as my spear!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0197/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1380521074"
+      }
+    },
+    "upgrade_dialog__en": "Way to make\nthe tribe leader happy!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0197/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1841941468,
+    "order": 11,
+    "cookie_id": 1650830476,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650830476,
+      "rows": 1,
+      "name_en": "Rambutan Cookie",
+      "resource_key": "cookie0197"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1841941468"
+      }
+    },
+    "random_touch_dialog__en": "Honesty is the\nmightiest weapon!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0197/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

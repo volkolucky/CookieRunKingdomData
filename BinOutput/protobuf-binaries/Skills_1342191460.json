@@ -1,0 +1,3374 @@
+[
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 7501,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.7501"
+      }
+    },
+    "name__en": "Max HP Up",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.7501"
+      }
+    },
+    "desc__en": "+100% HP for all Cookies!",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 21,
+    "activate_type__enum": "Tactic",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8001,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8001"
+      }
+    },
+    "name__en": "Max HP Up",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8001"
+      }
+    },
+    "desc__en": "+100% HP for all Cookies!",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8002,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8002"
+      }
+    },
+    "name__en": "Max HP Up",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8002"
+      }
+    },
+    "desc__en": "+200% HP for all Cookies!",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8003,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8003"
+      }
+    },
+    "name__en": "Enemies Resistant to Debuffs",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8003"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8004,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8004"
+      }
+    },
+    "name__en": "Healing Reduction",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.75
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8004"
+      }
+    },
+    "desc__en": "Ally Healing -75%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8005,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8005"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8005"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8006,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8006"
+      }
+    },
+    "name__en": "Summoned Creatures: ATK Reduction",
+    "skill_class_type": 245,
+    "skill_class_type__enum": "Debuff_DecreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8006"
+      }
+    },
+    "desc__en": "Reduces summoned creatures\\' ATK by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 6,
+    "target_scope_type__enum": "AllySummoned",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8007,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8007"
+      }
+    },
+    "name__en": "Summoned Creatures: Lifetime Reduction",
+    "skill_class_type": 270,
+    "skill_class_type__enum": "Debuff_DecreaseSummonLifetime",
+    "skill_class_parameter": [
+      9999.0,
+      0.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8007"
+      }
+    },
+    "desc__en": "Reduces summoned creatures\\' lifetime by 50%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 6,
+    "target_scope_type__enum": "AllySummoned",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8008,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8008"
+      }
+    },
+    "name__en": "Periodic DMG",
+    "skill_class_type": 271,
+    "skill_class_type__enum": "Debuff_DamageOverTime",
+    "skill_class_parameter": [
+      9999.0,
+      1.0,
+      0.01
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8008"
+      }
+    },
+    "desc__en": "Reduces 1% of HP per 1 sec.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8009,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8009"
+      }
+    },
+    "name__en": "Healing Reduction",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8009"
+      }
+    },
+    "desc__en": "Ally Healing -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8010,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8010"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8010"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8011,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8011"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8011"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8012,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8012"
+      }
+    },
+    "name__en": "Healing Decrease",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.75
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8012"
+      }
+    },
+    "desc__en": "Healing received by the Cookies decreases by 75%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8013,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8013"
+      }
+    },
+    "name__en": "HP Shield Capacity Decrease",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.75
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8013"
+      }
+    },
+    "desc__en": "The Cookies\\' HP Shield\\'s capacity decreases by 75%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8014,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8014"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8014"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8015,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8015"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8015"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 100%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8016,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8016"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8016"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 150%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8017,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8017"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8017"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 200%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8018,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8018"
+      }
+    },
+    "name__en": "Summoned Creatures: Lifetime Decrease",
+    "skill_class_type": 270,
+    "skill_class_type__enum": "Debuff_DecreaseSummonLifetime",
+    "skill_class_parameter": [
+      9999.0,
+      0.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8018"
+      }
+    },
+    "desc__en": "Decreases summoned creatures\\' lifetime by 50%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 6,
+    "target_scope_type__enum": "AllySummoned",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8019,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8019"
+      }
+    },
+    "name__en": "Healing Reduction",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8019"
+      }
+    },
+    "desc__en": "Healing received by the Cookies decreases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8020,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8020"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8020"
+      }
+    },
+    "desc__en": "The Cookies\\' HP Shield\\'s capacity decreases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8021,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8021"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8021"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8022,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8022"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8022"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 200%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8023,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8023"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8023"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 200%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8024,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8024"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      3.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8024"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 300%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8025,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8025"
+      }
+    },
+    "name__en": "Enemies: Immune to Debuffs",
+    "skill_class_type": 210,
+    "skill_class_type__enum": "Buff_ImmuneToDebuff",
+    "skill_class_parameter": [
+      9999.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8025"
+      }
+    },
+    "desc__en": "All enemies become immune to debuffs.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8026,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8026"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.3
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8026"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 30%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8027,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8027"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8027"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8028,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8028"
+      }
+    },
+    "name__en": "Enemies: Immune to Debuffs",
+    "skill_class_type": 230,
+    "skill_class_type__enum": "Buff_ResistForceStop",
+    "skill_class_parameter": [
+      9999.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8028"
+      }
+    },
+    "desc__en": "All enemies become immune to debuffs.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8029,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8029"
+      }
+    },
+    "name__en": "Healing Reduction",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8029"
+      }
+    },
+    "desc__en": "Ally Healing -60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8030,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8030"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8030"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8031,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8031"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8031"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8032,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8032"
+      }
+    },
+    "name__en": "Enemies: ATK Increase",
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8032"
+      }
+    },
+    "desc__en": "All enemies\\' ATK increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8033,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8033"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8033"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8034,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8034"
+      }
+    },
+    "name__en": "Enemies: ATK Increase",
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8034"
+      }
+    },
+    "desc__en": "All enemies\\' ATK increases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8035,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8035"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.8
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8035"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 80%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8036,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8036"
+      }
+    },
+    "name__en": "Enemies: ATK Increase",
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.8
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8036"
+      }
+    },
+    "desc__en": "All enemies\\' ATK increases by 80%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8037,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8037"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8037"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 120%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8038,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8038"
+      }
+    },
+    "name__en": "Enemies: ATK Increase",
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8038"
+      }
+    },
+    "desc__en": "All enemies\\' ATK increases by 120%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8039,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8039"
+      }
+    },
+    "name__en": "Enemies: Max HP Increase",
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8039"
+      }
+    },
+    "desc__en": "All enemies\\' Max HP increases by 150%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8040,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8040"
+      }
+    },
+    "name__en": "Enemies: ATK Increase",
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8040"
+      }
+    },
+    "desc__en": "All enemies\\' ATK increases by 150%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8041,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8041"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.99
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8041"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 99%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8042,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8042"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.99
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8042"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 99%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8043,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8043"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Increase",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.99
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8043"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 99%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8044,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8044"
+      }
+    },
+    "name__en": "Healing Reduction",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.2
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8044"
+      }
+    },
+    "desc__en": "Ally Healing -20%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8045,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8045"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.2
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8045"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -20%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8046,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8046"
+      }
+    },
+    "name__en": "Healing Reduction",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8046"
+      }
+    },
+    "desc__en": "Ally Healing -40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8047,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8047"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8047"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8048,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8048"
+      }
+    },
+    "name__en": "Enemy HP Shield",
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      9998.0,
+      0.2,
+      0.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8048"
+      }
+    },
+    "desc__en": "All enemies gain a Shield equal to 20% of their HP.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8049,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8049"
+      }
+    },
+    "name__en": "Enemy Hit Shield",
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      9998.0,
+      10.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8049"
+      }
+    },
+    "desc__en": "All enemies gain a Shield blocking 10 hits.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8050,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8050"
+      }
+    },
+    "name__en": "Enemies: Immune to Debuffs",
+    "skill_class_type": 210,
+    "skill_class_type__enum": "Buff_ImmuneToDebuff",
+    "skill_class_parameter": [
+      9999.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8050"
+      }
+    },
+    "desc__en": "All enemies become immune to debuffs.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8051,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8051"
+      }
+    },
+    "name__en": "Enemy HP Shield",
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      9998.0,
+      0.4,
+      0.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8051"
+      }
+    },
+    "desc__en": "All enemies gain a Shield equal to 40% of their HP.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8052,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8052"
+      }
+    },
+    "name__en": "Enemy Hit Shield",
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      9998.0,
+      20.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8052"
+      }
+    },
+    "desc__en": "All enemies gain a Shield blocking 20 hits.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8053,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8053"
+      }
+    },
+    "name__en": "Enemy Hit Shield",
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      9998.0,
+      15.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8053"
+      }
+    },
+    "desc__en": "All enemies gain a Shield blocking 15 hits.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8054,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8054"
+      }
+    },
+    "name__en": "Enemy Hit Shield",
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      9998.0,
+      30.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8054"
+      }
+    },
+    "desc__en": "All enemies gain a Shield blocking 30 hits.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8055,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8055"
+      }
+    },
+    "name__en": "Decreased Healing",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8055"
+      }
+    },
+    "desc__en": "Ally Healing -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8056,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8056"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8056"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8057,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8057"
+      }
+    },
+    "name__en": "Enemies: Increased Debuff Resist",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8057"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8060,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8060"
+      }
+    },
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      1.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8060"
+      }
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8061,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8061"
+      }
+    },
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      3.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8061"
+      }
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8062,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8062"
+      }
+    },
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      4.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8062"
+      }
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8063,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8063"
+      }
+    },
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      6.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8063"
+      }
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8064,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8064"
+      }
+    },
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      9999.0,
+      7.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8064"
+      }
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8065,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8065"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8065"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 50%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8066,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8066"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8066"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8067,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8067"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.7
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8067"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 70%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8068,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8068"
+      }
+    },
+    "name__en": "Healing Down",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8068"
+      }
+    },
+    "desc__en": "Ally Healing -60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8069,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8069"
+      }
+    },
+    "name__en": "HP Shield: Capacity Decrease",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8069"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -50%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8070,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8070"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Up",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8070"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8071,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8071"
+      }
+    },
+    "name__en": "Healing Down",
+    "skill_class_type": 261,
+    "skill_class_type__enum": "Debuff_DecreaseRecovery",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8071"
+      }
+    },
+    "desc__en": "Ally Healing -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8072,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8072"
+      }
+    },
+    "name__en": "HP Shield: Capacity Reduction",
+    "skill_class_type": 269,
+    "skill_class_type__enum": "Debuff_DecreaseShield",
+    "skill_class_parameter": [
+      9999.0,
+      0.65
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8072"
+      }
+    },
+    "desc__en": "Ally HP Shield\\'s capacity -65%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8073,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8073"
+      }
+    },
+    "name__en": "Enemies: Debuff Resist Up",
+    "skill_class_type": 219,
+    "skill_class_type__enum": "Buff_DecreaseDebuff",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8073"
+      }
+    },
+    "desc__en": "All enemies\\' Debuff Resist increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8074,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8074"
+      }
+    },
+    "name__en": "ATK SPD Up",
+    "skill_class_type": 205,
+    "skill_class_type__enum": "Buff_IncreaseAttackSpeed",
+    "skill_class_parameter": [
+      9999.0,
+      0.8
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8075,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8075"
+      }
+    },
+    "name__en": "ATK SPD Up",
+    "skill_class_type": 205,
+    "skill_class_type__enum": "Buff_IncreaseAttackSpeed",
+    "skill_class_parameter": [
+      9999.0,
+      0.8
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8076,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8076"
+      }
+    },
+    "name__en": "Cooldown Down",
+    "skill_class_type": 331,
+    "skill_class_type__enum": "Treasure_ReduceCooltime",
+    "skill_class_parameter": [
+      0.6
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8077,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8077"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.2
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8077"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 20%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8079,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8079"
+      }
+    },
+    "name__en": "Enemies: Hit Shield",
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      9998.0,
+      20.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8079"
+      }
+    },
+    "desc__en": "All enemies gain a Shield blocking 20 hits.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8080,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8080"
+      }
+    },
+    "name__en": "Enemies: Hit Shield",
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      9998.0,
+      30.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8080"
+      }
+    },
+    "desc__en": "All enemies gain a Shield blocking 30 hits.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8081,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8081"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.1
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8081"
+      }
+    },
+    "desc__en": "",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8082,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8082"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.2
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8082"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 20%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8083,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8083"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.3
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8083"
+      }
+    },
+    "desc__en": "",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8084,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8084"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8084"
+      }
+    },
+    "desc__en": "",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8085,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8085"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8085"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 50%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8086,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8086"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.6
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8086"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 60%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8087,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8087"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.7
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8087"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 70%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8088,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8088"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.8
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8088"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 80%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 8089,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.8089"
+      }
+    },
+    "name__en": "DMG Down",
+    "skill_class_type": 208,
+    "skill_class_type__enum": "Buff_ReduceDamage",
+    "skill_class_parameter": [
+      9999.0,
+      0.85
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.8089"
+      }
+    },
+    "desc__en": "Damage dealt to enemies decreases by 85%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1342191460,
+    "id": 6107,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.6107"
+      }
+    },
+    "name__en": "Enemy ATK SPD Up",
+    "skill_class_type": 205,
+    "skill_class_type__enum": "Buff_IncreaseAttackSpeed",
+    "skill_class_parameter": [
+      9999.0,
+      0.4
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.6107"
+      }
+    },
+    "desc__en": "All enemies\\' ATK SPD increases by 40%.",
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 12,
+    "activate_type__enum": "Land",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200068,
+    "magic_stat_type1__enum": "Skill_HideLandAbilityIcon",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  }
+]

@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1818502764,
+    "order": 1,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1818502764"
+      }
+    },
+    "random_touch_dialog__en": "Our Commander\nhas a kind soul.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1818502764"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Only the worthy\nshall pass.",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0639/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1818502764"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Not another step.",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0639/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1818502764"
+      }
+    },
+    "random_loading_dialog__en": "Only the worthy\nshall pass.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1818502764"
+      }
+    },
+    "random_battle_dialog__en": "As you command.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0639/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1818502764"
+      }
+    },
+    "upgrade_dialog__en": "I will never yield\nto brute force.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1818502764"
+      }
+    },
+    "random_levelup_dialog__en": "I feel like a knight\nin training.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1818502764"
+      }
+    },
+    "random_victory_dialog__en": "We stand in Solidarity.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0639/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1818502764"
+      }
+    },
+    "random_lose_dialog__en": "You\\'ve proven yourself worthy.",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0639/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0639/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0639/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0639/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0639/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1818502764"
+      }
+    },
+    "castle_king_assign_dialog__en": "A crown... A weight too heavy for one who has been forgotten.",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1818502764"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "Give the order. I don\\'t expect anything in return.",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1818502764"
+      }
+    },
+    "castle_touch_dialog__en": "An empty seat at the banquet... Find out who\\'s missing."
+  },
+  {
+    "dialog_id": 1419450268,
+    "order": 2,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1419450268"
+      }
+    },
+    "random_touch_dialog__en": "I\\'ve welcomed countless\nkindred in arms.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1419450268"
+      }
+    },
+    "random_loading_dialog__en": "Regrets, resentment...\nAll crumble before time.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1419450268"
+      }
+    },
+    "random_battle_dialog__en": "A trial you cannot pass.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0639/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1419450268"
+      }
+    },
+    "upgrade_dialog__en": "I\\'d rather crumble\nthan submit.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1419450268"
+      }
+    },
+    "random_levelup_dialog__en": "There is no end\nto mastery.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1419450268"
+      }
+    },
+    "random_victory_dialog__en": "Victory belongs to\nthe Knights of Kala Namak!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0639/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1419450268"
+      }
+    },
+    "random_lose_dialog__en": "I admit my defeat...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0639/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1419450268"
+      }
+    },
+    "castle_touch_dialog__en": "Let the castle gates stay open. Give the downtrodden a place to turn."
+  },
+  {
+    "dialog_id": 1134079914,
+    "order": 3,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1134079914"
+      }
+    },
+    "random_touch_dialog__en": "A prosperous kingdom.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1134079914"
+      }
+    },
+    "random_loading_dialog__en": "Let the judgment\ncommence.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1134079914"
+      }
+    },
+    "random_battle_dialog__en": "For Solidarity.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0639/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1134079914"
+      }
+    },
+    "upgrade_dialog__en": "Strength gained through\ntraining will never fade.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1134079914"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'ve never tasted\nanything like this before.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1134079914"
+      }
+    },
+    "random_victory_dialog__en": "They have much to learn.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0639/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1134079914"
+      }
+    },
+    "random_lose_dialog__en": "My comrades have fallen...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0639/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1134079914"
+      }
+    },
+    "castle_touch_dialog__en": "Heavy is the crown... Yet you must not set it down."
+  },
+  {
+    "dialog_id": 2050467673,
+    "order": 4,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2050467673"
+      }
+    },
+    "random_touch_dialog__en": "A kingdom of old,\nrestored to its\nformer glory...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2050467673"
+      }
+    },
+    "random_loading_dialog__en": "I will never back down,\neven if my armor rusts.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2050467673"
+      }
+    },
+    "random_battle_dialog__en": "Retreat is not an option.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0639/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2050467673"
+      }
+    },
+    "upgrade_dialog__en": "A knight fights for\nhonor and pride.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2050467673"
+      }
+    },
+    "random_levelup_dialog__en": "Is there a Cookie\nwho needs Star Jellies?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1356459294,
+    "order": 5,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1356459294"
+      }
+    },
+    "random_touch_dialog__en": "Not once have\nI lost sight of \nmy purpose.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1356459294"
+      }
+    },
+    "random_loading_dialog__en": "I am bound here.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1356459294"
+      }
+    },
+    "random_battle_dialog__en": "Prove your worth.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0639/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1356459294"
+      }
+    },
+    "upgrade_dialog__en": "I shall honor \nmy vows taken at \nKala Namak Lake.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1356459294"
+      }
+    },
+    "random_levelup_dialog__en": "I shared every last Jelly\nwith Cookies of the Great Barren.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1930049120,
+    "order": 6,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1930049120"
+      }
+    },
+    "random_touch_dialog__en": "I too, was once\nforgotten...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1930049120"
+      }
+    },
+    "random_loading_dialog__en": "Those who do not\nunderstand Solidarity\nwill never join our ranks.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1930049120"
+      }
+    },
+    "upgrade_dialog__en": "Solidarity must be built,\nbrick by brick.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1930049120"
+      }
+    },
+    "random_levelup_dialog__en": "I prefer... salt.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1348613601,
+    "order": 7,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1348613601"
+      }
+    },
+    "random_touch_dialog__en": "Show me where \nyour Solidarity lies.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1348613601"
+      }
+    },
+    "random_loading_dialog__en": "We stand with those\nwho need our help.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1348613601"
+      }
+    },
+    "upgrade_dialog__en": "I shall answer \nthe call wherever \nSolidarity is needed.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1348613601"
+      }
+    },
+    "random_levelup_dialog__en": "This eases my\nweary dough.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1452852841,
+    "order": 8,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1452852841"
+      }
+    },
+    "random_touch_dialog__en": "I don\\'t expect\nanything in return.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1452852841"
+      }
+    },
+    "random_loading_dialog__en": "Alive or crumbled,\nour Solidarity\nremains unbroken.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1452852841"
+      }
+    },
+    "upgrade_dialog__en": "My heart has grown\nnumb, but my blade\nremains sharp.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1452852841"
+      }
+    },
+    "random_levelup_dialog__en": "Thank you.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0639/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1744291938,
+    "order": 9,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1744291938"
+      }
+    },
+    "random_touch_dialog__en": "Welcome back...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1744291938"
+      }
+    },
+    "random_loading_dialog__en": "The names and faces\nof my comrades are\nlong-forgotten.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1744291938"
+      }
+    },
+    "upgrade_dialog__en": "I will grow stronger.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1670100679,
+    "order": 10,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1670100679"
+      }
+    },
+    "random_touch_dialog__en": "Wield your sword\nfor the downtrodden.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1670100679"
+      }
+    },
+    "random_loading_dialog__en": "My loyalty lies\nwith my Commander.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0639/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1670100679"
+      }
+    },
+    "upgrade_dialog__en": "To stand by his side\nonce more...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0639/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1506375316,
+    "order": 11,
+    "cookie_id": 1394426504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1394426504,
+      "rows": 1,
+      "name_en": "Salt Cellar Cookie",
+      "resource_key": "cookie0639"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1506375316"
+      }
+    },
+    "random_touch_dialog__en": "The sick, the poor, \nthe abandoned...\nAll are comrades \nin Solidarity.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0639/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

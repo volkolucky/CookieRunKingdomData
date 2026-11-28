@@ -1,0 +1,2494 @@
+[
+  {
+    "id": "IsWorldChattingOn",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "IsShowGlobalMessageOptionPopup",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ProductionRequestDelayMillis",
+    "type": "int",
+    "value": "500"
+  },
+  {
+    "id": "CheckTeamSightRadiusInBattleState",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "CheckBackStepWithBusy",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "CheckGameEndInRunState",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "GameEndValidationInterval",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "IsShowGuildTabButton",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "DelaySecondsForSyncronizeServerTime",
+    "type": "int",
+    "value": "3600"
+  },
+  {
+    "id": "UseOldUpdateForSyncronizeServerTime",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "FullUpdateThresholdMillisecondForSyncronizeServerTime",
+    "type": "long",
+    "value": "10000"
+  },
+  {
+    "id": "UpdateMinimumMillisecondForSyncronizeServerTime",
+    "type": "long",
+    "value": "50"
+  },
+  {
+    "id": "UpdateSyncRatioForSyncronizeServerTime",
+    "type": "float",
+    "value": "0.1"
+  },
+  {
+    "id": "ReviewModeHiddenPackageDate",
+    "type": "DateTime",
+    "value": "2026-11-18  06:30:00"
+  },
+  {
+    "id": "ReviewModeHiddenShopProducts",
+    "type": "string",
+    "value": "1324842510, 1892350585, 1716115942, 1675626212, 1961252110, 1602499444, 1706727296"
+  },
+  {
+    "id": "ReviewModeShowGacha",
+    "type": "string",
+    "value": "1837400270,2104791105,1882780774,1471864237,1208476894,1249469211,1097619890,1556581270,1676645565"
+  },
+  {
+    "id": "WorldChattingCountMax",
+    "type": "int",
+    "value": "100"
+  },
+  {
+    "id": "GuildNoticeEditPermissionSubMaster",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "BannerAutoMovePagingInterval",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "BannerAutoMovePagingDuration",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "BannerPageDotOnAlpha",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "BannerPageDotOffAlpha",
+    "type": "float",
+    "value": "0.4"
+  },
+  {
+    "id": "ProductionLongTouchDelayMillis",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StringShowTime_MillisPerCharacterKo",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StringShowTime_MinimumTimeInMillisKo",
+    "type": "int",
+    "value": "2000"
+  },
+  {
+    "id": "StringShowTime_MillisPerCharacterEn",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StringShowTime_MinimumTimeInMillisEn",
+    "type": "int",
+    "value": "2000"
+  },
+  {
+    "id": "StringShowTime_MillisPerCharacterJa",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StringShowTime_MinimumTimeInMillisJa",
+    "type": "int",
+    "value": "2000"
+  },
+  {
+    "id": "StringShowTime_MillisPerCharacterTh",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StringShowTime_MinimumTimeInMillisTh",
+    "type": "int",
+    "value": "2000"
+  },
+  {
+    "id": "StringShowTime_MillisPerCharacterZhHant",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StringShowTime_MinimumTimeInMillisZhHant",
+    "type": "int",
+    "value": "2000"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevel1",
+    "type": "vector2",
+    "value": "0.27,0.15"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevel1",
+    "type": "float",
+    "value": "600"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevel3",
+    "type": "vector2",
+    "value": "0.27,0.15"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevel3",
+    "type": "float",
+    "value": "600"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevel5",
+    "type": "vector2",
+    "value": "0.3,0.15"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevel5",
+    "type": "float",
+    "value": "650"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevel7",
+    "type": "vector2",
+    "value": "0.3,0.15"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevel7",
+    "type": "float",
+    "value": "700"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevel9",
+    "type": "vector2",
+    "value": "0.3,0.15"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevel9",
+    "type": "float",
+    "value": "800"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevel11",
+    "type": "vector2",
+    "value": "0.35,0.2"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevel11",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "CastlePanelScreenAnchorForLevelMax",
+    "type": "vector2",
+    "value": "0.5,0.2"
+  },
+  {
+    "id": "CastlePanelCameraSizeForLevelMax",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "CakeTowerReadyBackImageResourceKey",
+    "type": "string",
+    "value": "map_caketower_ready_back"
+  },
+  {
+    "id": "IsUseAccessContol",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TownMapCamZoomMin",
+    "type": "float",
+    "value": "360"
+  },
+  {
+    "id": "TownMapCamZoomMax",
+    "type": "float",
+    "value": "2000"
+  },
+  {
+    "id": "RequestAutoRetryCount",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "RequestTimeout",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "RequestLongTimeout",
+    "type": "int",
+    "value": "45"
+  },
+  {
+    "id": "ReconnectWhenKeepaliveError",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseKeepalive",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "KeepaliveTimeout",
+    "type": "int",
+    "value": "8000"
+  },
+  {
+    "id": "ChannelShutdownRetryCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "ChannelShutdownRetryIntervalMillis",
+    "type": "int",
+    "value": "5000"
+  },
+  {
+    "id": "EnableSingleRequest",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "OceanMaintenance",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "IsShowHotTimeEventListButton",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "LandBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "PvpBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "GuildRaidBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "CakeTowerEpisodeBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "CakeTowerPvpBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "OceanBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "SocialRaidBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "InfiniteDungeonBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "MissionRunRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "AbyssRaidBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "StarTowerBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "ResumePvpBattle",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ResumePvpBattleTimeoutDate",
+    "type": "datetime"
+  },
+  {
+    "id": "UseGuildRaidPractice",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AppearAgeGuideForJapanStart",
+    "type": "datetime",
+    "value": "2022-10-13 05:30:00"
+  },
+  {
+    "id": "AppearAgeGuideForJapanEnd",
+    "type": "datetime",
+    "value": "2023-01-19 13:59:59"
+  },
+  {
+    "id": "BlockPurchaseForJapan",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "BlockShopForJapanUnder15Price",
+    "type": "int",
+    "value": "5000"
+  },
+  {
+    "id": "BlockShopForJapanUnder19Price",
+    "type": "int",
+    "value": "30000"
+  },
+  {
+    "id": "EventSystemInchDragThreshold",
+    "type": "float",
+    "value": "0.0125"
+  },
+  {
+    "id": "CookieStatusTouchSoundEventPath",
+    "type": "string",
+    "value": "event:/se/se_common/animation_se_{0}_touch"
+  },
+  {
+    "id": "CookieStatusForAnimationFormat",
+    "type": "string",
+    "value": "{0}_status"
+  },
+  {
+    "id": "CookieGachaRewardPopupScreenButtonBlockDuration",
+    "type": "float",
+    "value": "0.33"
+  },
+  {
+    "id": "BtsGachaRewardPopupScreenButtonBlockDuration",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "WishtreeRewardAnimationCookieMaxCount",
+    "type": "int",
+    "value": "6"
+  },
+  {
+    "id": "FocusStructureMaxCameraSize",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "FocusSegmentMaxCameraSize",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "MyCookieContentBlockCookies",
+    "type": "list<int>"
+  },
+  {
+    "id": "AdventureWaitForEventPopupOpenChecker",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "SellItemCountWarningThreshold",
+    "type": "int",
+    "value": "50"
+  },
+  {
+    "id": "AccountLinkPopupDayCycle",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "CompassUIMargin",
+    "type": "float",
+    "value": "150"
+  },
+  {
+    "id": "ToppingAutoUpgradeTerm",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "UseNewToppingPassiveUpdateLogic",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "IsStackableToppingOnRewardList",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "GuildGreetingsInterval",
+    "type": "int",
+    "value": "5000"
+  },
+  {
+    "id": "GuildGreetingsLifeTime",
+    "type": "int",
+    "value": "5000"
+  },
+  {
+    "id": "OngoingSpecialSocialGiftDataId1",
+    "type": "int",
+    "value": "2071118839"
+  },
+  {
+    "id": "OngoingSpecialSocialGiftDataId2",
+    "type": "int",
+    "value": "1660407257"
+  },
+  {
+    "id": "InfiniteDungeonReadyBackImageResourceKey",
+    "type": "string",
+    "value": "map_infinite_ready_back"
+  },
+  {
+    "id": "GuildSegmentContributeEffectMaxCount",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "InfiniteDungeonSeasonEndNoticeTime",
+    "type": "int",
+    "value": "3600"
+  },
+  {
+    "id": "GuildMuseumMapEnterId",
+    "type": "int",
+    "value": "1270217014"
+  },
+  {
+    "id": "GuildMuseumMapEnterFocusId",
+    "type": "int",
+    "value": "1644514679"
+  },
+  {
+    "id": "RenderResolutionMediumWidth",
+    "type": "int",
+    "value": "1536"
+  },
+  {
+    "id": "RenderResolutionMediumHeight",
+    "type": "int",
+    "value": "864"
+  },
+  {
+    "id": "RenderResolutionLowWidth",
+    "type": "int",
+    "value": "896"
+  },
+  {
+    "id": "RenderResolutionLowHeight",
+    "type": "int",
+    "value": "504"
+  },
+  {
+    "id": "GuildTownCameraZoomTargetSize",
+    "type": "float",
+    "value": "800"
+  },
+  {
+    "id": "GuildTownCameraZoomDuration",
+    "type": "float",
+    "value": "2"
+  },
+  {
+    "id": "GuildTownMyCookieRunSpeedMultiplier",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "GuildTownCameraSizeToHideCookieName",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "BlockStructureLevelUpPopupWhenRequirementIsNotSatisfied",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "StructureLevelUpPopupNewProductsScrollFrom",
+    "type": "int",
+    "value": "4"
+  },
+  {
+    "id": "GuildMuseumNpcCookieTalkMaxCount",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "ToppingSubOptionsProbabilityInfoWebPageLinkFormat",
+    "type": "string",
+    "value": "https://cs-cookierunkingdom.devsisters.com/hc/{0}/articles/35128646107673"
+  },
+  {
+    "id": "UseJavaSystemExitOnAndroidBuildQuit",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "IsShowMovePortSlotButton",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AprilFools2022CookieEventId",
+    "type": "int",
+    "value": "1808067577"
+  },
+  {
+    "id": "TownDragPanningAccelerationFactor",
+    "type": "float",
+    "value": "0.8"
+  },
+  {
+    "id": "TownDragPanningSpeedFactorX",
+    "type": "float",
+    "value": "2"
+  },
+  {
+    "id": "TownDragPanningSpeedFactorY",
+    "type": "float",
+    "value": "4"
+  },
+  {
+    "id": "CookieLoadingBackgroundResource",
+    "type": "string",
+    "value": "loading_background_main"
+  },
+  {
+    "id": "BattleLoadingPvPBackgroundResourceForCakeTower",
+    "type": "string",
+    "value": "loading_background_caketower"
+  },
+  {
+    "id": "BattleLoadingPvPBackgroundResourceForSmash",
+    "type": "string",
+    "value": "loading_background_smash"
+  },
+  {
+    "id": "StoryAdventurePreviewEpisodeCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "ProfileTitleLockedColor",
+    "type": "string",
+    "value": "#777C8F"
+  },
+  {
+    "id": "ProfileTitleLcokedIconResourceKey",
+    "type": "string",
+    "value": "profile_title_default"
+  },
+  {
+    "id": "ProfileTitleLcokedProgressMark",
+    "type": "string",
+    "value": "-"
+  },
+  {
+    "id": "AlwaysUseInvariantCulture",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "ToppingListSubOptionFilterItemMaxSelectableCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "SelectableBoxLongTouchDelayMillis",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "StoryAdventureBattleSkipMessageDelay",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "StoryAdventureEp02RedMap",
+    "type": "string",
+    "value": "story_adventure_ep02_red_prefab"
+  },
+  {
+    "id": "StoryAdventureEp02BlueMap",
+    "type": "string",
+    "value": "story_adventure_ep02_prefab"
+  },
+  {
+    "id": "TownEditHistoryCount",
+    "type": "int",
+    "value": "200"
+  },
+  {
+    "id": "TownEditPreSyncCount",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "GuildTownEditHistoryCount",
+    "type": "int",
+    "value": "20"
+  },
+  {
+    "id": "GuildTownEditPreSyncCount",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "TownEditHistoryStashEffectIgnoreStructureCount",
+    "type": "int",
+    "value": "50"
+  },
+  {
+    "id": "StructurePurchaseTimeLimitWarningByTime",
+    "type": "list<int>",
+    "value": "600, 300, 240, 180, 120, 60"
+  },
+  {
+    "id": "StructurePurchaseTimeLimitWarningOnPurchase",
+    "type": "int",
+    "value": "60"
+  },
+  {
+    "id": "GuildBattleLogRefreshDuration",
+    "type": "int",
+    "value": "60"
+  },
+  {
+    "id": "ShowTownEditStructureRotateArrow",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "MiniGameCookieRatioForMaxSpeed",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "MiniGameCookieMinSpeed",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "MiniGame_Cookie_Speed",
+    "type": "Float",
+    "value": "10"
+  },
+  {
+    "id": "MiniGame_Cookie_DashSpeed",
+    "type": "Float",
+    "value": "15"
+  },
+  {
+    "id": "MiniGame_Cookie_DashDistance",
+    "type": "Float",
+    "value": "5"
+  },
+  {
+    "id": "MiniGame_Cookie_DashDelay",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "MiniGame_Cookie_FaintTime",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "MiniGame_Cookie_Immune",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "DodgeMiniGame_StartDelay",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "DodgeGameHealthPointAlertBoundary",
+    "type": "float",
+    "value": "0.2"
+  },
+  {
+    "id": "BoardAdventurePlayerDefaultMovingPrice",
+    "type": "int",
+    "value": "100"
+  },
+  {
+    "id": "BoardAdventurePlayerDefaultMovingPriceDuration",
+    "type": "float",
+    "value": "1.5"
+  },
+  {
+    "id": "BoardAdventurePlayerMoveSpeed",
+    "type": "float",
+    "value": "772.5"
+  },
+  {
+    "id": "BoardAdventurePlayerMoveAcceleration",
+    "type": "float",
+    "value": "690"
+  },
+  {
+    "id": "BoardAdventurePlayerTurnMoveMagnitude",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "BoardAdventurePlayerMoveFreezeDetectSeconds",
+    "type": "float",
+    "value": "3"
+  },
+  {
+    "id": "BoardAdventurePlayerMoveFreezeDetectSqrMagnitude",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "BoardAdventurePlayerFlatMoveDuration",
+    "type": "float",
+    "value": "1.32"
+  },
+  {
+    "id": "MiniGame_Cookie_Move_Adjust_Limit",
+    "type": "float",
+    "value": "1.5"
+  },
+  {
+    "id": "DodgeMiniGameTutorialGroupId",
+    "type": "int",
+    "value": "1241769405"
+  },
+  {
+    "id": "GpgShortcutButtonUse",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "GpgShortcutButtonAppearableKingdomLevel",
+    "type": "int",
+    "value": "6"
+  },
+  {
+    "id": "GpgShortcutButtonAppearableDailyMaxCount",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "GpgShortcutButtonAppearableCycleCount",
+    "type": "int",
+    "value": "4"
+  },
+  {
+    "id": "BtsCookieBlockMaxCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "CameraScreenAnchorBtsConcertHallUI",
+    "type": "vector2",
+    "value": "0.3,0.3"
+  },
+  {
+    "id": "CameraScreenAnchorBtsConcertHallPerformance",
+    "type": "vector2",
+    "value": "0.5,0.3"
+  },
+  {
+    "id": "CameraSizeForBtsConcertHallUI",
+    "type": "float",
+    "value": "600"
+  },
+  {
+    "id": "CameraSizeForBtsConcertHallPerformance",
+    "type": "float",
+    "value": "525"
+  },
+  {
+    "id": "RhythmRunRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "MissionClearCountForAddBtsTicketDisplayDeco",
+    "type": "int",
+    "value": "12"
+  },
+  {
+    "id": "BtsRhythmRunDefaultControl",
+    "type": "string",
+    "value": "Atype"
+  },
+  {
+    "id": "BtsRhythmDefaultNoteScrollSpeed",
+    "type": "float",
+    "value": "2"
+  },
+  {
+    "id": "BtsRhythmMaxNoteScrollSpeed",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "BtsRhythmMinNoteScrollSpeed",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "BtsRhythmDefaultLatency",
+    "type": "float",
+    "value": "0"
+  },
+  {
+    "id": "BtsRhythmMaxLatency",
+    "type": "float",
+    "value": "0.99"
+  },
+  {
+    "id": "BtsRhythmMinLatency",
+    "type": "float",
+    "value": "-0.99"
+  },
+  {
+    "id": "BtsRhythmDefaultBackgroundOpacity",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "BtsRhythmMaxBackgroundOpacity",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "BtsRhythmMinBackgroundOpacity",
+    "type": "float",
+    "value": "0.3"
+  },
+  {
+    "id": "BtsRhythmDefaultLaneOpacity",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "BtsRhythmMaxLaneOpacity",
+    "type": "float",
+    "value": "0.8"
+  },
+  {
+    "id": "BtsRhythmMinLaneOpacity",
+    "type": "float",
+    "value": "0.2"
+  },
+  {
+    "id": "AdvertisementEnableMailBoxRewardedAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AdvertisementEnablePackageShopRewardedAd",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "AdvertisementEnableGachaGiftRewardedAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AdvertisementEnableAccelerateRewardedAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AdvertisementMailBoxAdDataId",
+    "type": "int",
+    "value": "1503221779"
+  },
+  {
+    "id": "AdvertisementPackageShopAdDataId",
+    "type": "int",
+    "value": "1384042904"
+  },
+  {
+    "id": "AdvertisementGachaGiftAdDataId",
+    "type": "int",
+    "value": "1686273622"
+  },
+  {
+    "id": "AdvertisementAccelerateAdDataId",
+    "type": "int",
+    "value": "1123580359"
+  },
+  {
+    "id": "AdvertisementDevSdkKey",
+    "type": "string",
+    "value": "tWT0bJbnoFOsm0T3nsh_RkF2zJMizxCqRfr1zQpmgBcRB9Uz_BzRwCUtWraTnoHCS7EQX1BDDoePy7MxJJNDWs"
+  },
+  {
+    "id": "AdvertisementSdkKey",
+    "type": "string",
+    "value": "tWT0bJbnoFOsm0T3nsh_RkF2zJMizxCqRfr1zQpmgBcRB9Uz_BzRwCUtWraTnoHCS7EQX1BDDoePy7MxJJNDWs"
+  },
+  {
+    "id": "AdvertisementDevIOSAdUnitId",
+    "type": "string",
+    "value": "8cf324d45c5566c2"
+  },
+  {
+    "id": "AdvertisementDevAndroidAdUnitId",
+    "type": "string",
+    "value": "1c6d8edaa0dfaea5"
+  },
+  {
+    "id": "AdvertisementIOSAdUnitId",
+    "type": "string",
+    "value": "d4a956407ae215f5"
+  },
+  {
+    "id": "AdvertisementAndroidPlayStoreAdUnitId",
+    "type": "string",
+    "value": "62ada0ce2a048c93"
+  },
+  {
+    "id": "AdvertisementAndroidOneStoreAdUnitId",
+    "type": "string",
+    "value": "62ada0ce2a048c93"
+  },
+  {
+    "id": "AdvertisementAndroidGalaxyStoreAdUnitId",
+    "type": "string",
+    "value": "b024a41bed5b96bd"
+  },
+  {
+    "id": "AdvertisingConfirmPopupReduceTimeBoundary",
+    "type": "int",
+    "value": "180"
+  },
+  {
+    "id": "AdvertisementDisableForGpg",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "RhythmStageReadyBgmFormat",
+    "type": "string",
+    "value": "{0}_ready"
+  },
+  {
+    "id": "RhythmStageResultBgmFormat",
+    "type": "string",
+    "value": "{0}_result"
+  },
+  {
+    "id": "CookieGroupChatStepInterval",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "RiddleChallengeEventShowRedBalloonForAnswer",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "LightSafeFilterAlpha",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "ToppingOptionValueShowDecimalPlaceCount",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "CriticalRateShowDecimalPlaceCount",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "BattleModesForceShowCookieUnequippedWarningPopup",
+    "type": "string",
+    "value": "GuildRaid,InfiniteDungeon"
+  },
+  {
+    "id": "TownFloatingObjectSpawnPositionMargin",
+    "type": "int",
+    "value": "100"
+  },
+  {
+    "id": "CakeTowerLastCheckpointAreaIndex",
+    "type": "int",
+    "value": "99"
+  },
+  {
+    "id": "CakeTowerMyTeamCount",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "MinigameCakeTycoonMinimumLoadingTime",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "DaramShop_SlotLargeSizeCount",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "DeliveryPointsContentsGuideId",
+    "type": "int",
+    "value": "1519754001"
+  },
+  {
+    "id": "AcornPointsContentsGuideId",
+    "type": "int",
+    "value": "1995730944"
+  },
+  {
+    "id": "GuildBattleContinueWaitingTime",
+    "type": "int",
+    "value": "20"
+  },
+  {
+    "id": "TownScreenshotLowPerformanceMemory",
+    "type": "int",
+    "value": "2500"
+  },
+  {
+    "id": "ChargeableItemWalletRefreshMarginMillis",
+    "type": "int",
+    "value": "1000"
+  },
+  {
+    "id": "ActiveEventMileageShopId",
+    "type": "int",
+    "value": "1993316867"
+  },
+  {
+    "id": "TownFindCookieOutPositionMaxDistance",
+    "type": "int",
+    "value": "48"
+  },
+  {
+    "id": "TownFindCookieOutPositionStep",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "ConstructTimeKoreanStringUnit",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "KingdomProsperityRankInfoFormatThreshold",
+    "type": "int",
+    "value": "10000"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForCastle",
+    "type": "float",
+    "value": "1350"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForCastle",
+    "type": "vector2",
+    "value": "0.5,0.35"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForFountain",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForFountain",
+    "type": "vector2",
+    "value": "0.5,0.4"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForPvpStatue",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForPvpStatue",
+    "type": "vector2",
+    "value": "0.5,0.5"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForKingdomBackground",
+    "type": "float",
+    "value": "1600"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForKingdomBackground",
+    "type": "vector2",
+    "value": "0.5,0.45"
+  },
+  {
+    "id": "DefaultBGMPathForEventPanel",
+    "type": "string",
+    "value": "event:/music/common/bgm_event_ui"
+  },
+  {
+    "id": "HideRainbowCubeOfCurrencyInfo",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "BlackHoleEffectRange",
+    "type": "int",
+    "value": "16"
+  },
+  {
+    "id": "ArenaSeasonEndNoticeTime",
+    "type": "int",
+    "value": "1800"
+  },
+  {
+    "id": "UpdateSpeechBalloonGroupsIntervalMillis",
+    "type": "int",
+    "value": "180000"
+  },
+  {
+    "id": "PvpTicketaUseCountlimitMileagePointArena",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "PvpHonorHallOfFameUseCookieStandImageFromRank",
+    "type": "int",
+    "value": "31"
+  },
+  {
+    "id": "UIScrollBarShowSize",
+    "type": "float",
+    "value": "1.5"
+  },
+  {
+    "id": "UseLoadSpriteAsync",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseBattleTeamCopyForSpecialEpisode",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TownPathFinderVisitSetMaxCount",
+    "type": "int",
+    "value": "12000"
+  },
+  {
+    "id": "SpecialCookieSummonBigHitTemperatureMin",
+    "type": "int",
+    "value": "70"
+  },
+  {
+    "id": "SpecialCookieSummonInteractionEggMoveIntervalTime",
+    "type": "float",
+    "value": "2"
+  },
+  {
+    "id": "SpecialCookieSummonMainEggMoveIntervalTimeDefault",
+    "type": "float",
+    "value": "15"
+  },
+  {
+    "id": "SpecialCookieSummonMainEggMoveIntervalExceptMaxTime",
+    "type": "float",
+    "value": "3"
+  },
+  {
+    "id": "SpecialCookieSummonMainEggMoveIntervalTimeMin",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "SpecialCookieSummonMainEggMoveIntervalTimeTemperatureLevelEffect",
+    "type": "float",
+    "value": "3"
+  },
+  {
+    "id": "SpecialCookieSummonTemperatureTextEffectMid",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "SpecialCookieSummonTemperatureTextEffectHigh",
+    "type": "int",
+    "value": "15"
+  },
+  {
+    "id": "SpecialCookieSummonNormalShowNumberMin",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "SpecialCookieSummonNormalShowNumberMax",
+    "type": "int",
+    "value": "15"
+  },
+  {
+    "id": "SpecialCookieSummonSpecialShowNumberMin",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "SpecialCookieSummonSpecialShowNumberMax",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "SpecialCookieSummonTemperatureRisingDefaultTime",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "SpecialCookieSummonTemperatureRisingMinTime",
+    "type": "float",
+    "value": "0.5"
+  },
+  {
+    "id": "SpecialCookieSummonTemperatureRisingDecreaseTime",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "SpecialCookieSummonShowNumberDefaultTime",
+    "type": "float",
+    "value": "1.3"
+  },
+  {
+    "id": "SpecialCookieSummonShowNumberMinTime",
+    "type": "float",
+    "value": "0.02"
+  },
+  {
+    "id": "SpecialCookieSummonShowNumberMin",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "SocialRaidListRefreshBlockDurationSeconds",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "SocialRaidRemindDeadlineTimeSec",
+    "type": "int",
+    "value": "1200"
+  },
+  {
+    "id": "SocialRaidRemindNewTimeSec",
+    "type": "int",
+    "value": "1200"
+  },
+  {
+    "id": "UpdateOtherUsersSocialRaidSummaryOfLastBattle",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "JamStoneDungeonBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "BrixityLandmarkNoAddActiveCookiePercentage",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "PvpPodiumBlindTierId",
+    "type": "int",
+    "value": "2114685481"
+  },
+  {
+    "id": "PosZOffsetForDecoInsideFence",
+    "type": "float",
+    "value": "2.5"
+  },
+  {
+    "id": "PosZOffsetForSelectedStructure",
+    "type": "float",
+    "value": "0.1"
+  },
+  {
+    "id": "UseLoopListViewUpdateAllShownItemsPos",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TownMapCookieWaterModeDefaultYOffset",
+    "type": "float",
+    "value": "-80"
+  },
+  {
+    "id": "UseHttpEscapeUrl",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "SmashSeason6WaveGaugeIdTag",
+    "type": "string",
+    "value": "SmashSeason6Stack.Stack"
+  },
+  {
+    "id": "SmashSeason6ShieldGaugeIdTag",
+    "type": "string",
+    "value": "SmashSeason6ApplyWaveShieldByTick.Tick"
+  },
+  {
+    "id": "SmashSeason6PrepareShieldIdTag",
+    "type": "string",
+    "value": "SmashSeason6PrepareWaveShield.Target"
+  },
+  {
+    "id": "TownCookiePositionValidityPaddingForWaterTile",
+    "type": "float",
+    "value": "2.5"
+  },
+  {
+    "id": "CharacterListNameTagDefaultBackgroundColor",
+    "type": "string",
+    "value": "#434343"
+  },
+  {
+    "id": "CharacterListNameTagDefaultTextColor",
+    "type": "string",
+    "value": "#FFFFFF"
+  },
+  {
+    "id": "AdvertisementEnableChoiceRewardEventAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "EventGachaHistoryDefaultIconResourceKey",
+    "type": "string",
+    "value": "icon_event_gacha_history"
+  },
+  {
+    "id": "DefaultEventMissionPointIconResourceKey",
+    "type": "string",
+    "value": "default_icon_event_mission_point"
+  },
+  {
+    "id": "DefaultItemIconResourceKey",
+    "type": "string",
+    "value": "default_icon_missing_item"
+  },
+  {
+    "id": "TownMapCookieDialogBalloonDefaultResourceKey",
+    "type": "string",
+    "value": "cookie_speech_balloon"
+  },
+  {
+    "id": "ProductionActivityBoardFillUpCountMax",
+    "type": "int",
+    "value": "9999"
+  },
+  {
+    "id": "ProductionActivityBoardFillUpInitialCountMaterial",
+    "type": "int",
+    "value": "9999"
+  },
+  {
+    "id": "ProductionActivityBoardFillUpInitialCountCommon",
+    "type": "int",
+    "value": "500"
+  },
+  {
+    "id": "ProductionActivityBoardFillUpInitialCountFood",
+    "type": "int",
+    "value": "300"
+  },
+  {
+    "id": "ItemShopPurchasePopupSliderMaxAmount",
+    "type": "int",
+    "value": "100"
+  },
+  {
+    "id": "FirstCutSceneGroupDataIdBySheet",
+    "type": "list<int>",
+    "value": "1683737766,1718626037,1184010828,1117213754"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForTrain",
+    "type": "float",
+    "value": "1000"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForTrain",
+    "type": "vector2",
+    "value": "0.5,0.5"
+  },
+  {
+    "id": "TownCookieCastleStructureCookieOutPosition",
+    "type": "vector2",
+    "value": "76,28"
+  },
+  {
+    "id": "TownSkinChangeAppearDisappearTweenTimeForTrain",
+    "type": "float",
+    "value": "0.01"
+  },
+  {
+    "id": "TownSkinChangeEffectScaleForTrain",
+    "type": "float",
+    "value": "2.5"
+  },
+  {
+    "id": "TownSkinChangeEffectPositionOffsetForTrain",
+    "type": "vector2",
+    "value": "-100,-300"
+  },
+  {
+    "id": "TownStructureCookieEntryPositionOffsetMultiplierFront",
+    "type": "float",
+    "value": "0.25"
+  },
+  {
+    "id": "TownStructureCookieEntryPositionOffsetMultiplierBack",
+    "type": "float",
+    "value": "0.51"
+  },
+  {
+    "id": "CutSceneAutoPlayDelayTime",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "ArenaSkipUpdateThresholdRealtimeMillSec",
+    "type": "int",
+    "value": "333"
+  },
+  {
+    "id": "EnableNonBlockingCraftRequests",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "EnableSpineUpdateLod",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AdvertisementEnableRouletteEventAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "BeascuitSubOptionsProbabilityInfoWebPageLinkFormat",
+    "type": "string",
+    "value": "https://cs-cookierunkingdom.devsisters.com/hc/{0}/articles/35129783062169"
+  },
+  {
+    "id": "UseWorldStaminaWalletHorizontal",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "WorldStaminaWalletHorizontalApplyWidth",
+    "type": "float",
+    "value": "2200"
+  },
+  {
+    "id": "CutSceneControllerEnableFunctions",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "RandomDungeonBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "BeastRaidBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "LoadResourceOnBattleSkip",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "RaidSeasonEndNoticeTime",
+    "type": "int",
+    "value": "3600"
+  },
+  {
+    "id": "AdvertisementMemoryGameAdDataId",
+    "type": "int",
+    "value": "1421526700"
+  },
+  {
+    "id": "AdvertisementEnableMemoryGameAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ScreenPortraitMarketTypesTextForShop",
+    "type": "string",
+    "value": "GoogleStore"
+  },
+  {
+    "id": "ScreenPortraitDelayForShop",
+    "type": "int",
+    "value": "3000"
+  },
+  {
+    "id": "UseGuildBattleTeamSettingMaxCookieWarningPopup",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ShopProductSaleExpiredSafeMarginSeconds",
+    "type": "int",
+    "value": "2592000"
+  },
+  {
+    "id": "IsUseShopTimeDealProductLazyInit",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CtaCgpNoticeBannerDataId",
+    "type": "int",
+    "value": "1267389559"
+  },
+  {
+    "id": "CtaCgpGameEventDataId",
+    "type": "int",
+    "value": "1584713925"
+  },
+  {
+    "id": "CtaOpenNoticeBannerDataId",
+    "type": "int",
+    "value": "1267389559"
+  },
+  {
+    "id": "ClearNonUsingSkinDataForSkeletonAnimation",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ClearNonUsingSkinDataForSkeletonGraphic",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "GuildHallCookieNameYPositionMax",
+    "type": "float",
+    "value": "160"
+  },
+  {
+    "id": "UsesNewCellPositionCalculator",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "GuildBattleUpdateRequestSnapshotPeriod",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "GuildBattleForceQuitMessageDurationMilliSeconds",
+    "type": "int",
+    "value": "2000"
+  },
+  {
+    "id": "BeascuitRerollSubOptionWarningThreshold",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "BeastRaidDefaultDifficulty",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "BeastRaidBattleDefeatDifficultyPopup",
+    "type": "list<int>",
+    "value": "2,3"
+  },
+  {
+    "id": "FindOutPinchAndWheelScrollOn",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TownContestBackgroundZoomScale",
+    "type": "vector2",
+    "value": "0, 0.3"
+  },
+  {
+    "id": "UseCancelDelayCommandForCutSceneSkip",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "BossRushBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "GlobalMessageTextAppearDuration",
+    "type": "float",
+    "value": "0.2"
+  },
+  {
+    "id": "GlobalMessageTextDisplayDuration",
+    "type": "float",
+    "value": "0.6"
+  },
+  {
+    "id": "GlobalMessageTextDisappearDuration",
+    "type": "float",
+    "value": "0.2"
+  },
+  {
+    "id": "ScrollWheelEnabled",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "MasterHiddenStageDefaultRankPoint",
+    "type": "int",
+    "value": "10000"
+  },
+  {
+    "id": "AdvertisementUseExtraParameterPisw",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ToppingTartOptionsProbabilityInfoWebPageLinkFormat",
+    "type": "string",
+    "value": "https://cs-cookierunkingdom.devsisters.com/hc/{0}/articles/45522635628825"
+  },
+  {
+    "id": "CakeDungeonMyTeamCount",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "PanelPrefabActivateAfterOnWillShowEvent",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CustomAcceleratePopupItemUseCountList",
+    "type": "list<int>",
+    "value": "1,5,10"
+  },
+  {
+    "id": "CustomAcceleratePopupInstantCompleteWarningRatio",
+    "type": "float",
+    "value": "0.333"
+  },
+  {
+    "id": "GuildResearchCoolTimeSeconds",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "IsTitleVideoActive",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UniteItemShopIsMaxPossessionFunc",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TownBackgroundTimeSwitchSkinDefaultIntervalHours",
+    "type": "int",
+    "value": "0"
+  },
+  {
+    "id": "TownBackgroundTimeSwitchSkinDefaultIntervalMinutes",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "SignUpBillingInitTimeoutSeconds",
+    "type": "int",
+    "value": "20"
+  },
+  {
+    "id": "TownBillingInitTimeoutSeconds",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "IslandCustomCookieRunSpeedMultiplier",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "AnimationOfThemeIslandCustomCookieWhenPlacingDeco",
+    "type": "string",
+    "value": "skill1"
+  },
+  {
+    "id": "WaitingTimeForUnplacedDecoDialog",
+    "type": "int",
+    "value": "15"
+  },
+  {
+    "id": "ThemeIslandPlacementSyncDelaySeconds",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "FriendIslandFetchDelayMinutes",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "RandomIslandFetchDelayMinutes",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "PlaceRecipeEffectScale",
+    "type": "float",
+    "value": "3.5"
+  },
+  {
+    "id": "AllowHdrForCutSceneDefaultBackgroundCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AllowHdrForCutSceneBackgroundCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AllowHdrForCutSceneEffectCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AllowHdrForCutSceneIllustrationCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AllowHdrForCutSceneIllustrationFixedRatioCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AllowHdrForCutSceneOthersCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AllowHdrForTownCamera",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "CakeDungeonJamStoneBattleRankInfoFormatThreshold",
+    "type": "int",
+    "value": "101"
+  },
+  {
+    "id": "ToppingUpgradeTargetGrades",
+    "type": "list<int>",
+    "value": "6,9,12"
+  },
+  {
+    "id": "ToppingMultipleUpgradeFakeGrpcMaxDuration",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "GuildChattingGuildMasterNameColor",
+    "type": "string",
+    "value": "#A3B7FF"
+  },
+  {
+    "id": "GuildChattingGuildMyNameColor",
+    "type": "string",
+    "value": "#FFD800"
+  },
+  {
+    "id": "GuildChattingSystemColor",
+    "type": "string",
+    "value": "#D8FF00"
+  },
+  {
+    "id": "GuildDailyQuest",
+    "type": "int",
+    "value": "2023657504"
+  },
+  {
+    "id": "GuildSiegeTownCameraSizeToHideCookieName",
+    "type": "float",
+    "value": "2000"
+  },
+  {
+    "id": "GuildSiegeTownCameraSizeToHideNodeIndicator",
+    "type": "float",
+    "value": "2000"
+  },
+  {
+    "id": "GuildSiegePveBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "GuildSiegeTownMyCookieRunSpeedMultiplier",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "NpcDialogBalloonRandomTimeMin",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "NpcDialogBalloonRandomTimeMax",
+    "type": "float",
+    "value": "20"
+  },
+  {
+    "id": "TownPathFinderApplyTurnPenaltyGuildSiegeTown",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TownPathFinderApplyTurnPenaltyGuildTown",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "TownPathFinderApplyTurnPenaltyIslandTown",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "GuildSiegeTownStartNonDiscoveryActivityMoveToNode",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "GuildSiegeTownStartNonDiscoveryActivityRunToNode",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "BeascuitAutoResetMinOption",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "BeascuitAutoResetMaxOption",
+    "type": "int",
+    "value": "6"
+  },
+  {
+    "id": "BeascuitAutoReset1TimeAnimationDuration",
+    "type": "float",
+    "value": "0.4"
+  },
+  {
+    "id": "BeascuitAutoSpecialResetMinOption",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "BeascuitAutoSpecialResetMaxOption",
+    "type": "int",
+    "value": "6"
+  },
+  {
+    "id": "BeascuitAutoSpecialReset1TimeAnimationDuration",
+    "type": "float",
+    "value": "0.4"
+  },
+  {
+    "id": "NoticeMaxLinePerBlock",
+    "type": "int",
+    "value": "100"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForWishtree",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForWishtree",
+    "type": "vector2",
+    "value": "0.5,0.5"
+  },
+  {
+    "id": "TownSkinChangeAppearDisappearTweenTimeForWishtree",
+    "type": "float",
+    "value": "0.01"
+  },
+  {
+    "id": "TownSkinChangeEffectScaleForWishtree",
+    "type": "float",
+    "value": "1.75"
+  },
+  {
+    "id": "TownSkinChangeEffectPositionOffsetForWishtree",
+    "type": "vector2",
+    "value": "-50,-150"
+  },
+  {
+    "id": "UseToppingNewRedBalloon",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseBeascuitNewRedBalloon",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseToppingTartNewRedBalloon",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "GuildGreetingActivateTime",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "ItemThumbnailAutoModeSampleImageIconSize",
+    "type": "float",
+    "value": "136"
+  },
+  {
+    "id": "PurchaseRequestAutoRetryCount",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "BillingRestoreRequestAutoRetryCount",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "CakeTowerTreasureBlockedSlotResourceKey",
+    "type": "string",
+    "value": "treasure_frame_caketower_hold"
+  },
+  {
+    "id": "AdvertisementEnableGachaRewardEventAd",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "FinishNowPopupTimeReducerCheckPopupDefaultCheck",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "StarTowerFirstCookiePresetIds",
+    "type": "list<int>",
+    "value": "1598442965,1397543954,1456698521,1526934662,1889837368"
+  },
+  {
+    "id": "WitchRaidBossBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "WitchRaidLandBattleRestorationBackupPeriod",
+    "type": "float",
+    "value": "5"
+  },
+  {
+    "id": "iOSLowMemoryUnloadResourceMinInterval",
+    "type": "float",
+    "value": "120"
+  },
+  {
+    "id": "TitleUpdateTriggerNode",
+    "type": "int",
+    "value": "1231618544"
+  },
+  {
+    "id": "CgpReservationGameEventDataId",
+    "type": "int",
+    "value": "1599153520"
+  },
+  {
+    "id": "DailyCookieTalkBalloonRewardDefaultResourceKey",
+    "type": "string",
+    "value": "icon_bubble_favor"
+  },
+  {
+    "id": "InteractWithCookieRewardEffectPrefabResourceKey",
+    "type": "string",
+    "value": "cookie_talk_favor_exp"
+  },
+  {
+    "id": "TownActiveCookieCountMinValue",
+    "type": "int",
+    "value": "20"
+  },
+  {
+    "id": "SmallRamSizeApple",
+    "type": "int",
+    "value": "4096"
+  },
+  {
+    "id": "MusicCakeDungeonSynergyChangeEffectType",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "MusicCakeDungeonSynergyChangeEffectDuration",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "SmallRamSizeAndroid",
+    "type": "int",
+    "value": "2048"
+  },
+  {
+    "id": "UseActiveCookieCountGuidePopup",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "TimeEpisodeListMinimumCardCount",
+    "type": "int",
+    "value": "19"
+  },
+  {
+    "id": "DisableContentsBoardPanelRpcThrottle",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "ChaosRaidSeasonEndNoticeTime",
+    "type": "int",
+    "value": "3600"
+  },
+  {
+    "id": "ScoopCollectionLinkUnlockStart",
+    "type": "datetime",
+    "value": "2026-06-04  10:00:00"
+  },
+  {
+    "id": "iOSLowMemoryUnloadResourceMinIntervalSmallRam",
+    "type": "float",
+    "value": "10"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraSizeForHarbor",
+    "type": "float",
+    "value": "900"
+  },
+  {
+    "id": "TownSkinChangeTargetCameraScreenAnchorForHarbor",
+    "type": "vector2",
+    "value": "0.5,0.5"
+  },
+  {
+    "id": "TownSkinChangeAppearDisappearTweenTimeForHarbor",
+    "type": "float",
+    "value": "0.01"
+  },
+  {
+    "id": "TownSkinChangeEffectScaleForHarbor",
+    "type": "float",
+    "value": "1.75"
+  },
+  {
+    "id": "TownSkinChangeEffectPositionOffsetForHarbor",
+    "type": "vector2",
+    "value": "-50,-150"
+  },
+  {
+    "id": "MakeItemTrackingDataFrameThresholdMilliseconds",
+    "type": "int",
+    "value": "15"
+  },
+  {
+    "id": "BeastRaid04SupportDeckAllowCookies",
+    "type": "list<int>"
+  },
+  {
+    "id": "UseiOSRedeemCode",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "ShowTagCountInKingdomGrowthBoard",
+    "type": "int",
+    "value": "3"
+  },
+  {
+    "id": "UseTownStructureSimplifyOption",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "RenderTargetDpiHigh",
+    "type": "int",
+    "value": "326"
+  },
+  {
+    "id": "RenderTargetDpiMedium",
+    "type": "int",
+    "value": "283"
+  },
+  {
+    "id": "RenderTargetDpiLow",
+    "type": "int",
+    "value": "240"
+  },
+  {
+    "id": "UnloadMyCookieBackAsset",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadGachaMovieAsset",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadAcquisitionMovieAsset",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadCookieUpgradeMovieAsset",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadGachaShopAssetOnHide",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadGachaUIBlockOnSwitch",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadShopPageOnHide",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UnloadGameEventTabOnSwitch",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "SweepAssetCacheOnLowMemory",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "SweepUICacheOnLoading",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "iOSAvailMemorySweepThresholdMb",
+    "type": "int",
+    "value": "175"
+  },
+  {
+    "id": "iOSUnloadBundleObjectsOnLowMemory",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "iOSUnloadBundleObjectsOnLowMemoryOnlyOnSmallRam",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "UnloadGachaShopEventOnlyOnSmallRam",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AutoFpsEnabled",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AutoFpsRenderLeverEnabled",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "AutoFpsPromoteNominalSeconds",
+    "type": "int",
+    "value": "600"
+  },
+  {
+    "id": "InactiveFocusingFilterShopDisplayTabId",
+    "type": "list<int>",
+    "value": "1235024271"
+  },
+  {
+    "id": "InactiveAccumulatedBonusBannerShopDisplayTabId",
+    "type": "int",
+    "value": "1201980824"
+  },
+  {
+    "id": "FocusRollingDisplayTime",
+    "type": "int",
+    "value": "30"
+  },
+  {
+    "id": "iOSTownReloadAvailThresholdMb",
+    "type": "int",
+    "value": "150"
+  },
+  {
+    "id": "iOSTownReloadMinIntervalSeconds",
+    "type": "float",
+    "value": "60"
+  },
+  {
+    "id": "iOSTownReloadArmingWindowSeconds",
+    "type": "float",
+    "value": "30"
+  },
+  {
+    "id": "iOSTownReloadOnlyOnSmallRam",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "PackagePidErrorIgnoreIds",
+    "type": "list<int>",
+    "value": "1127350907"
+  },
+  {
+    "id": "PackagePidErrorIgnoreTimeSec",
+    "type": "int",
+    "value": "2592000"
+  },
+  {
+    "id": "CombinationRecommendFrontCookieWeight",
+    "type": "float",
+    "value": "0.85"
+  },
+  {
+    "id": "CombinationRecommendHealerCookieWeight",
+    "type": "float",
+    "value": "0.75"
+  },
+  {
+    "id": "CombinationRecommendDealerCookieWeight",
+    "type": "float",
+    "value": "0.9"
+  },
+  {
+    "id": "CombinationRecommendLatestCookieWeight",
+    "type": "float",
+    "value": "1.2"
+  },
+  {
+    "id": "CombinationRecommendTreasureSeriesIds",
+    "type": "list<int>",
+    "value": "2135016570,1446560707"
+  },
+  {
+    "id": "SplitDownloadDefaultValue",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "AndroidAvailMemorySweepThresholdScale",
+    "type": "float",
+    "value": "1"
+  },
+  {
+    "id": "IsShowToppingSetDecompotionButton",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "QuestRewardPopupShowQuestBlock",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "PvpCommonIconResourceKey",
+    "type": "string",
+    "value": "pvp_season_top500_icon_common"
+  },
+  {
+    "id": "PvpCommonStatueResourceKey",
+    "type": "string",
+    "value": "pvp_season_statue_common"
+  },
+  {
+    "id": "PvpCommonBackgroundResourceKey",
+    "type": "string",
+    "value": "pvp_season_play_background_s76"
+  },
+  {
+    "id": "PvpCommonPopupResourceKey",
+    "type": "string",
+    "value": "unlock_arena"
+  },
+  {
+    "id": "PvpDefenseRecordsUpdateSafeTermTimeSec",
+    "type": "int",
+    "value": "10"
+  },
+  {
+    "id": "AndroidTreat32BitAsSmallRamForMemoryCleanup",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "UseTownShowFrameSplit",
+    "type": "bool",
+    "value": "true"
+  },
+  {
+    "id": "StructureShopHomeTabRecipeCount",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "StructureShopHomeTabTagCount",
+    "type": "int",
+    "value": "15"
+  },
+  {
+    "id": "IslandCookieReturnWaitSeconds",
+    "type": "int",
+    "value": "5"
+  },
+  {
+    "id": "IslandCookieActivityZoneMinTileCount",
+    "type": "int",
+    "value": "2"
+  },
+  {
+    "id": "IslandCookiePinnedMaxCountPerTile",
+    "type": "int",
+    "value": "1"
+  },
+  {
+    "id": "AndroidMemoryCleanupRamSizeMb",
+    "type": "int",
+    "value": "4095"
+  },
+  {
+    "id": "AndroidMemoryCleanupAbPercent",
+    "type": "int",
+    "value": "0"
+  },
+  {
+    "id": "AndroidMemoryCleanupIntensify",
+    "type": "bool",
+    "value": "false"
+  },
+  {
+    "id": "IslandCookieActivityDecoFixedRetrySeconds",
+    "type": "float",
+    "value": "3"
+  },
+  {
+    "id": "IslandCookieActivityNearestTileSearchRadius",
+    "type": "int",
+    "value": "12"
+  },
+  {
+    "id": "IslandCookieActivityMyZoneColor",
+    "type": "string",
+    "value": "#66E66699"
+  },
+  {
+    "id": "IslandCookieActivityOtherZoneColor",
+    "type": "string",
+    "value": "#66E66638"
+  }
+]

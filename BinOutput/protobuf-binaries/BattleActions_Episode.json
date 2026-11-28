@@ -1,0 +1,3798 @@
+[
+  {
+    "id": "1311514Init_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"TryAddTired_1_1\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "TryAddTired_1_1"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1311514Init_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"TryAddTired_2_2\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "TryAddTired_2_2"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TryAddTired_1_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Episode15AddRemoveTiredTimer\",\"tag\":\"RemoveTiredTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddRemoveTiredTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_1\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_1\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Episode15AddRemoveTiredTimer",
+                "tag": "RemoveTiredTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddRemoveTiredTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_1"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_1"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "1"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "1"
+  },
+  {
+    "id": "TryAddTired_2_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Episode15AddRemoveTiredTimer\",\"tag\":\"RemoveTiredTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddRemoveTiredTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_2\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_2\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Episode15AddRemoveTiredTimer",
+                "tag": "RemoveTiredTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddRemoveTiredTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_2"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_2"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "2"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "2"
+  },
+  {
+    "id": "TryAddTired_3_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Episode15AddRemoveTiredTimer\",\"tag\":\"RemoveTiredTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddRemoveTiredTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_3\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_3\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Episode15AddRemoveTiredTimer",
+                "tag": "RemoveTiredTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddRemoveTiredTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_3"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_3"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "3"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "3"
+  },
+  {
+    "id": "TryAddTired_4_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_4\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_4\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_4"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_4"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "4"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "4"
+  },
+  {
+    "id": "TryAddTired_5_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Episode15AddRemoveTiredTimer\",\"tag\":\"RemoveTiredTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddRemoveTiredTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_5\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_5\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Episode15AddRemoveTiredTimer",
+                "tag": "RemoveTiredTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddRemoveTiredTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_5"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_5"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "5"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "5"
+  },
+  {
+    "id": "TryAddTired_6_6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Episode15AddRemoveTiredTimer\",\"tag\":\"RemoveTiredTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddRemoveTiredTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_6\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_6\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Episode15AddRemoveTiredTimer",
+                "tag": "RemoveTiredTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddRemoveTiredTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_6"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_6"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "6"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "6"
+  },
+  {
+    "id": "TryAddTired_7_7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Episode15AddRemoveTiredTimer\",\"tag\":\"RemoveTiredTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddRemoveTiredTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToCookieShape_7\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Sleep\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddTiredToExcludeCookieShape_7\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Episode15AddRemoveTiredTimer",
+                "tag": "RemoveTiredTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddRemoveTiredTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToCookieShape_7"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Sleep",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddTiredToExcludeCookieShape_7"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddTiredToCookieShape_7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10",
+    "value3": "7"
+  },
+  {
+    "id": "AddTiredToExcludeCookieShape_7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value2\",\"repeatCount\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Tired\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Tired\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value2\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnTiredMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value2",
+              "repeatCount": "$Value3",
+              "resetOnStack": true,
+              "type": "Tired"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Tired",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value2"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnTiredMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "2",
+    "value3": "7"
+  },
+  {
+    "id": "OnTiredMaxStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Tired\",\"targetType\":\"Target\",\"type\":\"RemoveAbilityByType\"},{\"ability\":[{\"duration\":\"$Value1\",\"id\":\"$Value5\",\"immediate\":true,\"resetOnStack\":true,\"type\":\"Sleep\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Tired",
+          "targetType": "Target",
+          "type": "RemoveAbilityByType"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "id": "$Value5",
+              "immediate": true,
+              "resetOnStack": true,
+              "type": "Sleep",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "10",
+    "value3": "0.6",
+    "value4": "0.2",
+    "value5": "1311514"
+  },
+  {
+    "id": "m11591GetBarrier",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"count\":\"$Value2\",\"duration\":\"$Value1\",\"type\":\"Barrier\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "count": "$Value2",
+              "duration": "$Value1",
+              "type": "Barrier"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "1"
+  },
+  {
+    "id": "m11592Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "Episode15GetDamageOnSleepFinish",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"AllyCookie\"}],\"stringValue\":\"Episode15SelectTarget\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "stringValue": "Episode15SelectTarget",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode15SelectTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Ep15LandRule\",\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckStatResistType\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode15AddAwakeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Ep15LandRule",
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckStatResistType"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode15AddAwakeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode15AddAwakeTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode15AddAwakeTag\"],\"targetActionTag\":\"Sleep\",\"type\":\"EndAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode15AddAwakeTag"
+              ],
+              "targetActionTag": "Sleep",
+              "type": "EndAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode15AddAwakeTag",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"category\":\"None\",\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Awake\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"damageType\":\"FixedDamage\",\"isApplyAbilityRate\":true,\"type\":\"VictimHealthPointMax\",\"useCritical\":false},{\"attackPointRate\":\"$Value4\",\"attackPointRateStack\":\"Episode15AddAwakeTag.Awake\",\"damageType\":\"FixedDamage\",\"isApplyAbilityRate\":true,\"stackQueryType\":\"Trigger\",\"stackTargetType\":\"Target\",\"textType\":\"AwakeTeamB\",\"type\":\"VictimHealthPointMax\",\"useCritical\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\",\"useEffect\":false},{\"casterType\":\"Caster\",\"id\":15001,\"tag\":\"LandRuleEp15\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "category": "None",
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "Awake",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "damageType": "FixedDamage",
+              "isApplyAbilityRate": true,
+              "type": "VictimHealthPointMax",
+              "useCritical": false
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateStack": "Episode15AddAwakeTag.Awake",
+              "damageType": "FixedDamage",
+              "isApplyAbilityRate": true,
+              "stackQueryType": "Trigger",
+              "stackTargetType": "Target",
+              "textType": "AwakeTeamB",
+              "type": "VictimHealthPointMax",
+              "useCritical": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "id": 15001,
+          "tag": "LandRuleEp15",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "10",
+    "value3": "0.2",
+    "value4": "0.075"
+  },
+  {
+    "id": "Episode16GetDecreaseHealthPointOnSleepFinish",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"AllyCookie\"}],\"stringValue\":\"Episode16SelectTarget\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "stringValue": "Episode16SelectTarget",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode16SelectTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Ep16LandRule\",\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckStatResistType\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode16AddAwakeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Ep16LandRule",
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckStatResistType"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode16AddAwakeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode16AddAwakeTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode16AddAwakeTag\"],\"targetActionTag\":\"Sleep\",\"type\":\"EndAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode16AddAwakeTag"
+              ],
+              "targetActionTag": "Sleep",
+              "type": "EndAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode16AddAwakeTag",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"category\":\"None\",\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Awake\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"duration\":\"$Value3\",\"immediate\":true,\"isRatio\":true,\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"id\":16001,\"tag\":\"LandRuleEp16\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "category": "None",
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "Awake",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "immediate": true,
+              "isRatio": true,
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "id": 16001,
+          "tag": "LandRuleEp16",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "20",
+    "value3": "9998",
+    "value4": "0.35"
+  },
+  {
+    "id": "Episode15AddRemoveTiredTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Episode15RemoveTired\"],\"tag\":\"RemoveTiredTimer\",\"targetActionTag\":\"RemoveDebuff\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode15RemoveTired"
+              ],
+              "tag": "RemoveTiredTimer",
+              "targetActionTag": "RemoveDebuff",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode15RemoveTired",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"stringValue\":\"Tired\",\"targetType\":\"Caster\",\"type\":\"RemoveAbilityByType\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "stringValue": "Tired",
+          "targetType": "Caster",
+          "type": "RemoveAbilityByType"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "AddRemoveErrorTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"RemoveError\"],\"tag\":\"RemoveErrorTimer\",\"targetActionTag\":\"RemoveDebuff\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "RemoveError"
+              ],
+              "tag": "RemoveErrorTimer",
+              "targetActionTag": "RemoveDebuff",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveError",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"stringValue\":\"Error\",\"targetType\":\"Caster\",\"type\":\"RemoveAbilityByType\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "stringValue": "Error",
+          "targetType": "Caster",
+          "type": "RemoveAbilityByType"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "OnErrorMaxStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Error\",\"targetType\":\"Target\",\"type\":\"RemoveAbilityByType\"},{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"resetOnStack\":false,\"type\":\"Glitch\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Error",
+          "targetType": "Target",
+          "type": "RemoveAbilityByType"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "resetOnStack": false,
+              "type": "Glitch",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "10"
+  },
+  {
+    "id": "1311711Init_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"TryAddError_1_1\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "TryAddError_1_1"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1311711Init_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Attacker\",\"maxStack\":1,\"nextActionId\":[\"TryAddError_2_2\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Attacker",
+              "maxStack": 1,
+              "nextActionId": [
+                "TryAddError_2_2"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TryAddError_1_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_1\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_1\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_1"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_1"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "1"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "1"
+  },
+  {
+    "id": "TryAddError_2_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_2\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_2\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_2"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_2"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "2"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "2"
+  },
+  {
+    "id": "TryAddError_3_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_3\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_3\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_3"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_3"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "3"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "3"
+  },
+  {
+    "id": "TryAddError_4_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_4\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_4\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_4"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_4"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "4"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "4"
+  },
+  {
+    "id": "TryAddError_5_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_5\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_5\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_5"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_5"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "5"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "5"
+  },
+  {
+    "id": "TryAddError_6_6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_6\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_6\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_6"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_6"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "6"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "6"
+  },
+  {
+    "id": "TryAddError_7_7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"AddRemoveErrorTimer\",\"tag\":\"RemoveErrorTimer\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddRemoveErrorTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToCookieShape_7\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Glitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"actionId\":\"BeforeGlitch\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueEquals\":0}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"AddErrorToExcludeCookieShape_7\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "AddRemoveErrorTimer",
+                "tag": "RemoveErrorTimer",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddRemoveErrorTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToCookieShape_7"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Glitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "actionId": "BeforeGlitch",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueEquals": 0
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "AddErrorToExcludeCookieShape_7"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AddErrorToCookieShape_7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "10",
+    "value4": "7"
+  },
+  {
+    "id": "AddErrorToExcludeCookieShape_7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value3\",\"repeatCount\":\"$Value4\",\"resetOnStack\":true,\"type\":\"Error\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"Error\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":\"$Value3\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"OnErrorMaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value3",
+              "repeatCount": "$Value4",
+              "resetOnStack": true,
+              "type": "Error",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "Error",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": "$Value3"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "OnErrorMaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.05",
+    "value3": "2",
+    "value4": "7"
+  },
+  {
+    "id": "Episode17GetDisappearOnGlitchFinish",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"AllyCookie\"}],\"stringValue\":\"Episode17SelectTarget\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "stringValue": "Episode17SelectTarget",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode17SelectTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Ep17LandRule\",\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckStatResistType\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode17AddAwakeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Ep17LandRule",
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckStatResistType"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode17AddAwakeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode17AddAwakeTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode17AddAwakeTag\"],\"targetActionTag\":\"Glitch\",\"type\":\"EndAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode17AddAwakeTag"
+              ],
+              "targetActionTag": "Glitch",
+              "type": "EndAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode17AddAwakeTag",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"category\":\"None\",\"duration\":\"$Value4\",\"maxStack\":\"$Value5\",\"resetOnStack\":true,\"tag\":\"Awake\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"damageType\":\"FixedDamage\",\"textType\":\"DisappearTeamB\",\"type\":\"VictimHealthPointMaxRaw\"}],\"duration\":\"$Value1\",\"resetOnStack\":false,\"tag\":\"Disappear\",\"tick\":\"$Value2\",\"type\":\"Disappear\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "category": "None",
+              "duration": "$Value4",
+              "maxStack": "$Value5",
+              "resetOnStack": true,
+              "tag": "Awake",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "damageType": "FixedDamage",
+                  "textType": "DisappearTeamB",
+                  "type": "VictimHealthPointMaxRaw"
+                }
+              ],
+              "duration": "$Value1",
+              "resetOnStack": false,
+              "tag": "Disappear",
+              "tick": "$Value2",
+              "type": "Disappear"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.09",
+    "value4": "9998",
+    "value5": "10"
+  },
+  {
+    "id": "Episode18GetCloneOnGlitchFinish",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"AllyCookie\"}],\"stringValue\":\"Episode18SelectTarget\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "stringValue": "Episode18SelectTarget",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode18SelectTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Ep18LandRule\",\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckStatResistType\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Episode18AddAwakeTimer\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Ep18LandRule",
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckStatResistType"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Episode18AddAwakeTimer"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode18AddAwakeTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode18AddAwakeTag\"],\"targetActionTag\":\"Glitch\",\"type\":\"EndAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode18AddAwakeTag"
+              ],
+              "targetActionTag": "Glitch",
+              "type": "EndAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode18AddAwakeTag",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"rangeSize\":[20],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"Episode18SummonClone\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"},{\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"rangeSize\":[20],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"Episode18AddStackIcon\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                20
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "Episode18SummonClone",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                20
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "Episode18AddStackIcon",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode18SummonClone",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":1311765,\"duration\":\"$Value1\",\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": 1311765,
+              "duration": "$Value1",
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "25"
+  },
+  {
+    "id": "Episode18AddStackIcon",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"category\":\"None\",\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Awake\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "category": "None",
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "Awake",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "10"
+  },
+  {
+    "id": "Episode17AttackAccumulate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"targets\":[\"Earth\"],\"type\":\"Element\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode17AttackAccumulateEarthSwarmStack\"],\"tag\":\"EarthAttack\",\"type\":\"Attack\"},{\"condition\":[{\"isNot\":true,\"targets\":[\"Earth\"],\"type\":\"Element\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode17AttackAccumulateNonEarthSwarmStack\"],\"tag\":\"NonEarthAttack\",\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "targets": [
+                    "Earth"
+                  ],
+                  "type": "Element"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode17AttackAccumulateEarthSwarmStack"
+              ],
+              "tag": "EarthAttack",
+              "type": "Attack"
+            },
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "targets": [
+                    "Earth"
+                  ],
+                  "type": "Element"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode17AttackAccumulateNonEarthSwarmStack"
+              ],
+              "tag": "NonEarthAttack",
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode17AttackAccumulateEarthSwarmStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Episode17AttackAccumulateNonEarthSwarmStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "Episode17UnderAttackAccumulate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Episode17UnderAttackAccumulateSwarmStack\"],\"tag\":\"UnderAttack\",\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Episode17UnderAttackAccumulateSwarmStack"
+              ],
+              "tag": "UnderAttack",
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Episode17UnderAttackAccumulateSwarmStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Episode17UnderAttackAccumulateChase",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"hideIcon\":true,\"tag\":\"EnhanceDamage\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"hideIcon\":true,\"tag\":\"DecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "tag": "EnhanceDamage",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "tag": "DecreaseDefencePoint",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0",
+    "value3": "0"
+  }
+]

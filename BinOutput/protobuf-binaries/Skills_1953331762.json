@@ -1,0 +1,114 @@
+[
+  {
+    "split_binary_group_id": 1953331762,
+    "id": 99999991,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 84,
+    "skill_class_type__enum": "Monster104101",
+    "skill_class_parameter": [
+      0.6,
+      0.2,
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 999,
+    "cooltime": 999.0,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 3.0,
+    "start_duration": 0.4,
+    "close_duration": 0.767,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1953331762,
+    "id": 99999981,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 2.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10111/skill1",
+    "skill_resource_key": "event:/se/battle/npc/m10111/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.6
+    ],
+    "sight_radius": 3.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      3.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1953331762,
+    "id": 99999982,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 99999981,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 52,
+    "search_condition_type__enum": "OnAttack_Parent_Skill"
+  }
+]

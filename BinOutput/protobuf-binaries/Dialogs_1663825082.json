@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1519926944,
+    "order": 1,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1519926944"
+      }
+    },
+    "random_touch_dialog__en": "... What?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1519926944"
+      }
+    },
+    "get_cookie_dialog_opening__en": "My music is\nwho I am.",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0581/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1519926944"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "This song is gonna\nbe pretty intense!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0581/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1519926944"
+      }
+    },
+    "random_loading_dialog__en": "My music is\nwho I am.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1519926944"
+      }
+    },
+    "random_battle_dialog__en": "Let\\'s start the show.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0581/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1519926944"
+      }
+    },
+    "upgrade_dialog__en": "...I think I can\nwrite even\nbetter songs.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1519926944"
+      }
+    },
+    "random_levelup_dialog__en": "I feel stronger somehow. Thanks.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1519926944"
+      }
+    },
+    "random_victory_dialog__en": "That was a decent show.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0581/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1519926944"
+      }
+    },
+    "random_lose_dialog__en": "... Wasn\\'t my best show.",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0581/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0581/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0581/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0581/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0581/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1519926944"
+      }
+    },
+    "castle_king_assign_dialog__en": "... I\\'m King? Guess I have to prepare more autograph pens...",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1519926944"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "... A Retainer, huh? I\\'ll do what you ask. Just not when I\\'m writing songs.",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1519926944"
+      }
+    },
+    "castle_touch_dialog__en": "... Such a big castle, yet nowhere quiet to be found."
+  },
+  {
+    "dialog_id": 1926015821,
+    "order": 2,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1926015821"
+      }
+    },
+    "random_touch_dialog__en": "You called?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1926015821"
+      }
+    },
+    "random_loading_dialog__en": "Music matters more\nto me than flavor.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1926015821"
+      }
+    },
+    "random_battle_dialog__en": "Listen to my new song!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0581/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1926015821"
+      }
+    },
+    "upgrade_dialog__en": "What should my\nnext song be about...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1926015821"
+      }
+    },
+    "random_levelup_dialog__en": "I feel like... I\\'ve been born anew.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1926015821"
+      }
+    },
+    "random_victory_dialog__en": "We\\'ll be back!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0581/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1926015821"
+      }
+    },
+    "random_lose_dialog__en": "Guess I should get me new strings.",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0581/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1926015821"
+      }
+    },
+    "castle_touch_dialog__en": "Hmm-hmm-hmm... Those bells are a little off the beat."
+  },
+  {
+    "dialog_id": 1776955741,
+    "order": 3,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1776955741"
+      }
+    },
+    "random_touch_dialog__en": "If that\\'s all,\nI\\'ll get going.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1776955741"
+      }
+    },
+    "random_loading_dialog__en": "I want to make\nmusic that\\'s true\nto who I am.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1776955741"
+      }
+    },
+    "random_battle_dialog__en": "Thanks for coming to my show.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0581/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1776955741"
+      }
+    },
+    "upgrade_dialog__en": "What about a\nheavy bass line?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1776955741"
+      }
+    },
+    "random_levelup_dialog__en": "Feels like I\\'m in front of a crowd waiting for my next song.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1776955741"
+      }
+    },
+    "random_victory_dialog__en": "Glad you liked it!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0581/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1776955741"
+      }
+    },
+    "random_lose_dialog__en": "Let\\'s do better next time?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0581/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1776955741"
+      }
+    },
+    "castle_touch_dialog__en": "Couldn\\'t we play my music at the banquet instead...?"
+  },
+  {
+    "dialog_id": 1437970645,
+    "order": 4,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1437970645"
+      }
+    },
+    "random_touch_dialog__en": "... So spacious here.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1437970645"
+      }
+    },
+    "random_loading_dialog__en": "I don\\'t have some\ngrand vision behind\nmy music. I just do it.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1437970645"
+      }
+    },
+    "random_battle_dialog__en": "Hm, the crowd is larger than I thought.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0581/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1437970645"
+      }
+    },
+    "upgrade_dialog__en": "It might sound\ngood with some\nmore synth.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1437970645"
+      }
+    },
+    "random_levelup_dialog__en": "I just thought of a new melody!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1195694977,
+    "order": 5,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1195694977"
+      }
+    },
+    "random_touch_dialog__en": "... So many Cookies\nI\\'ve never met before...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1195694977"
+      }
+    },
+    "random_loading_dialog__en": "Someone likes my\nmusic? That\\'s good,\nI guess.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1195694977"
+      }
+    },
+    "random_battle_dialog__en": "...I\\'ll do my best.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0581/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1195694977"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m pretty satisfied with my latest song.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1195694977"
+      }
+    },
+    "random_levelup_dialog__en": "Maybe I\\'ll write a song about catching smoke...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1303203736,
+    "order": 6,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1303203736"
+      }
+    },
+    "random_touch_dialog__en": "You know me?\n...I see.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1303203736"
+      }
+    },
+    "random_loading_dialog__en": "Not all Cookies\nlike me, and\nthat\\'s fine.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1303203736"
+      }
+    },
+    "upgrade_dialog__en": "The guitar sound\nis intense in this song.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1303203736"
+      }
+    },
+    "random_levelup_dialog__en": "Maybe I\\'ll write a song about my ever-changing self...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1577674404,
+    "order": 7,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1577674404"
+      }
+    },
+    "random_touch_dialog__en": "Autograph...?\nI don\\'t have one...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1577674404"
+      }
+    },
+    "random_loading_dialog__en": "I like following\nmy own style.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1577674404"
+      }
+    },
+    "upgrade_dialog__en": "Yeah, reverb will\nsound good here...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1577674404"
+      }
+    },
+    "random_levelup_dialog__en": "Maybe I\\'ll write a song about a happy dream you forget when you wake...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1647048858,
+    "order": 8,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1647048858"
+      }
+    },
+    "random_touch_dialog__en": "Huh? I\\'m not angry...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1647048858"
+      }
+    },
+    "random_loading_dialog__en": "When I\\'m singing\non stage, I feel\nlike my true self.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1647048858"
+      }
+    },
+    "upgrade_dialog__en": "I want it to sound\nmore... grunge.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1647048858"
+      }
+    },
+    "random_levelup_dialog__en": "Maybe I\\'ll write a song about traveling through an enchanted forest...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0581/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1899564119,
+    "order": 9,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1899564119"
+      }
+    },
+    "random_touch_dialog__en": "Is there somewhere\nquiet where I can\nwork on my songs?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1899564119"
+      }
+    },
+    "random_loading_dialog__en": "... I\\'m often asked\n if I\\'m angry. But\nI\\'m really not...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1899564119"
+      }
+    },
+    "upgrade_dialog__en": "That drum sound\nis perfectly sharp.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1517688594,
+    "order": 10,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1517688594"
+      }
+    },
+    "random_touch_dialog__en": "Mhm hmm... ♪ ♫",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1517688594"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m used to being\nmisunderstood.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0581/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1517688594"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m looking forward\nto my next show.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0581/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1246645357,
+    "order": 11,
+    "cookie_id": 1650801623,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1650801623,
+      "rows": 1,
+      "name_en": "Black Lemonade Cookie",
+      "resource_key": "cookie0581"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1246645357"
+      }
+    },
+    "random_touch_dialog__en": "Once this night is\nthrough... I wonder\nwho I\\'ll be... ♪ ♫",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0581/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

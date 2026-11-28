@@ -1,0 +1,4395 @@
+[
+  {
+    "id": "ChocoTowerIncreaseAttackSpeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.6",
+    "value2": "2"
+  },
+  {
+    "id": "ChocoTowerIncreaseBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseBuff\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseBuff",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.12"
+  },
+  {
+    "id": "ChocoTowerDecreaseDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"type\":\"DecreaseDebuff\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "type": "DecreaseDebuff",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.75"
+  },
+  {
+    "id": "ChocoTowerIncreaseCriticalDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "ChocoToweRemoveDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"type\":\"RemoveDebuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "type": "RemoveDebuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoTowerWaterEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Debuff\",\"duration\":9999,\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Debuff",
+              "duration": 9999,
+              "targetElement": "Water",
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.85"
+  },
+  {
+    "id": "ChocoTowerFireEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Debuff\",\"duration\":9999,\"targetElement\":\"Fire\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Debuff",
+              "duration": 9999,
+              "targetElement": "Fire",
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.55"
+  },
+  {
+    "id": "ChocoTowerPoisonEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Debuff\",\"duration\":9999,\"targetElement\":\"Poison\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Debuff",
+              "duration": 9999,
+              "targetElement": "Poison",
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "ChocoTowerReduceDamageToCritical",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":9999,\"type\":\"ReduceDamageToCritical\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": 9999,
+              "type": "ReduceDamageToCritical",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "ChocoCakeTowerFloor36_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.9"
+  },
+  {
+    "id": "ChocoCakeTowerFloor36",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"ChocoCakeTowerFloor36_UnderAttack\"],\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "ChocoCakeTowerFloor36_UnderAttack"
+              ],
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTowerFloor36_UnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChocoCakeTowerFloor36_AttackBoss\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChocoCakeTowerFloor36_AttackBoss"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTowerFloor36_AttackBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "0.02"
+  },
+  {
+    "id": "ChocoCakeTowerFloor36_AttackSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckSummoned\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"ChocoCakeTowerFloor36_SummonsAddAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckSummoned"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "ChocoCakeTowerFloor36_SummonsAddAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTowerFloor36_SummonsAddAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "ChocoCakeTowerFloor37_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.4"
+  },
+  {
+    "id": "1601142Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142CheckAlreadyStolen\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142CheckAlreadyStolen"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142CheckAlreadyStolen",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"1601142StealCookie0041\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"1601142StealCookie0600\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"1601142StealCookie0065\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"1601142StealCookie0070\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"1601142StealCookie0053\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142InvokeStealSkill\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0041",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0600",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0065",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0070",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0053",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142InvokeStealSkill"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142InvokeStealSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"singleValues\":[1,1,1,1,1],\"stringValues\":[\"1601142StealCookie0041\",\"1601142StealCookie0600\",\"1601142StealCookie0065\",\"1601142StealCookie0070\",\"1601142StealCookie0053\"],\"targetStringValue\":\"CheckGroupCharacterInTeam\",\"targetType\":\"Caster\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "singleValues": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "1601142StealCookie0041",
+            "1601142StealCookie0600",
+            "1601142StealCookie0065",
+            "1601142StealCookie0070",
+            "1601142StealCookie0053"
+          ],
+          "targetStringValue": "CheckGroupCharacterInTeam",
+          "targetType": "Caster",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    },
+    "value1": "1699496040"
+  },
+  {
+    "id": "1601142StealCookie0041",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"1601142StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "1601142StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1335698087"
+  },
+  {
+    "id": "1601142StealCookie0600",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"1601142StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "1601142StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1243059753"
+  },
+  {
+    "id": "1601142StealCookie0065",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"1601142StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "1601142StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1881327923"
+  },
+  {
+    "id": "1601142StealCookie0070",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"1601142StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "1601142StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1538413492"
+  },
+  {
+    "id": "1601142StealCookie0053",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"1601142StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "1601142StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1313182818"
+  },
+  {
+    "id": "1601142StealCookieEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1063006,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1063006,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"1601142StealCookie0041\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealCookie0041SubSkill\"]},{\"condition\":{\"actionId\":\"1601142StealCookie0600\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealCookie0600SubSkill\"]},{\"condition\":{\"actionId\":\"1601142StealCookie0065\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealCookie0065SubSkill\"]},{\"condition\":{\"actionId\":\"1601142StealCookie0070\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealCookie0070SubSkill\"]},{\"condition\":{\"actionId\":\"1601142StealCookie0053\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealCookie0053SubSkill\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealRandomSubSkill\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0041",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealCookie0041SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0600",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealCookie0600SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0065",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealCookie0065SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0070",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealCookie0070SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "1601142StealCookie0053",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealCookie0053SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealRandomSubSkill"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealCookie0041SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"1601142StealCookie0041SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063001,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "1601142StealCookie0041SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063001,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "1601142StealCookie0600SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"1601142StealCookie0600SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063002,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "1601142StealCookie0600SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063002,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "1601142StealCookie0065SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"1601142StealCookie0065SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063003,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "1601142StealCookie0065SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063003,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "1601142StealCookie0070SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601142StealCookie0070SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063004,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601142StealCookie0070SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063004,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "1601142StealCookie0053SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"1601142StealCookie0053SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063005,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "1601142StealCookie0053SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063005,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "1601142StealCookie0041SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1601142301,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1601142301,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealCookie0600SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1601142401,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1601142401,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealCookie0065SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1601142501,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1601142501,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealCookie0070SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1601142601,\"skillLevel\":-1},{\"skillId\":1601142602,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1601142601,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 1601142602,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealCookie0053SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":1601142701,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 1601142701,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142StealRandomSubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1,1,1],\"stringValues\":[\"1601142StealCookie0041SubSkill\",\"1601142StealCookie0600SubSkill\",\"1601142StealCookie0065SubSkill\",\"1601142StealCookie0070SubSkill\",\"1601142StealCookie0053SubSkill\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "1601142StealCookie0041SubSkill",
+            "1601142StealCookie0600SubSkill",
+            "1601142StealCookie0065SubSkill",
+            "1601142StealCookie0070SubSkill",
+            "1601142StealCookie0053SubSkill"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601142Burned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Fire"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "0.5",
+    "value3": "0.22",
+    "value4": "1"
+  },
+  {
+    "id": "1601142Overcurrent",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Electricity\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Overcurrent\",\"tick\":\"$Value2\",\"type\":\"Overcurrent\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Electricity"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Overcurrent",
+              "tick": "$Value2",
+              "type": "Overcurrent"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "4",
+    "value2": "0.5",
+    "value3": "0.22",
+    "value4": "1"
+  },
+  {
+    "id": "1601142Foam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Water\"}],\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Foam\",\"tick\":\"$Value2\",\"type\":\"Foam\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Water"
+                }
+              ],
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Foam",
+              "tick": "$Value2",
+              "type": "Foam"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.5",
+    "value3": "0.22",
+    "value4": "1"
+  },
+  {
+    "id": "1601142Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"tag\":\"ResistRestrain\",\"type\":\"ResistRestrain\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "tag": "ResistRestrain",
+              "type": "ResistRestrain"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "6"
+  },
+  {
+    "id": "1601142Debuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"DecreaseMoveSpeed\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"DecreaseAttackSpeed\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "DecreaseMoveSpeed",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "DecreaseAttackSpeed",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "7",
+    "value2": "0.3",
+    "value3": "0.5",
+    "value4": "1"
+  },
+  {
+    "id": "1601142Freeze",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value2\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":false,\"type\":\"Freeze\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": false,
+              "type": "Freeze"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "ChocoCakeTowerFloor37_ImmuneToBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"resetOnStack\":true,\"type\":\"ImmuneToBuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "resetOnStack": true,
+              "type": "ImmuneToBuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "ChocoCakeTowerFloor38_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "ChocoCakeTowerFloor38_EnhanceDamageFire",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Fire\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Fire",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2.3",
+    "value3": "1"
+  },
+  {
+    "id": "ChocoCakeTowerFloor39_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.05"
+  },
+  {
+    "id": "1601144Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"isNot\":true,\"type\":\"Dot\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"1601144OnResistDebuff\"],\"type\":\"ResistDebuff\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Dot"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "1601144OnResistDebuff"
+              ],
+              "type": "ResistDebuff"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601144OnResistDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"duration\":\"$Value5\",\"type\":\"Frenzy\",\"value1\":\"$Value1\",\"value2\":\"$Value2\",\"value3\":\"$Value3\",\"value4\":\"$Value4\",\"visualEffectId\":1024}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"None\",\"duration\":-1,\"maxStack\":\"$Value6\",\"resetOnStack\":true,\"tag\":\"1601144DestinyStack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"sequence\":[{\"condition\":{\"actionId\":\"1601144OnResistDebuff\",\"tag\":\"1601144DestinyStack\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":\"$Value6\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"1601144InvokeDestiny\"]}],\"targetType\":\"Target\",\"type\":\"Sequence\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "duration": "$Value5",
+              "type": "Frenzy",
+              "value1": "$Value1",
+              "value2": "$Value2",
+              "value3": "$Value3",
+              "value4": "$Value4",
+              "visualEffectId": 1024
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "None",
+              "duration": -1,
+              "maxStack": "$Value6",
+              "resetOnStack": true,
+              "tag": "1601144DestinyStack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "sequence": [
+            {
+              "condition": {
+                "actionId": "1601144OnResistDebuff",
+                "tag": "1601144DestinyStack",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": "$Value6"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "1601144InvokeDestiny"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Sequence"
+        }
+      ]
+    },
+    "value1": "1.5",
+    "value2": "0.3",
+    "value3": "0.5",
+    "value4": "0",
+    "value5": "9999",
+    "value6": "3"
+  },
+  {
+    "id": "1601144InvokeDestiny",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"1601144OnResistDebuff.1601144DestinyStack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Origin\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"scopeType\":\"Enemy\"}],\"stringValue\":\"1601144TryDestiny\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"},{\"singleValues\":[0.7,0.5,0.2,0.5],\"stringValue\":\"Invert\",\"type\":\"CameraEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "1601144OnResistDebuff.1601144DestinyStack",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "1601144TryDestiny",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        },
+        {
+          "singleValues": [
+            0.7,
+            0.5,
+            0.2,
+            0.5
+          ],
+          "stringValue": "Invert",
+          "type": "CameraEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601144TryDestiny",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"resetOnStack\":true,\"type\":\"Stiff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"singleValues\":[20,5,0.2,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "resetOnStack": true,
+              "type": "Stiff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "singleValues": [
+            20,
+            5,
+            0.2,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "5"
+  },
+  {
+    "id": "Mob1601145",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601145Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Friends\",\"targetActionTag\":\"Mob1601145\",\"targetCounterType\":\"Trigger\"}],\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":-1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601145MobInvokeRemoveAbility\"],\"tag\":\"die\",\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Friends",
+              "targetActionTag": "Mob1601145",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601145MobInvokeRemoveAbility"
+              ],
+              "tag": "die",
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.35",
+    "value2": "99"
+  },
+  {
+    "id": "1601145MobInvokeRemoveAbility",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Friends\",\"targetActionTag\":\"Mob1601145\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"1601145MobRemoveAbility\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Friends",
+              "targetActionTag": "Mob1601145",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "1601145MobRemoveAbility",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601145MobRemoveAbility",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"1601145Init.ReduceTakenDamage\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "1601145Init.ReduceTakenDamage",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601145Init2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"EnhanceAttackDamage\",\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Friends\",\"targetActionTag\":\"Mob1601145\",\"targetCounterType\":\"Trigger\"}],\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":-1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601145MobInvokeRemoveAbility2\"],\"tag\":\"die\",\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "EnhanceAttackDamage",
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Friends",
+              "targetActionTag": "Mob1601145",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601145MobInvokeRemoveAbility2"
+              ],
+              "tag": "die",
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.45",
+    "value2": "99"
+  },
+  {
+    "id": "1601145MobInvokeRemoveAbility2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Friends\",\"targetActionTag\":\"Mob1601145\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"1601145MobRemoveAbility2\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Friends",
+              "targetActionTag": "Mob1601145",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "1601145MobRemoveAbility2",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601145MobRemoveAbility2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"1601145Init2.EnhanceAttackDamage\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "1601145Init2.EnhanceAttackDamage",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601145Init3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"isRatio\":true,\"tag\":\"DotHeal\",\"tick\":\"$Value2\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Friends\",\"targetActionTag\":\"Mob1601145\",\"targetCounterType\":\"Trigger\"}],\"targetType\":\"Caster\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":-1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601145MobInvokeRemoveAbility3\"],\"tag\":\"die\",\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "isRatio": true,
+              "tag": "DotHeal",
+              "tick": "$Value2",
+              "type": "RecoveryOverTime",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Friends",
+              "targetActionTag": "Mob1601145",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "targetType": "Caster",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601145MobInvokeRemoveAbility3"
+              ],
+              "tag": "die",
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.015",
+    "value2": "1"
+  },
+  {
+    "id": "1601145MobInvokeRemoveAbility3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Friends\",\"targetActionTag\":\"Mob1601145\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"1601145MobRemoveAbility3\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Friends",
+              "targetActionTag": "Mob1601145",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "1601145MobRemoveAbility3",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTowerFloor41RtdDcreaseDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"DecreaseDebuff\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "DecreaseDebuff",
+              "type": "DecreaseDebuff",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.8",
+    "value3": "0.15"
+  },
+  {
+    "id": "ChocoCakeTowerFloor42_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "1601152Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"1601152Init\",\"1601152SelfRecovery\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "1601152Init",
+                "1601152SelfRecovery"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "5"
+  },
+  {
+    "id": "1601152SelfRecovery",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"isDot\":false,\"type\":\"Ratio\",\"useCritical\":false,\"value1\":\"$Value1\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "isDot": false,
+              "type": "Ratio",
+              "useCritical": false,
+              "value1": "$Value1"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        }
+      ]
+    },
+    "value1": "0.09"
+  },
+  {
+    "id": "1601153Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Victim\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"nextActionId\":[\"1601153Frenzy\",\"1601153Invincible\"],\"type\":\"HealthPointRate\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Victim",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "nextActionId": [
+                "1601153Frenzy",
+                "1601153Invincible"
+              ],
+              "type": "HealthPointRate",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.45"
+  },
+  {
+    "id": "1601153Frenzy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"duration\":\"$Value5\",\"maxStack\":-1,\"type\":\"Frenzy\",\"value1\":\"$Value1\",\"value2\":\"$Value2\",\"value3\":\"$Value3\",\"value4\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "duration": "$Value5",
+              "maxStack": -1,
+              "type": "Frenzy",
+              "value1": "$Value1",
+              "value2": "$Value2",
+              "value3": "$Value3",
+              "value4": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1.1",
+    "value2": "0.3",
+    "value3": "0.65",
+    "value4": "0",
+    "value5": "9998"
+  },
+  {
+    "id": "1601153Invincible",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"type\":\"Invincible\",\"useEffect\":true}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "type": "Invincible",
+              "useEffect": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "1601150WeaknessActivator",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"effectActionId\":[\"1601150WeaknessEnhanceDamage\"],\"immediate\":true,\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "effectActionId": [
+                "1601150WeaknessEnhanceDamage"
+              ],
+              "immediate": true,
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "6",
+    "value3": "5",
+    "value4": "40",
+    "value5": "1",
+    "value6": "-10"
+  },
+  {
+    "id": "1601150WeaknessEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Debuff\",\"duration\":\"$Value2\",\"hideIcon\":true,\"hideText\":true,\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Debuff",
+              "duration": "$Value2",
+              "hideIcon": true,
+              "hideText": true,
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "6"
+  },
+  {
+    "id": "1601150StatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"targetValue\":\"Stun\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "targetValue": "Stun",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "5"
+  },
+  {
+    "id": "1601150InitAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"duration\":9999,\"effectActionId\":[\"1601150AddAngerStack\"],\"type\":\"Anger\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"1601150AddAngerStack\"],\"repeatCount\":1,\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "duration": 9999,
+              "effectActionId": [
+                "1601150AddAngerStack"
+              ],
+              "type": "Anger",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "1601150AddAngerStack"
+              ],
+              "repeatCount": 1,
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "30",
+    "value2": "10"
+  },
+  {
+    "id": "1601150AddAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":9999,\"maxStack\":3,\"resetOnStack\":false,\"tag\":\"AngerStack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"1601150AddAngerStack\",\"isEqualsCaster\":true,\"tag\":\"AngerStack\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601150AngerEffect\",\"1601150RemoveAngerStack\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 9999,
+              "maxStack": 3,
+              "resetOnStack": false,
+              "tag": "AngerStack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "1601150AddAngerStack",
+                "isEqualsCaster": true,
+                "tag": "AngerStack",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601150AngerEffect",
+                "1601150RemoveAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601150RemoveAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"1601150AddAngerStack.AngerStack\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "1601150AddAngerStack.AngerStack",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601150AngerEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "ChocoCakeTowerFloor43_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.2"
+  },
+  {
+    "id": "Initm1601154",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Victim\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"nextActionId\":[\"m1601154ReduceDamage\",\"m1601154Frenzy\"],\"type\":\"HealthPointRate\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Victim",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "nextActionId": [
+                "m1601154ReduceDamage",
+                "m1601154Frenzy"
+              ],
+              "type": "HealthPointRate",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.4"
+  },
+  {
+    "id": "m1601154ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"type\":\"ReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "type": "ReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "m1601154Frenzy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiReduceEffect\":true,\"antiResist\":true,\"duration\":\"$Value5\",\"maxStack\":-1,\"ownerEffectType\":\"None\",\"type\":\"Frenzy\",\"value1\":\"$Value1\",\"value2\":\"$Value2\",\"value3\":\"$Value3\",\"value4\":\"$Value4\",\"visualEffectId\":1024}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "duration": "$Value5",
+              "maxStack": -1,
+              "ownerEffectType": "None",
+              "type": "Frenzy",
+              "value1": "$Value1",
+              "value2": "$Value2",
+              "value3": "$Value3",
+              "value4": "$Value4",
+              "visualEffectId": 1024
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "0.11",
+    "value3": "0",
+    "value4": "0",
+    "value5": "9998"
+  },
+  {
+    "id": "1601154Init2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "6"
+  },
+  {
+    "id": "1601154Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"1601154Buff\"],\"type\":\"UnderAttack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "1601154Buff"
+              ],
+              "type": "UnderAttack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601154Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"maxStack\":\"$Value3\",\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "maxStack": "$Value3",
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.01",
+    "value2": "16",
+    "value3": "150"
+  },
+  {
+    "id": "ChocoCakeTowerFloor44Burn",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Fire"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "1",
+    "value3": "0.05",
+    "value4": "6"
+  },
+  {
+    "id": "ChocoCakeTowerFloor44_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.35"
+  },
+  {
+    "id": "1601155WeaknessActivator",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"effectActionId\":[\"1601155WeaknessEnhanceDamage\"],\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "effectActionId": [
+                "1601155WeaknessEnhanceDamage"
+              ],
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "6",
+    "value3": "5",
+    "value4": "35",
+    "value5": "0.5",
+    "value6": "-10"
+  },
+  {
+    "id": "1601155WeaknessEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Debuff\",\"duration\":\"$Value2\",\"hideIcon\":true,\"hideText\":true,\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Debuff",
+              "duration": "$Value2",
+              "hideIcon": true,
+              "hideText": true,
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "6"
+  },
+  {
+    "id": "1601155StatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"DecreaseDefencePoint\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "DecreaseDefencePoint",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "2"
+  },
+  {
+    "id": "1601155InitAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"duration\":9999,\"effectActionId\":[\"1601155AddAngerStack\"],\"type\":\"Anger\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"1601155AddAngerStack\"],\"repeatCount\":1,\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "duration": 9999,
+              "effectActionId": [
+                "1601155AddAngerStack"
+              ],
+              "type": "Anger",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "1601155AddAngerStack"
+              ],
+              "repeatCount": 1,
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "30",
+    "value2": "10"
+  },
+  {
+    "id": "1601155AddAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":9999,\"maxStack\":3,\"resetOnStack\":false,\"tag\":\"AngerStack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"1601155AddAngerStack\",\"isEqualsCaster\":true,\"tag\":\"AngerStack\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601155AngerEffect\",\"1601155RemoveAngerStack\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 9999,
+              "maxStack": 3,
+              "resetOnStack": false,
+              "tag": "AngerStack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "1601155AddAngerStack",
+                "isEqualsCaster": true,
+                "tag": "AngerStack",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601155AngerEffect",
+                "1601155RemoveAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601155RemoveAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"1601155AddAngerStack.AngerStack\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "1601155AddAngerStack.AngerStack",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601155AngerEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "1601155Fear",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value2\",\"type\":\"Fear\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value2",
+              "type": "Fear",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "5"
+  },
+  {
+    "id": "ChocoCakeTowerFloor45_ReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.7"
+  },
+  {
+    "id": "1601156WeaknessActivator",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"effectActionId\":[\"1601156WeaknessEnhanceDamage\"],\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "effectActionId": [
+                "1601156WeaknessEnhanceDamage"
+              ],
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "6",
+    "value3": "5",
+    "value4": "35",
+    "value5": "2",
+    "value6": "-10"
+  },
+  {
+    "id": "1601156WeaknessEnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiAffectRate\":true,\"antiResist\":true,\"antiResistLevel2\":true,\"category\":\"Debuff\",\"duration\":\"$Value2\",\"hideIcon\":true,\"hideText\":true,\"tag\":\"GuildSiegeAbility\",\"targetElement\":\"Wind\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "category": "Debuff",
+              "duration": "$Value2",
+              "hideIcon": true,
+              "hideText": true,
+              "tag": "GuildSiegeAbility",
+              "targetElement": "Wind",
+              "type": "EnhanceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "6"
+  },
+  {
+    "id": "1601156StatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Charm\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Charm",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "8"
+  },
+  {
+    "id": "1601156InitAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"duration\":9999,\"effectActionId\":[\"1601156AddAngerStack\"],\"type\":\"Anger\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"1601156AddAngerStack\"],\"repeatCount\":1,\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "duration": 9999,
+              "effectActionId": [
+                "1601156AddAngerStack"
+              ],
+              "type": "Anger",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "1601156AddAngerStack"
+              ],
+              "repeatCount": 1,
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "30",
+    "value2": "10"
+  },
+  {
+    "id": "1601156AddAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":9999,\"maxStack\":3,\"resetOnStack\":false,\"tag\":\"AngerStack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"1601156AddAngerStack\",\"isEqualsCaster\":true,\"tag\":\"AngerStack\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"1601156AngerEffect\",\"1601156RemoveAngerStack\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 9999,
+              "maxStack": 3,
+              "resetOnStack": false,
+              "tag": "AngerStack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "1601156AddAngerStack",
+                "isEqualsCaster": true,
+                "tag": "AngerStack",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "1601156AngerEffect",
+                "1601156RemoveAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601156RemoveAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"1601156AddAngerStack.AngerStack\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "1601156AddAngerStack.AngerStack",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601156AngerEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "1601157Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"targetElement\":\"Wind\",\"type\":\"AllowElementDamage\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "targetElement": "Wind",
+              "type": "AllowElementDamage"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_Chaos_Weakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Chaos\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Chaos",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5",
+    "value3": "0.7"
+  },
+  {
+    "id": "ChocoCakeTower_Darkness_Weakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"elementOperatorType\":\"Except\",\"hideText\":true,\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5",
+    "value3": "0.7"
+  },
+  {
+    "id": "ChocoCakeTower_FixedDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":830013,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[-3.75],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":1.4,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"ChocoCakeTower_FixedDamage_Attack\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"stringValue\":\"event:/se/battle/npc/m83001/skill2\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 830013,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                -3.75
+              ],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 1.4,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "ChocoCakeTower_FixedDamage_Attack"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/npc/m83001/skill2",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_FixedDamage_Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_HealthPointMax_Highest\",\"conditionValues\":[1],\"rangeSize\":[99],\"rangeType\":\"Circle\",\"scopeType\":\"Ally\"}],\"stringValue\":\"ChocoCakeTower_FixedDamage_Attack_FindTarget\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"singleValues\":[30,1,0.2,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_HealthPointMax_Highest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                99
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Ally"
+            }
+          ],
+          "stringValue": "ChocoCakeTower_FixedDamage_Attack_FindTarget",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "singleValues": [
+            30,
+            1,
+            0.2,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_FixedDamage_Attack_FindTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_HealthPointMax_Highest\",\"conditionValues\":[1],\"rangeOffset\":[-3,0,0],\"rangeSize\":[35],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_HealthPointMax_Highest",
+              "conditionValues": [
+                1
+              ],
+              "rangeOffset": [
+                -3,
+                0,
+                0
+              ],
+              "rangeSize": [
+                35
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "ChocoCakeTower_DebuffTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"targets\":[\"DecreaseDefencePoint\"],\"type\":\"AbilityType\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"ChocoCakeTower_CheckDebuff_EnhanceDamageToBoss\"],\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "targets": [
+                    "DecreaseDefencePoint"
+                  ],
+                  "type": "AbilityType"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "isPassive": true,
+              "nextActionId": [
+                "ChocoCakeTower_CheckDebuff_EnhanceDamageToBoss"
+              ],
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_CheckDebuff_EnhanceDamageToBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"type\":\"EnhanceDamageToBoss\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "type": "EnhanceDamageToBoss",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "ChocoCakeTower_MeteorStackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"StartStackTrigger\",\"useEffect\":false},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"condition\":[{\"type\":\"Critical\"}],\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"ChocoCakeTower_MeteorStackTimer\"],\"tag\":\"AttackTrigger\",\"type\":\"Attack\"},{\"condition\":[{\"type\":\"Critical\"}],\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"ChocoCakeTower_MeteorStackTimer\"],\"tag\":\"HealTrigger\",\"type\":\"Heal\"},{\"condition\":[{\"type\":\"Dot\"},{\"type\":\"Critical\"}],\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"ChocoCakeTower_MeteorStackTimer\"],\"tag\":\"DotAttackTrigger\",\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "StartStackTrigger",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "type": "Critical"
+                }
+              ],
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "ChocoCakeTower_MeteorStackTimer"
+              ],
+              "tag": "AttackTrigger",
+              "type": "Attack"
+            },
+            {
+              "condition": [
+                {
+                  "type": "Critical"
+                }
+              ],
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "ChocoCakeTower_MeteorStackTimer"
+              ],
+              "tag": "HealTrigger",
+              "type": "Heal"
+            },
+            {
+              "condition": [
+                {
+                  "type": "Dot"
+                },
+                {
+                  "type": "Critical"
+                }
+              ],
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "ChocoCakeTower_MeteorStackTimer"
+              ],
+              "tag": "DotAttackTrigger",
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1199561549"
+  },
+  {
+    "id": "ChocoCakeTower_MeteorStackTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "ChocoCakeTower_Meteor",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":10100128,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"ChocoCakeTower_Meteor2\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 10100128,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "ChocoCakeTower_Meteor2"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "ChocoCakeTower_Meteor2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":10100129,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 10100129,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_WeaknessActivator_1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "6",
+    "value3": "5",
+    "value4": "22",
+    "value5": "5",
+    "value6": "-10"
+  },
+  {
+    "id": "ChocoCakeTower_WeaknessActivator_2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "8",
+    "value3": "2",
+    "value4": "66",
+    "value5": "4",
+    "value6": "-10"
+  },
+  {
+    "id": "ChocoCakeTower_WeaknessActivator_3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "8",
+    "value3": "2",
+    "value4": "88",
+    "value5": "2",
+    "value6": "-10"
+  },
+  {
+    "id": "ChocoCakeTower_WeaknessActivator_4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "8",
+    "value3": "3",
+    "value4": "28",
+    "value5": "2",
+    "value6": "-10"
+  },
+  {
+    "id": "ChocoCakeTower_WeaknessActivator_5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"count\":\"$Value4\",\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"WeaknessActivator\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value5\",\"value4\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "count": "$Value4",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "WeaknessActivator",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value5",
+              "value4": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "8",
+    "value3": "3",
+    "value4": "18",
+    "value5": "2",
+    "value6": "-10"
+  },
+  {
+    "id": "ChocoCakeTower_SilenceStatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Silence\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Silence",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "8"
+  },
+  {
+    "id": "ChocoCakeTower_RestrainStatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Restrain\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Restrain",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "8"
+  },
+  {
+    "id": "ChocoCakeTower_TauntedStatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Taunted\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Taunted",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "8"
+  },
+  {
+    "id": "ChocoCakeTower_HookStatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Hook\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Hook",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "10"
+  },
+  {
+    "id": "ChocoCakeTower_SleepStatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"Sleep\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "Sleep",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "8"
+  },
+  {
+    "id": "ChocoCakeTower_LightPrisonStatusWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetValue\":\"LightPrison\",\"type\":\"StatusWeakness\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetValue": "LightPrison",
+              "type": "StatusWeakness",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "15"
+  },
+  {
+    "id": "ChocoCakeTower_Shield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":false,\"duration\":\"$Value1\",\"isRatio\":true,\"type\":\"Shield\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": false,
+              "duration": "$Value1",
+              "isRatio": true,
+              "type": "Shield",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.5"
+  },
+  {
+    "id": "ChocoCakeTower_DotHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"tag\":\"Heal\",\"tick\":\"$Value2\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "tag": "Heal",
+              "tick": "$Value2",
+              "type": "RecoveryOverTime",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "0.01"
+  },
+  {
+    "id": "ChocoCakeTower_InitAnger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"duration\":9999,\"effectActionId\":[\"ChocoCakeTower_AddAngerStack\"],\"type\":\"Anger\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"ChocoCakeTower_AddAngerStack\"],\"repeatCount\":1,\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "duration": 9999,
+              "effectActionId": [
+                "ChocoCakeTower_AddAngerStack"
+              ],
+              "type": "Anger",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "ChocoCakeTower_AddAngerStack"
+              ],
+              "repeatCount": 1,
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "30",
+    "value2": "10"
+  },
+  {
+    "id": "ChocoCakeTower_AddAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":9999,\"maxStack\":3,\"resetOnStack\":false,\"tag\":\"AngerStack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"ChocoCakeTower_AddAngerStack\",\"isEqualsCaster\":false,\"tag\":\"AngerStack\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"ChocoCakeTower_AngerEffect\",\"ChocoCakeTower_RemoveAngerStack\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 9999,
+              "maxStack": 3,
+              "resetOnStack": false,
+              "tag": "AngerStack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "ChocoCakeTower_AddAngerStack",
+                "isEqualsCaster": false,
+                "tag": "AngerStack",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "ChocoCakeTower_AngerEffect",
+                "ChocoCakeTower_RemoveAngerStack"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_RemoveAngerStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"ChocoCakeTower_AddAngerStack.AngerStack\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "ChocoCakeTower_AddAngerStack.AngerStack",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ChocoCakeTower_AngerEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "ChocoCakeTower_FloorAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"forceCritical\":true,\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":true}],\"casterType\":\"Target\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "forceCritical": true,
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": true
+            }
+          ],
+          "casterType": "Target",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "ChocoCakeTower_EnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.05"
+  },
+  {
+    "id": "ChocoCakeTower_ReduceDamageNoPenetration_Light",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"elementOperatorType\":\"Except\",\"hideText\":true,\"targetElement\":\"Light\",\"type\":\"ReduceDamageNoPenetration\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "elementOperatorType": "Except",
+              "hideText": true,
+              "targetElement": "Light",
+              "type": "ReduceDamageNoPenetration",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "1601171PartsInitDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"1601171PartsInit\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "1601171PartsInit"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601171PartsInit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"Ally\",\"targetActionTag\":\"1601171\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"1601171PartsSharePain\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "Ally",
+              "targetActionTag": "1601171",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "1601171PartsSharePain",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601171PartsSharePain",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"type\":\"SharePain\",\"useEffect\":true,\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "type": "SharePain",
+              "useEffect": true,
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.52"
+  },
+  {
+    "id": "1601171PretendingBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"tag\":\"PretendingBoss\",\"type\":\"PretendingBoss\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "tag": "PretendingBoss",
+              "type": "PretendingBoss"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999"
+  },
+  {
+    "id": "1601171",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601171Taunting",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Others\",\"duration\":9998,\"hideIcon\":true,\"hideText\":true,\"ownerEffectType\":\"None\",\"radius\":30,\"type\":\"Taunting\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": 9998,
+              "hideIcon": true,
+              "hideText": true,
+              "ownerEffectType": "None",
+              "radius": 30,
+              "type": "Taunting"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1601171WaterWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.135"
+  }
+]

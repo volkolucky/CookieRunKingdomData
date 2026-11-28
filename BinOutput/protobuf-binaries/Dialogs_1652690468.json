@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 2115644321,
+    "order": 1,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2115644321"
+      }
+    },
+    "random_touch_dialog__en": "It\\'s warm here!\nIt\\'s nice and cozy.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.2115644321"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Game on!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0170/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.2115644321"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Want to play chess?\nPlay chess with us.",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0170/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2115644321"
+      }
+    },
+    "random_loading_dialog__en": "Game on!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2115644321"
+      }
+    },
+    "random_battle_dialog__en": "I love chess more than fighting! / I\\'d rather play chess than fight.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0170/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2115644321"
+      }
+    },
+    "upgrade_dialog__en": "How do I look? Pretty cool, right?\nHow do I look? Impressive, huh?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2115644321"
+      }
+    },
+    "random_levelup_dialog__en": "Hear my brain churn!\nMy mind feels extra sharp today.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2115644321"
+      }
+    },
+    "random_victory_dialog__en": "We win! Do we get a prize?\nWe won. Do we get a present?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0170/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2115644321"
+      }
+    },
+    "random_lose_dialog__en": "We lost...\nWe have lost...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0170/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0170/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0170/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0170/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0170/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.2115644321"
+      }
+    },
+    "castle_king_assign_dialog__en": "We\\'re both Kings! We\\'re both Kings.",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.2115644321"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "There\\'s two of us! But we serve as one! \nThere\\'s two of us! But we serve as one!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2115644321"
+      }
+    },
+    "castle_touch_dialog__en": "It takes two to fill a throne! It takes two to fill a throne!"
+  },
+  {
+    "dialog_id": 1157478559,
+    "order": 2,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1157478559"
+      }
+    },
+    "random_touch_dialog__en": "We\\'re always together!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1157478559"
+      }
+    },
+    "random_loading_dialog__en": "Pawn Black Cookie!\nI\\'ll start this time!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1157478559"
+      }
+    },
+    "random_battle_dialog__en": "Promotions are our specialty! / Promotions are what we do best.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0170/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1157478559"
+      }
+    },
+    "upgrade_dialog__en": "I got way stronger!\nI feel much stronger.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1157478559"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'ll show you my best moves!\nI\\'ll show you an even better move.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1157478559"
+      }
+    },
+    "random_victory_dialog__en": "Checkmate!\nCheckmate.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0170/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1157478559"
+      }
+    },
+    "random_lose_dialog__en": "Gotta come up with a new plan...\nWe need a new strategy...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0170/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1157478559"
+      }
+    },
+    "castle_touch_dialog__en": "I like this castle! It\\'s not cold! I like this castle... It\\'s not cold..."
+  },
+  {
+    "dialog_id": 1783522142,
+    "order": 3,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1783522142"
+      }
+    },
+    "random_touch_dialog__en": "So peaceful!\nIt\\'s so cozy...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1783522142"
+      }
+    },
+    "random_loading_dialog__en": "I will finish this game,\nPawn White Cookie.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1783522142"
+      }
+    },
+    "random_battle_dialog__en": "You gotta read the moves! / You need to read ahead to win.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0170/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1783522142"
+      }
+    },
+    "upgrade_dialog__en": "Is this what happiness\nis like?\nThis must be what \nhappiness feels like.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1783522142"
+      }
+    },
+    "random_levelup_dialog__en": "I got stronger!\nI feel stronger now.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1783522142"
+      }
+    },
+    "random_victory_dialog__en": "We win!\nWe won.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0170/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1783522142"
+      }
+    },
+    "random_lose_dialog__en": "We\\'re gonna win next time...!\nWe\\'ll definitely win next time...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0170/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1783522142"
+      }
+    },
+    "castle_touch_dialog__en": "Wanna play chess here in the castle, too? Would you care for a game of chess?"
+  },
+  {
+    "dialog_id": 1543036357,
+    "order": 4,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1543036357"
+      }
+    },
+    "random_touch_dialog__en": "A fun place to live!\nIt\\'s nice here.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1543036357"
+      }
+    },
+    "random_loading_dialog__en": "Pawn Black Cookie!\nLet\\'s go with the Bishop!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1543036357"
+      }
+    },
+    "random_battle_dialog__en": "When are we gonna play chess, Pawn Black Cookie?",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0170/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1543036357"
+      }
+    },
+    "upgrade_dialog__en": "What if I break the board?!\nWhat if I... break the board?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1543036357"
+      }
+    },
+    "random_levelup_dialog__en": "Yum! This is tasty!\nThis is delicious.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1674983338,
+    "order": 5,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1674983338"
+      }
+    },
+    "random_touch_dialog__en": "Enjoy playing chess?\nDo you like chess?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1674983338"
+      }
+    },
+    "random_loading_dialog__en": "My turn... That Knight\nmust protect our King.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1674983338"
+      }
+    },
+    "random_battle_dialog__en": "No time for chess right now, Pawn White Cookie.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0170/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1674983338"
+      }
+    },
+    "upgrade_dialog__en": "Let\\'s play a hundred matches!\nLet\\'s play a hundred matches.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1674983338"
+      }
+    },
+    "random_levelup_dialog__en": "More Star Jellies, please!\nMay I have more Star Jellies?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1587693418,
+    "order": 6,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1587693418"
+      }
+    },
+    "random_touch_dialog__en": "Wanna learn the rules?\nShall I explain the rules?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1587693418"
+      }
+    },
+    "random_loading_dialog__en": "Pawn promotion!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1587693418"
+      }
+    },
+    "upgrade_dialog__en": "I have so many cool openings in mind!\nMy mind is full of cool openings.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1587693418"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'m stuffed! But I want more!\nI\\'m full... but I\\'d like some more.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1738183145,
+    "order": 7,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1738183145"
+      }
+    },
+    "random_touch_dialog__en": "Let\\'s move over there!\nLet us make our move.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1738183145"
+      }
+    },
+    "random_loading_dialog__en": "Dark Enchantress Cookie\\'s\nso nice!\nDark Enchantress Cookie is\nvery kind.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1738183145"
+      }
+    },
+    "upgrade_dialog__en": "Not losing now!\nI\\'m not losing anymore.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1738183145"
+      }
+    },
+    "random_levelup_dialog__en": "Alright! Time for chess!\nIt\\'s time for a chess match.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1222737000,
+    "order": 8,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1222737000"
+      }
+    },
+    "random_touch_dialog__en": "There\\'s two of us!\nBut we act as one.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1222737000"
+      }
+    },
+    "random_loading_dialog__en": "Who are you?\nAnd you are...?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1222737000"
+      }
+    },
+    "upgrade_dialog__en": "I\\'m super strong now!\nI\\'ve become much stronger!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1222737000"
+      }
+    },
+    "random_levelup_dialog__en": "We\\'re a perfect team!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0170/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1639284990,
+    "order": 9,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1639284990"
+      }
+    },
+    "random_touch_dialog__en": "Hm... A hotel here?\nWe could build a hotel...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1639284990"
+      }
+    },
+    "random_loading_dialog__en": "I bet Dark Choco Cookie\\'s\nreally cool!\nDark Choco Cookie must be\nreally cool.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1639284990"
+      }
+    },
+    "upgrade_dialog__en": "Your moves are \nso obvious!\nI can see your \nnext move.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1499482955,
+    "order": 10,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1499482955"
+      }
+    },
+    "random_touch_dialog__en": "We only need each other.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1499482955"
+      }
+    },
+    "random_loading_dialog__en": "Ooh! Are you playing chess?\nAre you playing chess?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0170/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1499482955"
+      }
+    },
+    "upgrade_dialog__en": "Check! Checkmate!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0170/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1410933946,
+    "order": 11,
+    "cookie_id": 2116457603,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2116457603,
+      "rows": 1,
+      "name_en": "Chess Choco Cookie",
+      "resource_key": "cookie0170"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1410933946"
+      }
+    },
+    "random_touch_dialog__en": "Can\\'t play chess alone!\nChess is a game for two.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0170/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

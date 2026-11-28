@@ -1,0 +1,921 @@
+[
+  {
+    "id": "Cookie0586SkillEffectToMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.425"
+  },
+  {
+    "id": "Cookie0586SkillEndToMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0586SkillEffectToMe.ReduceDamage\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0586SkillEffectToMe.ReduceDamage",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586SkillEffectToEnemy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseMoveSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0586Restrain\",\"Cookie0586Stream\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"maxStack\":1,\"nextActionId\":[\"Cookie0586Foam\",\"Cookie0586Stream\"],\"tag\":\"Cookie0586Restrain\",\"targetActionTag\":\"Restrain\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1058603,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseMoveSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0586Restrain",
+                "Cookie0586Stream"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0586Foam",
+                "Cookie0586Stream"
+              ],
+              "tag": "Cookie0586Restrain",
+              "targetActionTag": "Restrain",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1058603,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.7",
+    "value2": "0.99"
+  },
+  {
+    "id": "Cookie0586Foam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"element\":\"Water\"}],\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Foam\",\"tick\":\"$Value1\",\"type\":\"Foam\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2",
+                  "element": "Water"
+                }
+              ],
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Foam",
+              "tick": "$Value1",
+              "type": "Foam"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "1.8856"
+  },
+  {
+    "id": "Cookie0586RemoveFoam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0586Foam.Foam\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0586/skill2_end\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0586Foam.Foam",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0586/skill2_end",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"maxStack\":1,\"nextActionId\":[\"Cookie0586MakeBabyDelay\"],\"tag\":\"DieTrigger\",\"type\":\"DidDie\"},{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"maxStack\":1,\"nextActionId\":[\"Cookie0586RemoveBaby\"],\"tag\":\"ExpulsionTrigger\",\"type\":\"Expulsion\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0586MakeBabyDelay"
+              ],
+              "tag": "DieTrigger",
+              "type": "DidDie"
+            },
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0586RemoveBaby"
+              ],
+              "tag": "ExpulsionTrigger",
+              "type": "Expulsion"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586MakeBabyDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0586MakeBabyCheck\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0586MakeBabyCheck"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.01"
+  },
+  {
+    "id": "Cookie0586MakeBabyCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"isNot\":true,\"type\":\"CheckRevive\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0586MakeBaby\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "isNot": true,
+                "type": "CheckRevive"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0586MakeBaby"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586MakeBaby",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1058602,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"Cookie0586Init.DieTrigger\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"Cookie0586BabyHeal\"],\"resetOnStack\":true,\"tag\":\"Tick\",\"type\":\"Tick\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1058602,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "Cookie0586Init.DieTrigger",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0586BabyHeal"
+              ],
+              "resetOnStack": true,
+              "tag": "Tick",
+              "type": "Tick",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Cookie0586RemoveBaby",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1058602,\"stringValue\":\"Cookie0586MakeBaby.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffectOnCaster\",\"useEffect\":false},{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"Cookie0586MakeBaby.Tick\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1058602,
+          "stringValue": "Cookie0586MakeBaby.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffectOnCaster",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "Cookie0586MakeBaby.Tick",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586BabyHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"type\":\"AttackPoint\",\"value1\":\"$Value1\"}],\"targetScopeType\":\"Ally\",\"targetType\":\"Caster\",\"type\":\"Recovery\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "type": "AttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "targetScopeType": "Ally",
+          "targetType": "Caster",
+          "type": "Recovery"
+        }
+      ]
+    },
+    "value1": "0.116"
+  },
+  {
+    "id": "Cookie0586TryMakeBaby",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetScopeType\":\"Ally\",\"targetType\":\"Target\",\"type\":\"TargetCount\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0586MakeBaby\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetScopeType": "Ally",
+                "targetType": "Target",
+                "type": "TargetCount",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0586MakeBaby"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586Restrain",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0586RemoveFoam\",\"Cookie0586MakeRestrainEndEffect\"],\"maxStack\":1,\"ownerEffectType\":\"None\",\"random\":1,\"resetOnStack\":true,\"resistActionId\":[\"Cookie0586MakeRestrainEndEffect\"],\"tag\":\"Restrain\",\"type\":\"Restrain\",\"visualEffectId\":1058601},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Electricity\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":true,\"tag\":\"Overcurrent\",\"tick\":\"$Value2\",\"type\":\"Overcurrent\"},{\"category\":\"Debuff\",\"duration\":\"$Value5\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0586/skill2_restrain\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "endActionId": [
+                "Cookie0586RemoveFoam",
+                "Cookie0586MakeRestrainEndEffect"
+              ],
+              "maxStack": 1,
+              "ownerEffectType": "None",
+              "random": 1,
+              "resetOnStack": true,
+              "resistActionId": [
+                "Cookie0586MakeRestrainEndEffect"
+              ],
+              "tag": "Restrain",
+              "type": "Restrain",
+              "visualEffectId": 1058601
+            },
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Electricity"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": true,
+              "tag": "Overcurrent",
+              "tick": "$Value2",
+              "type": "Overcurrent"
+            },
+            {
+              "category": "Debuff",
+              "duration": "$Value5",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Water",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0586/skill2_restrain",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "2.5999999999999996",
+    "value2": "0.5",
+    "value3": "0.255",
+    "value4": "0.325",
+    "value5": "10"
+  },
+  {
+    "id": "Cookie0586MakeRestrainEndEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1058604,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1058604,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586M1SkillEffectToAlly",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value2\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15",
+    "value2": "10",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0586M1SkillEffectToAllyCheckWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Water\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0586M1SkillEffectToAllyWater\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Water",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0586M1SkillEffectToAllyWater"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586M1SkillEffectToAllyWater",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value2\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25",
+    "value2": "10",
+    "value3": "1",
+    "value4": "0.3",
+    "value5": "0.35"
+  },
+  {
+    "id": "Cookie0586M1SkillEffectToEnemy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseMoveSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0586M1Restrain\",\"Cookie0586Stream\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"maxStack\":1,\"nextActionId\":[\"Cookie0586Foam\",\"Cookie0586M1Foam\",\"Cookie0586Stream\"],\"tag\":\"Cookie0586M1Restrain\",\"targetActionTag\":\"Restrain\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1058603,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseMoveSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0586M1Restrain",
+                "Cookie0586Stream"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0586Foam",
+                "Cookie0586M1Foam",
+                "Cookie0586Stream"
+              ],
+              "tag": "Cookie0586M1Restrain",
+              "targetActionTag": "Restrain",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1058603,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.7",
+    "value2": "0.99"
+  },
+  {
+    "id": "Cookie0586M1Foam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"element\":\"Water\"}],\"duration\":9998,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Foam\",\"tick\":\"$Value1\",\"type\":\"Foam\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2",
+                  "element": "Water"
+                }
+              ],
+              "duration": 9998,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Foam",
+              "tick": "$Value1",
+              "type": "Foam"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "1.2813"
+  },
+  {
+    "id": "Cookie0586M1RemoveFoam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0586M1Foam.Foam\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0586M1Foam.Foam",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0586M1Restrain",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0586RemoveFoam\",\"Cookie0586M1RemoveFoam\",\"Cookie0586MakeRestrainEndEffect\"],\"maxStack\":\"$Value9\",\"ownerEffectType\":\"None\",\"random\":1,\"resetOnStack\":true,\"resistActionId\":[\"Cookie0586MakeRestrainEndEffect\"],\"tag\":\"Restrain\",\"type\":\"Restrain\",\"visualEffectId\":1058601},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Electricity\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":true,\"tag\":\"Overcurrent\",\"tick\":\"$Value2\",\"type\":\"Overcurrent\"},{\"category\":\"Debuff\",\"duration\":\"$Value5\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value4\"},{\"category\":\"Debuff\",\"duration\":\"$Value7\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalDamageTaken\",\"targetElement\":\"Water\",\"type\":\"IncreaseCriticalDamageTaken\",\"value1\":\"$Value6\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0586/skill2_restrain\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "endActionId": [
+                "Cookie0586RemoveFoam",
+                "Cookie0586M1RemoveFoam",
+                "Cookie0586MakeRestrainEndEffect"
+              ],
+              "maxStack": "$Value9",
+              "ownerEffectType": "None",
+              "random": 1,
+              "resetOnStack": true,
+              "resistActionId": [
+                "Cookie0586MakeRestrainEndEffect"
+              ],
+              "tag": "Restrain",
+              "type": "Restrain",
+              "visualEffectId": 1058601
+            },
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Electricity"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": true,
+              "tag": "Overcurrent",
+              "tick": "$Value2",
+              "type": "Overcurrent"
+            },
+            {
+              "category": "Debuff",
+              "duration": "$Value5",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Water",
+              "type": "EnhanceDamage",
+              "value1": "$Value4"
+            },
+            {
+              "category": "Debuff",
+              "duration": "$Value7",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalDamageTaken",
+              "targetElement": "Water",
+              "type": "IncreaseCriticalDamageTaken",
+              "value1": "$Value6"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0586/skill2_restrain",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "2.6",
+    "value2": "0.5",
+    "value3": "0.255",
+    "value4": "0.25",
+    "value5": "10",
+    "value6": "0.3",
+    "value7": "10",
+    "value8": "20",
+    "value9": "1"
+  },
+  {
+    "id": "Cookie0586M1SkillEffectToEnemy2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseMoveSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0586M1Restrain\",\"Cookie0586M1Attack\",\"Cookie0586Stream\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"maxStack\":1,\"nextActionId\":[\"Cookie0586Foam\",\"Cookie0586M1Foam\",\"Cookie0586Stream\"],\"tag\":\"Cookie0586M1Restrain\",\"targetActionTag\":\"Restrain\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1058603,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseMoveSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0586M1Restrain",
+                "Cookie0586M1Attack",
+                "Cookie0586Stream"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0586Foam",
+                "Cookie0586M1Foam",
+                "Cookie0586Stream"
+              ],
+              "tag": "Cookie0586M1Restrain",
+              "targetActionTag": "Restrain",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1058603,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.7",
+    "value2": "0.99"
+  },
+  {
+    "id": "Cookie0586M1Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Water\",\"isApplyAbilityRate\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Water",
+              "isApplyAbilityRate": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "5.5886"
+  },
+  {
+    "id": "Cookie0586Stream",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"CookieStreamTrigger\"],\"duration\":\"$Value1\",\"endActionId\":[\"CookieStreamTriggerRemove\"],\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Mark\",\"targetElement\":\"Water\"},\"group\":[{\"ability\":[{\"tag\":\"Stream01\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"tag\":\"Stream02\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "CookieStreamTrigger"
+                ],
+                "duration": "$Value1",
+                "endActionId": [
+                  "CookieStreamTriggerRemove"
+                ],
+                "immediate": true,
+                "maxStack": "$Value4",
+                "resetOnStack": true,
+                "tag": "Mark",
+                "targetElement": "Water"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "Stream01",
+                      "targetElement": "Water",
+                      "type": "EnhanceDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "Stream02",
+                      "type": "DecreaseAttackPoint",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "9",
+    "value2": "0.05",
+    "value3": "0.05",
+    "value4": "1"
+  }
+]

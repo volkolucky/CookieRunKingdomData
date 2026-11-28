@@ -1,0 +1,876 @@
+[
+  {
+    "id": "Cookie0508AddBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"tag\":\"Cookie0508\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "tag": "Cookie0508",
+              "type": "DecreaseDebuff",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "Cookie0508AkLeaderEffectDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0508AkLeaderEffectCheck\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0508AkLeaderEffectCheck"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkLeaderEffectCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Darkness\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkLeaderEffect\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Darkness",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkLeaderEffect"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkLeaderEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"limit\":\"$Value3\",\"maxStack\":1,\"tag\":\"DarkAbsorption1\",\"targetScope\":\"Cookie\",\"targetValue\":\"EncroachmentOfDarkness\",\"type\":\"DarkAbsorption\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"},{\"antiResist\":true,\"duration\":9999,\"limit\":\"$Value6\",\"maxStack\":1,\"tag\":\"DarkAbsorption2\",\"targetScope\":\"NoneCookie\",\"targetValue\":\"EncroachmentOfDarkness\",\"type\":\"DarkAbsorption\",\"value1\":\"$Value4\",\"value2\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "limit": "$Value3",
+              "maxStack": 1,
+              "tag": "DarkAbsorption1",
+              "targetScope": "Cookie",
+              "targetValue": "EncroachmentOfDarkness",
+              "type": "DarkAbsorption",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "limit": "$Value6",
+              "maxStack": 1,
+              "tag": "DarkAbsorption2",
+              "targetScope": "NoneCookie",
+              "targetValue": "EncroachmentOfDarkness",
+              "type": "DarkAbsorption",
+              "value1": "$Value4",
+              "value2": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.02",
+    "value2": "0.005",
+    "value3": "0.1",
+    "value4": "0.025",
+    "value5": "0.005",
+    "value6": "0.1"
+  },
+  {
+    "id": "Cookie0508AkInit01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"Cookie0508AkInitBuff\",\"Cookie0508AkAttackerBuff\",\"Cookie0508AkBuffSelector\",\"Cookie0508AkBuffSelectorOnAllyEnterBattle\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "Cookie0508AkInitBuff",
+                "Cookie0508AkAttackerBuff",
+                "Cookie0508AkBuffSelector",
+                "Cookie0508AkBuffSelectorOnAllyEnterBattle"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkInit02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0508AkOwnerBuff\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0508AkOwnerBuff"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkBuffSelectorOnAllyEnterBattle",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"Cookie0508AkBuffSelector\"],\"tag\":\"EnterBattle\",\"type\":\"EnterBattle\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0508AkBuffSelector"
+              ],
+              "tag": "EnterBattle",
+              "type": "EnterBattle"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkBuffSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0103\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkBuffToCookie0103\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0103",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkBuffToCookie0103"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkBuffToCookie0103",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseDarkAbsorption\",\"type\":\"IncreaseDarkAbsorption\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseDarkAbsorption",
+              "type": "IncreaseDarkAbsorption",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "0.25"
+  },
+  {
+    "id": "Cookie0508AkAttackerBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetRoleType\":\"Attacker\",\"targetScopeType\":\"Ally\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetRoleType": "Attacker",
+          "targetScopeType": "Ally",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "Cookie0508AkReserveSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    },
+    "value1": "11050803"
+  },
+  {
+    "id": "Cookie0508AkInitBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.25"
+  },
+  {
+    "id": "Cookie0508AkOwnerBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseDebuff\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value3\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseDebuff",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value3"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.3",
+    "value3": "0.15",
+    "value4": "0.25"
+  },
+  {
+    "id": "Cookie0508AkSkill2Debuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseDecreaseHealthPointLimit\",\"type\":\"IncreaseDecreaseHealthPointLimit\",\"values\":[0.5,0.5,1,0.4,500000,1000000]},{\"duration\":\"$Value2\",\"immediate\":true,\"isRatio\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"DecreaseHealthPoint\",\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value3\"},{\"duration\":\"$Value5\",\"maxStack\":\"$Value7\",\"resetOnStack\":true,\"tag\":\"DecreaseCriticalDamage\",\"type\":\"DecreaseCriticalDamage\",\"value1\":\"$Value6\"},{\"category\":\"Debuff\",\"duration\":\"$Value9\",\"maxStack\":1,\"random\":1,\"tag\":\"Silence\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseDecreaseHealthPointLimit",
+              "type": "IncreaseDecreaseHealthPointLimit",
+              "values": [
+                0.5,
+                0.5,
+                1,
+                0.4,
+                500000,
+                1000000
+              ]
+            },
+            {
+              "duration": "$Value2",
+              "immediate": true,
+              "isRatio": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "DecreaseHealthPoint",
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value5",
+              "maxStack": "$Value7",
+              "resetOnStack": true,
+              "tag": "DecreaseCriticalDamage",
+              "type": "DecreaseCriticalDamage",
+              "value1": "$Value6"
+            },
+            {
+              "category": "Debuff",
+              "duration": "$Value9",
+              "maxStack": 1,
+              "random": 1,
+              "tag": "Silence",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "10",
+    "value3": "0.2",
+    "value4": "2",
+    "value5": "10",
+    "value6": "0.125",
+    "value7": "2",
+    "value8": "0.5",
+    "value9": "2"
+  },
+  {
+    "id": "Cookie0508AkSkill2AddDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"DecreaseHealthPoint\",\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetRoleType\":\"Attacker\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"DecreaseHealthPoint\",\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetRoleType\":\"Defender\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "DecreaseHealthPoint",
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetRoleType": "Attacker",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "DecreaseHealthPoint",
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetRoleType": "Defender",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.125",
+    "value3": "2",
+    "value4": "4"
+  },
+  {
+    "id": "Cookie0508AkVictimDecreaseHealthPointMaxRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateCap\":\"$Value2\",\"attackPointTargetType\":\"VictimDecreaseHealthPointMaxRate\",\"element\":\"Darkness\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateCap": "$Value2",
+              "attackPointTargetType": "VictimDecreaseHealthPointMaxRate",
+              "element": "Darkness"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.6",
+    "value2": "20"
+  },
+  {
+    "id": "Cookie0508AkSkill3Debuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Darkness\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"duration\":\"$Value4\",\"maxStack\":\"$Value6\",\"resetOnStack\":true,\"tag\":\"DecreaseAttackPoint\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Darkness",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value4",
+              "maxStack": "$Value6",
+              "resetOnStack": true,
+              "tag": "DecreaseAttackPoint",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "2",
+    "value4": "10",
+    "value5": "0.28",
+    "value6": "1"
+  },
+  {
+    "id": "Cookie0508AkCheckCookieGloom",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkSkill3DebuffCookieGloom\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckCookieShape"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkSkill3DebuffCookieGloom"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkCheckMonsterGloom",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckMonster\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0508AkSkill3DebuffMonsterGloom\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckMonster"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0508AkSkill3DebuffMonsterGloom"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0508AkSkill3DebuffMonsterGloom",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Gloom\",\"visualEffectId\":11050802},\"group\":[{\"ability\":[{\"tag\":\"BlockRecovery\",\"type\":\"BlockRecovery\"},{\"tag\":\"DecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "duration": "$Value1",
+                "maxStack": "$Value3",
+                "resetOnStack": true,
+                "tag": "Gloom",
+                "visualEffectId": 11050802
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "BlockRecovery",
+                      "type": "BlockRecovery"
+                    },
+                    {
+                      "tag": "DecreaseDefencePoint",
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.2",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0508AkSkill3DebuffCookieGloom",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Gloom\",\"visualEffectId\":11050802},\"group\":[{\"ability\":[{\"tag\":\"BlockRecovery\",\"type\":\"BlockRecovery\"},{\"tag\":\"DecreaseDefencePoint\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "duration": "$Value1",
+                "maxStack": "$Value3",
+                "resetOnStack": true,
+                "tag": "Gloom",
+                "visualEffectId": 11050802
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "BlockRecovery",
+                      "type": "BlockRecovery"
+                    },
+                    {
+                      "tag": "DecreaseDefencePoint",
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.3",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0508AkEncroachmentOfDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"EncroachmentOfDarkness\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "EncroachmentOfDarkness",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25",
+    "value2": "0.05",
+    "value3": "25",
+    "value4": "2"
+  },
+  {
+    "id": "Cookie0508AkAddAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateCap\":\"$Value2\",\"attackPointRateStack\":\"EncroachmentOfDarkness\",\"element\":\"Darkness\",\"stackQueryType\":\"AbilityByType\",\"stackTargetType\":\"Target\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateCap": "$Value2",
+              "attackPointRateStack": "EncroachmentOfDarkness",
+              "element": "Darkness",
+              "stackQueryType": "AbilityByType",
+              "stackTargetType": "Target",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.35",
+    "value2": "9"
+  },
+  {
+    "id": "Cookie0508AkTacticSkillUpgrade",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"teamAbility\":[{\"duration\":\"$Value1\",\"id\":\"$Value3\",\"stringValue\":\"fx_tacticskill_bep04_button_effect\",\"type\":\"IncreaseTacticSkillLevel\",\"value\":\"$Value2\"},{\"duration\":\"$Value1\",\"id\":\"$Value4\",\"stringValue\":\"fx_tacticskill_bep04_button_effect\",\"type\":\"IncreaseTacticSkillLevel\",\"value\":\"$Value2\"},{\"duration\":\"$Value1\",\"id\":\"$Value5\",\"stringValue\":\"fx_tacticskill_bep04_button_effect\",\"type\":\"IncreaseTacticSkillLevel\",\"value\":\"$Value2\"},{\"duration\":\"$Value1\",\"id\":\"$Value6\",\"stringValue\":\"fx_tacticskill_bep04_button_effect\",\"type\":\"IncreaseTacticSkillLevel\",\"value\":\"$Value2\"},{\"duration\":\"$Value1\",\"id\":\"$Value7\",\"stringValue\":\"fx_tacticskill_bep04_button_effect\",\"type\":\"IncreaseTacticSkillLevel\",\"value\":\"$Value2\"}],\"type\":\"AddTeamAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "teamAbility": [
+            {
+              "duration": "$Value1",
+              "id": "$Value3",
+              "stringValue": "fx_tacticskill_bep04_button_effect",
+              "type": "IncreaseTacticSkillLevel",
+              "value": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "id": "$Value4",
+              "stringValue": "fx_tacticskill_bep04_button_effect",
+              "type": "IncreaseTacticSkillLevel",
+              "value": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "id": "$Value5",
+              "stringValue": "fx_tacticskill_bep04_button_effect",
+              "type": "IncreaseTacticSkillLevel",
+              "value": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "id": "$Value6",
+              "stringValue": "fx_tacticskill_bep04_button_effect",
+              "type": "IncreaseTacticSkillLevel",
+              "value": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "id": "$Value7",
+              "stringValue": "fx_tacticskill_bep04_button_effect",
+              "type": "IncreaseTacticSkillLevel",
+              "value": "$Value2"
+            }
+          ],
+          "type": "AddTeamAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "10",
+    "value3": "1094466942",
+    "value4": "1152430461",
+    "value5": "1747563545",
+    "value6": "1193235440",
+    "value7": "1758660309"
+  },
+  {
+    "id": "Cookie0508EncroachmentOfDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"EncroachmentOfDarkness\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "EncroachmentOfDarkness",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05",
+    "value2": "0.05",
+    "value3": "8",
+    "value4": "3"
+  }
+]

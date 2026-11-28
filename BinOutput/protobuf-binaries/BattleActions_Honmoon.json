@@ -1,0 +1,1499 @@
+[
+  {
+    "id": "GwiMaTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GwiMaMobTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GoldbarSpecialEpMobTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "M41510Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"penetrateReduceDamage\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "penetrateReduceDamage": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.45",
+    "value2": "0.6"
+  },
+  {
+    "id": "M41510Attack2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.17"
+  },
+  {
+    "id": "BEP15_m41511EnhanceAttackDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"ignoreLimit\":true,\"maxStack\":99,\"resetOnStack\":true,\"tag\":\"EnhanceAttackDamage\",\"type\":\"EnhanceAttackDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "ignoreLimit": true,
+              "maxStack": 99,
+              "resetOnStack": true,
+              "tag": "EnhanceAttackDamage",
+              "type": "EnhanceAttackDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.25"
+  },
+  {
+    "id": "HonmoonGroupSynergyBuffSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TargetCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"HonmoonGroupSynergyResize\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TargetCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "HonmoonGroupSynergyResize"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1280485388"
+  },
+  {
+    "id": "HonmoonGroupSynergyResize",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value2\",\"hideIcon\":true,\"hideText\":true,\"type\":\"Resize\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "hideIcon": true,
+              "hideText": true,
+              "type": "Resize",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "9999"
+  },
+  {
+    "id": "HonmoonStackTimer",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"condition\":[{\"type\":\"Skill\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"isRemoveOnDie\":false,\"maxStack\":1,\"nextActionId\":[\"HonmoonAddBuffStack\"],\"tag\":\"HonmoonAttack\",\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "type": "Skill"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "isRemoveOnDie": false,
+              "maxStack": 1,
+              "nextActionId": [
+                "HonmoonAddBuffStack"
+              ],
+              "tag": "HonmoonAttack",
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "HonmoonAddBuffStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "HonmoonRemoveBuffStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "-1"
+  },
+  {
+    "id": "HonmoonMaxBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"GwiMaHonmoonEffectVFX01\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false},{\"casterType\":\"Caster\",\"id\":9008105,\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value6\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"GwiMaRandomActionDialog02\",\"GwiMaHonmoonEffectVFX01Delay\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"resetOnStack\":true,\"type\":\"DecreaseCooltime\",\"value1\":\"$Value3\"},{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"resetOnStack\":true,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "GwiMaHonmoonEffectVFX01",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "id": 9008105,
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value6",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "GwiMaRandomActionDialog02",
+                "GwiMaHonmoonEffectVFX01Delay"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "resetOnStack": true,
+              "type": "DecreaseCooltime",
+              "value1": "$Value3"
+            },
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "resetOnStack": true,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "2",
+    "value3": "0.5",
+    "value4": "0.3",
+    "value6": "0.1"
+  },
+  {
+    "id": "HonmoonMinDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"GwiMaHonmoonEffectVFX01\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false},{\"casterType\":\"Caster\",\"id\":9008104,\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value6\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"GwiMaRandomActionDialog01\",\"GwiMaHonmoonEffectVFX01Delay\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"ability\":[{\"antiAffectRate\":true,\"antiAnchor\":true,\"antiReduceEffect\":true,\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"},{\"antiAffectRate\":true,\"antiAnchor\":true,\"antiReduceEffect\":true,\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"Slow\",\"value1\":\"$Value3\"},{\"antiAffectRate\":true,\"antiAnchor\":true,\"antiReduceEffect\":true,\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseCriticalChance\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "GwiMaHonmoonEffectVFX01",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "id": 9008104,
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value6",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "GwiMaRandomActionDialog01",
+                "GwiMaHonmoonEffectVFX01Delay"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "ability": [
+            {
+              "antiAffectRate": true,
+              "antiAnchor": true,
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "ReduceAttackDamage",
+              "value1": "$Value2"
+            },
+            {
+              "antiAffectRate": true,
+              "antiAnchor": true,
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "Slow",
+              "value1": "$Value3"
+            },
+            {
+              "antiAffectRate": true,
+              "antiAnchor": true,
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseCriticalChance",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.9",
+    "value3": "0.85",
+    "value4": "1",
+    "value6": "0.1",
+    "value7": "10"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[2,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                2,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390082"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-2,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -2,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390083"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[2,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                2,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390082"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-2,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -2,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390083"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[3.5,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                3.5,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390082"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat06",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-3.5,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -3.5,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390083"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat07",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[3.5,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                3.5,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390082"
+  },
+  {
+    "id": "HonmoonSummonWithOwnStat08",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-3.5,2.5,0],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -3.5,
+                2.5,
+                0
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1390083"
+  },
+  {
+    "id": "CakeDungeonGwiMaDelay1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"CakeDungeonGwiMaLandRule\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "CakeDungeonGwiMaLandRule"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "7.5"
+  },
+  {
+    "id": "GwiMaRandomActionDialog01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1],\"stringValues\":[\"GwiMa01ShowCommentDialog\",\"GwiMa02ShowCommentDialog\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1
+          ],
+          "stringValues": [
+            "GwiMa01ShowCommentDialog",
+            "GwiMa02ShowCommentDialog"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GwiMa01ShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1120087791"
+  },
+  {
+    "id": "GwiMa02ShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1584631599"
+  },
+  {
+    "id": "GwiMaRandomActionDialog02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1],\"stringValues\":[\"GwiMa03ShowCommentDialog\",\"GwiMa04ShowCommentDialog\",\"GwiMa05ShowCommentDialog\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "GwiMa03ShowCommentDialog",
+            "GwiMa04ShowCommentDialog",
+            "GwiMa05ShowCommentDialog"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GwiMa03ShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1600496665"
+  },
+  {
+    "id": "GwiMa04ShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1761974266"
+  },
+  {
+    "id": "GwiMa05ShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1616788755"
+  },
+  {
+    "id": "GwiMaSynergyGoldenShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1400918953"
+  },
+  {
+    "id": "GwiMaSynergyYourIdolShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1879794408"
+  },
+  {
+    "id": "GwiMaSynergySodaPopShowCommentDialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1970609283"
+  },
+  {
+    "id": "GwiMaSeasonCookieHuntrixBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalDamage\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalDamage",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "2",
+    "value3": "1",
+    "value4": "0.5",
+    "value6": "4"
+  },
+  {
+    "id": "GwiMaSeasonCookieSupportBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"DecreaseCooltime\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "DecreaseCooltime",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "0.5",
+    "value6": "4"
+  },
+  {
+    "id": "GwiMaSeasonCookieSupport",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":-1,\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"isRemoveOnDie\":false,\"nextActionId\":[\"HonmoonAddBuffStack3\"],\"type\":\"ActiveSkill\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isPassive": true,
+              "isRemoveOnDie": false,
+              "nextActionId": [
+                "HonmoonAddBuffStack3"
+              ],
+              "type": "ActiveSkill"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value6": "4"
+  },
+  {
+    "id": "HonmoonAddBuffStack3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "GwiMaSeasonCookieAttacker",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":-1,\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"isRemoveOnDie\":false,\"nextActionId\":[\"HonmoonAddBuffStack4\"],\"type\":\"ActiveSkill\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isPassive": true,
+              "isRemoveOnDie": false,
+              "nextActionId": [
+                "HonmoonAddBuffStack4"
+              ],
+              "type": "ActiveSkill"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value6": "4"
+  },
+  {
+    "id": "HonmoonAddBuffStack4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "GwiMaSeasonCookieAttackerBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalDamage\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalDamage",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "0.5",
+    "value6": "4"
+  },
+  {
+    "id": "GwiMaSeasonCookieAttacker2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":-1,\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"HonmoonAddBuffStack5\"],\"type\":\"ActiveSkill\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isPassive": true,
+              "nextActionId": [
+                "HonmoonAddBuffStack5"
+              ],
+              "type": "ActiveSkill"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value6": "4"
+  },
+  {
+    "id": "HonmoonAddBuffStack5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "GwiMaSeasonCookieAttackerBuff2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalDamage\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalDamage",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "0.8",
+    "value4": "0.5",
+    "value6": "4"
+  },
+  {
+    "id": "GwiMaHonmoonEffectVFX01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":9008103,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 9008103,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GwiMaHonmoonEffectVFX01Delay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"GwiMaHonmoonEffectVFX01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "GwiMaHonmoonEffectVFX01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "9.9"
+  },
+  {
+    "id": "HonmoonRemoveBuffStack2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "-1"
+  },
+  {
+    "id": "HonmoonRemoveBuffStack3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"AddStackTriggerValue\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": "$Value1",
+          "targetType": "Caster",
+          "type": "AddStackTriggerValue"
+        }
+      ]
+    },
+    "value1": "-2"
+  },
+  {
+    "id": "GwiMaHonmoonEffectVFX01Delay2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"maxStack\":1,\"nextActionId\":[\"GwiMaHonmoonEffectVFX01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "maxStack": 1,
+              "nextActionId": [
+                "GwiMaHonmoonEffectVFX01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "GwiMam51403Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1390088,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1390088,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  }
+]

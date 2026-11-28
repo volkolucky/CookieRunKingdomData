@@ -1,0 +1,874 @@
+[
+  {
+    "id": "Cookie0635Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635SelectAttackFloor",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueLess\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack1\"]},{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueLess\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack2\"]},{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueLess\":3},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack3\"]},{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueLess\":4},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack4\"]},{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueLess\":5},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack5\"]},{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueLess\":6},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack6\"]},{\"condition\":{\"actionId\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":7},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Skill2FinalAttack7\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueLess": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack1"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueLess": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack2"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueLess": 3
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack3"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueLess": 4
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack4"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueLess": 5
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack5"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueLess": 6
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack6"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0635AddTriggerByCount",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 7
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Skill2FinalAttack7"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635AddTriggerByCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"maxStack\":7,\"resetOnStack\":true,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 7,
+              "resetOnStack": true,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635RemoveTriggerByCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0635AddTriggerByCount\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0635AddTriggerByCount",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635GroupCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0635Check0634\",\"Cookie0635Check0635\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0635Check0634",
+                "Cookie0635Check0635"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1734529094"
+  },
+  {
+    "id": "Cookie0635GroupCheckForCameraFocus",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0635Camera\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0635Camera"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1734529094"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.736",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2.0758",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2.8468",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "5.6356",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "7.0445",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack6",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "8.3518",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Skill2FinalAttack7",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"isSplitBattleText\":true,\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value4\",\"attackPointRateToCookie\":0,\"attackPointRateToNoneCookie\":1,\"forceCritical\":true,\"isSplitBattleText\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"attackPointRateToCookie\":1,\"attackPointRateToNoneCookie\":0,\"forceCritical\":true,\"penetrateReduceDamage\":\"$Value2\",\"type\":\"VictimHealthPointMax\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "isSplitBattleText": true,
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value4",
+              "attackPointRateToCookie": 0,
+              "attackPointRateToNoneCookie": 1,
+              "forceCritical": true,
+              "isSplitBattleText": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateToCookie": 1,
+              "attackPointRateToNoneCookie": 0,
+              "forceCritical": true,
+              "penetrateReduceDamage": "$Value2",
+              "type": "VictimHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "11.0579",
+    "value2": "0.35",
+    "value3": "0.3406",
+    "value4": "1.736"
+  },
+  {
+    "id": "Cookie0635Check0634",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"rangeType\":\"None\",\"scopeType\":\"FriendsCookie\",\"targetActionTag\":\"Cookie0634Init\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"Cookie0635SkillAttackToHealWith0634\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "rangeType": "None",
+              "scopeType": "FriendsCookie",
+              "targetActionTag": "Cookie0634Init",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "Cookie0635SkillAttackToHealWith0634",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635Check0635",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"rangeType\":\"None\",\"scopeType\":\"AllyCookie\",\"targetActionTag\":\"Cookie0635Init\",\"targetCounterType\":\"Trigger\"}],\"stringValue\":\"Cookie0635SkillAttackToHealWith0634\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "rangeType": "None",
+              "scopeType": "AllyCookie",
+              "targetActionTag": "Cookie0635Init",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "stringValue": "Cookie0635SkillAttackToHealWith0634",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635SkillAttackToHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"healCapValue\":\"$Value2\",\"type\":\"SkillObjectTotalDamage\",\"value1\":\"$Value1\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "healCapValue": "$Value2",
+              "type": "SkillObjectTotalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        }
+      ]
+    },
+    "value1": "0.232",
+    "value2": "1.1"
+  },
+  {
+    "id": "Cookie0635SkillAttackToHealWith0634",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"recoveryInfo\":[{\"healCapValue\":\"$Value2\",\"type\":\"SkillObjectTotalDamage\",\"value1\":\"$Value1\"}],\"targetType\":\"Target\",\"type\":\"Recovery\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "recoveryInfo": [
+            {
+              "healCapValue": "$Value2",
+              "type": "SkillObjectTotalDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Recovery"
+        }
+      ]
+    },
+    "value1": "0.35",
+    "value2": "1.5"
+  },
+  {
+    "id": "Cookie0635Camera",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":\"$Value1\",\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": "$Value1",
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    },
+    "value1": "106350220"
+  },
+  {
+    "id": "Cookie0635CameraBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Cookie0635\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"ReduceDamage\",\"value1\":\"$Value4\"},{\"duration\":\"$Value1\",\"isRatio\":true,\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"Shield\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "Cookie0635",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "ReduceDamage",
+              "value1": "$Value4"
+            },
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "Shield",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.15",
+    "value3": "1",
+    "value4": "0.275",
+    "value5": "0.2"
+  },
+  {
+    "id": "Cookie0635SetCameraFocusing",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[0,0,0],\"targetType\":\"Caster\",\"type\":\"CameraAddTeamAFocusingCharacter\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            0,
+            0,
+            0
+          ],
+          "targetType": "Caster",
+          "type": "CameraAddTeamAFocusingCharacter",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635ResetCameraFocusing",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"CameraRemoveTeamAFocusingCharacter\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "CameraRemoveTeamAFocusingCharacter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635CameraExpand",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":0.1,\"stringValue\":\"Cookie0635Init\",\"targetType\":\"Caster\",\"type\":\"CameraExpandTargetWidthIncreaseAmount\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": 0.1,
+          "stringValue": "Cookie0635Init",
+          "targetType": "Caster",
+          "type": "CameraExpandTargetWidthIncreaseAmount"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635ResetCameraExpand",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":0.3,\"stringValue\":\"Cookie0635Init\",\"targetType\":\"Caster\",\"type\":\"CameraResetTargetWidthIncreaseAmount\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": 0.3,
+          "stringValue": "Cookie0635Init",
+          "targetType": "Caster",
+          "type": "CameraResetTargetWidthIncreaseAmount"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0635Stream",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"CookieStreamTrigger\"],\"duration\":\"$Value1\",\"endActionId\":[\"CookieStreamTriggerRemove\"],\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Mark\",\"targetElement\":\"Water\"},\"group\":[{\"ability\":[{\"tag\":\"Stream01\",\"targetElement\":\"Water\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"tag\":\"Stream02\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "CookieStreamTrigger"
+                ],
+                "duration": "$Value1",
+                "endActionId": [
+                  "CookieStreamTriggerRemove"
+                ],
+                "immediate": true,
+                "maxStack": "$Value4",
+                "resetOnStack": true,
+                "tag": "Mark",
+                "targetElement": "Water"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "Stream01",
+                      "targetElement": "Water",
+                      "type": "EnhanceDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "Stream02",
+                      "type": "DecreaseAttackPoint",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "9",
+    "value2": "0.05",
+    "value3": "0.05",
+    "value4": "1"
+  }
+]

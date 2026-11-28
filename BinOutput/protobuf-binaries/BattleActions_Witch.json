@@ -1,0 +1,4313 @@
+[
+  {
+    "id": "WitchRaidStartEffectSkillIdDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"WitchRaidStartEffectSkillId01\"],\"tag\":\"Delay\",\"type\":\"Delay\"},{\"duration\":\"$Value2\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"WitchRaidStartEffectSkillId02\"],\"tag\":\"Delay2\",\"type\":\"Delay\"},{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"WitchRaidStartEffectSkillId03\"],\"tag\":\"Delay3\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "WitchRaidStartEffectSkillId01"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            },
+            {
+              "duration": "$Value2",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "WitchRaidStartEffectSkillId02"
+              ],
+              "tag": "Delay2",
+              "type": "Delay"
+            },
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "WitchRaidStartEffectSkillId03"
+              ],
+              "tag": "Delay3",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "3",
+    "value3": "5"
+  },
+  {
+    "id": "WitchRaidStartEffectSkillIdDelay2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"WitchRaidStartEffectSkillId04\"],\"tag\":\"Delay\",\"type\":\"Delay\"},{\"duration\":\"$Value2\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"WitchRaidStartEffectSkillId05\"],\"tag\":\"Delay2\",\"type\":\"Delay\"},{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"WitchRaidStartEffectSkillId06\"],\"tag\":\"Delay3\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "WitchRaidStartEffectSkillId04"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            },
+            {
+              "duration": "$Value2",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "WitchRaidStartEffectSkillId05"
+              ],
+              "tag": "Delay2",
+              "type": "Delay"
+            },
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "WitchRaidStartEffectSkillId06"
+              ],
+              "tag": "Delay3",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "2.5",
+    "value3": "4.5"
+  },
+  {
+    "id": "WitchRaidStartEffectSkillId01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":138120099,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 138120099,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStartEffectSkillId02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":138120098,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 138120098,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStartEffectSkillId03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":138120097,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 138120097,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStartEffectSkillId04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":138120096,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 138120096,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStartEffectSkillId05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":138120095,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 138120095,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStartEffectSkillId06",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":138120094,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 138120094,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSoulJamClearTrigger01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamClearTrigger01\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamClearTrigger01",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamClearTrigger02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamClearTrigger02\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamClearTrigger02",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamClearTrigger03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamClearTrigger03\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamClearTrigger03",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamClearTrigger04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamClearTrigger04\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamClearTrigger04",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamClearTrigger05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"Enemy\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamClearTrigger05\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "Enemy",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamClearTrigger05",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamTrigger01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamTrigger01\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamTrigger01",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamTrigger02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamTrigger02\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamTrigger02",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamTrigger03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamTrigger03\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamTrigger03",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamTrigger04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamTrigger04\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamTrigger04",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidSoulJamTrigger05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidSoulJamTrigger05\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidSoulJamTrigger05",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "RemoveWitchRaidSoulJamTrigger01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"WitchRaidSoulJamTrigger01\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "WitchRaidSoulJamTrigger01",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSoulJamTrigger02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"WitchRaidSoulJamTrigger02\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "WitchRaidSoulJamTrigger02",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSoulJamTrigger03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"WitchRaidSoulJamTrigger03\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "WitchRaidSoulJamTrigger03",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSoulJamTrigger04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"WitchRaidSoulJamTrigger04\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "WitchRaidSoulJamTrigger04",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSoulJamTrigger05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"WitchRaidSoulJamTrigger05\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "WitchRaidSoulJamTrigger05",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSoulJamSelector01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger01\",\"tag\":\"WitchRaidSoulJamClearTrigger01\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidAddVain\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger01",
+                "tag": "WitchRaidSoulJamClearTrigger01",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidAddVain"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidAddVain",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"damageType\":\"FixedDamage\",\"textType\":\"VainStatusTeamB\",\"type\":\"VictimHealthPointMaxRaw\"}],\"duration\":\"$Value1\",\"ownerEffectType\":\"None\",\"resetOnStack\":false,\"tag\":\"VainStatus\",\"targetValue\":\"Disappear\",\"tick\":\"$Value2\",\"type\":\"Disappear\",\"visualEffectId\":1540317303}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "damageType": "FixedDamage",
+                  "textType": "VainStatusTeamB",
+                  "type": "VictimHealthPointMaxRaw"
+                }
+              ],
+              "duration": "$Value1",
+              "ownerEffectType": "None",
+              "resetOnStack": false,
+              "tag": "VainStatus",
+              "targetValue": "Disappear",
+              "tick": "$Value2",
+              "type": "Disappear",
+              "visualEffectId": 1540317303
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "0.005"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger01\",\"tag\":\"WitchRaidSoulJamClearTrigger01\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidBarrier\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger01",
+                "tag": "WitchRaidSoulJamClearTrigger01",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidBarrier"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidBarrier",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"count\":\"$Value2\",\"duration\":\"$Value1\",\"type\":\"Barrier\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "count": "$Value2",
+              "duration": "$Value1",
+              "type": "Barrier"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "5"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger02\",\"tag\":\"WitchRaidSoulJamClearTrigger02\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidBurned\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger02",
+                "tag": "WitchRaidSoulJamClearTrigger02",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidBurned"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidBurned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"maxStack\":10,\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Fire"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": 10,
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.05"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger04\",\"tag\":\"WitchRaidSoulJamClearTrigger04\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidCharm\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger04",
+                "tag": "WitchRaidSoulJamClearTrigger04",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidCharm"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCharm",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":10,\"random\":1,\"resetOnStack\":true,\"type\":\"Charm\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 10,
+              "random": 1,
+              "resetOnStack": true,
+              "type": "Charm"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2.5"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger04\",\"tag\":\"WitchRaidSoulJamClearTrigger04\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidPoisoned\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger04",
+                "tag": "WitchRaidSoulJamClearTrigger04",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidPoisoned"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidPoisoned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Poison\",\"type\":\"Attacker\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":false,\"tag\":\"Poisoned\",\"tick\":\"$Value2\",\"type\":\"Poisoned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Poison",
+                  "type": "Attacker"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": false,
+              "tag": "Poisoned",
+              "tick": "$Value2",
+              "type": "Poisoned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.5",
+    "value3": "0.05",
+    "value4": "10"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector06",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger05\",\"tag\":\"WitchRaidSoulJamClearTrigger05\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidSilence\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger05",
+                "tag": "WitchRaidSoulJamClearTrigger05",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidSilence"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSilence",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":10,\"random\":1,\"tag\":\"Silence\",\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": 10,
+              "random": 1,
+              "tag": "Silence",
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector07",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger05\",\"tag\":\"WitchRaidSoulJamClearTrigger05\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidSlowDown\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger05",
+                "tag": "WitchRaidSoulJamClearTrigger05",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidSlowDown"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSlowDown",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Debuff\",\"type\":\"Slow\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "Debuff",
+              "type": "Slow",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "3"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector08",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger02\",\"tag\":\"WitchRaidSoulJamClearTrigger02\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidIncreaseAttackPoint\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger02",
+                "tag": "WitchRaidSoulJamClearTrigger02",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidIncreaseAttackPoint"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"immediate\":true,\"maxStack\":1,\"tag\":\"AttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "immediate": true,
+              "maxStack": 1,
+              "tag": "AttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector09",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger03\",\"tag\":\"WitchRaidSoulJamClearTrigger03\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidCorruption\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger03",
+                "tag": "WitchRaidSoulJamClearTrigger03",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidCorruption"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCorruption",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":10,\"resetOnStack\":true,\"tag\":\"Mark\",\"visualEffectId\":106050204},\"group\":[{\"ability\":[{\"hideIcon\":false,\"tag\":\"ReduceAttackDamage\",\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"},{\"hideIcon\":false,\"tag\":\"DecreaseBuff\",\"type\":\"DecreaseBuff\",\"value1\":\"$Value3\"},{\"hideIcon\":false,\"tag\":\"IncreaseDebuff\",\"type\":\"IncreaseDebuff\",\"value1\":\"$Value4\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "maxStack": 10,
+                "resetOnStack": true,
+                "tag": "Mark",
+                "visualEffectId": 106050204
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "hideIcon": false,
+                      "tag": "ReduceAttackDamage",
+                      "type": "ReduceAttackDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "hideIcon": false,
+                      "tag": "DecreaseBuff",
+                      "type": "DecreaseBuff",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "hideIcon": false,
+                      "tag": "IncreaseDebuff",
+                      "type": "IncreaseDebuff",
+                      "value1": "$Value4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.1",
+    "value3": "0.1",
+    "value4": "0.1"
+  },
+  {
+    "id": "WitchRaidSoulJamSelector10",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger03\",\"tag\":\"WitchRaidSoulJamClearTrigger03\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidReduceTakenDamage\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger03",
+                "tag": "WitchRaidSoulJamClearTrigger03",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidReduceTakenDamage"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "WitchRaidReduceTakenDamageChallenge",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "WitchRaidReduceTakenDamageChallenge2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceTakenDamage\",\"type\":\"ReduceTakenDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceTakenDamage",
+              "type": "ReduceTakenDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "RemoveWitchRaidReduceTakenDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidReduceTakenDamage\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidReduceTakenDamage",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidIncreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidIncreaseAttackPoint\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidIncreaseAttackPoint",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidVain",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"WitchRaidAddVain\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "WitchRaidAddVain",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSummonWithOwnStat01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[6,2,10],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                6,
+                2,
+                10
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1381211"
+  },
+  {
+    "id": "WitchRaidSummonWithOwnStat02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-6,5,10],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -6,
+                5,
+                10
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1381215"
+  },
+  {
+    "id": "WitchRaidSummonWithOwnStat03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[3,2,10],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                3,
+                2,
+                10
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1381211"
+  },
+  {
+    "id": "WitchRaidSummonWithOwnStat04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_Offset\",\"conditionValues\":[-3,5,10],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Me\"}],\"summon\":[{\"canSeveral\":true,\"characterStatDataId\":\"$Value1\",\"duration\":9999,\"grade\":0,\"level\":-1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Caster\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_Offset",
+              "conditionValues": [
+                -3,
+                5,
+                10
+              ],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Me"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": true,
+              "characterStatDataId": "$Value1",
+              "duration": 9999,
+              "grade": 0,
+              "level": -1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Caster",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "1381215"
+  },
+  {
+    "id": "WitchRaidChangePhase2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"stringValue\":\"ReplaceBoss\",\"targetType\":\"Caster\",\"type\":\"ScenarioMethod\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"KillIfNotDeathPrevent\"},{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaid.Battle.BossName.m81201\",\"targetType\":\"Target\",\"type\":\"SetBossName\"},{\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/npc/m81075/phase02\",\"targetType\":\"Target\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "stringValue": "ReplaceBoss",
+          "targetType": "Caster",
+          "type": "ScenarioMethod"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "KillIfNotDeathPrevent"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaid.Battle.BossName.m81201",
+          "targetType": "Target",
+          "type": "SetBossName"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/npc/m81075/phase02",
+          "targetType": "Target",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1381201"
+  },
+  {
+    "id": "WitchRaidSoulForceChange",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":8111050,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 8111050,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSetEnviromentPhase1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Phase1\",\"targetType\":\"Target\",\"type\":\"SetMapVariation\"},{\"casterType\":\"Caster\",\"stringValue\":\"witchraid01_phase1\",\"targetType\":\"Target\",\"type\":\"SetMapFloorAsset\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Phase1",
+          "targetType": "Target",
+          "type": "SetMapVariation"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "witchraid01_phase1",
+          "targetType": "Target",
+          "type": "SetMapFloorAsset"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSetEnviromentPhase2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Phase2\",\"targetType\":\"Target\",\"type\":\"SetMapVariation\"},{\"casterType\":\"Caster\",\"stringValue\":\"witchraid01_phase2\",\"targetType\":\"Target\",\"type\":\"SetMapFloorAsset\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Phase2",
+          "targetType": "Target",
+          "type": "SetMapVariation"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "witchraid01_phase2",
+          "targetType": "Target",
+          "type": "SetMapFloorAsset"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidScenarioClearPhase1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"ClearPhase1\",\"targetType\":\"Target\",\"type\":\"ScenarioMethod\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "ClearPhase1",
+          "targetType": "Target",
+          "type": "ScenarioMethod"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidScenarioClearPhase2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"ClearPhase2\",\"targetType\":\"Target\",\"type\":\"ScenarioMethod\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "ClearPhase2",
+          "targetType": "Target",
+          "type": "ScenarioMethod"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCheckChangePatternManually00",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidInvincibleForEffect\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidChangePatternManually00\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidInvincibleForEffect",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidChangePatternManually00"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually00",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":1,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 1,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCheckChangePatternManually01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidInvincibleForEffect\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidChangePatternManually01\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidInvincibleForEffect",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidChangePatternManually01"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":2,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 2,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCheckChangePatternManually02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidInvincibleForEffect\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidChangePatternManually02\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidInvincibleForEffect",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidChangePatternManually02"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":3,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 3,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCheckChangePatternManually03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidInvincibleForEffect\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidChangePatternManually03\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidInvincibleForEffect",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidChangePatternManually03"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":4,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 4,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidCheckChangePatternManually04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidInvincibleForEffect\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidChangePatternManually04\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidInvincibleForEffect",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidChangePatternManually04"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":5,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 5,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":1,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 1,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually06",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":3,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 3,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually07",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":5,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 5,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually08",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":7,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 7,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidChangePatternManually09",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"condition\":{\"type\":\"CheckBoss\"},\"id\":9,\"targetType\":\"Target\",\"type\":\"ChangePatternManually\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "condition": {
+            "type": "CheckBoss"
+          },
+          "id": 9,
+          "targetType": "Target",
+          "type": "ChangePatternManually"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidPauseBattleTeamA",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"UI\",\"targetType\":\"Target\",\"type\":\"PauseBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "UI",
+          "targetType": "Target",
+          "type": "PauseBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidResumeBattleTeamA",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"UI\",\"targetType\":\"Target\",\"type\":\"ResumeBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "UI",
+          "targetType": "Target",
+          "type": "ResumeBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidPauseBattleTeamA2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Attack\",\"targetType\":\"Target\",\"type\":\"PauseBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Attack",
+          "targetType": "Target",
+          "type": "PauseBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidResumeBattleTeamA2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Attack\",\"targetType\":\"Target\",\"type\":\"ResumeBattleTeamA\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Attack",
+          "targetType": "Target",
+          "type": "ResumeBattleTeamA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSoulForceChangePhase",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120093,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120093,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidFear",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value2\",\"immediate\":true,\"type\":\"Fear\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "immediate": true,
+              "type": "Fear",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "3"
+  },
+  {
+    "id": "WitchRaidFearMaster",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value2\",\"immediate\":true,\"type\":\"Fear\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "immediate": true,
+              "type": "Fear",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "3"
+  },
+  {
+    "id": "WitchRaid2PhaseSoulJamSelector01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger01\",\"tag\":\"WitchRaidSoulJamClearTrigger01\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidDebuffOnUnderAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger01",
+                "tag": "WitchRaidSoulJamClearTrigger01",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidDebuffOnUnderAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaid2PhaseSoulJamSelector02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger02\",\"tag\":\"WitchRaidSoulJamClearTrigger02\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidDebuffOnUnderAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger02",
+                "tag": "WitchRaidSoulJamClearTrigger02",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidDebuffOnUnderAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaid2PhaseSoulJamSelector03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger03\",\"tag\":\"WitchRaidSoulJamClearTrigger03\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidDebuffOnUnderAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger03",
+                "tag": "WitchRaidSoulJamClearTrigger03",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidDebuffOnUnderAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaid2PhaseSoulJamSelector04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger04\",\"tag\":\"WitchRaidSoulJamClearTrigger04\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidDebuffOnUnderAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger04",
+                "tag": "WitchRaidSoulJamClearTrigger04",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidDebuffOnUnderAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaid2PhaseSoulJamSelector05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"WitchRaidSoulJamClearTrigger05\",\"tag\":\"WitchRaidSoulJamClearTrigger05\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidDebuffOnUnderAttack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "WitchRaidSoulJamClearTrigger05",
+                "tag": "WitchRaidSoulJamClearTrigger05",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidDebuffOnUnderAttack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidDebuffOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"isApplyAbilityRate\":false,\"type\":\"VictimHealthPointMaxRaw\",\"useCritical\":false}],\"duration\":9998,\"maxStack\":100,\"resetOnStack\":true,\"tag\":\"DamageOverTime\",\"tick\":1,\"type\":\"Disappear\",\"useEffect\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value1",
+                  "damageType": "FixedDamage",
+                  "isApplyAbilityRate": false,
+                  "type": "VictimHealthPointMaxRaw",
+                  "useCritical": false
+                }
+              ],
+              "duration": 9998,
+              "maxStack": 100,
+              "resetOnStack": true,
+              "tag": "DamageOverTime",
+              "tick": 1,
+              "type": "Disappear",
+              "useEffect": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.003"
+  },
+  {
+    "id": "WitchRaidOnUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterOpponentMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":9998,\"maxStack\":\"$Value1\",\"tag\":\"WitchRaidOnUnderAttack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterOpponentMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": 9998,
+              "maxStack": "$Value1",
+              "tag": "WitchRaidOnUnderAttack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "WitchRaidCameraSetWidthAndOffset",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[6500,1,-2,-2,3],\"targetType\":\"Target\",\"type\":\"CameraSetWidthAndOffset\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            6500,
+            1,
+            -2,
+            -2,
+            3
+          ],
+          "targetType": "Target",
+          "type": "CameraSetWidthAndOffset"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidForceSkillQTE",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120105,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120105,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidForceSkillQTE1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120115,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120115,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidForceSkillQTE2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120118,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120118,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidForceSkillQTE3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120119,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120119,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidForceSkillQTEMaster",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":8120105,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 8120105,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidForceSkillQTEMaster2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":8120118,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 8120118,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidQTE01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowUserActionGame"
+        }
+      ]
+    },
+    "value1": "701"
+  },
+  {
+    "id": "WitchRaidQTE02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowUserActionGame\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowUserActionGame"
+        }
+      ]
+    },
+    "value1": "702"
+  },
+  {
+    "id": "WitchRaidQTESkillName01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ShowBossSkillName\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "targetType": "Target",
+          "type": "ShowBossSkillName"
+        }
+      ]
+    },
+    "value1": "138120070"
+  },
+  {
+    "id": "WitchRaidQTESkillName02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"targetType\":\"Target\",\"type\":\"ShowBossSkillName\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "targetType": "Target",
+          "type": "ShowBossSkillName"
+        }
+      ]
+    },
+    "value1": "13812015"
+  },
+  {
+    "id": "WitchRaidHealthDamageClamp1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":1,\"duration\":9998,\"isRatio\":true,\"type\":\"HealthPointBasedDamageClamp\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": 1,
+              "duration": 9998,
+              "isRatio": true,
+              "type": "HealthPointBasedDamageClamp",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.46"
+  },
+  {
+    "id": "RemoveWitchRaidHealthDamageClamp1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidHealthDamageClamp1\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidHealthDamageClamp1",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidHealthDamageClamp2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":1,\"duration\":9998,\"isRatio\":true,\"type\":\"HealthPointBasedDamageClamp\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": 1,
+              "duration": 9998,
+              "isRatio": true,
+              "type": "HealthPointBasedDamageClamp",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.11"
+  },
+  {
+    "id": "RemoveWitchRaidHealthDamageClamp2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidHealthDamageClamp1\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidHealthDamageClamp1",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidBarrier",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidBarrier\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidBarrier",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidShowCommentDialog01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1295010850"
+  },
+  {
+    "id": "WitchRaidShowCommentDialog02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1395111047"
+  },
+  {
+    "id": "WitchRaidShowCommentDialog03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1549158404"
+  },
+  {
+    "id": "WitchRaidShowCommentDialog04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1656659090"
+  },
+  {
+    "id": "WitchRaidShowCommentDialog05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1905878622"
+  },
+  {
+    "id": "HideWitchRaidShowCommentDialog01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"RemoveCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "RemoveCommentDialog"
+        }
+      ]
+    },
+    "value1": "1295010850"
+  },
+  {
+    "id": "HideWitchRaidShowCommentDialogStart",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"id\":\"$Value1\",\"type\":\"RemoveCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "id": "$Value1",
+          "type": "RemoveCommentDialog"
+        }
+      ]
+    },
+    "value1": "1595215336"
+  },
+  {
+    "id": "WitchRaidPhase2ChangeBgm",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/music/common/witchraid_ingame02_bgm\",\"type\":\"PlayBGM\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/music/common/witchraid_ingame02_bgm",
+          "type": "PlayBGM"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSouljamVFX02Delay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"WitchRaidSouljamVFX02\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "WitchRaidSouljamVFX02"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "12.6",
+    "value3": "5"
+  },
+  {
+    "id": "WitchRaidSouljamVFX01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120001,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120001,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSouljamVFX02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120002,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120002,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSouljamVFX03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120003,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120003,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSouljamVFX04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120004,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120004,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSouljamVFX05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":138120005,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 138120005,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSouljamVFX01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidSouljamVFX01.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidSouljamVFX01.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSouljamVFX02",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidSouljamVFX02.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidSouljamVFX02.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSouljamVFX03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidSouljamVFX03.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidSouljamVFX03.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSouljamVFX04",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidSouljamVFX04.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidSouljamVFX04.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidSouljamVFX05",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidSouljamVFX05.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidSouljamVFX05.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidPhase2VFX01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":13812011,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 13812011,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "13812011"
+  },
+  {
+    "id": "WitchRaidPhase2VFX03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":13812013,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 13812013,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidPhase2VFX01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidPhase2VFX01.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidPhase2VFX01.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidPhase2VFX03",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"WitchRaidPhase2VFX03.VisualEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveVisualEffect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "WitchRaidPhase2VFX03.VisualEffect",
+          "targetType": "Caster",
+          "type": "RemoveVisualEffect",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidTacticGroup01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Position_TeamBack\",\"conditionValues\":[],\"rangeOffset\":[0,0,0],\"rangeSize\":[],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"summon\":[{\"canSeveral\":false,\"characterStatDataId\":1381219,\"duration\":\"$Value1\",\"level\":1,\"offset\":{\"X\":0,\"Y\":0,\"Z\":0},\"teamOffset\":{\"X\":0,\"Y\":0,\"Z\":0}}],\"targetType\":\"Target\",\"type\":\"SummonWithOwnStat\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Position_TeamBack",
+              "conditionValues": [],
+              "rangeOffset": [
+                0,
+                0,
+                0
+              ],
+              "rangeSize": [],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "summon": [
+            {
+              "canSeveral": false,
+              "characterStatDataId": 1381219,
+              "duration": "$Value1",
+              "level": 1,
+              "offset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "teamOffset": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          ],
+          "targetType": "Target",
+          "type": "SummonWithOwnStat"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "WitchRaidFireElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidWindElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Wind\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Wind",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidIronElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Iron\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Iron",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidWaterElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Water\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Water",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidElectricityElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Darkness\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Darkness",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidLightElementWeakness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Light\",\"type\":\"ElementWeakness\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Light",
+              "type": "ElementWeakness",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidTacticSkillBurning",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1017,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[-5],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"TacticSkillBep6FindFrontCharacter\",\"TacticSkillBep6Buff\",\"TacticSkillBep6FindTargetFrontCharacterDelayed1\",\"TacticSkillBep6FindTargetFrontCharacterDelayed2\",\"TacticSkillBep6FindTargetFrontCharacterDelayed3\"],\"tag\":\"FirstAttack\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"stringValue\":\"event:/se/battle/npc/tacicskill_bep5/tactic_skill_bep5_attack\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1017,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                -5
+              ],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "TacticSkillBep6FindFrontCharacter",
+                "TacticSkillBep6Buff",
+                "TacticSkillBep6FindTargetFrontCharacterDelayed1",
+                "TacticSkillBep6FindTargetFrontCharacterDelayed2",
+                "TacticSkillBep6FindTargetFrontCharacterDelayed3"
+              ],
+              "tag": "FirstAttack",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "stringValue": "event:/se/battle/npc/tacicskill_bep5/tactic_skill_bep5_attack",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "WitchRaidTacticSkillMistic",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1013,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[-5],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.4,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"WitchRaidTacticSkillMisticFindFrontCharacter1\",\"TacticSkillMisticBuff\"],\"tag\":\"FirstAttack\",\"type\":\"Delay\"},{\"duration\":0.8,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"WitchRaidTacticSkillMisticFindFrontCharacter2\"],\"tag\":\"SecondAttack\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1013,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                -5
+              ],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.4,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "WitchRaidTacticSkillMisticFindFrontCharacter1",
+                "TacticSkillMisticBuff"
+              ],
+              "tag": "FirstAttack",
+              "type": "Delay"
+            },
+            {
+              "duration": 0.8,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "WitchRaidTacticSkillMisticFindFrontCharacter2"
+              ],
+              "tag": "SecondAttack",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticFindFrontCharacter1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Backmost\",\"conditionValues\":[1],\"rangeSize\":[99],\"rangeType\":\"Circle\",\"scopeType\":\"Ally\"}],\"stringValue\":\"WitchRaidTacticSkillMisticFindTarget1\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"singleValues\":[10,1,0.2,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Backmost",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                99
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Ally"
+            }
+          ],
+          "stringValue": "WitchRaidTacticSkillMisticFindTarget1",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "singleValues": [
+            10,
+            1,
+            0.2,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticFindTarget1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"actionAttackPoint\":\"$Value1\",\"damageType\":\"FixedDamage\",\"element\":\"Darkness\",\"type\":\"ActionAttackPoint\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeOffset\":[-3,0,0],\"rangeSize\":[5],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "actionAttackPoint": "$Value1",
+              "damageType": "FixedDamage",
+              "element": "Darkness",
+              "type": "ActionAttackPoint",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeOffset": [
+                -3,
+                0,
+                0
+              ],
+              "rangeSize": [
+                5
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "200000"
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticFindFrontCharacter2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Backmost\",\"conditionValues\":[1],\"rangeSize\":[99],\"rangeType\":\"Circle\",\"scopeType\":\"Ally\"}],\"stringValue\":\"WitchRaidTacticSkillMisticFindTarget2\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"singleValues\":[20,5,0.2,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Backmost",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                99
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Ally"
+            }
+          ],
+          "stringValue": "WitchRaidTacticSkillMisticFindTarget2",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "singleValues": [
+            20,
+            5,
+            0.2,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticFindTarget2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeOffset\":[-5,0,0],\"rangeSize\":[10],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"WitchRaidTacticSkillMisticAddDebuff\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Target\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeOffset\":[-5,0,0],\"rangeSize\":[10],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"WitchRaidTacticSkillMisticSelector\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeOffset": [
+                -5,
+                0,
+                0
+              ],
+              "rangeSize": [
+                10
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "WitchRaidTacticSkillMisticAddDebuff",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Target",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeOffset": [
+                -5,
+                0,
+                0
+              ],
+              "rangeSize": [
+                10
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "WitchRaidTacticSkillMisticSelector",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidTacticSkillMisticAttackBoss\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckSummoned\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidTacticSkillMisticAttackSummoned\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"WitchRaidTacticSkillMisticAttackEtc\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidTacticSkillMisticAttackBoss"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckSummoned"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidTacticSkillMisticAttackSummoned"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "WitchRaidTacticSkillMisticAttackEtc"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticAttackSummoned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Target\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Target",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticAttackBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMax\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Target\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMax",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Target",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "WitchRaidTacticSkillMisticAttackEtc",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useRandomDamage\":false,\"useStatistics\":false}],\"casterType\":\"Target\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useRandomDamage": false,
+              "useStatistics": false
+            }
+          ],
+          "casterType": "Target",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "WitchRaidTacticSkillShadow",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"CheckTeamEquipmentItem\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"TacticSkillBep8AttackTrigger\",\"TacticSkillBep8HealTriggerUpgrade\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"TacticSkillBep8AttackTrigger\",\"TacticSkillBep8HealTrigger\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "CheckTeamEquipmentItem",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "TacticSkillBep8AttackTrigger",
+                "TacticSkillBep8HealTriggerUpgrade"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "TacticSkillBep8AttackTrigger",
+                "TacticSkillBep8HealTrigger"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1349452998"
+  },
+  {
+    "id": "WitchRaidTacticSkillSilent",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1008,\"search\":[{\"conditionType\":\"Position_TeamFrontCharacter\",\"conditionValues\":[-5],\"rangeType\":\"None\",\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.217,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"TacticSkillBep2AddBuff\"],\"tag\":\"AddBuff\",\"type\":\"Delay\"},{\"duration\":0.217,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"TacticSkillBep2FindFrontCharacter1\"],\"tag\":\"FirstAttack\",\"type\":\"Delay\"},{\"duration\":1.0,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"TacticSkillBep2FindFrontCharacter2\"],\"tag\":\"SecondAttack\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1008,
+          "search": [
+            {
+              "conditionType": "Position_TeamFrontCharacter",
+              "conditionValues": [
+                -5
+              ],
+              "rangeType": "None",
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.217,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "TacticSkillBep2AddBuff"
+              ],
+              "tag": "AddBuff",
+              "type": "Delay"
+            },
+            {
+              "duration": 0.217,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "TacticSkillBep2FindFrontCharacter1"
+              ],
+              "tag": "FirstAttack",
+              "type": "Delay"
+            },
+            {
+              "duration": 1.0,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "TacticSkillBep2FindFrontCharacter2"
+              ],
+              "tag": "SecondAttack",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TacticSkillMisticBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"AttackPoint+\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "AttackPoint+",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.5"
+  },
+  {
+    "id": "WitchRaidSpitFixedDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "WitchRaidSpitFixedDamage2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"type\":\"VictimHealthPointMaxWithoutDamageCap\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "type": "VictimHealthPointMaxWithoutDamageCap",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "WitchRaidDieTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":-1,\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"WitchRaidEnding\",\"WitchRaidStopEventSound\"],\"type\":\"FinallyDie\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "WitchRaidEnding",
+                "WitchRaidStopEventSound"
+              ],
+              "type": "FinallyDie"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStopEventSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/npc/m81201/idle\",\"targetType\":\"Target\",\"type\":\"StopEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/npc/m81201/idle",
+          "targetType": "Target",
+          "type": "StopEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidStackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"StartStackTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "StartStackTrigger"
+        }
+      ]
+    },
+    "value1": "1279750290"
+  },
+  {
+    "id": "WitchRaidInvincibleForEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"immediate\":true,\"type\":\"Invincible\",\"useEffect\":true}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "immediate": true,
+              "type": "Invincible",
+              "useEffect": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RemoveWitchRaidInvincibleForEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"WitchRaidInvincibleForEffect\",\"targetType\":\"Caster\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "WitchRaidInvincibleForEffect",
+          "targetType": "Caster",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidHealthPointBasedDamageClamp1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":1,\"duration\":9998,\"effectActionId\":[\"BeastRaid06InvincibleForEffect\"],\"isRatio\":true,\"type\":\"HealthPointBasedDamageClamp\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": 1,
+              "duration": 9998,
+              "effectActionId": [
+                "BeastRaid06InvincibleForEffect"
+              ],
+              "isRatio": true,
+              "type": "HealthPointBasedDamageClamp",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.39"
+  },
+  {
+    "id": "RemoveWitchRaidHealthPointBasedDamageClamp1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidHealthPointBasedDamageClamp1\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidHealthPointBasedDamageClamp1",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidHealthPointBasedDamageClamp2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":1,\"duration\":9998,\"effectActionId\":[\"BeastRaid06InvincibleForEffect\"],\"isRatio\":true,\"type\":\"HealthPointBasedDamageClamp\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": 1,
+              "duration": 9998,
+              "effectActionId": [
+                "BeastRaid06InvincibleForEffect"
+              ],
+              "isRatio": true,
+              "type": "HealthPointBasedDamageClamp",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.29"
+  },
+  {
+    "id": "RemoveWitchRaidHealthPointBasedDamageClamp2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidHealthPointBasedDamageClamp2\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidHealthPointBasedDamageClamp2",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidHealthPointBasedDamageClamp3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":1,\"duration\":9998,\"effectActionId\":[\"BeastRaid06InvincibleForEffect\"],\"isRatio\":true,\"type\":\"HealthPointBasedDamageClamp\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": 1,
+              "duration": 9998,
+              "effectActionId": [
+                "BeastRaid06InvincibleForEffect"
+              ],
+              "isRatio": true,
+              "type": "HealthPointBasedDamageClamp",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.19"
+  },
+  {
+    "id": "RemoveWitchRaidHealthPointBasedDamageClamp3",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidHealthPointBasedDamageClamp3\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidHealthPointBasedDamageClamp3",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidHealthPointBasedDamageClamp4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":1,\"duration\":9998,\"effectActionId\":[\"BeastRaid06InvincibleForEffect\"],\"isRatio\":true,\"type\":\"HealthPointBasedDamageClamp\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": 1,
+              "duration": 9998,
+              "effectActionId": [
+                "BeastRaid06InvincibleForEffect"
+              ],
+              "isRatio": true,
+              "type": "HealthPointBasedDamageClamp",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.099"
+  },
+  {
+    "id": "RemoveWitchRaidHealthPointBasedDamageClamp4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Target\",\"count\":-1,\"stringValue\":\"WitchRaidHealthPointBasedDamageClamp4\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Target",
+          "count": -1,
+          "stringValue": "WitchRaidHealthPointBasedDamageClamp4",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidPhase2Sound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/npc/m81200/phase_chage01\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/npc/m81200/phase_chage01",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidPhase2SoundDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"WitchRaidPhase2Sound\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "WitchRaidPhase2Sound"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "5.5"
+  },
+  {
+    "id": "WitchRaidForceSkillSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":1381200937,\"targetType\":\"Target\",\"type\":\"ForceSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 1381200937,
+          "targetType": "Target",
+          "type": "ForceSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaidSoulJamAddBleeding",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"attackInfo\":[{\"attackPointRate\":\"$Value3\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Bleeding\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Bleeding",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.01",
+    "value4": "5",
+    "value5": "0.05"
+  },
+  {
+    "id": "WitchRaidSoulJamAddCharm",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"random\":1,\"resetOnStack\":true,\"type\":\"Charm\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "random": 1,
+              "resetOnStack": true,
+              "type": "Charm"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5"
+  },
+  {
+    "id": "WitchRaidSoulJamAddSlowDown",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Debuff\",\"type\":\"Slow\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "Debuff",
+              "type": "Slow",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "3"
+  },
+  {
+    "id": "WitchRaidEnding",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[2],\"stringValue\":\"SetFirstPhaseDelay\",\"targetType\":\"Target\",\"type\":\"ScenarioMethod\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            2
+          ],
+          "stringValue": "SetFirstPhaseDelay",
+          "targetType": "Target",
+          "type": "ScenarioMethod"
+        }
+      ]
+    }
+  },
+  {
+    "id": "WitchRaid_IncreaseAttackPointForHighRarity",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9998,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"WitchRaidIncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\",\"use\":\"$Value2\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9998,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "WitchRaidIncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility",
+          "use": "$Value2"
+        }
+      ]
+    },
+    "value1": "0",
+    "value2": "0"
+  }
+]

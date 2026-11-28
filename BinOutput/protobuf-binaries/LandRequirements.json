@@ -1,0 +1,640 @@
+[
+  {
+    "enum_name": 1,
+    "enum_name__enum": "LandRequirement_Clear_RemainingHealth",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_RemainingHealth.Description1"
+      }
+    },
+    "description__en": "Win with Total HP at {0}% or higher",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_RemainingHealth.Description2"
+      }
+    },
+    "description2__en": "Win with Total HP at {0}% or higher",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_RemainingHealth.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Win with Total HP at {0}% or higher",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_RemainingHealth.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Win with Total HP at {0}% or higher",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 2,
+    "enum_name__enum": "LandRequirement_Clear_SkillUsedCount",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_SkillUsedCount.Description1"
+      }
+    },
+    "description__en": "Use skills {0} or more times",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_SkillUsedCount.Description2"
+      }
+    },
+    "description2__en": "Use skills {0} {0:sp:time/times}",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_SkillUsedCount.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Use skills {0} {0:sp:time/times}",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_SkillUsedCount.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Use skills {0} {0:sp:time/times}",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 3,
+    "enum_name__enum": "LandRequirement_Fail_CookieSurvivedCount",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieSurvivedCount.Description1"
+      }
+    },
+    "description__en": "{0:sp:Cookie/Cookies} x{0} must survive",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieSurvivedCount.Description2"
+      }
+    },
+    "description2__en": "{0:sp:Cookie/Cookies} x{0} must survive",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieSurvivedCount.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "{0} {0:sp:Cookie/Cookies} must survive",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieSurvivedCount.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "{0} {0:sp:Cookie/Cookies} must survive",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 4,
+    "enum_name__enum": "LandRequirement_Fail_CookieDead",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieDead.Description1"
+      }
+    },
+    "description__en": "Protect {0}",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieDead.Description2"
+      }
+    },
+    "description2__en": "{0} must survive",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieDead.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "{0} must survive",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_CookieDead.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "{0} must survive",
+    "game_data_parameters_type": 1,
+    "game_data_parameters_type__enum": "CharacterNames"
+  },
+  {
+    "enum_name": 5,
+    "enum_name__enum": "LandRequirement_Clear_TimeLimit",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_TimeLimit.Description1"
+      }
+    },
+    "description__en": "Win within {0}",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_TimeLimit.Description2"
+      }
+    },
+    "description2__en": "Win within {0}",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_TimeLimit.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Win within {0}",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_TimeLimit.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Win within {0}",
+    "game_data_parameter_type": [
+      55
+    ],
+    "game_data_parameter_type__enum": [
+      "TimeSecondDigit"
+    ]
+  },
+  {
+    "enum_name": 6,
+    "enum_name__enum": "LandRequirement_Start_CookieTeamAssign",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Start_CookieTeamAssign.Description1"
+      }
+    },
+    "description__en": "Add {0} to your team",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Start_CookieTeamAssign.Description2"
+      }
+    },
+    "description2__en": "Add {0} to your team",
+    "ingame_description": {
+      "no_tstring": {}
+    },
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameters_type": 1,
+    "game_data_parameters_type__enum": "CharacterNames"
+  },
+  {
+    "enum_name": 7,
+    "enum_name__enum": "LandRequirement_Start_RoleTeamAssign",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Start_RoleTeamAssign.Description1"
+      }
+    },
+    "description__en": "Use {0} Cookie x{1}+",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Start_RoleTeamAssign.Description2"
+      }
+    },
+    "description2__en": "Use {0} Cookie x{1}+",
+    "ingame_description": {
+      "no_tstring": {}
+    },
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameter_type": [
+      31,
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "CharacterRoleName",
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 8,
+    "enum_name__enum": "LandRequirement_Start_CookieCountLimit",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Start_CookieCountLimit.Description1"
+      }
+    },
+    "description__en": "Use fewer than x{0} Cookies",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Start_CookieCountLimit.Description2"
+      }
+    },
+    "description2__en": "Use fewer than {0} Cookies",
+    "ingame_description": {
+      "no_tstring": {}
+    },
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 9,
+    "enum_name__enum": "LandRequirement_Clear_AcquireFieldItem",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_AcquireFieldItem.Description1"
+      }
+    },
+    "description__en": "Obtain {0} x{1} or more",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_AcquireFieldItem.Description2"
+      }
+    },
+    "description2__en": "Obtain {0} x{1} or more",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_AcquireFieldItem.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Obtain {0} x{1} or more",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_AcquireFieldItem.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Obtain {0} x{1} or more",
+    "game_data_parameter_type": [
+      60,
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "FieldItemName",
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 10,
+    "enum_name__enum": "LandRequirement_Fail_JellyLineHealthPoint",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_JellyLineHealthPoint.Description1"
+      }
+    },
+    "description__en": "Complete with Energy left",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_JellyLineHealthPoint.Description2"
+      }
+    },
+    "description2__en": "Complete with Energy left",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_JellyLineHealthPoint.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Complete with Energy left",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_JellyLineHealthPoint.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Complete with Energy left",
+    "game_data_parameter_type": [
+      1,
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue",
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 11,
+    "enum_name__enum": "LandRequirement_Clear_DealtDamageAbove",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAbove.Description1"
+      }
+    },
+    "description__en": "Deal {0} DMG to enemies",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAbove.Description2"
+      }
+    },
+    "description2__en": "Deal {0} DMG or higher to Enemies",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAbove.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "DMG to Enemies",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAbove.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "DMG to Enemies",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 12,
+    "enum_name__enum": "LandRequirement_Clear_DealtDamageAboveToBoss",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAboveToBoss.Description1"
+      }
+    },
+    "description__en": "Deal {0} DMG to boss",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAboveToBoss.Description2"
+      }
+    },
+    "description2__en": "Deal {0} DMG or higher to Boss",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAboveToBoss.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "DMG to Boss",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_DealtDamageAboveToBoss.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "DMG to Boss",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 13,
+    "enum_name__enum": "LandRequirement_Fail_AcquireFieldItem",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_AcquireFieldItem.Description1"
+      }
+    },
+    "description__en": "Collect any items x{1} or fewer",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_AcquireFieldItem.Description2"
+      }
+    },
+    "description2__en": "Collect any items x{1} or fewer",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_AcquireFieldItem.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Collect {0} x{1} or fewer",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_AcquireFieldItem.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Collect any items x{1} or fewer",
+    "game_data_parameter_type": [
+      60,
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "FieldItemName",
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 14,
+    "enum_name__enum": "LandRequirement_Clear_JumpCount",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_JumpCount.Description1"
+      }
+    },
+    "description__en": "Jump {0}+ times",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_JumpCount.Description2"
+      }
+    },
+    "description2__en": "Jump {0}+ times",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_JumpCount.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Jump {0}+ times",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_JumpCount.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Jump {0}+ times",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 15,
+    "enum_name__enum": "LandRequirement_Clear_CoinCount",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_CoinCount.Description1"
+      }
+    },
+    "description__en": "Collect Coins x{0}+",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_CoinCount.Description2"
+      }
+    },
+    "description2__en": "Collect Coins x{0}+",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_CoinCount.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Collect Coins x{0}+",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_CoinCount.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Collect Coins x{0}+",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 16,
+    "enum_name__enum": "LandRequirement_Fail_ObstacleCollision",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_ObstacleCollision.Description1"
+      }
+    },
+    "description__en": "Collide x{0} times or fewer",
+    "description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_ObstacleCollision.Description2"
+      }
+    },
+    "description2__en": "Collide x{0} times or fewer",
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_ObstacleCollision.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Collide x{0} times or fewer",
+    "ingame_description2": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Fail_ObstacleCollision.IngameDescription2"
+      }
+    },
+    "ingame_description2__en": "Collide x{0} times or fewer",
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 17,
+    "enum_name__enum": "LandRequirement_Clear_TotalAcquireFieldItem",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_TotalAcquireFieldItem.Description1"
+      }
+    },
+    "description__en": "Collect x{0} or more Jellies (all types)",
+    "description2": {
+      "no_tstring": {}
+    },
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_TotalAcquireFieldItem.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Collect x{0} or more Jellies (all types)",
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 18,
+    "enum_name__enum": "LandRequirement_Clear_ObstacleDestruction",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_ObstacleDestruction.Description1"
+      }
+    },
+    "description__en": "Destroy {0} {0:sp:Obstacle/Obstacles} or more",
+    "description2": {
+      "no_tstring": {}
+    },
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_ObstacleDestruction.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Destroy {0} {0:sp:Obstacle/Obstacles} or more",
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 19,
+    "enum_name__enum": "LandRequirement_Clear_Magic_Jelly_Score",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_Magic_Jelly_Score.Description1"
+      }
+    },
+    "description__en": "Earn {0} pts or more",
+    "description2": {
+      "no_tstring": {}
+    },
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_Magic_Jelly_Score.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Earn {0} pts or more",
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  },
+  {
+    "enum_name": 20,
+    "enum_name__enum": "LandRequirement_Clear_MonsterObstacleDestruction",
+    "description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_MonsterObstacleDestruction.Description1"
+      }
+    },
+    "description__en": "Drive SCOOP\\'s Roadster to defeat enemies x{0}",
+    "description2": {
+      "no_tstring": {}
+    },
+    "ingame_description": {
+      "tstring": {
+        "key": "Requirement.LandRequirement_Clear_MonsterObstacleDestruction.IngameDescription1"
+      }
+    },
+    "ingame_description__en": "Run over x{0} enemies (excluding obstacles)",
+    "ingame_description2": {
+      "no_tstring": {}
+    },
+    "game_data_parameter_type": [
+      1
+    ],
+    "game_data_parameter_type__enum": [
+      "RawValue"
+    ]
+  }
+]

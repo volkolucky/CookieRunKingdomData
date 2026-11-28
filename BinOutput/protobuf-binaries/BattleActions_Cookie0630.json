@@ -1,0 +1,945 @@
+[
+  {
+    "id": "Cookie0630Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630CheckAlreadyStolen\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630CheckAlreadyStolen"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630CheckAlreadyStolen",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0630StealCookie0041\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0600\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0065\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0070\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0053\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1}},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630InvokeStealSkill\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0041",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0600",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0065",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0070",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0053",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              }
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630InvokeStealSkill"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630InvokeStealSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"singleValues\":[1,1,1,1,1],\"stringValues\":[\"Cookie0630StealCookie0041\",\"Cookie0630StealCookie0600\",\"Cookie0630StealCookie0065\",\"Cookie0630StealCookie0070\",\"Cookie0630StealCookie0053\"],\"targetStringValue\":\"CheckGroupCharacterInTeam\",\"targetType\":\"Caster\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "singleValues": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Cookie0630StealCookie0041",
+            "Cookie0630StealCookie0600",
+            "Cookie0630StealCookie0065",
+            "Cookie0630StealCookie0070",
+            "Cookie0630StealCookie0053"
+          ],
+          "targetStringValue": "CheckGroupCharacterInTeam",
+          "targetType": "Caster",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    },
+    "value1": "1699496040"
+  },
+  {
+    "id": "Cookie0630StealCookie0041",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"Cookie0630StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0630StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1335698087",
+    "value2": "2073970276"
+  },
+  {
+    "id": "Cookie0630StealCookie0600",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"Cookie0630StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0630StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1243059753",
+    "value2": "1833050700"
+  },
+  {
+    "id": "Cookie0630StealCookie0065",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"Cookie0630StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0630StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1881327923",
+    "value2": "1764082387"
+  },
+  {
+    "id": "Cookie0630StealCookie0070",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"Cookie0630StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0630StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1538413492",
+    "value2": "1912125766"
+  },
+  {
+    "id": "Cookie0630StealCookie0053",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"AllyCookie\",\"targetCounterType\":\"CheckCharacterId\",\"targetCounterValue\":\"$Value1\"}],\"stringValue\":\"Cookie0630StealCookieEffect\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "AllyCookie",
+              "targetCounterType": "CheckCharacterId",
+              "targetCounterValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0630StealCookieEffect",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1313182818",
+    "value2": "1754447432"
+  },
+  {
+    "id": "Cookie0630StealCookieEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1063006,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1063006,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0630StealCookie0041\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealCookie0041SubSkill\"]},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0600\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealCookie0600SubSkill\"]},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0065\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealCookie0065SubSkill\"]},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0070\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealCookie0070SubSkill\"]},{\"condition\":{\"actionId\":\"Cookie0630StealCookie0053\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealCookie0053SubSkill\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealRandomSubSkill\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0041",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealCookie0041SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0600",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealCookie0600SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0065",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealCookie0065SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0070",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealCookie0070SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0630StealCookie0053",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealCookie0053SubSkill"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealRandomSubSkill"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealCookie0041SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0630StealCookie0041SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063001,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0630StealCookie0041SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063001,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0630StealCookie0600SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0630StealCookie0600SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063002,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0630StealCookie0600SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063002,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0630StealCookie0065SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0630StealCookie0065SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063003,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0630StealCookie0065SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063003,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0630StealCookie0070SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0630StealCookie0070SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063004,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0630StealCookie0070SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063004,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0630StealCookie0053SubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Cookie0630StealCookie0053SubSkill01\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":1063005,\"tag\":\"VisualEffect\",\"targetType\":\"Caster\",\"type\":\"VisualEffectTimeScaled\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Cookie0630StealCookie0053SubSkill01"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1063005,
+          "tag": "VisualEffect",
+          "targetType": "Caster",
+          "type": "VisualEffectTimeScaled"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0630StealCookie0041SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106300301,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106300301,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealCookie0600SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106300401,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106300401,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealCookie0065SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106300501,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106300501,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealCookie0070SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106300601,\"skillLevel\":-1},{\"skillId\":106300602,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106300601,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106300602,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealCookie0053SubSkill01",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106300701,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106300701,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630StealRandomSubSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1,1,1],\"stringValues\":[\"Cookie0630StealCookie0041SubSkill\",\"Cookie0630StealCookie0600SubSkill\",\"Cookie0630StealCookie0065SubSkill\",\"Cookie0630StealCookie0070SubSkill\",\"Cookie0630StealCookie0053SubSkill\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Cookie0630StealCookie0041SubSkill",
+            "Cookie0630StealCookie0600SubSkill",
+            "Cookie0630StealCookie0065SubSkill",
+            "Cookie0630StealCookie0070SubSkill",
+            "Cookie0630StealCookie0053SubSkill"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0630Burned",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Fire"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.474",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0630Overcurrent",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Electricity\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Overcurrent\",\"tick\":\"$Value2\",\"type\":\"Overcurrent\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Electricity"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Overcurrent",
+              "tick": "$Value2",
+              "type": "Overcurrent"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.255",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0630Foam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Water\"}],\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Foam\",\"tick\":\"$Value2\",\"type\":\"Foam\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Water"
+                }
+              ],
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Foam",
+              "tick": "$Value2",
+              "type": "Foam"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "1.8856",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0630Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"tag\":\"ResistRestrain\",\"type\":\"ResistRestrain\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "tag": "ResistRestrain",
+              "type": "ResistRestrain"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "Cookie0630Debuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"DecreaseMoveSpeed\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"DecreaseAttackSpeed\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "DecreaseMoveSpeed",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "DecreaseAttackSpeed",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "0.25",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0630Freeze",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"element\":\"Ice\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":false,\"type\":\"Freeze\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2",
+                  "element": "Ice"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": false,
+              "type": "Freeze"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "0",
+    "value3": "1"
+  }
+]

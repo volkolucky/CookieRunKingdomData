@@ -1,0 +1,776 @@
+[
+  {
+    "id": "Cookie0596",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"maxStack\":1,\"resetOnStack\":true,\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0596Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"Cookie0596GroupBuffSelector\",\"Cookie0596CheckPrismShardsCount\"],\"tag\":\"Delay\",\"type\":\"Delay\"},{\"condition\":[{\"targets\":[\"Debuff\"],\"type\":\"Category\"},{\"type\":\"UseIcon\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isPassive\":true,\"nextActionId\":[\"Cookie0596ReduceDamage\"],\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "Cookie0596GroupBuffSelector",
+                "Cookie0596CheckPrismShardsCount"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            },
+            {
+              "condition": [
+                {
+                  "targets": [
+                    "Debuff"
+                  ],
+                  "type": "Category"
+                },
+                {
+                  "type": "UseIcon"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0596ReduceDamage"
+              ],
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0596ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.2",
+    "value3": "2"
+  },
+  {
+    "id": "Cookie0596GroupBuffSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0596GroupBuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0596GroupBuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1411208092"
+  },
+  {
+    "id": "Cookie0596GroupBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "Cookie0596CheckPrismShardsCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"HealthPointRatio\",\"targetType\":\"Caster\",\"type\":\"BeascuitSubOptionCount\",\"valueGreater\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0596CaseBeascuit2\"]},{\"condition\":{\"actionId\":\"HealthPointRatio\",\"targetType\":\"Caster\",\"type\":\"BeascuitSubOptionCount\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0596CaseBeascuit\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0596CaseNone\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "HealthPointRatio",
+                "targetType": "Caster",
+                "type": "BeascuitSubOptionCount",
+                "valueGreater": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0596CaseBeascuit2"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "HealthPointRatio",
+                "targetType": "Caster",
+                "type": "BeascuitSubOptionCount",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0596CaseBeascuit"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0596CaseNone"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0596CaseBeascuit2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"Cookie0596PrismShardsCount\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "Cookie0596PrismShardsCount",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "5"
+  },
+  {
+    "id": "Cookie0596CaseBeascuit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"Cookie0596PrismShardsCount\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "Cookie0596PrismShardsCount",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "Cookie0596CaseNone",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"Cookie0596PrismShardsCount\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "Cookie0596PrismShardsCount",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "3"
+  },
+  {
+    "id": "Cookie0596PrismShardsCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"isRemoveOnDie\":true,\"maxStack\":-1,\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "isRemoveOnDie": true,
+              "maxStack": -1,
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0596TryPrismShards",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"HealthPointRatio\",\"targetType\":\"Caster\",\"type\":\"BeascuitSubOptionCount\",\"valueGreater\":2},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0596ApplyPrismShardForAllyWithBeascuit2\"]},{\"condition\":{\"actionId\":\"HealthPointRatio\",\"targetType\":\"Caster\",\"type\":\"BeascuitSubOptionCount\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0596ApplyPrismShardForAllyWithBeascuit\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0596ApplyPrismShardForAlly\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "HealthPointRatio",
+                "targetType": "Caster",
+                "type": "BeascuitSubOptionCount",
+                "valueGreater": 2
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0596ApplyPrismShardForAllyWithBeascuit2"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "HealthPointRatio",
+                "targetType": "Caster",
+                "type": "BeascuitSubOptionCount",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0596ApplyPrismShardForAllyWithBeascuit"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0596ApplyPrismShardForAlly"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "1"
+  },
+  {
+    "id": "Cookie0596ApplyPrismShardForAlly",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[2],\"priorityType\":\"SpecificCharactersFirst\",\"scopeType\":\"FriendsCookie\",\"targetPriorityValue\":\"$Value1\"}],\"stringValue\":\"Cookie0596CheckCookie0509\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                2
+              ],
+              "priorityType": "SpecificCharactersFirst",
+              "scopeType": "FriendsCookie",
+              "targetPriorityValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0596CheckCookie0509",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1601593269"
+  },
+  {
+    "id": "Cookie0596ApplyPrismShardForAllyWithBeascuit",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[3],\"priorityType\":\"SpecificCharactersFirst\",\"scopeType\":\"FriendsCookie\",\"targetPriorityValue\":\"$Value1\"}],\"stringValue\":\"Cookie0596CheckCookie0509\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                3
+              ],
+              "priorityType": "SpecificCharactersFirst",
+              "scopeType": "FriendsCookie",
+              "targetPriorityValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0596CheckCookie0509",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1601593269"
+  },
+  {
+    "id": "Cookie0596ApplyPrismShardForAllyWithBeascuit2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[4],\"priorityType\":\"SpecificCharactersFirst\",\"scopeType\":\"FriendsCookie\",\"targetPriorityValue\":\"$Value1\"}],\"stringValue\":\"Cookie0596CheckCookie0509\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                4
+              ],
+              "priorityType": "SpecificCharactersFirst",
+              "scopeType": "FriendsCookie",
+              "targetPriorityValue": "$Value1"
+            }
+          ],
+          "stringValue": "Cookie0596CheckCookie0509",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "1601593269"
+  },
+  {
+    "id": "Cookie0596PrismShardForMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0596ReduceDamageToShardTarget\"],\"antiResist\":true,\"count\":1,\"duration\":\"$Value1\",\"effectActionId\":[\"Cookie0596DotHealOnEffect\"],\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IgnoreExcessDamage\",\"type\":\"IgnoreExcessDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"repeatCount\":\"$Value3\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0596ReduceDamageToShardTarget"
+              ],
+              "antiResist": true,
+              "count": 1,
+              "duration": "$Value1",
+              "effectActionId": [
+                "Cookie0596DotHealOnEffect"
+              ],
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IgnoreExcessDamage",
+              "type": "IgnoreExcessDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "repeatCount": "$Value3",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0596CheckCookie0509",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0509\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0596PrismShardForCookie0509\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0596PrismShardForOtherCookies\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0509",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0596PrismShardForCookie0509"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0596PrismShardForOtherCookies"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0596PrismShardForCookie0509",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0596ReduceDamageToShardTarget\"],\"antiResist\":true,\"count\":1,\"duration\":\"$Value1\",\"effectActionId\":[\"Cookie0596DotHealOnEffect\"],\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IgnoreExcessDamage\",\"type\":\"IgnoreExcessDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"repeatCount\":\"$Value3\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0596ReduceDamageToShardTarget"
+              ],
+              "antiResist": true,
+              "count": 1,
+              "duration": "$Value1",
+              "effectActionId": [
+                "Cookie0596DotHealOnEffect"
+              ],
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IgnoreExcessDamage",
+              "type": "IgnoreExcessDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "repeatCount": "$Value3",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.1",
+    "value3": "2"
+  },
+  {
+    "id": "Cookie0596PrismShardForOtherCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0596ReduceDamageToShardTarget\"],\"antiResist\":true,\"count\":1,\"duration\":\"$Value1\",\"effectActionId\":[\"Cookie0596DotHealOnEffect\"],\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IgnoreExcessDamage\",\"type\":\"IgnoreExcessDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"repeatCount\":\"$Value3\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0596ReduceDamageToShardTarget"
+              ],
+              "antiResist": true,
+              "count": 1,
+              "duration": "$Value1",
+              "effectActionId": [
+                "Cookie0596DotHealOnEffect"
+              ],
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IgnoreExcessDamage",
+              "type": "IgnoreExcessDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "repeatCount": "$Value3",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0596ReduceDamageToShardTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.225",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0596DotHealOnEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value2\",\"isRatio\":true,\"tag\":\"DotHeal\",\"tick\":\"$Value3\",\"type\":\"RecoveryOverTime\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/pc/cookie0596/skill2_buff_end\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value2",
+              "isRatio": true,
+              "tag": "DotHeal",
+              "tick": "$Value3",
+              "type": "RecoveryOverTime",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0596/skill2_buff_end",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "0.02",
+    "value2": "5",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0596RemoveDebuffToMe",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"immediate\":true,\"type\":\"RemoveDebuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "immediate": true,
+              "type": "RemoveDebuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0596Shield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"isRatio\":true,\"type\":\"Shield\",\"value1\":\"$Value2\",\"value1StackValue\":\"$Value3\",\"value1TargetType\":\"Caster\",\"value1Type\":\"AddBuffCount\",\"value2\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "type": "Shield",
+              "value1": "$Value2",
+              "value1StackValue": "$Value3",
+              "value1TargetType": "Caster",
+              "value1Type": "AddBuffCount",
+              "value2": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "7",
+    "value2": "0.15",
+    "value3": "0.025",
+    "value4": "0.3"
+  },
+  {
+    "id": "Cookie0596MyMaxHPAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Iron\",\"type\":\"AttackerHealthPointMax\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0596/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Iron",
+              "type": "AttackerHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0596/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.2283"
+  },
+  {
+    "id": "Cookie0596PrismExplosion",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"AttackerHealthPointMax\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0596/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "AttackerHealthPointMax"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0596/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.6383"
+  },
+  {
+    "id": "Cookie0596PrismExplosionDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"isRatio\":true,\"resetOnStack\":true,\"tag\":\"DecreaseHealthPoint\",\"type\":\"DecreaseHealthPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"DecreaseRecovery\",\"type\":\"DecreaseRecovery\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "isRatio": true,
+              "resetOnStack": true,
+              "tag": "DecreaseHealthPoint",
+              "type": "DecreaseHealthPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "DecreaseRecovery",
+              "type": "DecreaseRecovery",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.15",
+    "value3": "0.3",
+    "value4": "1"
+  }
+]

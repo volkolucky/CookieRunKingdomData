@@ -1,0 +1,54 @@
+[
+  {
+    "group_id": 1134781370,
+    "id": 1256085382,
+    "name": {
+      "tstring": {
+        "key": "StoryRecord.Name.1256085382"
+      }
+    },
+    "name__en": "The Past, Tangled",
+    "order": 17,
+    "cutscene_ids": [
+      1476531980
+    ],
+    "cutscene_ids__ref": [
+      {
+        "table": "CutsceneGroups",
+        "key": "group_id",
+        "id": 1476531980,
+        "rows": 36,
+        "trigger_names": [
+          "BE07_15_1_1207022_종료후"
+        ]
+      }
+    ],
+    "resource_key_illustration": "record_cutscenethumbnail_main42_12",
+    "unlock_requirement_type": [
+      11
+    ],
+    "unlock_requirement_type__enum": [
+      "Land_Clear_UserState"
+    ],
+    "unlock_requirement_value": [
+      {
+        "values": [
+          {
+            "int": 1207022
+          },
+          {
+            "int": 1
+          }
+        ]
+      }
+    ],
+    "unlock_requirement_description": {
+      "no_tstring": {}
+    },
+    "media_type": 2,
+    "media_type__enum": "VoiceOnly",
+    "locked_info_message_id": {
+      "no_int": {}
+    }
+  }
+]

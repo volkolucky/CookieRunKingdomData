@@ -1,0 +1,951 @@
+[
+  {
+    "dialog_id": 1326549759,
+    "order": 1,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1326549759"
+      }
+    },
+    "random_touch_dialog__en": "What song \ndo you sing?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/default/default_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1326549759"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "May luck follow you \nin your adventures...",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0512/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1326549759"
+      }
+    },
+    "random_loading_dialog__en": "A new tale begins!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1326549759"
+      }
+    },
+    "random_battle_dialog__en": "Another tale begins...",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0512/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1326549759"
+      }
+    },
+    "upgrade_dialog__en": "Oh, I\\'m in this\nnext song!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1326549759"
+      }
+    },
+    "random_levelup_dialog__en": "I am eager to\ncontinue singing!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1326549759"
+      }
+    },
+    "random_victory_dialog__en": "Amazing!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0512/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1326549759"
+      }
+    },
+    "random_lose_dialog__en": "Not to worry,\nthis is not the end!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0512/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0512/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0512/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0512/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0512/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1326549759"
+      }
+    },
+    "castle_king_assign_dialog__en": "A bard turned King... Now that would make for a wonderful ballad!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1326549759"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "I\\'ll remember the King\\'s story... every last verse!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1326549759"
+      }
+    },
+    "castle_touch_dialog__en": "With a throne this high, perhaps I should sing a note higher!"
+  },
+  {
+    "dialog_id": 1808332924,
+    "order": 2,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1808332924"
+      }
+    },
+    "random_touch_dialog__en": "Shall I sing a\nsong for you?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1808332924"
+      }
+    },
+    "random_loading_dialog__en": "I can\\'t wait\nto begin!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1808332924"
+      }
+    },
+    "random_battle_dialog__en": "I\\'m excited!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0512/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1808332924"
+      }
+    },
+    "upgrade_dialog__en": "All Cookies inspire me\nto write my ballads.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1808332924"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'m grateful to\nbe able to sing...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1808332924"
+      }
+    },
+    "random_victory_dialog__en": "We\\'ve accomplished\nmuch today!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0512/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1808332924"
+      }
+    },
+    "random_lose_dialog__en": "Oh... my lute...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0512/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1808332924"
+      }
+    },
+    "castle_touch_dialog__en": "Even the creaking of the castle gates can be the opening beat of a song."
+  },
+  {
+    "dialog_id": 1612107945,
+    "order": 3,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1612107945"
+      }
+    },
+    "random_touch_dialog__en": "Everyone has\na story to tell.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1612107945"
+      }
+    },
+    "random_loading_dialog__en": "Wonder what\\'s\nawaiting us...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1612107945"
+      }
+    },
+    "random_battle_dialog__en": "Well, fancy that!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0512/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1612107945"
+      }
+    },
+    "upgrade_dialog__en": "What a magical moment!\nI\\'ve just the song for this!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1612107945"
+      }
+    },
+    "random_levelup_dialog__en": "Did you enjoy\nmy last song?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1612107945"
+      }
+    },
+    "random_victory_dialog__en": "This will make a\ngrand ballad!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0512/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1612107945"
+      }
+    },
+    "random_lose_dialog__en": "Shall we take \nbreather?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0512/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1612107945"
+      }
+    },
+    "castle_touch_dialog__en": "Every step in this castle feels like a note on a scale! Do, re, mi..."
+  },
+  {
+    "dialog_id": 1742561903,
+    "order": 4,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1742561903"
+      }
+    },
+    "random_touch_dialog__en": "I\\'d like to turn \nthis moment into a song!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1742561903"
+      }
+    },
+    "random_loading_dialog__en": "May my songs\nbring you\ngood fortune!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1742561903"
+      }
+    },
+    "random_battle_dialog__en": "A one and a-two, a mighty foe blocked our path!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0512/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1742561903"
+      }
+    },
+    "upgrade_dialog__en": "I feel as if the stars\nhave blessed me.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_11",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1742561903"
+      }
+    },
+    "random_levelup_dialog__en": "Joy and bliss gather\nwithin the kingdom! La la de la!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1497136664,
+    "order": 5,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1497136664"
+      }
+    },
+    "random_touch_dialog__en": "\"They followed the wind, \nthey followed the river...\"",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1497136664"
+      }
+    },
+    "random_loading_dialog__en": "This very moment\ndeserves a ballad!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1497136664"
+      }
+    },
+    "random_battle_dialog__en": "I know we\\'ll win!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0512/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1497136664"
+      }
+    },
+    "upgrade_dialog__en": "Being the hero in my\nown ballad is quite nice.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1497136664"
+      }
+    },
+    "random_levelup_dialog__en": "Ah, a fresh\nspring breeze.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1146746653,
+    "order": 6,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1146746653"
+      }
+    },
+    "random_touch_dialog__en": "Our meeting was\na beautiful twist of fate!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1146746653"
+      }
+    },
+    "random_loading_dialog__en": "\"And so they set\ntheir feet on the road...\"",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1146746653"
+      }
+    },
+    "upgrade_dialog__en": "Ha ha, my story is\nbut one of many!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_14",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1146746653"
+      }
+    },
+    "random_levelup_dialog__en": "Such wonderful things\nhave happened here.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1997338841,
+    "order": 7,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1997338841"
+      }
+    },
+    "random_touch_dialog__en": "I shall dedicate a ballad\nto this glorious Kingdom!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1997338841"
+      }
+    },
+    "random_loading_dialog__en": "We must not\ngive in to doubt...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1997338841"
+      }
+    },
+    "upgrade_dialog__en": "What a magical moment!\nI\\'ve just the song for this!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1997338841"
+      }
+    },
+    "random_levelup_dialog__en": "This is the greatest\nKingdom I\\'ve ever seen.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1392973013,
+    "order": 8,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1392973013"
+      }
+    },
+    "random_touch_dialog__en": "What is your story?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1392973013"
+      }
+    },
+    "random_loading_dialog__en": "Did you enjoy\nmy song?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1392973013"
+      }
+    },
+    "upgrade_dialog__en": "Oh, I\\'m in this next song!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1392973013"
+      }
+    },
+    "random_levelup_dialog__en": "Happiness blooms and\nlaughter flourishes.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0512/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2022186243,
+    "order": 9,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2022186243"
+      }
+    },
+    "random_touch_dialog__en": "I remember\neveryone\\'s story.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2022186243"
+      }
+    },
+    "random_loading_dialog__en": "The passage of moments\nis more than the outcome...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2022186243"
+      }
+    },
+    "upgrade_dialog__en": "Being the hero in my\nown ballad is quite nice.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_13",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1550463410,
+    "order": 10,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1550463410"
+      }
+    },
+    "random_touch_dialog__en": "The tale of your\nadventures will be\ntold for generations!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1550463410"
+      }
+    },
+    "random_loading_dialog__en": "Oh, a squirrel!\nI\\'ve a perfect song\nabout acorns!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0512/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1550463410"
+      }
+    },
+    "upgrade_dialog__en": "Our world is filled\nwith lovely stories!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0512/upgrade/upgrade_15",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1703780564,
+    "order": 11,
+    "cookie_id": 1481279376,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1481279376,
+      "rows": 1,
+      "name_en": "Clover Cookie",
+      "resource_key": "cookie0512"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1703780564"
+      }
+    },
+    "random_touch_dialog__en": "I hope my song\nbrightens your day.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0512/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

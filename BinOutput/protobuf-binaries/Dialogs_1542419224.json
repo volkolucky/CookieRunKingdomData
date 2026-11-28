@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 2043156562,
+    "order": 1,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2043156562"
+      }
+    },
+    "random_touch_dialog__en": "You look like you\nrequire some healing!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.2043156562"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Kya ha ha!\nYOU want me to\nexplain MY research?",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0655/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.2043156562"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Welp, it\\'s time to operate!",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0655/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2043156562"
+      }
+    },
+    "random_loading_dialog__en": "Kya ha ha!\nYOU want me to\nexplain MY research?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2043156562"
+      }
+    },
+    "random_battle_dialog__en": "Ha ha! Some disinfection is in order!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0655/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2043156562"
+      }
+    },
+    "upgrade_dialog__en": "Ha ha! My theory\nis almost flawless!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2043156562"
+      }
+    },
+    "random_levelup_dialog__en": "Ahh, that hit the spot!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2043156562"
+      }
+    },
+    "random_victory_dialog__en": "Ha ha! Witness my greatness!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0655/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2043156562"
+      }
+    },
+    "random_lose_dialog__en": "Huuuh? No way...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0655/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0655/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0655/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0655/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0655/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.2043156562"
+      }
+    },
+    "castle_king_assign_dialog__en": "A King! Great, time to operate on this entire kingdom!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.2043156562"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "A Retainer... Very well! I\\'ll handle the King\\'s checkups!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2043156562"
+      }
+    },
+    "castle_touch_dialog__en": "Burst a throne cushion, have we? Not to worry. Sutures are my specialty."
+  },
+  {
+    "dialog_id": 1972117935,
+    "order": 2,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1972117935"
+      }
+    },
+    "random_touch_dialog__en": "Interested in becoming\nmy test subject?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1972117935"
+      }
+    },
+    "random_loading_dialog__en": "With surgical precision!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1972117935"
+      }
+    },
+    "random_battle_dialog__en": "Don\\'t you worry: the pain won\\'t last for long!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0655/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1972117935"
+      }
+    },
+    "upgrade_dialog__en": "Surgery is \na form of art!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1972117935"
+      }
+    },
+    "random_levelup_dialog__en": "An intellectual recharge I so needed.\nTime to dissect another anomaly!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1972117935"
+      }
+    },
+    "random_victory_dialog__en": "My theory proves correct!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0655/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1972117935"
+      }
+    },
+    "random_lose_dialog__en": "... Ha ha ha ha ha ha ha!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0655/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1972117935"
+      }
+    },
+    "castle_touch_dialog__en": "Has the banquet food been properly disinfected?"
+  },
+  {
+    "dialog_id": 1855151400,
+    "order": 3,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1855151400"
+      }
+    },
+    "random_touch_dialog__en": "I need another\njuicy anomaly to dissect!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1855151400"
+      }
+    },
+    "random_loading_dialog__en": "The next experiment\nmight get... too loud.\nYou\\'ve been warned!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1855151400"
+      }
+    },
+    "random_battle_dialog__en": "Ahh, more specimens for my research!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0655/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1855151400"
+      }
+    },
+    "upgrade_dialog__en": "Ha ha! Looks \nlike my blades just \ngot sharper!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1855151400"
+      }
+    },
+    "random_levelup_dialog__en": "My brilliance is finally transcending \nthe limits of the dough!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1855151400"
+      }
+    },
+    "random_victory_dialog__en": "Oh, it was an exquisite experiment!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0655/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1855151400"
+      }
+    },
+    "random_lose_dialog__en": "What was the problem?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0655/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1855151400"
+      }
+    },
+    "castle_touch_dialog__en": "Such irregular cracks in these castle walls... Fascinating!"
+  },
+  {
+    "dialog_id": 1538658423,
+    "order": 4,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1538658423"
+      }
+    },
+    "random_touch_dialog__en": "No distractions, please!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1538658423"
+      }
+    },
+    "random_loading_dialog__en": "Pain is momentary,\nbut glory is eternal!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1538658423"
+      }
+    },
+    "random_battle_dialog__en": "Time to cauterize your ignorance!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0655/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1538658423"
+      }
+    },
+    "upgrade_dialog__en": "Such power!\nQuite satisfying!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1538658423"
+      }
+    },
+    "random_levelup_dialog__en": "Ha ha! \nIt\\'s like a beautiful spasm!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1273303992,
+    "order": 5,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1273303992"
+      }
+    },
+    "random_touch_dialog__en": "What happened to you?\nWorry not, I\\'ll fix you\nright up!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1273303992"
+      }
+    },
+    "random_loading_dialog__en": "I save, yet I destroy!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1273303992"
+      }
+    },
+    "random_battle_dialog__en": "Let me purge the infection!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0655/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1273303992"
+      }
+    },
+    "upgrade_dialog__en": "At last, my contribution\nto science bears fruit!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1273303992"
+      }
+    },
+    "random_levelup_dialog__en": "My mind feels clearer and cleaner.\nThat\\'s evolution for you!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1541085299,
+    "order": 6,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1541085299"
+      }
+    },
+    "random_touch_dialog__en": "Your dough structure\nis highly... irregular!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1541085299"
+      }
+    },
+    "random_loading_dialog__en": "My research stems\nfrom pure scientific\ninterest!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1541085299"
+      }
+    },
+    "upgrade_dialog__en": "A singular achievement\nin anomalogy!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1541085299"
+      }
+    },
+    "random_levelup_dialog__en": "Ha ha ha! Closer to perfection!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1992191820,
+    "order": 7,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1992191820"
+      }
+    },
+    "random_touch_dialog__en": "Whoa, an anomalous\norganism! How cute!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1992191820"
+      }
+    },
+    "random_loading_dialog__en": "Evolution is \nborn from violence!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1992191820"
+      }
+    },
+    "upgrade_dialog__en": "Kya ha ha!\nI can barely control\nsuch power!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1992191820"
+      }
+    },
+    "random_levelup_dialog__en": "Heh. Like a perfect antiseptic!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1848018038,
+    "order": 8,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1848018038"
+      }
+    },
+    "random_touch_dialog__en": "Oooh, what\na lovely specimen!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1848018038"
+      }
+    },
+    "random_loading_dialog__en": "To ascend onto\nthis slab of mine...! \nConsider it an honor!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1848018038"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ve never seen \nanything like this\nin any timeline!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1848018038"
+      }
+    },
+    "random_levelup_dialog__en": "No defects, only power!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0655/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1950968848,
+    "order": 9,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1950968848"
+      }
+    },
+    "random_touch_dialog__en": "Ever seen\na Giant-grade anomaly?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1950968848"
+      }
+    },
+    "random_loading_dialog__en": "Ha ha ha!\nHave you experienced\nanother malfunction?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1950968848"
+      }
+    },
+    "upgrade_dialog__en": "Aha ha ha!\nI shall uncover all\nsecrets of anomalogy!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1704395493,
+    "order": 10,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1704395493"
+      }
+    },
+    "random_touch_dialog__en": "Oooh, a highly\nviscous anomaly...!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1704395493"
+      }
+    },
+    "random_loading_dialog__en": "Only I can treat \nyour defects!\nHa ha ha!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0655/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1704395493"
+      }
+    },
+    "upgrade_dialog__en": "Specimens!\nI need more specimens!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0655/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2110510330,
+    "order": 11,
+    "cookie_id": 1147325909,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1147325909,
+      "rows": 1,
+      "name_en": "Povidone-Iodine Cookie",
+      "resource_key": "cookie0655"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2110510330"
+      }
+    },
+    "random_touch_dialog__en": "This timeline seems...\npainfully peaceful.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0655/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 801031,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 198,
+    "skill_class_type__enum": "Buff_Heal",
+    "skill_class_parameter": [
+      0.4
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {
+      "y": 0.5,
+      "z": 0.75
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 4.75,
+    "target_priority_type": 8,
+    "target_priority_type__enum": "CookieShapeFirst",
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.733,
+    "close_duration": 0.567,
+    "time_scale": 1.0,
+    "cookie_id": 1380103,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1380103,
+      "rows": 1,
+      "name_en": "Angel Cookie",
+      "resource_key": "cookie0012"
+    },
+    "animation_name": "skill1",
+    "time_keys": [
+      0.733
+    ],
+    "delays": [
+      0.2
+    ],
+    "sight_radius": 12.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      99.0
+    ],
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 17,
+    "search_condition_type__enum": "Character_HealthPointRate_Lowest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0012/attack",
+      "event:/voice/ko/cookie0012/spirit/spirit_04"
+    ],
+    "sound_event_timings": [
+      0.5333333333,
+      0.5333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 801032,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.801032"
+      }
+    },
+    "name__en": "Celestial Light",
+    "skill_class_type": 5,
+    "skill_class_type__enum": "BuffGroup",
+    "skill_class_parameter": [
+      1902012.0,
+      0.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.801032"
+      }
+    },
+    "desc__en": "Blessed be the Cookies! Flies up in the air, restoring HP of all party members.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 4,
+    "start_duration": 0.767,
+    "close_duration": 0.5,
+    "time_scale": 1.0,
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0012/skill_attack"
+    ],
+    "sound_event_timings": [
+      0.03333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 80103201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 198,
+    "skill_class_type__enum": "Buff_Heal",
+    "skill_class_parameter": [
+      0.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "cost": 4,
+    "target_priority_type": 8,
+    "target_priority_type__enum": "CookieShapeFirst",
+    "time_scale": 1.0,
+    "cookie_id": 1380103,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1380103,
+      "rows": 1,
+      "name_en": "Angel Cookie",
+      "resource_key": "cookie0012"
+    },
+    "parent_skill_id": 801032,
+    "animation_name": "skill2",
+    "time_keys": [
+      0.9
+    ],
+    "sight_radius": 12.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      99.0
+    ],
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 801041,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 173,
+    "skill_class_type__enum": "Attack_Projectile",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 23001,
+    "projectile_offset": {
+      "x": -0.7,
+      "y": 0.4,
+      "z": 0.3
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 3.25,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.866,
+    "close_duration": 0.467,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.4173
+    ],
+    "animation_name": "skill1",
+    "time_keys": [
+      0.866
+    ],
+    "sight_radius": 12.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0023/attack",
+      "event:/voice/ko/cookie0023/spirit/spirit_03"
+    ],
+    "sound_event_timings": [
+      0.8333333333,
+      0.8333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 801042,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.801042"
+      }
+    },
+    "name__en": "Devilish Rune",
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      1002302.0,
+      1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.801042"
+      }
+    },
+    "desc__en": "Summons the Devilish Rune dealing periodic damage to enemies standing on it and reducing their ATK SPD and MOV SPD.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 4,
+    "find_target_radius": 3.25,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.533,
+    "close_duration": 0.6329999999999999,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      7.0
+    ],
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      1.0
+    ],
+    "magic_stat_type3": 201003,
+    "magic_stat_type3__enum": "Skill_Element_Darkness",
+    "animation_name": "skill2",
+    "time_keys": [
+      0.5
+    ],
+    "sight_radius": 12.0,
+    "damage_weight": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      3.5
+    ],
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "search_condition_values": [
+      0.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0023/skill",
+      "event:/voice/ko/cookie0023/spirit/spirit_04",
+      "event:/se/battle/pc/cookie0023/skill_floor"
+    ],
+    "sound_event_timings": [
+      0.4,
+      0.4,
+      0.4333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 80104201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 247,
+    "skill_class_type__enum": "Debuff_DecreaseAttackSpeed",
+    "skill_class_parameter": [
+      7.0,
+      0.2
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "start_duration": 0.533,
+    "close_duration": 0.6329999999999999,
+    "time_scale": 1.0,
+    "cookie_id": 1380104,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1380104,
+      "rows": 1,
+      "name_en": "Devil Cookie",
+      "resource_key": "cookie0023"
+    },
+    "parent_skill_id": 801042,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 57,
+    "search_condition_type__enum": "OnFloorEnter_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1488835709,
+    "id": 80104202,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 260,
+    "skill_class_type__enum": "Debuff_DecreaseMoveSpeed",
+    "skill_class_parameter": [
+      7.0,
+      0.2
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_parameter": 1.0,
+    "start_duration": 0.533,
+    "close_duration": 0.6329999999999999,
+    "time_scale": 1.0,
+    "cookie_id": 1380104,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1380104,
+      "rows": 1,
+      "name_en": "Devil Cookie",
+      "resource_key": "cookie0023"
+    },
+    "parent_skill_id": 801042,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 57,
+    "search_condition_type__enum": "OnFloorEnter_Parent_Skill"
+  }
+]

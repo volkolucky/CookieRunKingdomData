@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1974658627,
+    "order": 1,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1974658627"
+      }
+    },
+    "random_touch_dialog__en": "... A two-legged Cookie?\nDon\\'t come near.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1974658627"
+      }
+    },
+    "get_cookie_dialog_opening__en": "You\\'ve entered\nour waters without\na hint of fear!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0582/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1974658627"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Gem Mermaids \nlive to protect \nthe kingdom.",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0582/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1974658627"
+      }
+    },
+    "random_loading_dialog__en": "You\\'ve entered\nour waters without\na hint of fear!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1974658627"
+      }
+    },
+    "random_battle_dialog__en": "I have the Sea\\'s protection on my side!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0582/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1974658627"
+      }
+    },
+    "upgrade_dialog__en": "This reminds me\nof the first time I saw\nthe Sea Fairy Tear.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1974658627"
+      }
+    },
+    "random_levelup_dialog__en": "Reminds me of the first time I wore the Coral Crown.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1974658627"
+      }
+    },
+    "random_victory_dialog__en": "This victory shall be remembered for centuries to come!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0582/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1974658627"
+      }
+    },
+    "random_lose_dialog__en": "I was unable... to defend...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0582/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0582/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0582/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0582/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0582/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1974658627"
+      }
+    },
+    "castle_king_assign_dialog__en": "A throne... I will protect this kingdom with the spear of the Gem Mermaid.",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1974658627"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "Retainer or not, I will not lower my spear. Give the order.",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1974658627"
+      }
+    },
+    "castle_touch_dialog__en": "No wave barrier along the castle walls? ... The defenses need work."
+  },
+  {
+    "dialog_id": 1957031752,
+    "order": 2,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1957031752"
+      }
+    },
+    "random_touch_dialog__en": "Stay back or\nyou might get hurt.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1957031752"
+      }
+    },
+    "random_loading_dialog__en": "Whales, split \nthe waves and\ndestroy the enemy!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1957031752"
+      }
+    },
+    "random_battle_dialog__en": "Marlin Legion, prepare for attack!!!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0582/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1957031752"
+      }
+    },
+    "upgrade_dialog__en": "My coral spear is\nstronger than ever!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1957031752"
+      }
+    },
+    "random_levelup_dialog__en": "We should reinforce the wave barrier.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1957031752"
+      }
+    },
+    "random_victory_dialog__en": "Do not let the joy of victory put your guard down.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0582/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1957031752"
+      }
+    },
+    "random_lose_dialog__en": "Even if I crumble and fall apart, I...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0582/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1957031752"
+      }
+    },
+    "castle_touch_dialog__en": "Do hollow whales live in this castle\\'s moat, too?"
+  },
+  {
+    "dialog_id": 2006357600,
+    "order": 3,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2006357600"
+      }
+    },
+    "random_touch_dialog__en": "Are you trying\nto anger me?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2006357600"
+      }
+    },
+    "random_loading_dialog__en": "I have seen\nincredibly greedy and\nselfish Land Cookies...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.2006357600"
+      }
+    },
+    "random_battle_dialog__en": "Eel Legion, destroy everything in your path!!!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0582/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2006357600"
+      }
+    },
+    "upgrade_dialog__en": "The waves rising\nare proof of my\ngrowing strength.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2006357600"
+      }
+    },
+    "random_levelup_dialog__en": "Can I share this with my sisters?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.2006357600"
+      }
+    },
+    "random_victory_dialog__en": "I want to share this victory with my sisters!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0582/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.2006357600"
+      }
+    },
+    "random_lose_dialog__en": "I\\'ll be fine, just protect the Kingdom for me...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0582/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.2006357600"
+      }
+    },
+    "castle_touch_dialog__en": "Even at a banquet, stay ready to repel an invasion."
+  },
+  {
+    "dialog_id": 1340549154,
+    "order": 4,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1340549154"
+      }
+    },
+    "random_touch_dialog__en": "I see this place \nhas hollow \nwhales too?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1340549154"
+      }
+    },
+    "random_loading_dialog__en": "All of us were born \nfrom the Sea\\'s embrace.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1340549154"
+      }
+    },
+    "random_battle_dialog__en": "Leave nothing intact!!!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0582/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1340549154"
+      }
+    },
+    "upgrade_dialog__en": "I will never face\ndefeat again.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1340549154"
+      }
+    },
+    "random_levelup_dialog__en": "The urge to protect the Kingdom is what gave me strength.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1339561229,
+    "order": 5,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1339561229"
+      }
+    },
+    "random_touch_dialog__en": "Looking back, I see\nour shortcomings\nso clearly...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1339561229"
+      }
+    },
+    "random_loading_dialog__en": "I was the first \nto be blessed with\npowers from the Sea.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1339561229"
+      }
+    },
+    "random_battle_dialog__en": "To win is to defend!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0582/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1339561229"
+      }
+    },
+    "upgrade_dialog__en": "The Sea has no\nmercy for invaders!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1339561229"
+      }
+    },
+    "random_levelup_dialog__en": "My Black Coral Seahorse has gotten even stronger, too!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2131962271,
+    "order": 6,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2131962271"
+      }
+    },
+    "random_touch_dialog__en": "This place is\nnothing like\nTearcrown.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2131962271"
+      }
+    },
+    "random_loading_dialog__en": "Never again will I\nfall for the tricks of\ntwo-legged Cookies.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2131962271"
+      }
+    },
+    "upgrade_dialog__en": "Waves do not \ndisappear, but return\neven stronger!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2131962271"
+      }
+    },
+    "random_levelup_dialog__en": "My gem will never shatter!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1901379535,
+    "order": 7,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1901379535"
+      }
+    },
+    "random_touch_dialog__en": "Traces of the Sea\ncan be found\nin all waters.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1901379535"
+      }
+    },
+    "random_loading_dialog__en": "I have left the\nDuskgloom sea... \nand come here, far away.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1901379535"
+      }
+    },
+    "upgrade_dialog__en": "I can go wherever\nwith my Black Coral\nSeahorse by my side.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1901379535"
+      }
+    },
+    "random_levelup_dialog__en": "Real power is the best defense.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1698637136,
+    "order": 8,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1698637136"
+      }
+    },
+    "random_touch_dialog__en": "First time seeing\na Gem Mermaid?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1698637136"
+      }
+    },
+    "random_loading_dialog__en": "The wreckage left\nbehind reminds me\nof our great defeat.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1698637136"
+      }
+    },
+    "upgrade_dialog__en": "Fog of the Sea, \nspread far and wide!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1698637136"
+      }
+    },
+    "random_levelup_dialog__en": "Power washes over me... just like the Sea itself.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0582/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1324431116,
+    "order": 9,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1324431116"
+      }
+    },
+    "random_touch_dialog__en": "... How peaceful.\nBut one must\nalways be on guard.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1324431116"
+      }
+    },
+    "random_loading_dialog__en": "You will see \nthe true strength\nof Gem Mermaids!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1324431116"
+      }
+    },
+    "upgrade_dialog__en": "Soldiers of the\nTearcrown, raise\nyour spears!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1144285389,
+    "order": 10,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1144285389"
+      }
+    },
+    "random_touch_dialog__en": "The wave barrier is gone! \n... There never was one,\nyou say?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1144285389"
+      }
+    },
+    "random_loading_dialog__en": "Black Pearl Cookie?\nIs that what she\\'s\ncalled now...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0582/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1144285389"
+      }
+    },
+    "upgrade_dialog__en": "Gems get stronger\nunder pressure!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0582/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1972053315,
+    "order": 11,
+    "cookie_id": 1356887026,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1356887026,
+      "rows": 1,
+      "name_en": "Crimson Coral Cookie",
+      "resource_key": "cookie0582"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1972053315"
+      }
+    },
+    "random_touch_dialog__en": "... White Pearl Cookie?\nIs that you?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0582/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

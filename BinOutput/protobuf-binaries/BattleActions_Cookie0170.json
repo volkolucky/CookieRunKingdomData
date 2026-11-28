@@ -1,0 +1,1861 @@
+[
+  {
+    "id": "Cookie0170BlackBishopEpisodeCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170BlackBishopEpisodeBoss\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170BlackBishop\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170BlackBishopEpisodeBoss"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170BlackBishop"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170TriggerCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170AddTrigger\",\"tag\":\"Cookie0170Init\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0170TryReserveBlackSkill\"]},{\"condition\":{\"actionId\":\"Cookie0170AddTrigger\",\"tag\":\"Cookie0170Init\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0170TryReserveWhiteSkill\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170AddTrigger",
+                "tag": "Cookie0170Init",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0170TryReserveBlackSkill"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0170AddTrigger",
+                "tag": "Cookie0170Init",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0170TryReserveWhiteSkill"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170TryReserveBlackSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1017003,\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1017003,
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170AddTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":-1,\"isRemoveOnDie\":true,\"tag\":\"Cookie0170Init\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": -1,
+              "isRemoveOnDie": true,
+              "tag": "Cookie0170Init",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170BlackAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Chaos\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Chaos",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "Cookie0170BlackAirborne",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":3,\"tag\":\"Airborne\",\"type\":\"Airborne\",\"useEffect\":false,\"useSoundEffect\":\"false\",\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 3,
+              "tag": "Airborne",
+              "type": "Airborne",
+              "useEffect": false,
+              "useSoundEffect": "false",
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0",
+    "value3": "1",
+    "value4": "0.5"
+  },
+  {
+    "id": "Cookie0170BlackBishopDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"BlackBishopDebuff\"},\"group\":[{\"ability\":[{\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"type\":\"DecreaseAttackSpeed\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": "$Value4",
+                "resetOnStack": true,
+                "tag": "BlackBishopDebuff"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "EnhanceDamage",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "DecreaseAttackSpeed",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "12",
+    "value2": "0.15",
+    "value3": "0.25",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0170BlackBishopCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170BlackBishopBoss\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170BlackBishop\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170BlackBishopBoss"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170BlackBishop"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170BlackBishopBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"BlackBishop\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170WhiteRookBoss\",\"tag\":\"WhiteRook\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170CheckMateBossAttackDelay\",\"Cookie0170CheckMateBossDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "BlackBishop",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170WhiteRookBoss",
+                "tag": "WhiteRook",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170CheckMateBossAttackDelay",
+                "Cookie0170CheckMateBossDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0170BrokenAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "3.5856"
+  },
+  {
+    "id": "Cookie0170TryReserveWhiteSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1017004,\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1017004,
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170RemoveTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"stringValue\":\"Cookie0170AddTrigger.Cookie0170Init\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "stringValue": "Cookie0170AddTrigger.Cookie0170Init",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170WhiteAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Chaos\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Chaos",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.5953"
+  },
+  {
+    "id": "Cookie0170WhiteKnockback",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"type\":\"Knockback\",\"useEffect\":false,\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "type": "Knockback",
+              "useEffect": false,
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5",
+    "value2": "1.5"
+  },
+  {
+    "id": "Cookie0170WhiteRookBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"WhiteRookBuff\"},\"group\":[{\"ability\":[{\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetScopeType\":\"Ally\",\"targetType\":\"Caster\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": "$Value4",
+                "resetOnStack": true,
+                "tag": "WhiteRookBuff"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "IncreaseAttackPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "ReduceDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "Ally",
+          "targetType": "Caster",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.15",
+    "value3": "0.2",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0170WhiteRookCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170WhiteRookBoss\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170WhiteRook\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170WhiteRookBoss"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170WhiteRook"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170WhiteRookBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"WhiteRook\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170BlackBishopBoss\",\"tag\":\"BlackBishop\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170CheckMateBossAttackDelay\",\"Cookie0170CheckMateBossDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "WhiteRook",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170BlackBishopBoss",
+                "tag": "BlackBishop",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170CheckMateBossAttackDelay",
+                "Cookie0170CheckMateBossDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0170CheckMateBossAttackDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateBossAttack\"],\"tag\":\"CheckMateBossDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateBossAttack"
+              ],
+              "tag": "CheckMateBossDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateBossAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Chaos\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Chaos",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.7317"
+  },
+  {
+    "id": "Cookie0170CheckMateBossDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateBossRemoveAbility\",\"Cookie0170CheckMateBossVisualEffect\",\"Cookie0170CheckMateBoss\"],\"tag\":\"CheckMateDelay1\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.8,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateStun\"],\"tag\":\"CheckMateStunDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.85,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateCamera\",\"Cookie0170Dialog\"],\"tag\":\"CheckMateDelay2\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateSound\"],\"tag\":\"CheckMateSoundDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateBossRemoveAbility",
+                "Cookie0170CheckMateBossVisualEffect",
+                "Cookie0170CheckMateBoss"
+              ],
+              "tag": "CheckMateDelay1",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.8,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateStun"
+              ],
+              "tag": "CheckMateStunDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.85,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateCamera",
+                "Cookie0170Dialog"
+              ],
+              "tag": "CheckMateDelay2",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateSound"
+              ],
+              "tag": "CheckMateSoundDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateBossVisualEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":101700406,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 101700406,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateBossRemoveAbility",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0170BlackBishopBoss.BlackBishop\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0170WhiteRookBoss.WhiteRook\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0170BlackBishopBoss.BlackBishop",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0170WhiteRookBoss.WhiteRook",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"CheckMate\"},\"group\":[{\"ability\":[{\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"},{\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"},{\"type\":\"IncreaseCriticalDamageTaken\",\"value1\":\"$Value4\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "CheckMate"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "DecreaseAttackPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "type": "IncreaseCriticalDamageTaken",
+                      "value1": "$Value4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "0.2",
+    "value3": "0.2",
+    "value4": "0.15"
+  },
+  {
+    "id": "Cookie0170CheckTeam",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0170PromotionTriggerCheck\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0170PromotionTriggerCheck"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1369359057"
+  },
+  {
+    "id": "Cookie0170PromotionTriggerCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170PromotionTrigger\",\"tag\":\"Promotion\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0170PromotionDelay\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170PromotionTrigger",
+                "tag": "Promotion",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0170PromotionDelay"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170PromotionDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170PromotionTrigger\",\"Cookie0170Promotion\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170PromotionTrigger",
+                "Cookie0170Promotion"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "30"
+  },
+  {
+    "id": "Cookie0170PromotionTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"tag\":\"Promotion\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "tag": "Promotion",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170Promotion",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[2.5,2.5,2.5,2.5],\"stringValues\":[\"Cookie0170PromotionRook\",\"Cookie0170PromotionKnight\",\"Cookie0170PromotionBishop\",\"Cookie0170PromotionQueen\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            2.5,
+            2.5,
+            2.5,
+            2.5
+          ],
+          "stringValues": [
+            "Cookie0170PromotionRook",
+            "Cookie0170PromotionKnight",
+            "Cookie0170PromotionBishop",
+            "Cookie0170PromotionQueen"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170PromotionRook",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":false,\"tag\":\"PromotionRook\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": false,
+              "tag": "PromotionRook",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15"
+  },
+  {
+    "id": "Cookie0170PromotionKnight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":false,\"tag\":\"PromotionKnight\"},\"group\":[{\"ability\":[{\"type\":\"IncreaseMoveSpeed\",\"value1\":\"$Value2\"},{\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": false,
+                "tag": "PromotionKnight"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "IncreaseMoveSpeed",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "IncreaseAttackSpeed",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.1",
+    "value3": "0.15"
+  },
+  {
+    "id": "Cookie0170PromotionBishop",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":false,\"tag\":\"PromotionBishop\"},\"group\":[{\"ability\":[{\"type\":\"IncreaseBuff\",\"value1\":\"$Value2\"},{\"type\":\"DecreaseDebuff\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": false,
+                "tag": "PromotionBishop"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "IncreaseBuff",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "DecreaseDebuff",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15",
+    "value3": "0.2"
+  },
+  {
+    "id": "Cookie0170PromotionQueen",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":false,\"tag\":\"PromotionQueen\"},\"group\":[{\"ability\":[{\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"},{\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": false,
+                "tag": "PromotionQueen"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "IncreaseCriticalChance",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "IncreaseCriticalDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15",
+    "value3": "0.15"
+  },
+  {
+    "id": "Cookie0170WhiteRookEpisodeCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170WhiteRookEpisodeBoss\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170WhiteRook\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170WhiteRookEpisodeBoss"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170WhiteRook"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170BlackBishop",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"BlackBishop\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170WhiteRook\",\"tag\":\"WhiteRook\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170CheckMateAttackDelay\",\"Cookie0170CheckMateDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "BlackBishop",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170WhiteRook",
+                "tag": "WhiteRook",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170CheckMateAttackDelay",
+                "Cookie0170CheckMateDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.2",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0170BlackBishopEpisodeBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"BlackBishop\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170WhiteRookEpisodeBoss\",\"tag\":\"WhiteRook\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170CheckMateEpisodeBossAttackDelay\",\"Cookie0170CheckMateEpisodeBossDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "BlackBishop",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170WhiteRookEpisodeBoss",
+                "tag": "WhiteRook",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170CheckMateEpisodeBossAttackDelay",
+                "Cookie0170CheckMateEpisodeBossDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.25",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0170WhiteRook",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"WhiteRook\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170BlackBishop\",\"tag\":\"BlackBishop\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170CheckMateAttackDelay\",\"Cookie0170CheckMateDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "WhiteRook",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170BlackBishop",
+                "tag": "BlackBishop",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170CheckMateAttackDelay",
+                "Cookie0170CheckMateDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0170WhiteRookEpisodeBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"WhiteRook\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0170BlackBishopEpisodeBoss\",\"tag\":\"BlackBishop\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0170CheckMateEpisodeBossAttackDelay\",\"Cookie0170CheckMateEpisodeBossDelay\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "antiResistLevel2": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "WhiteRook",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0170BlackBishopEpisodeBoss",
+                "tag": "BlackBishop",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0170CheckMateEpisodeBossAttackDelay",
+                "Cookie0170CheckMateEpisodeBossDelay"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "9998",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0170CheckMateAttackDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateAttack\"],\"tag\":\"CheckMateDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateAttack"
+              ],
+              "tag": "CheckMateDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Chaos\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Chaos",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.7317"
+  },
+  {
+    "id": "Cookie0170CheckMateDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateRemoveAbility\",\"Cookie0170CheckMateVisualEffect\",\"Cookie0170CheckMate\"],\"tag\":\"CheckMateDelay1\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.8,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateStun\"],\"tag\":\"CheckMateStunDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.85,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateCamera\",\"Cookie0170Dialog\"],\"tag\":\"CheckMateDelay2\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateSound\"],\"tag\":\"CheckMateSoundDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateRemoveAbility",
+                "Cookie0170CheckMateVisualEffect",
+                "Cookie0170CheckMate"
+              ],
+              "tag": "CheckMateDelay1",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.8,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateStun"
+              ],
+              "tag": "CheckMateStunDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.85,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateCamera",
+                "Cookie0170Dialog"
+              ],
+              "tag": "CheckMateDelay2",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateSound"
+              ],
+              "tag": "CheckMateSoundDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateRemoveAbility",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0170BlackBishop.BlackBishop\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0170WhiteRook.WhiteRook\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0170BlackBishop.BlackBishop",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0170WhiteRook.WhiteRook",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170Dialog",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ShowCommentDialog\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ShowCommentDialog"
+        }
+      ]
+    },
+    "value1": "1481732400"
+  },
+  {
+    "id": "Cookie0170CheckMateVisualEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":101700405,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 101700405,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateCamera",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"singleValues\":[20,4,0.1,0.3],\"type\":\"CameraShake\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "singleValues": [
+            20,
+            4,
+            0.1,
+            0.3
+          ],
+          "type": "CameraShake"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"CheckMate\"},\"group\":[{\"ability\":[{\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"},{\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"},{\"type\":\"IncreaseCriticalDamageTaken\",\"value1\":\"$Value4\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "CheckMate"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "DecreaseAttackPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "type": "IncreaseCriticalDamageTaken",
+                      "value1": "$Value4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "3",
+    "value2": "0.2",
+    "value3": "0.2",
+    "value4": "0.15"
+  },
+  {
+    "id": "Cookie0170CheckMateStun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"random\":1,\"type\":\"Stun\",\"useEffect\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "random": 1,
+              "type": "Stun",
+              "useEffect": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "Cookie0170CheckMateEpisodeBossAttackDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateEpisodeBossAttack\"],\"tag\":\"CheckMateEpisodeBossDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateEpisodeBossAttack"
+              ],
+              "tag": "CheckMateEpisodeBossDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateEpisodeBossAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Chaos\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Chaos",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "5.42"
+  },
+  {
+    "id": "Cookie0170CheckMateEpisodeBossDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateEpisodeBossRemoveAbility\",\"Cookie0170CheckMateEpisodeBossVisualEffect\",\"Cookie0170CheckMateEpisodeBoss\"],\"tag\":\"CheckMateDelay1\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.8,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateStun\"],\"tag\":\"CheckMateStunDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.85,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateCamera\",\"Cookie0170Dialog\"],\"tag\":\"CheckMateDelay2\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0170CheckMateSound\"],\"tag\":\"CheckMateSoundDelay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateEpisodeBossRemoveAbility",
+                "Cookie0170CheckMateEpisodeBossVisualEffect",
+                "Cookie0170CheckMateEpisodeBoss"
+              ],
+              "tag": "CheckMateDelay1",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.8,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateStun"
+              ],
+              "tag": "CheckMateStunDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.85,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateCamera",
+                "Cookie0170Dialog"
+              ],
+              "tag": "CheckMateDelay2",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0170CheckMateSound"
+              ],
+              "tag": "CheckMateSoundDelay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateEpisodeBossVisualEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":101700406,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 101700406,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateEpisodeBossRemoveAbility",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0170BlackBishopEpisodeBoss.BlackBishop\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0170WhiteRookEpisodeBoss.WhiteRook\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0170BlackBishopEpisodeBoss.BlackBishop",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0170WhiteRookEpisodeBoss.WhiteRook",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0170CheckMateEpisodeBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"antiResistLevel2\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"CheckMate\"},\"group\":[{\"ability\":[{\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"},{\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value3\"},{\"type\":\"IncreaseCriticalDamageTaken\",\"value1\":\"$Value4\"},{\"type\":\"EnhanceDamage\",\"value1\":\"$Value5\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddDebuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "antiResistLevel2": true,
+                "duration": "$Value1",
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "CheckMate"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "DecreaseAttackPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "DecreaseDefencePoint",
+                      "value1": "$Value3"
+                    },
+                    {
+                      "type": "IncreaseCriticalDamageTaken",
+                      "value1": "$Value4"
+                    },
+                    {
+                      "type": "EnhanceDamage",
+                      "value1": "$Value5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddDebuffGroup"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.25",
+    "value3": "0.5",
+    "value4": "0.35",
+    "value5": "0.65"
+  },
+  {
+    "id": "Cookie0170CheckMateSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0170/skill3\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0170/skill3",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  }
+]

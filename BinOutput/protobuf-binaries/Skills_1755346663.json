@@ -1,0 +1,2539 @@
+[
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 333,
+    "skill_class_type__enum": "TempTreasure3001",
+    "skill_class_parameter": [
+      0.2
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3001,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3001,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3002,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3002,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3002,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3003,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3003,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3003,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 300301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      300301.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "parent_skill_id": 3003,
+    "range_offset": {},
+    "offset": {
+      "y": 2.0
+    },
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 300302,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "parent_skill_id": 300301,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 52,
+    "search_condition_type__enum": "OnAttack_Parent_Skill",
+    "actions": [
+      "Treasure3003Attack",
+      "Treasure3003EnhanceDamage"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3004,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      13.0,
+      0.315,
+      0.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3004,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3004,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3005,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 217,
+    "skill_class_type__enum": "Buff_RemoveDebuff",
+    "skill_class_parameter": [
+      -1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3005,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3005,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 300501,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 199,
+    "skill_class_type__enum": "Buff_HealRatio",
+    "skill_class_parameter": [
+      0.15
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "parent_skill_id": 3005,
+    "delays": [
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3006,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 335,
+    "skill_class_type__enum": "Treasure_LibrarianRobe",
+    "skill_class_parameter": [
+      9999.0,
+      0.45
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3006,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3006,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 37,
+    "search_condition_type__enum": "Character_Custom_Treasure3006",
+    "search_condition_values": [
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3007,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 336,
+    "skill_class_type__enum": "Treasure_SealedStaff",
+    "skill_class_parameter": [
+      0.55,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3007,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3007,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 15,
+    "search_condition_type__enum": "Character_HealthPoint_Lowest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3008,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 221,
+    "skill_class_type__enum": "Buff_IncreaseHealthPoint",
+    "skill_class_parameter": [
+      1.5273
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3008,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3008,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 21,
+    "search_condition_type__enum": "Character_HealthPointMax_Highest",
+    "search_condition_values": [
+      2.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3009,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 338,
+    "skill_class_type__enum": "Treasure_PinCushion",
+    "skill_class_parameter": [
+      9999.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3009,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3009,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 4,
+    "target_priority_type__enum": "OnlySummonedWithAbility",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 300901,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 225,
+    "skill_class_type__enum": "Buff_IncreaseSummonLifetime",
+    "skill_class_parameter": [
+      0.1,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "parent_skill_id": 3009,
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3010,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3010,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3010,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      10.0
+    ],
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 6,
+    "search_condition_type__enum": "Character_Backmost",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 246,
+    "skill_class_type__enum": "Debuff_DecreaseDefencePoint",
+    "skill_class_parameter": [
+      5.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2001,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2001,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      10.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 6,
+    "search_condition_type__enum": "Character_Backmost",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2002,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 246,
+    "skill_class_type__enum": "Debuff_DecreaseDefencePoint",
+    "skill_class_parameter": [
+      3.0,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2002,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2002,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      10.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      3.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2003,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2003,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2003,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      14.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "parent_skill_id": 2003,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      18.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "actions": [
+      "Treasure2003DeBuff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200302,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      2003.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.15
+    ],
+    "parent_skill_id": 2003,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      14.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "target_scope_type2": 1,
+    "target_scope_type2__enum": "Me",
+    "search_condition_type2": 69,
+    "search_condition_type2__enum": "Position_TeamFront",
+    "search_condition_values2": [
+      -5.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2004,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 202,
+    "skill_class_type__enum": "Buff_IncreaseAttackPoint",
+    "skill_class_parameter": [
+      5.0,
+      0.2
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2004,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2004,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 27,
+    "search_condition_type__enum": "Character_AttackPointWithAbility_Highest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200401,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 206,
+    "skill_class_type__enum": "Buff_IncreaseCriticalRate",
+    "skill_class_parameter": [
+      5.0,
+      0.2
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "parent_skill_id": 2004,
+    "delays": [
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 27,
+    "search_condition_type__enum": "Character_AttackPointWithAbility_Highest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2005,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 209,
+    "skill_class_type__enum": "Buff_Invincible",
+    "skill_class_parameter": [
+      2.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2005,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2005,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 15,
+    "search_condition_type__enum": "Character_HealthPoint_Lowest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2006,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 206,
+    "skill_class_type__enum": "Buff_IncreaseCriticalRate",
+    "skill_class_parameter": [
+      9999.0,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2006,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2006,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 1001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 204,
+    "skill_class_type__enum": "Buff_IncreaseDefencePoint",
+    "skill_class_parameter": [
+      9999.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 1001,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 1001,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 1002,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 330,
+    "skill_class_type__enum": "Treasure_MakeCoinOnKill",
+    "skill_class_parameter": [
+      0.2,
+      2.0,
+      4.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 1002,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 1002,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 1003,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 1003,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 1003,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure1003Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 1004,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 337,
+    "skill_class_type__enum": "Treasure_TreasureChest",
+    "skill_class_parameter": [
+      0.05,
+      2.0,
+      6.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 1004,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 1004,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3011,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3011,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3011,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 27,
+    "search_condition_type__enum": "Character_AttackPointWithAbility_Highest",
+    "search_condition_values": [
+      2.0
+    ],
+    "actions": [
+      "Treasure3011Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 2007,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 2007,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 2007,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "target_scope_type2": 1,
+    "target_scope_type2__enum": "Me",
+    "search_condition_type2": 65,
+    "search_condition_type2__enum": "Position_Offset",
+    "search_condition_values2": [
+      0.0,
+      -2.0,
+      0.0
+    ],
+    "actions": [
+      "Treasure2007PlaySubSkills"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200701,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 298,
+    "skill_class_type__enum": "VisualEffect",
+    "skill_class_parameter": [
+      2007.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {
+      "y": 2.0
+    }
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200702,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      200702.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {
+      "y": 2.0
+    }
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200703,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      200703.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {
+      "y": 2.0
+    }
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 200704,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 306,
+    "skill_class_type__enum": "SoundEffect",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "parent_skill_id": 200701,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill",
+    "sound_event_paths": [
+      "event:/se/battle/pc/cookie0508/skill_attack_02"
+    ],
+    "sound_event_timings": [
+      0.2
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3012,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3012,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3012,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "target_priority_type": 1,
+    "target_priority_type__enum": "ExcludeSummoned",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 27,
+    "search_condition_type__enum": "Character_AttackPointWithAbility_Highest",
+    "search_condition_values": [
+      1.0
+    ],
+    "actions": [
+      "Treasure3012ActiveSkillTrigger"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3013,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3013,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3013,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "Treasure3013AddUnderAttackTriggerFromEnemy"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3014,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3014,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3014,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure3014BuffWithStackCount",
+      "Treasure3014UsedCount"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3015,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3015,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3015,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 27,
+    "search_condition_type__enum": "Character_AttackPointWithAbility_Highest",
+    "search_condition_values": [
+      1.0
+    ],
+    "actions": [
+      "Treasure3015CheckDelay",
+      "Treasure3015Buff2Delay"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 4001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 4001,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 4001,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 17,
+    "search_condition_type__enum": "Character_HealthPointRate_Lowest",
+    "search_condition_values": [
+      1.0
+    ],
+    "actions": [
+      "Treasure4001Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 4002,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 4002,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 4002,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 8,
+    "search_condition_type__enum": "Character_Random",
+    "search_condition_values": [
+      2.0
+    ],
+    "actions": [
+      "Treasure4002Attack",
+      "Treasure4002polymorph"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 4002001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 172,
+    "skill_class_type__enum": "Attack_Melee",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "parent_skill_id": 4002,
+    "move_restriction_type": 6,
+    "move_restriction_type__enum": "AirborneWeak",
+    "move_restriction_values": [
+      0.0,
+      1.0,
+      0.5
+    ],
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 4003,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 4003,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 4003,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 17,
+    "search_condition_type__enum": "Character_HealthPointRate_Lowest",
+    "search_condition_values": [
+      1.0
+    ],
+    "actions": [
+      "Treasure4003Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 4004,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 4004,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 4004,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me",
+    "actions": [
+      "Treasure4004InvokeRandomAction"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5001,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5001,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5001Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5002,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5002,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5002,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 500201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      500201.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "parent_skill_id": 5002,
+    "range_offset": {},
+    "offset": {
+      "y": 2.0
+    },
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 500202,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "parent_skill_id": 500201,
+    "range_offset": {},
+    "offset": {},
+    "search_condition_type": 52,
+    "search_condition_type__enum": "OnAttack_Parent_Skill",
+    "actions": [
+      "Treasure5002Attack",
+      "Treasure5002Freeze",
+      "Treasure5002AddFrost"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5003,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5003,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5003,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5003Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3016,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3016,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3016,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_values": [
+      1.0
+    ],
+    "actions": [
+      "Treasure3016ReviveAttackTrigger",
+      "Treasure3016Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 301601,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "parent_skill_id": 301602,
+    "delays": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 52,
+    "search_condition_type__enum": "OnAttack_Parent_Skill",
+    "actions": [
+      "Treasure3016DecreaseAttackPoint"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 301602,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      301601.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.85
+    ],
+    "delays": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {
+      "y": 2.0
+    },
+    "search_condition_type": 54,
+    "search_condition_type__enum": "OnPlay_Parent_Skill"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5004,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.5004"
+      }
+    },
+    "name__en": "Explorer\\'s Monocle",
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5004,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5004,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "actions": [
+      "Treasure5004Buff",
+      "Treasure5004HealDelay"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5005,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5005,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5005,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 4,
+    "target_scope_type__enum": "Ally",
+    "actions": [
+      "TreasureSeriesEpic04Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5006,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5006,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5006,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      14.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 500602,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "parent_skill_id": 5006,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      18.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      99.0
+    ],
+    "actions": [
+      "TreasureSeriesEpic05DeBuff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 500603,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      5006.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "target_priority_type": 9,
+    "target_priority_type__enum": "BackOrderSummoned",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.5
+    ],
+    "magic_stat_type2": 200012,
+    "magic_stat_type2__enum": "Skill_CameraShake",
+    "value2": [
+      30.0,
+      0.25
+    ],
+    "magic_stat_type3": 201008,
+    "magic_stat_type3__enum": "Skill_Element_Electricity",
+    "parent_skill_id": 5006,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      14.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ],
+    "target_scope_type2": 1,
+    "target_scope_type2__enum": "Me",
+    "search_condition_type2": 69,
+    "search_condition_type2__enum": "Position_TeamFront",
+    "search_condition_values2": [
+      -5.0
+    ],
+    "sound_event_paths": [
+      "event:/se/battle/battle_system/treasure_series_epic_05"
+    ],
+    "sound_event_timings": [
+      0.0
+    ],
+    "skill_hit_sound_event_path": "event:/se/battle/battle_system/treasure_series_epic_05_hit"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5007,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5007,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5007,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5007Delayed"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5008,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5008,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5008,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5008ActiveSkillTrigger",
+      "Treasure5008DieTrigger"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3017,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3017,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3017,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5009,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5009,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5009,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5009Heal",
+      "Treasure5009DecreaseDebuff",
+      "Treasure5009CheckIncreaseBuff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 500901,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 4,
+    "activate_type__enum": "SkillRelated",
+    "parent_skill_id": 5009,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "search_condition_type": 17,
+    "search_condition_type__enum": "Character_HealthPointRate_Lowest",
+    "search_condition_values": [
+      2.0
+    ],
+    "actions": [
+      "Treasure5009RemoveDebuff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3018,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3018,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3018,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 301801,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      301801.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "magic_stat_type2": 200012,
+    "magic_stat_type2__enum": "Skill_CameraShake",
+    "value2": [
+      20.0,
+      1.0
+    ],
+    "parent_skill_id": 3018,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 82,
+    "search_condition_type__enum": "Position_TeamCenterInScopeWithRange",
+    "sound_event_paths": [
+      "event:/se/battle/battle_system/treasure_epic_18_activate"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5010,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5010,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5010,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5011,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5011,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5011,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5011Buff"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3019,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3019,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3019,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 301901,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      301901.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "parent_skill_id": 3019,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront",
+    "sound_event_paths": [
+      "event:/se/battle/battle_system/treasure_epic_19_activate"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 301902,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      301902.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.0
+    ],
+    "parent_skill_id": 3019,
+    "delays": [
+      1.65
+    ],
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 69,
+    "search_condition_type__enum": "Position_TeamFront"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5012,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5012,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5012,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie"
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 3020,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 3020,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 3020,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 1,
+    "search_condition_type__enum": "Character_Nearest",
+    "search_condition_values": [
+      1.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 302001,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 175,
+    "skill_class_type__enum": "Attack_Floor",
+    "skill_class_parameter": [
+      302001.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      0.5
+    ],
+    "magic_stat_type2": 200012,
+    "magic_stat_type2__enum": "Skill_CameraShake",
+    "value2": [
+      20.0,
+      1.0
+    ],
+    "parent_skill_id": 3020,
+    "range_type": 1,
+    "range_type__enum": "Circle",
+    "range_offset": {},
+    "range_size": [
+      12.0
+    ],
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 82,
+    "search_condition_type__enum": "Position_TeamCenterInScopeWithRange",
+    "sound_event_paths": [
+      "event:/se/battle/battle_system/treasure_epic_20_activate"
+    ],
+    "sound_event_timings": [
+      0.0
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5013,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5013,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5013,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5013Buff",
+      "Treasure5013ReviveTrigger"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 501301,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 17,
+    "activate_type__enum": "BattleAction",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "sound_event_paths": [
+      "event:/se/battle/battle_system/treasure_series_epic_12_activate"
+    ],
+    "sound_event_timings": [
+      0.0
+    ],
+    "actions": [
+      "Treasure5013EffectAfterRevive",
+      "Treasure5013BuffAfterRevive"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 501302,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 17,
+    "activate_type__enum": "BattleAction",
+    "time_scale": 1.0,
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie",
+    "actions": [
+      "Treasure5013BuffAfterRevive"
+    ]
+  },
+  {
+    "split_binary_group_id": 1755346663,
+    "id": 5014,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 295,
+    "skill_class_type__enum": "Default",
+    "desc": {
+      "no_tstring": {}
+    },
+    "battle_description_id": 5014,
+    "battle_description_id__ref": {
+      "table": "BattleDescriptions",
+      "key": "id",
+      "id": 5014,
+      "rows": 1
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 10,
+    "activate_type__enum": "Treasure",
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 5,
+    "target_scope_type__enum": "AllyCookie"
+  }
+]

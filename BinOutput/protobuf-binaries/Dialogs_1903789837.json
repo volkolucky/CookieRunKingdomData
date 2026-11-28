@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1526842963,
+    "order": 1,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1526842963"
+      }
+    },
+    "random_touch_dialog__en": "Go with the flow!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/default/default_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1526842963"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Let me pour you\nsome juice...",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0035/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1526842963"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Why so serious?\nLet me pour you\nsome juice.",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0035/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1526842963"
+      }
+    },
+    "random_loading_dialog__en": "Let me pour you\nsome juice...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1526842963"
+      }
+    },
+    "random_battle_dialog__en": "Gosh, do we really have to do this?",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0035/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1526842963"
+      }
+    },
+    "upgrade_dialog__en": "Yeah, whatever...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1526842963"
+      }
+    },
+    "random_levelup_dialog__en": "The spotlight\\'s on me?\nHeh, this isn\\'t so bad.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1526842963"
+      }
+    },
+    "random_victory_dialog__en": "Cheers!\nWe won!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0035/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1526842963"
+      }
+    },
+    "random_lose_dialog__en": "Huh?\nOh well...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0035/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0035/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0035/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0035/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0035/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1526842963"
+      }
+    },
+    "castle_king_assign_dialog__en": "King? Me? ... Eh, why not? Let\\'s have a celebratory toast... with grape juice!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1526842963"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "A Retainer... Do I really have to answer...? If it\\'s just topping up glasses at the banquet, I\\'m in.",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1526842963"
+      }
+    },
+    "castle_touch_dialog__en": "Nothing wrong with a drink on the throne, right? Hic!"
+  },
+  {
+    "dialog_id": 1987429956,
+    "order": 2,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1987429956"
+      }
+    },
+    "random_touch_dialog__en": "Huh...? What...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1987429956"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m not really \nin the mood \nfor running...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1987429956"
+      }
+    },
+    "random_battle_dialog__en": "Doesn\\'t look like much...",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0035/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1987429956"
+      }
+    },
+    "upgrade_dialog__en": "Don\\'t worry so much.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1987429956"
+      }
+    },
+    "random_levelup_dialog__en": "Ah, yes...\nLet\\'s make a toast!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1987429956"
+      }
+    },
+    "random_victory_dialog__en": "Come back after \nmore practice.",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0035/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1987429956"
+      }
+    },
+    "random_lose_dialog__en": "Mkay, let\\'s just relax\nfor a bit now...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0035/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1987429956"
+      }
+    },
+    "castle_touch_dialog__en": "Let\\'s have a grape juice fountain at the banquet! A Cookie only lives once!"
+  },
+  {
+    "dialog_id": 1920853568,
+    "order": 3,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1920853568"
+      }
+    },
+    "random_touch_dialog__en": "He-ey... It\\'s you!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1920853568"
+      }
+    },
+    "random_loading_dialog__en": "I feel a lil\\' dizzy...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1920853568"
+      }
+    },
+    "random_battle_dialog__en": "Let\\'s just get this over with...",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0035/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1920853568"
+      }
+    },
+    "upgrade_dialog__en": "Cheers!\nTo relaxing!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1920853568"
+      }
+    },
+    "random_levelup_dialog__en": "Huh? What\\'re we\ncelebrating?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1920853568"
+      }
+    },
+    "random_victory_dialog__en": "*Yawn*\nHuh? What happened?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0035/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1920853568"
+      }
+    },
+    "random_lose_dialog__en": "*Yawn*\nDon\\'t let it get to you.",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0035/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1920853568"
+      }
+    },
+    "castle_touch_dialog__en": "Where am I...? Oh, right. The castle. This place is waaay too big!"
+  },
+  {
+    "dialog_id": 1790084925,
+    "order": 4,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1790084925"
+      }
+    },
+    "random_touch_dialog__en": "Drink up!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1790084925"
+      }
+    },
+    "random_loading_dialog__en": "Why so serious? \nJust enjoy the show.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1790084925"
+      }
+    },
+    "random_battle_dialog__en": "Alright, alright... It\\'s gonna be quick.",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0035/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1790084925"
+      }
+    },
+    "upgrade_dialog__en": "Join me for a glass\nof grape juice!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_11",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1790084925"
+      }
+    },
+    "random_levelup_dialog__en": "Mmm, this juice tastes\nsweeter than usual.",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1947386353,
+    "order": 5,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1947386353"
+      }
+    },
+    "random_touch_dialog__en": "Ugh...\nAren\\'t you thirsty?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1947386353"
+      }
+    },
+    "random_loading_dialog__en": "I\\'m so thirsty...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1947386353"
+      }
+    },
+    "random_battle_dialog__en": "Can\\'t we just give up and go home?",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0035/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1947386353"
+      }
+    },
+    "upgrade_dialog__en": "Grape juice is\nthe best.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_15",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1947386353"
+      }
+    },
+    "random_levelup_dialog__en": "I saved some lovely\ngrape juice for today!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1357557644,
+    "order": 6,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1357557644"
+      }
+    },
+    "random_touch_dialog__en": "Don\\'t we have\njust one life?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1357557644"
+      }
+    },
+    "random_loading_dialog__en": "Where is my \ngrape juice?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1357557644"
+      }
+    },
+    "upgrade_dialog__en": "Pour me some\njuice, will ya?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1357557644"
+      }
+    },
+    "random_levelup_dialog__en": "Well now, fancy that!\nI look quite nice!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1348311025,
+    "order": 7,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1348311025"
+      }
+    },
+    "random_touch_dialog__en": "What now...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1348311025"
+      }
+    },
+    "random_loading_dialog__en": "Don\\'t worry\nabout everything!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1348311025"
+      }
+    },
+    "upgrade_dialog__en": "Join me for a glass\nof grape juice!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_11",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1348311025"
+      }
+    },
+    "random_levelup_dialog__en": "Have a glass of juice!\nCheers!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2026726971,
+    "order": 8,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2026726971"
+      }
+    },
+    "random_touch_dialog__en": "Will you stop\nbothering me...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2026726971"
+      }
+    },
+    "random_loading_dialog__en": "Just relax!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2026726971"
+      }
+    },
+    "upgrade_dialog__en": "Don\\'t worry so much.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2026726971"
+      }
+    },
+    "random_levelup_dialog__en": "Savor that taste...\nIt\\'s too nice to forget!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0035/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1969368876,
+    "order": 9,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1969368876"
+      }
+    },
+    "random_touch_dialog__en": "Err... Where am I?\nWHO am I?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1969368876"
+      }
+    },
+    "random_loading_dialog__en": "Actually, it was\nquite nice and warm\ninside the oven...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1969368876"
+      }
+    },
+    "upgrade_dialog__en": "Cheers!\nTo relaxing!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1662983834,
+    "order": 10,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1662983834"
+      }
+    },
+    "random_touch_dialog__en": "*Hiccup* \\'scuse me!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1662983834"
+      }
+    },
+    "random_loading_dialog__en": "Can\\'t you make some \njuice with your alchemy?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0035/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1662983834"
+      }
+    },
+    "upgrade_dialog__en": "Enjoy life while\nyou can!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0035/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1469104530,
+    "order": 11,
+    "cookie_id": 1501721031,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1501721031,
+      "rows": 1,
+      "name_en": "Vampire Cookie",
+      "resource_key": "cookie0035"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1469104530"
+      }
+    },
+    "random_touch_dialog__en": "Who are you again...?\nNo matter...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0035/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

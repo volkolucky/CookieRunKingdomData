@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1092524540,
+    "merged_structure_id": {
+      "int": 2095165520
+    },
+    "merged_structure_id__ref": {
+      "table": "Structures",
+      "key": "id",
+      "id": 2095165520,
+      "rows": 1,
+      "name_en": "Cookie Mansion",
+      "resource_key": "building_house01x2"
+    },
+    "splited_structure_id": {
+      "no_int": {}
+    }
+  },
+  {
+    "id": 2095165520,
+    "merged_structure_id": {
+      "no_int": {}
+    },
+    "splited_structure_id": {
+      "int": 1092524540
+    },
+    "splited_structure_id__ref": {
+      "table": "Structures",
+      "key": "id",
+      "id": 1092524540,
+      "rows": 1,
+      "name_en": "Cookie House",
+      "resource_key": "building_house01"
+    }
+  }
+]

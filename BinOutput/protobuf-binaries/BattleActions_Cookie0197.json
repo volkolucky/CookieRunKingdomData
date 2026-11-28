@@ -1,0 +1,273 @@
+[
+  {
+    "id": "Cookie0197InitDelayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0197PassiveAttackSpeed\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0197PassiveAttackSpeed"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0197PassiveAttackSpeed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"PassiveAttackSpeed\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "PassiveAttackSpeed",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "Cookie0197Skill2Attack1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\"}],\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0197/skill2_hit\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0197/skill2_hit",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.844"
+  },
+  {
+    "id": "Cookie0197Skill2Attack2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "6.38"
+  },
+  {
+    "id": "Cookie0197Skill2Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"isRatio\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Shield\",\"type\":\"Shield\",\"value1\":\"$Value4\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseBuff\",\"type\":\"IncreaseBuff\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Shield",
+              "type": "Shield",
+              "value1": "$Value4"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IncreaseBuff",
+              "type": "IncreaseBuff",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.175",
+    "value3": "0.1",
+    "value4": "0.1"
+  },
+  {
+    "id": "Cookie0197PowerBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0197PowerExtraAttackTrigger\"],\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0197RemoveExtraAttackTrigger\"],\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Cookie0197AddBuff\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Cookie0197ResistStun\",\"type\":\"ResistStun\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0197PowerExtraAttackTrigger"
+              ],
+              "duration": "$Value1",
+              "endActionId": [
+                "Cookie0197RemoveExtraAttackTrigger"
+              ],
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Cookie0197AddBuff",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Cookie0197ResistStun",
+              "type": "ResistStun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.15"
+  },
+  {
+    "id": "Cookie0197PowerExtraAttackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"type\":\"Normal\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0197PowerExtraAttack\"],\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "type": "Normal"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0197PowerExtraAttack"
+              ],
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0197PowerExtraAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateCap\":\"$Value2\",\"attackPointTargetType\":\"OriginStatWithAbility\",\"attackPointTargetValue\":\"CooltimeReductionRate\",\"capType\":\"AttackPointTargetTypeValue\",\"type\":\"ActionOrigin\"}],\"casterType\":\"Caster\",\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckSummoned\"},\"targetType\":\"Target\",\"type\":\"AttackIndirect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateCap": "$Value2",
+              "attackPointTargetType": "OriginStatWithAbility",
+              "attackPointTargetValue": "CooltimeReductionRate",
+              "capType": "AttackPointTargetTypeValue",
+              "type": "ActionOrigin"
+            }
+          ],
+          "casterType": "Caster",
+          "condition": {
+            "isNot": true,
+            "targetType": "Target",
+            "type": "CheckSummoned"
+          },
+          "targetType": "Target",
+          "type": "AttackIndirect"
+        }
+      ]
+    },
+    "value1": "0.015",
+    "value2": "0.6"
+  },
+  {
+    "id": "Cookie0197RemoveExtraAttackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0197PowerExtraAttackTrigger\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0197PowerExtraAttackTrigger",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  }
+]

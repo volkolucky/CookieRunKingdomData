@@ -1,0 +1,819 @@
+[
+  {
+    "id": "Cookie0619Overcurrent",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Electricity\"}],\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Overcurrent\",\"tick\":\"$Value2\",\"type\":\"Overcurrent\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Electricity"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Overcurrent",
+              "tick": "$Value2",
+              "type": "Overcurrent"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.5",
+    "value3": "0.0283",
+    "value4": "1"
+  },
+  {
+    "id": "Cookie0619DroneEffectTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"activeCount\":1,\"category\":\"None\",\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"drone\",\"type\":\"None\",\"visualEffectId\":[106190101,106190102,106190103]}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"$Value3\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0619RemoveDroneEffectSelector\"],\"tag\":\"effect\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "category": "None",
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "drone",
+              "type": "None",
+              "visualEffectId": [
+                106190101,
+                106190102,
+                106190103
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "$Value3",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0619RemoveDroneEffectSelector"
+              ],
+              "tag": "effect",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "13",
+    "value2": "1",
+    "value3": "12.8"
+  },
+  {
+    "id": "Cookie0619DroneAttackAnimation",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":106190101,\"stringValue\":\"skill1\",\"targetStringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"PlayVisualEffectSpineAnimation\"},{\"casterType\":\"Caster\",\"id\":106190102,\"stringValue\":\"skill1\",\"targetStringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"PlayVisualEffectSpineAnimation\"},{\"casterType\":\"Caster\",\"id\":106190103,\"stringValue\":\"skill1\",\"targetStringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"PlayVisualEffectSpineAnimation\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 106190101,
+          "stringValue": "skill1",
+          "targetStringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "PlayVisualEffectSpineAnimation"
+        },
+        {
+          "casterType": "Caster",
+          "id": 106190102,
+          "stringValue": "skill1",
+          "targetStringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "PlayVisualEffectSpineAnimation"
+        },
+        {
+          "casterType": "Caster",
+          "id": 106190103,
+          "stringValue": "skill1",
+          "targetStringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "PlayVisualEffectSpineAnimation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneBattleIdleAnimation",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":106190101,\"stringValue\":\"battle_idle\",\"targetStringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"PlayVisualEffectSpineAnimation\"},{\"casterType\":\"Caster\",\"id\":106190102,\"stringValue\":\"battle_idle\",\"targetStringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"PlayVisualEffectSpineAnimation\"},{\"casterType\":\"Caster\",\"id\":106190103,\"stringValue\":\"battle_idle\",\"targetStringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"PlayVisualEffectSpineAnimation\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 106190101,
+          "stringValue": "battle_idle",
+          "targetStringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "PlayVisualEffectSpineAnimation"
+        },
+        {
+          "casterType": "Caster",
+          "id": 106190102,
+          "stringValue": "battle_idle",
+          "targetStringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "PlayVisualEffectSpineAnimation"
+        },
+        {
+          "casterType": "Caster",
+          "id": 106190103,
+          "stringValue": "battle_idle",
+          "targetStringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "PlayVisualEffectSpineAnimation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttackEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"tag\":\"DroneAttack\",\"type\":\"None\",\"visualEffectId\":[106190111,106190112,106190113]}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "tag": "DroneAttack",
+              "type": "None",
+              "visualEffectId": [
+                106190111,
+                106190112,
+                106190113
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"IncreaseAttackSpeed\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "IncreaseAttackSpeed",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "13",
+    "value2": "0.27"
+  },
+  {
+    "id": "Cookie0619BuffToAlly",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"scopeType\":\"Ally\"}],\"targetType\":\"Origin\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Origin",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.1",
+    "value3": "1",
+    "value4": "0.125"
+  },
+  {
+    "id": "Cookie0619DroneEffectTriggerRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0619DroneEffectTrigger.drone\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0619DroneEffectTrigger.effect\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0619DroneBangTrigger.shadowmark\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0619DroneBangTriggerToOther.shadowmark\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0619DroneEffectTrigger.drone",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0619DroneEffectTrigger.effect",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0619DroneBangTrigger.shadowmark",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0619DroneBangTriggerToOther.shadowmark",
+          "targetType": "Caster",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619RemoveDroneEffectSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0619DroneEffectTrigger\",\"tag\":\"drone\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0619RemoveDroneEffect\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0619DroneEffectTrigger",
+                "tag": "drone",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0619RemoveDroneEffect"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619RemoveDroneEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":106190206,\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"id\":106190207,\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"casterType\":\"Caster\",\"id\":106190208,\"targetType\":\"Caster\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/pc/cookie0619/skill3_drone_create\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 106190206,
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "id": 106190207,
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "casterType": "Caster",
+          "id": 106190208,
+          "targetType": "Caster",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0619/skill3_drone_create",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619BuffRemove",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Cookie0619Buff.IncreaseAttackSpeed\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Cookie0619Buff.IncreaseAttackSpeed",
+          "targetType": "Target",
+          "type": "RemoveAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttackSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0619DroneEffectTrigger\",\"tag\":\"drone\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0619DroneAttack\"]}],\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0619DroneEffectTrigger",
+                "tag": "drone",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0619DroneAttack"
+              ]
+            }
+          ],
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneBangTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"from\":\"Enemy\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0619DroneBangEffect\"],\"resetOnStack\":true,\"tag\":\"shadowmark\",\"targetActionTag\":\"Cookie0618ShadowDebuff.Mark\",\"type\":\"ApplyAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "from": "Enemy",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0619DroneBangEffect"
+              ],
+              "resetOnStack": true,
+              "tag": "shadowmark",
+              "targetActionTag": "Cookie0618ShadowDebuff.Mark",
+              "type": "ApplyAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "13"
+  },
+  {
+    "id": "Cookie0619DroneBangTriggerToOther",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"from\":\"Enemy\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0619DroneBangEffect\"],\"resetOnStack\":true,\"tag\":\"shadowmark\",\"targetActionTag\":\"Cookie0618ShadowDebuffToOther.Mark\",\"type\":\"ApplyAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "from": "Enemy",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0619DroneBangEffect"
+              ],
+              "resetOnStack": true,
+              "tag": "shadowmark",
+              "targetActionTag": "Cookie0618ShadowDebuffToOther.Mark",
+              "type": "ApplyAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "13"
+  },
+  {
+    "id": "Cookie0619DroneBangEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":3,\"tag\":\"VisualEffect\",\"type\":\"None\",\"visualEffectId\":[106190301,106190302,106190303]}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 3,
+              "tag": "VisualEffect",
+              "type": "None",
+              "visualEffectId": [
+                106190301,
+                106190302,
+                106190303
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0618ShadowDebuff.Mark\",\"targetCounterType\":\"Ability\"},{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\",\"targetActionTag\":\"Cookie0618ShadowDebuffToOther.Mark\",\"targetCounterType\":\"Ability\"},{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[1],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"stringValue\":\"Cookie0619DroneAttackMarkSelector\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0618ShadowDebuff.Mark",
+              "targetCounterType": "Ability"
+            },
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy",
+              "targetActionTag": "Cookie0618ShadowDebuffToOther.Mark",
+              "targetCounterType": "Ability"
+            },
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                1
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "Cookie0619DroneAttackMarkSelector",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttackMarkSelector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0618ShadowDebuff\",\"tag\":\"Mark\",\"type\":\"Ability\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0619DroneAttack2\",\"Cookie0619DroneAttackSelfEffect\"]},{\"condition\":{\"actionId\":\"Cookie0618ShadowDebuffToOther\",\"tag\":\"Mark\",\"type\":\"Ability\",\"valueEquals\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0619DroneAttack2\",\"Cookie0619DroneAttackSelfEffect\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0619DroneAttack1\",\"Cookie0619DroneAttackSelfEffect\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0618ShadowDebuff",
+                "tag": "Mark",
+                "type": "Ability",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0619DroneAttack2",
+                "Cookie0619DroneAttackSelfEffect"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0618ShadowDebuffToOther",
+                "tag": "Mark",
+                "type": "Ability",
+                "valueEquals": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0619DroneAttack2",
+                "Cookie0619DroneAttackSelfEffect"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0619DroneAttack1",
+                "Cookie0619DroneAttackSelfEffect"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttack1",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106190101,\"skillLevel\":-1},{\"skillId\":106190102,\"skillLevel\":-1},{\"skillId\":106190103,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106190101,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106190102,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106190103,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttack2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106190104,\"skillLevel\":-1},{\"skillId\":106190105,\"skillLevel\":-1},{\"skillId\":106190106,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106190104,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106190105,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106190106,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttackDamageEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"isNormalAttack\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\",\"useEffect\":false},{\"casterType\":\"Caster\",\"condition\":{\"targetType\":\"Caster\",\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value2\"},\"stringValue\":\"Cookie0619DroneAttackDebuff\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "isNormalAttack": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "condition": {
+            "targetType": "Caster",
+            "type": "TeamAllCharacterInGroup",
+            "value": "$Value2"
+          },
+          "stringValue": "Cookie0619DroneAttackDebuff",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "0.186",
+    "value2": "1238219308"
+  },
+  {
+    "id": "Cookie0619DroneAttackSelfEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106190110,\"skillLevel\":-1},{\"skillId\":106190111,\"skillLevel\":-1},{\"skillId\":106190112,\"skillLevel\":-1}],\"targetType\":\"Caster\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106190110,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106190111,
+              "skillLevel": -1
+            },
+            {
+              "skillId": 106190112,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Caster",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0619DroneAttackDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"Cookie0619Drone\",\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "Cookie0619Drone",
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.045",
+    "value3": "12",
+    "value4": "0.11"
+  },
+  {
+    "id": "Cookie0619Skill2Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"type\":\"TeamAllCharacterInGroup\",\"value\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Cookie0619Skill2AddDamage\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "type": "TeamAllCharacterInGroup",
+                "value": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Cookie0619Skill2AddDamage"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "1238219308"
+  },
+  {
+    "id": "Cookie0619Skill2AddDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":106190205,\"skillLevel\":-1}],\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 106190205,
+              "skillLevel": -1
+            }
+          ],
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  }
+]

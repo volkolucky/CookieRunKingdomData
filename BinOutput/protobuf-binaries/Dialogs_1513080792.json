@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1153059841,
+    "order": 1,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1153059841"
+      }
+    },
+    "random_touch_dialog__en": "I must return...\nBut where?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1153059841"
+      }
+    },
+    "get_cookie_dialog_opening__en": "Is there something...\nyou don\\'t want to lose...?",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0658/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1153059841"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "Hmmm... Have I\nbeen here before?",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0658/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1153059841"
+      }
+    },
+    "random_loading_dialog__en": "Is there something...\nyou don\\'t want to lose...?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1153059841"
+      }
+    },
+    "random_battle_dialog__en": "Run... While you can...",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0658/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1153059841"
+      }
+    },
+    "upgrade_dialog__en": "My spirit... stirred...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1153059841"
+      }
+    },
+    "random_levelup_dialog__en": "So sweet... A forgotten flavor...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1153059841"
+      }
+    },
+    "random_victory_dialog__en": "Whoa...",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0658/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1153059841"
+      }
+    },
+    "random_lose_dialog__en": "I want... to return...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0658/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0658/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0658/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0658/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0658/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1153059841"
+      }
+    },
+    "castle_king_assign_dialog__en": "Hmmm... I\\'m King...? Then my name is... What was it again...?",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1153059841"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "I\\'ll serve you... Even if I forget who I served... I\\'ll stay by your side...",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1153059841"
+      }
+    },
+    "castle_touch_dialog__en": "I thought... sitting on the throne might help me remember... But nooo..."
+  },
+  {
+    "dialog_id": 1132143555,
+    "order": 2,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1132143555"
+      }
+    },
+    "random_touch_dialog__en": "Here... \nSo many living...\nSo many scents...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1132143555"
+      }
+    },
+    "random_loading_dialog__en": "Tartrus...\nIt never lets\na soul return...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1132143555"
+      }
+    },
+    "random_battle_dialog__en": "I want to go back... Back!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0658/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1132143555"
+      }
+    },
+    "upgrade_dialog__en": "Ah... \nI almost remember...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1132143555"
+      }
+    },
+    "random_levelup_dialog__en": "Star Jellies... Have I tried them before...?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1132143555"
+      }
+    },
+    "random_victory_dialog__en": "May I... go back now...?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0658/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1132143555"
+      }
+    },
+    "random_lose_dialog__en": "Is this... the end...?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0658/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1132143555"
+      }
+    },
+    "castle_touch_dialog__en": "This corridor... Have I walked this way already...?"
+  },
+  {
+    "dialog_id": 1485102908,
+    "order": 3,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1485102908"
+      }
+    },
+    "random_touch_dialog__en": "It\\'s louder here...\nIs this... life?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1485102908"
+      }
+    },
+    "random_loading_dialog__en": "The Queen...\nsometimes, she\\'s \nscarier than a wraith.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1485102908"
+      }
+    },
+    "random_battle_dialog__en": "Mariberus... Where are you...!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0658/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1485102908"
+      }
+    },
+    "upgrade_dialog__en": "Will this... bring \nmy memory back?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1485102908"
+      }
+    },
+    "random_levelup_dialog__en": "This Jelly... shines like a memory...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1485102908"
+      }
+    },
+    "random_victory_dialog__en": "Did this... happen before...?",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0658/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1485102908"
+      }
+    },
+    "random_lose_dialog__en": "What... did you do...?",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0658/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1485102908"
+      }
+    },
+    "castle_touch_dialog__en": "Here for an audience...? Me? Or you...?"
+  },
+  {
+    "dialog_id": 1094688188,
+    "order": 4,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1094688188"
+      }
+    },
+    "random_touch_dialog__en": "Even if I forget you...\nCan you remember me?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1094688188"
+      }
+    },
+    "random_loading_dialog__en": "In the end...\nEveryone ends \nup there, below...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1094688188"
+      }
+    },
+    "random_battle_dialog__en": "The waters of Oblivion... overflowing...!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0658/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1094688188"
+      }
+    },
+    "upgrade_dialog__en": "Thanks... for the help...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1094688188"
+      }
+    },
+    "random_levelup_dialog__en": "My soul... shuddered...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1413463982,
+    "order": 5,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1413463982"
+      }
+    },
+    "random_touch_dialog__en": "If you ever find\nyourself by the River\nof Oblivion... \nDon\\'t touch its waters!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1413463982"
+      }
+    },
+    "random_loading_dialog__en": "The laws of\nTartrus... are different.",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1413463982"
+      }
+    },
+    "random_battle_dialog__en": "The wraiths... are coming!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0658/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1413463982"
+      }
+    },
+    "upgrade_dialog__en": "Can I... go back?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1413463982"
+      }
+    },
+    "random_levelup_dialog__en": "Thank you... I missed this...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1334040239,
+    "order": 6,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1334040239"
+      }
+    },
+    "random_touch_dialog__en": "I want to go back...\nHm? But where...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1334040239"
+      }
+    },
+    "random_loading_dialog__en": "If you meet a wraith...\nhide your scent...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1334040239"
+      }
+    },
+    "upgrade_dialog__en": "There was someone...\nI wished to meet...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1334040239"
+      }
+    },
+    "random_levelup_dialog__en": "Can I share these... with Mariberus?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1095140794,
+    "order": 7,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1095140794"
+      }
+    },
+    "random_touch_dialog__en": "Everyone...\nis still whole...\nJealous...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1095140794"
+      }
+    },
+    "random_loading_dialog__en": "Gaah... I\\'ll tell...\nthe Queen!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1095140794"
+      }
+    },
+    "upgrade_dialog__en": "I would do anything\nto meet them again...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1095140794"
+      }
+    },
+    "random_levelup_dialog__en": "The force of life... It\\'s been a while...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1385484165,
+    "order": 8,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1385484165"
+      }
+    },
+    "random_touch_dialog__en": "How did I get here...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1385484165"
+      }
+    },
+    "random_loading_dialog__en": "... At times...\nmy blurry mind \nbecomes clear, but...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1385484165"
+      }
+    },
+    "upgrade_dialog__en": "I lost so much...\nBut now... pieces\ncome back...",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1385484165"
+      }
+    },
+    "random_levelup_dialog__en": "For me...? But why...?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0658/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1611048042,
+    "order": 9,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1611048042"
+      }
+    },
+    "random_touch_dialog__en": "Say, have we\nmet before...?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1611048042"
+      }
+    },
+    "random_loading_dialog__en": "Oh... I just\nremembered...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1611048042"
+      }
+    },
+    "upgrade_dialog__en": "With this power...\nI can wait... and wait...\n\\'Till we meet again.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1676344534,
+    "order": 10,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1676344534"
+      }
+    },
+    "random_touch_dialog__en": "Do you know...\nThat Cookie...\nWhat was their name...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1676344534"
+      }
+    },
+    "random_loading_dialog__en": "There is something\nI must remember...\nBut what...?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0658/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1676344534"
+      }
+    },
+    "upgrade_dialog__en": "When we meet...\nWill I recognize you...?",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0658/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1841999191,
+    "order": 11,
+    "cookie_id": 1777770750,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1777770750,
+      "rows": 1,
+      "name_en": "Asphodel Cookie",
+      "resource_key": "cookie0658"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1841999191"
+      }
+    },
+    "random_touch_dialog__en": "Treasure each \nmoment...",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0658/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

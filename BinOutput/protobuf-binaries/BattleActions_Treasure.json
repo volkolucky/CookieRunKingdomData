@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "Treasure3010AddPreventExterminateTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":\"$Value1\",\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Invoker\",\"invokeTarget\":\"Invoker\",\"nextActionId\":[\"Treasure3010AddInvincibleToLeftAloneCharacter\"],\"type\":\"PreventExterminate\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": "$Value1",
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Invoker",
+              "invokeTarget": "Invoker",
+              "nextActionId": [
+                "Treasure3010AddInvincibleToLeftAloneCharacter"
+              ],
+              "type": "PreventExterminate"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "Treasure3010AddInvincibleToLeftAloneCharacter",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"type\":\"Invincible\",\"useEffect\":true}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "type": "Invincible",
+              "useEffect": true
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "6"
+  },
+  {
+    "id": "Treasure3010AddOnAllyCookieDieTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":-1,\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"Treasure3010HealRatioToAllyCookie\"],\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": -1,
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "Treasure3010HealRatioToAllyCookie"
+              ],
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3010HealRatioToAllyCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isOmitText\":false,\"isRatio\":true,\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookieExceptMe\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isOmitText": false,
+              "isRatio": true,
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookieExceptMe",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "Treasure3003EnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Fire\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Fire",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure3003BuffDelayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure3003EnhanceExtremeBurnedAttackDamage\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure3003EnhanceExtremeBurnedAttackDamage"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3003EnhanceExtremeBurnedAttackDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":false,\"tag\":\"Treasure3003\",\"targetValue\":\"ExtremeBurned\",\"type\":\"EnhanceAbilityAttackDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": false,
+              "tag": "Treasure3003",
+              "targetValue": "ExtremeBurned",
+              "type": "EnhanceAbilityAttackDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1.5",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure5002AddFrost",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"resetOnStack\":true,\"type\":\"Frost\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "resetOnStack": true,
+              "type": "Frost",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "16",
+    "value2": "0.05",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure3016ReviveAttackTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":\"-1\",\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"nextActionId\":[\"Treasure3016PlaySubSkills\"],\"type\":\"Revive\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": "-1",
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "nextActionId": [
+                "Treasure3016PlaySubSkills"
+              ],
+              "type": "Revive"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3016PlaySubSkills",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":301602,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"},{\"stringValue\":\"event:/se/battle/battle_system/treasure_epic_16_activate\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 301602,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/treasure_epic_16_activate",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3016Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"maxStack\":\"$Value3\",\"tag\":\"Treasure3016BuffIncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"maxStack\":\"$Value3\",\"tag\":\"Treasure3016BuffReduceDamageToCritical\",\"type\":\"ReduceDamageToCritical\",\"value1\":\"$Value2\"},{\"duration\":9999,\"maxStack\":\"$Value3\",\"tag\":\"Treasure3016BuffIcon\",\"type\":\"Buff\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": "$Value3",
+              "tag": "Treasure3016BuffIncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "maxStack": "$Value3",
+              "tag": "Treasure3016BuffReduceDamageToCritical",
+              "type": "ReduceDamageToCritical",
+              "value1": "$Value2"
+            },
+            {
+              "duration": 9999,
+              "maxStack": "$Value3",
+              "tag": "Treasure3016BuffIcon",
+              "type": "Buff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2",
+    "value2": "0.15",
+    "value3": "2"
+  },
+  {
+    "id": "TreasureSeriesEpic05DeBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"hideIcon\":true,\"type\":\"RemoveBuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "hideIcon": true,
+              "type": "RemoveBuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3017Trigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"nextActionId\":[\"Treasure3017TriggerSelectorCookie\"],\"tag\":\"Immortality\",\"targetActionTag\":\"Immortality\",\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "nextActionId": [
+                "Treasure3017TriggerSelectorCookie"
+              ],
+              "tag": "Immortality",
+              "targetActionTag": "Immortality",
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3017TriggerSelectorCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Treasure3017AddStackToCookie\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueLess\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure3017TriggerSelectorMaster\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Treasure3017AddStackToCookie",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueLess": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure3017TriggerSelectorMaster"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3017TriggerSelectorMaster",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Treasure3017AddStackToMaster\",\"targetType\":\"Origin\",\"type\":\"Trigger\",\"valueLess\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure3017Buff\",\"Treasure3017BuffTick\",\"Treasure3017AddStackToMaster\",\"Treasure3017AddStackToCookie\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Treasure3017AddStackToMaster",
+                "targetType": "Origin",
+                "type": "Trigger",
+                "valueLess": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure3017Buff",
+                "Treasure3017BuffTick",
+                "Treasure3017AddStackToMaster",
+                "Treasure3017AddStackToCookie"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "3"
+  },
+  {
+    "id": "Treasure3017AddStackToCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3017AddStackToMaster",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":5,\"resetOnStack\":true,\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 5,
+              "resetOnStack": true,
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3017Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Treasure3017GroupBuff\"},\"group\":[{\"ability\":[{\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value2\"},{\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"},{\"casterType\":\"Caster\",\"id\":3017,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": 9999,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "Treasure3017GroupBuff"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "IncreaseAttackPoint",
+                      "value1": "$Value1"
+                    },
+                    {
+                      "type": "IncreaseHealthPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "ReduceDamage",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        },
+        {
+          "casterType": "Caster",
+          "id": 3017,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.35",
+    "value2": "0.35",
+    "value3": "0.3"
+  },
+  {
+    "id": "Treasure3017BuffTick",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"duration\":9999,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Treasure3017Shield\",\"Treasure3017Heal\"],\"tag\":\"Tick\",\"type\":\"Tick\",\"updateCondition\":\"TimerOn\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Treasure3017Shield",
+                "Treasure3017Heal"
+              ],
+              "tag": "Tick",
+              "type": "Tick",
+              "updateCondition": "TimerOn",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "Treasure3017Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Recovery\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Recovery",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05"
+  },
+  {
+    "id": "Treasure3017Shield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"isRatio\":true,\"tag\":\"Shield\",\"type\":\"Shield\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "tag": "Shield",
+              "type": "Shield",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "4",
+    "value2": "0.2"
+  },
+  {
+    "id": "Treasure3017BuffDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure3017BuffToAll\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure3017BuffToAll"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3017BuffToAll",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"tag\":\"Treasure3017BuffReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionValues\":[99],\"scopeType\":\"AllyCookie\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "Treasure3017BuffReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionValues": [
+                99
+              ],
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "Treasure5010AddTriggerDelayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure5010AddTrigger\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure5010AddTrigger"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5010AddTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookieExceptMe\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Attacker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Treasure5010ForkTrigger\",\"Treasure5010CheckForkStack\"],\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookieExceptMe",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Attacker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Treasure5010ForkTrigger",
+                "Treasure5010CheckForkStack"
+              ],
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5010Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"IncreaseCriticalDamage\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"CheckBuff\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalDamage",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "CheckBuff",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.012",
+    "value3": "0.008",
+    "value4": "25"
+  },
+  {
+    "id": "Treasure5010ForkTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"Stack\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "Stack",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "7"
+  },
+  {
+    "id": "Treasure5010CheckForkStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Treasure5010ForkTrigger\",\"tag\":\"Stack\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure5010Buff\",\"Treasure5010RemoveForkTrigger\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Treasure5010ForkTrigger",
+                "tag": "Stack",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure5010Buff",
+                "Treasure5010RemoveForkTrigger"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "7"
+  },
+  {
+    "id": "Treasure5010RemoveForkTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Treasure5010ForkTrigger.Stack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Treasure5010ForkTrigger.Stack",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5011BuffDelayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure5011StartBuff\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure5011StartBuff"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5011StartBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9998,\"maxStack\":1,\"tag\":\"Mass\",\"type\":\"IncreaseMass\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9998,
+              "maxStack": 1,
+              "tag": "Mass",
+              "type": "IncreaseMass",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.8",
+    "value2": "0.25"
+  },
+  {
+    "id": "Treasure2007PlaySubSkills",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"subSkill\":[{\"skillId\":200701,\"skillLevel\":-1},{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"search\":{\"conditionType\":\"Character_AttackPoint_Highest\",\"conditionValues\":[1],\"scopeType\":\"Ally\"},\"searchTargetType\":\"Caster\",\"type\":\"SearchTarget\"}],\"skillId\":200702,\"skillLevel\":-1},{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"search\":{\"conditionType\":\"Character_AttackPoint_Highest\",\"conditionValues\":[1],\"scopeType\":\"Ally\"},\"searchTargetType\":\"Caster\",\"type\":\"SearchTarget\"}],\"skillId\":200703,\"skillLevel\":-1}],\"targetType\":\"Target\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "subSkill": [
+            {
+              "skillId": 200701,
+              "skillLevel": -1
+            },
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value1",
+                  "search": {
+                    "conditionType": "Character_AttackPoint_Highest",
+                    "conditionValues": [
+                      1
+                    ],
+                    "scopeType": "Ally"
+                  },
+                  "searchTargetType": "Caster",
+                  "type": "SearchTarget"
+                }
+              ],
+              "skillId": 200702,
+              "skillLevel": -1
+            },
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2",
+                  "search": {
+                    "conditionType": "Character_AttackPoint_Highest",
+                    "conditionValues": [
+                      1
+                    ],
+                    "scopeType": "Ally"
+                  },
+                  "searchTargetType": "Caster",
+                  "type": "SearchTarget"
+                }
+              ],
+              "skillId": 200703,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "Target",
+          "type": "PlaySubSkill"
+        }
+      ]
+    },
+    "value1": "2.1721",
+    "value2": "7.2403"
+  },
+  {
+    "id": "Treasure3012ActiveSkillTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"antiResist\":true,\"category\":\"Buff\",\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Treasure3012IncreaseSkillEffect\"],\"type\":\"ActiveSkill\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "antiResist": true,
+              "category": "Buff",
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Treasure3012IncreaseSkillEffect"
+              ],
+              "type": "ActiveSkill"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3012IncreaseSkillEffect",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Chance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Damage\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Chance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Damage",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.06",
+    "value3": "0.135"
+  },
+  {
+    "id": "Treasure3013AddUnderAttackTriggerFromEnemy",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookieExceptMe\",\"targetType\":\"Caster\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Treasure3013OnEnemyUnderAttack\"],\"type\":\"Attack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookieExceptMe\",\"targetType\":\"Caster\",\"trigger\":[{\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":-1,\"from\":\"Me\",\"fromTarget\":\"Attacker\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Treasure3013OnEnemyUnderAttack\"],\"tag\":\"OnIgnored\",\"type\":\"UnderAttackIgnored\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookieExceptMe",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Treasure3013OnEnemyUnderAttack"
+              ],
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookieExceptMe",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "fromTarget": "Attacker",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Treasure3013OnEnemyUnderAttack"
+              ],
+              "tag": "OnIgnored",
+              "type": "UnderAttackIgnored"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3013OnEnemyUnderAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Barrier\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure3013DecreaseBarrier\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure3013AttackBoss\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure3013AttackCookie\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Barrier",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure3013DecreaseBarrier"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure3013AttackBoss"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure3013AttackCookie"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3013DecreaseBarrier",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"targetType\":\"Target\",\"type\":\"DecreaseBarrier\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "targetType": "Target",
+          "type": "DecreaseBarrier"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3013AttackBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"useCritical\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "useCritical": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "0.0875"
+  },
+  {
+    "id": "Treasure3013AttackCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"useCritical\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "useCritical": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "0.025"
+  },
+  {
+    "id": "Treasure3014BuffWithStackCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"isRatio\":true,\"type\":\"Shield\",\"value1\":\"$Value2\",\"value1StackKey\":\"Treasure3014UsedCount.Treasure3014Count\",\"value1StackValue\":\"$Value3\",\"value1TargetType\":\"Target\",\"value1Type\":\"AddStackValue\"},{\"duration\":\"$Value1\",\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value4\"},{\"count\":\"$Value5\",\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"DefenseDebuff\",\"targetValue\":\"ImmuneToBuff\",\"type\":\"DefenseDebuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "type": "Shield",
+              "value1": "$Value2",
+              "value1StackKey": "Treasure3014UsedCount.Treasure3014Count",
+              "value1StackValue": "$Value3",
+              "value1TargetType": "Target",
+              "value1Type": "AddStackValue"
+            },
+            {
+              "duration": "$Value1",
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value4"
+            },
+            {
+              "count": "$Value5",
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "DefenseDebuff",
+              "targetValue": "ImmuneToBuff",
+              "type": "DefenseDebuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "6.5",
+    "value2": "0.15",
+    "value3": "0.03",
+    "value4": "0.05",
+    "value5": "1"
+  },
+  {
+    "id": "Treasure3014UsedCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":9999,\"tag\":\"Treasure3014Count\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 9999,
+              "tag": "Treasure3014Count",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure4001Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"Resize\",\"type\":\"Resize\",\"value1\":\"$Value4\",\"value2\":\"$Value5\",\"visualEffectId\":11050602},{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"ReduceDamageToCritical\",\"type\":\"ReduceDamageToCritical\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"id\":4001,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "Resize",
+              "type": "Resize",
+              "value1": "$Value4",
+              "value2": "$Value5",
+              "visualEffectId": 11050602
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "ReduceDamageToCritical",
+              "type": "ReduceDamageToCritical",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "id": 4001,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "8",
+    "value2": "0.2",
+    "value3": "0.15",
+    "value4": "0.5",
+    "value5": "1.25"
+  },
+  {
+    "id": "Treasure3015CheckDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure3015CheckBuffTrigger\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure3015CheckBuffTrigger"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3015CheckBuffTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Treasure3015UsedCount\",\"tag\":\"Treasure3015Count\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure3015Invoke\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Treasure3015UsedCount",
+                "tag": "Treasure3015Count",
+                "targetScopeType": "AllyCookie",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure3015Invoke"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3015Invoke",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[2],\"scopeType\":\"AllyCookie\"}],\"stringValues\":[\"Treasure3015Buff\",\"Treasure3015UsedCount\",\"Treasure3015AddBuffOnDie\"],\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                2
+              ],
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "stringValues": [
+            "Treasure3015Buff",
+            "Treasure3015UsedCount",
+            "Treasure3015AddBuffOnDie"
+          ],
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3015Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"hideIcon\":true,\"maxStack\":\"$Value3\",\"tag\":\"Treasure3015BuffReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"tag\":\"Treasure3015BuffIcon\",\"type\":\"Buff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"id\":3015,\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/battle_system/treasure_epic_15_activate\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "maxStack": "$Value3",
+              "tag": "Treasure3015BuffReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "tag": "Treasure3015BuffIcon",
+              "type": "Buff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "id": 3015,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/treasure_epic_15_activate",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure3015UsedCount",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"tag\":\"Treasure3015Count\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "tag": "Treasure3015Count",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3015AddBuffOnDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"Treasure3015Heal\"],\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Treasure3015Heal"
+              ],
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3015Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.3"
+  },
+  {
+    "id": "Treasure3015Buff2Delay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure3015Buff2\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure3015Buff2"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3015Buff2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"},{\"antiResist\":true,\"duration\":9999,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15",
+    "value2": "0.3"
+  },
+  {
+    "id": "Treasure3003Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Fire\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Fire"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "Treasure5001Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value4\",\"tag\":\"Treasure5001BuffIncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"hideIcon\":true,\"immediate\":true,\"maxStack\":\"$Value4\",\"tag\":\"Treasure5001BuffDecreaseCooltime\",\"type\":\"DecreaseCooltime\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"tag\":\"Treasure5001BuffIcon\",\"type\":\"Buff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value4",
+              "tag": "Treasure5001BuffIncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "immediate": true,
+              "maxStack": "$Value4",
+              "tag": "Treasure5001BuffDecreaseCooltime",
+              "type": "DecreaseCooltime",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "tag": "Treasure5001BuffIcon",
+              "type": "Buff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.01",
+    "value3": "0.15",
+    "value4": "1"
+  },
+  {
+    "id": "Treasure5002Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Ice\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Ice"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.15"
+  },
+  {
+    "id": "Treasure5002Freeze",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value2\",\"element\":\"Ice\"}],\"duration\":\"$Value1\",\"maxStack\":-1,\"resetOnStack\":false,\"type\":\"Freeze\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value2",
+                  "element": "Ice"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": -1,
+              "resetOnStack": false,
+              "type": "Freeze"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "0.15"
+  },
+  {
+    "id": "Treasure5003Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"tag\":\"Treasure5003BuffIncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"tag\":\"Treasure5003BuffIncreaseDefencePoint\",\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "tag": "Treasure5003BuffIncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "tag": "Treasure5003BuffIncreaseDefencePoint",
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.25",
+    "value3": "0.3",
+    "value4": "1"
+  },
+  {
+    "id": "Treasure4002Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"},{\"casterType\":\"Caster\",\"id\":4002,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        },
+        {
+          "casterType": "Caster",
+          "id": 4002,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.15"
+  },
+  {
+    "id": "Treasure4002polymorph",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Treasure4002DecreaseDefencePoint\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Treasure4002DecreaseDefencePoint"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "400201"
+  },
+  {
+    "id": "Treasure4002DecreaseDefencePoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"DecreaseDefencePoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "DecreaseDefencePoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure4003Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"Resize\",\"type\":\"Resize\",\"value1\":\"$Value3\",\"value2\":\"$Value4\",\"visualEffectId\":400301},{\"addActionId\":[\"Treasure4003Heal\"],\"antiResist\":true,\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"IncreaseHealthPoint\",\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"IncreaseMass\",\"type\":\"IncreaseMass\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"id\":4003,\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"stringValue\":\"event:/se/battle/battle_system/treasure_special_03_activate\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "Resize",
+              "type": "Resize",
+              "value1": "$Value3",
+              "value2": "$Value4",
+              "visualEffectId": 400301
+            },
+            {
+              "addActionId": [
+                "Treasure4003Heal"
+              ],
+              "antiResist": true,
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "IncreaseHealthPoint",
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "IncreaseMass",
+              "type": "IncreaseMass",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "id": 4003,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/treasure_special_03_activate",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "8",
+    "value2": "0.2",
+    "value3": "1.5",
+    "value4": "5",
+    "value5": "0.8"
+  },
+  {
+    "id": "Treasure4003Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15"
+  },
+  {
+    "id": "Treasure3016DecreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"DecreaseAttackPoint\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "DecreaseAttackPoint",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.225",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure5004Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"IncreaseDefencePoint\",\"value1\":\"$Value2\"},{\"count\":-1,\"type\":\"RemoveDebuff\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"DecreaseDebuff\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "IncreaseDefencePoint",
+              "value1": "$Value2"
+            },
+            {
+              "count": -1,
+              "type": "RemoveDebuff"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "DecreaseDebuff",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "16",
+    "value2": "0.2",
+    "value3": "0.15",
+    "value4": "2"
+  },
+  {
+    "id": "Treasure5004Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "Treasure5004HealDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Treasure5004Heal\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Treasure5004Heal"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.1"
+  },
+  {
+    "id": "Treasure4004InvokeRandomAction",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValues\":[1,1,1],\"stringValues\":[\"Treasure4004BuffDelay\",\"Treasure4004PolymorphDelay\",\"Treasure4004HealDelay\"],\"targetType\":\"Target\",\"type\":\"InvokeRandomAction\"},{\"stringValue\":\"event:/se/battle/battle_system/treasure_special_04_activate\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            1,
+            1,
+            1
+          ],
+          "stringValues": [
+            "Treasure4004BuffDelay",
+            "Treasure4004PolymorphDelay",
+            "Treasure4004HealDelay"
+          ],
+          "targetType": "Target",
+          "type": "InvokeRandomAction"
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/treasure_special_04_activate",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure4004BuffDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure4004Buff\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":400402,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure4004Buff"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 400402,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "Treasure4004Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Treasure4004BuffHeal\"],\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\",\"visualEffectId\":40040201},{\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"Resize\",\"type\":\"Resize\",\"value1\":\"$Value3\",\"value2\":\"$Value4\"},{\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"IncreaseMass\",\"type\":\"IncreaseMass\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_HealthPointRate_Lowest\",\"conditionValues\":[1],\"scopeType\":\"FriendsCookie\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Treasure4004BuffHeal"
+              ],
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2",
+              "visualEffectId": 40040201
+            },
+            {
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "Resize",
+              "type": "Resize",
+              "value1": "$Value3",
+              "value2": "$Value4"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "IncreaseMass",
+              "type": "IncreaseMass",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_HealthPointRate_Lowest",
+              "conditionValues": [
+                1
+              ],
+              "scopeType": "FriendsCookie"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.15",
+    "value3": "1.5",
+    "value4": "5",
+    "value5": "0.8"
+  },
+  {
+    "id": "Treasure4004BuffHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15"
+  },
+  {
+    "id": "Treasure4004PolymorphDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure4004Polymorph\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":400401,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure4004Polymorph"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 400401,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.9"
+  },
+  {
+    "id": "Treasure4004Polymorph",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Treasure4004PolymorphDecreaseAttackPoint\"],\"duration\":\"$Value1\",\"type\":\"Polymorph\",\"value2\":1010602,\"value3\":\"$Value2\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[2],\"rangeSize\":[12],\"rangeType\":\"Circle\",\"scopeType\":\"Enemy\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Treasure4004PolymorphDecreaseAttackPoint"
+              ],
+              "duration": "$Value1",
+              "type": "Polymorph",
+              "value2": 1010602,
+              "value3": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                2
+              ],
+              "rangeSize": [
+                12
+              ],
+              "rangeType": "Circle",
+              "scopeType": "Enemy"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "40040101"
+  },
+  {
+    "id": "Treasure4004PolymorphDecreaseAttackPoint",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"DecreaseAttackPoint\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "DecreaseAttackPoint",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure4004HealDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure4004Heal\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"id\":400403,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure4004Heal"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "id": 400403,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "0.5"
+  },
+  {
+    "id": "Treasure4004Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Nearest\",\"conditionValues\":[99],\"scopeType\":\"Ally\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Nearest",
+              "conditionValues": [
+                99
+              ],
+              "scopeType": "Ally"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.2"
+  },
+  {
+    "id": "Treasure1003Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"hideIcon\":true,\"hideText\":true,\"maxStack\":\"$Value3\",\"tag\":\"Treasure5001BuffDecreaseCooltime\",\"type\":\"DecreaseCooltime\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": "$Value3",
+              "tag": "Treasure5001BuffDecreaseCooltime",
+              "type": "DecreaseCooltime",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "TreasureSeriesEpic04Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Electricity\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"TreasureSeriesEpic04AddBuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Electricity",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "TreasureSeriesEpic04AddBuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TreasureSeriesEpic04AddBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"maxStack\":1,\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "maxStack": 1,
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.4"
+  },
+  {
+    "id": "Treasure2003DeBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"hideIcon\":true,\"type\":\"RemoveBuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "hideIcon": true,
+              "type": "RemoveBuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure3011Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"immediate\":true,\"type\":\"RemoveDebuff\"},{\"addActionId\":[\"Treasure3011Heal\"],\"duration\":\"$Value1\",\"maxStack\":1,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "immediate": true,
+              "type": "RemoveDebuff"
+            },
+            {
+              "addActionId": [
+                "Treasure3011Heal"
+              ],
+              "duration": "$Value1",
+              "maxStack": 1,
+              "tag": "IncreaseAttackPoint",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.15"
+  },
+  {
+    "id": "Treasure3011Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15"
+  },
+  {
+    "id": "Treasure5007Delayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Treasure5007Buff\",\"Treasure5007Selector\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Treasure5007Buff",
+                "Treasure5007Selector"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5007Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"tag\":\"IncreaseAttackSpeed\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "tag": "IncreaseAttackSpeed",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.2",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure5007Selector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Wind\",\"targetType\":\"Target\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure5007WindTargetBuff\",\"Treasure5007CheckApplied\",\"Treasure5007Applied\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Wind",
+                "targetType": "Target",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure5007WindTargetBuff",
+                "Treasure5007CheckApplied",
+                "Treasure5007Applied"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5007Applied",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"tag\":\"Applied\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "tag": "Applied",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5007CheckApplied",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Cookie0046M1InitBreeze\",\"tag\":\"Applied\",\"targetType\":\"Caster\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure5007Shield\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Cookie0046M1InitBreeze",
+                "tag": "Applied",
+                "targetType": "Caster",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure5007Shield"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5007Shield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"isRatio\":true,\"type\":\"Shield\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "isRatio": true,
+              "type": "Shield",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.25"
+  },
+  {
+    "id": "Treasure5007WindTargetBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"tag\":\"IncreaseAttackSpeed\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"tag\":\"ReduceDamage\",\"type\":\"ReduceDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "tag": "IncreaseAttackSpeed",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "tag": "ReduceDamage",
+              "type": "ReduceDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.55",
+    "value3": "0.175",
+    "value4": "1"
+  },
+  {
+    "id": "Treasure5008ActiveSkillTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackPointWithAbility_Highest\",\"conditionValues\":[1],\"scopeType\":\"AllyCookie\"}],\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"nextActionId\":[\"Treasure5008Buff\"],\"tag\":\"OnSkill\",\"type\":\"ActiveSkill\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackPointWithAbility_Highest",
+              "conditionValues": [
+                1
+              ],
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "nextActionId": [
+                "Treasure5008Buff"
+              ],
+              "tag": "OnSkill",
+              "type": "ActiveSkill"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5008Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"IncreaseCriticalChance\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"IncreaseCriticalDamage\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalChance",
+              "type": "IncreaseCriticalChance",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "IncreaseCriticalDamage",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.2",
+    "value3": "0.3",
+    "value4": "1"
+  },
+  {
+    "id": "Treasure5008DieTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"CasterMasterCharacter\",\"trigger\":[{\"antiResist\":true,\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"Treasure5008CheckOnSkill\"],\"type\":\"Die\"},{\"antiResist\":true,\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"Treasure5008CheckOnSkill\"],\"type\":\"Revive\"},{\"antiResist\":true,\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"Treasure5008CheckOnSkill\"],\"type\":\"DieExpired\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "CasterMasterCharacter",
+          "trigger": [
+            {
+              "antiResist": true,
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "Treasure5008CheckOnSkill"
+              ],
+              "type": "Die"
+            },
+            {
+              "antiResist": true,
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "Treasure5008CheckOnSkill"
+              ],
+              "type": "Revive"
+            },
+            {
+              "antiResist": true,
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "Treasure5008CheckOnSkill"
+              ],
+              "type": "DieExpired"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5008CheckOnSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Treasure5008ActiveSkillTrigger\",\"tag\":\"OnSkill\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure5008RemoveTrigger\",\"Treasure5008InvokeAction\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Treasure5008ActiveSkillTrigger",
+                "tag": "OnSkill",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure5008RemoveTrigger",
+                "Treasure5008InvokeAction"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5008InvokeAction",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Treasure5008ActiveSkillTrigger\",\"targetType\":\"CasterMasterCharacter\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Treasure5008ActiveSkillTrigger",
+          "targetType": "CasterMasterCharacter",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5008RemoveTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Treasure5008ActiveSkillTrigger.OnSkill\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Treasure5008ActiveSkillTrigger.OnSkill",
+          "targetType": "Target",
+          "type": "RemoveTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5009RemoveDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"count\":-1,\"tag\":\"RemoveDebuff\",\"type\":\"RemoveDebuff\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "count": -1,
+              "tag": "RemoveDebuff",
+              "type": "RemoveDebuff"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5009Heal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "Treasure5009DecreaseDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"DecreaseDebuff\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "DecreaseDebuff",
+              "type": "DecreaseDebuff",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.15",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure5009CheckIncreaseBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"IncreaseBuff\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure5009IncreaseHealTakenRate\",\"Treasure5009ExtraHeal\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "IncreaseBuff",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure5009IncreaseHealTakenRate",
+                "Treasure5009ExtraHeal"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5009ExtraHeal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"isRatio\":true,\"tag\":\"Heal\",\"type\":\"Recovery\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "isRatio": true,
+              "tag": "Heal",
+              "type": "Recovery",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.12"
+  },
+  {
+    "id": "Treasure5009IncreaseHealTakenRate",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseHealTakenRate\",\"type\":\"IncreaseHealTakenRate\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseHealTakenRate",
+              "type": "IncreaseHealTakenRate",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.1",
+    "value3": "1"
+  },
+  {
+    "id": "Treasure3018Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"search\":{\"conditionType\":\"Character_AttackPoint_Highest\",\"conditionValues\":[1],\"scopeType\":\"Ally\"},\"searchTargetType\":\"Caster\",\"type\":\"SearchTarget\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "search": {
+                "conditionType": "Character_AttackPoint_Highest",
+                "conditionValues": [
+                  1
+                ],
+                "scopeType": "Ally"
+              },
+              "searchTargetType": "Caster",
+              "type": "SearchTarget"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "3.588"
+  },
+  {
+    "id": "Treasure3018Debuffs",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value5\",\"resetOnStack\":true,\"tag\":\"Treasure3018Debuff01\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value5\",\"resetOnStack\":true,\"tag\":\"Treasure3018Debuff02\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value3\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value5\",\"resetOnStack\":true,\"tag\":\"Treasure3018Debuff03\",\"type\":\"DecreaseCriticalChance\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"condition\":{\"isNot\":false,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value5",
+              "resetOnStack": true,
+              "tag": "Treasure3018Debuff01",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value5",
+              "resetOnStack": true,
+              "tag": "Treasure3018Debuff02",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value3"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value5",
+              "resetOnStack": true,
+              "tag": "Treasure3018Debuff03",
+              "type": "DecreaseCriticalChance",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "condition": {
+            "isNot": false,
+            "targetType": "Target",
+            "type": "CheckCookieShape"
+          },
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.25",
+    "value3": "0.5",
+    "value4": "0.5",
+    "value5": "1"
+  },
+  {
+    "id": "Treasure3018Stun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"random\":1,\"type\":\"Stun\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "random": 1,
+              "type": "Stun"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "2.5"
+  },
+  {
+    "id": "Treasure5011Buff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":9999,\"maxStack\":5,\"tag\":\"Treasure5011UseCount\",\"type\":\"None\"}],\"type\":\"AddTrigger\"},{\"abilityGroup\":[{\"ability\":{\"addActionId\":[\"Treasure5011Selector\"],\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Treasure5011Buff\"},\"group\":[{\"ability\":[{\"tag\":\"Treasure5011Buff\",\"type\":\"IncreaseCriticalChance\",\"value1\":\"$Value2\"},{\"tag\":\"Treasure5011Buff\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 9999,
+              "maxStack": 5,
+              "tag": "Treasure5011UseCount",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "addActionId": [
+                  "Treasure5011Selector"
+                ],
+                "antiResist": true,
+                "duration": "$Value1",
+                "maxStack": "$Value4",
+                "resetOnStack": true,
+                "tag": "Treasure5011Buff"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "tag": "Treasure5011Buff",
+                      "type": "IncreaseCriticalChance",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "tag": "Treasure5011Buff",
+                      "type": "IncreaseAttackPoint",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.05",
+    "value3": "0.02",
+    "value4": "4"
+  },
+  {
+    "id": "Treasure5011Selector",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Treasure5011Buff\",\"tag\":\"Treasure5011UseCount\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":4},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Treasure5011MaxStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Treasure5011Buff",
+                "tag": "Treasure5011UseCount",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 4
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Treasure5011MaxStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Treasure5011MaxStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":501101,\"targetType\":\"Target\",\"type\":\"VisualEffect\"},{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"tag\":\"None\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value3\"},{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"tag\":\"None\",\"type\":\"IncreaseCriticalDamage\",\"value1\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"stringValue\":\"event:/se/battle/battle_system/treasure_series_epic_10\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 501101,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        },
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "tag": "None",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value3"
+            },
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "tag": "None",
+              "type": "IncreaseCriticalDamage",
+              "value1": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/treasure_series_epic_10",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "1",
+    "value3": "0.15",
+    "value4": "0.15"
+  },
+  {
+    "id": "Treasure3019Silence",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"endActionId\":[\"Treasure3019DebuffToCookie\"],\"immediate\":true,\"random\":1,\"resistActionId\":[\"Treasure3019DebuffToCookie\"],\"type\":\"Silence\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "endActionId": [
+                "Treasure3019DebuffToCookie"
+              ],
+              "immediate": true,
+              "random": 1,
+              "resistActionId": [
+                "Treasure3019DebuffToCookie"
+              ],
+              "type": "Silence"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1.5"
+  },
+  {
+    "id": "Treasure3019DebuffToCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"3019DebuffToCookie1\",\"type\":\"ReduceAttackDamage\",\"value1\":\"$Value2\"},{\"antiResist\":true,\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"3019DebuffToCookie2\",\"type\":\"DecreaseCooldownRecoverySpeed\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"condition\":{\"isNot\":false,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "3019DebuffToCookie1",
+              "type": "ReduceAttackDamage",
+              "value1": "$Value2"
+            },
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "3019DebuffToCookie2",
+              "type": "DecreaseCooldownRecoverySpeed",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "condition": {
+            "isNot": false,
+            "targetType": "Target",
+            "type": "CheckCookieShape"
+          },
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.175",
+    "value3": "0.15",
+    "value4": "1"
+  },
+  {
+    "id": "Treasure3019DebuffToNonCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Treasure3019Debuff01\",\"type\":\"DecreaseAttackPoint\",\"value1\":\"$Value2\"},{\"duration\":\"$Value1\",\"immediate\":true,\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Treasure3018Debuff02\",\"type\":\"DecreaseAttackSpeed\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckCookieShape\"},\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Treasure3019Debuff01",
+              "type": "DecreaseAttackPoint",
+              "value1": "$Value2"
+            },
+            {
+              "duration": "$Value1",
+              "immediate": true,
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Treasure3018Debuff02",
+              "type": "DecreaseAttackSpeed",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "condition": {
+            "isNot": true,
+            "targetType": "Target",
+            "type": "CheckCookieShape"
+          },
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.235",
+    "value3": "0.2",
+    "value4": "1"
+  }
+]

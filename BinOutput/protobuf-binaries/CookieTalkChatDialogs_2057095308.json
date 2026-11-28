@@ -1,0 +1,438 @@
+[
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 2041283225,
+    "is_first": true,
+    "cookie_id": 1848505020,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1848505020,
+      "rows": 1,
+      "name_en": "Wedding Cake Cookie",
+      "resource_key": "cookie0629"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2041283225"
+      }
+    },
+    "chat_dialog__en": "Hello! You\\'ve reached Grand Mariage on CookieChat!",
+    "next_cookie_chat": [
+      1803637818
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1803637818,
+    "cookie_id": 1848505020,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1848505020,
+      "rows": 1,
+      "name_en": "Wedding Cake Cookie",
+      "resource_key": "cookie0629"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 2,
+    "chat_dialog_type__enum": "Emoji",
+    "chat_dialog": {
+      "no_tstring": {}
+    },
+    "emoji_grammar": "surprise",
+    "next_cookie_chat": [
+      1101678560
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1101678560,
+    "cookie_id": 1848505020,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1848505020,
+      "rows": 1,
+      "name_en": "Wedding Cake Cookie",
+      "resource_key": "cookie0629"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1101678560"
+      }
+    },
+    "chat_dialog__en": "Oh? {CustomCookieName}? Are you here for a wedding consultation?",
+    "next_cookie_chat": [
+      1634237723
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1634237723,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 4,
+    "chat_dialog_type__enum": "Select_Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1634237723"
+      }
+    },
+    "chat_dialog__en": "No, I think I got invited by mistake!{next}Th-there\\'s no way!",
+    "next_cookie_chat": [
+      1216683522
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1216683522,
+    "cookie_id": 1108445079,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1108445079,
+      "rows": 1,
+      "name_en": "Black Forest Cookie",
+      "resource_key": "cookie0628"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1216683522"
+      }
+    },
+    "chat_dialog__en": "I sent the invite...!",
+    "next_cookie_chat": [
+      1712001881
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1712001881,
+    "cookie_id": 1108445079,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1108445079,
+      "rows": 1,
+      "name_en": "Black Forest Cookie",
+      "resource_key": "cookie0628"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1712001881"
+      }
+    },
+    "chat_dialog__en": "I\\'d like to try planning my wedding... with Them again...",
+    "next_cookie_chat": [
+      1883661983
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1883661983,
+    "cookie_id": 1108445079,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1108445079,
+      "rows": 1,
+      "name_en": "Black Forest Cookie",
+      "resource_key": "cookie0628"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1883661983"
+      }
+    },
+    "chat_dialog__en": "I was hoping you could help, {CustomCookieName}...!",
+    "next_cookie_chat": [
+      1276651172
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1276651172,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 2,
+    "chat_dialog_type__enum": "Emoji",
+    "chat_dialog": {
+      "no_tstring": {}
+    },
+    "emoji_grammar": "question",
+    "next_cookie_chat": [
+      2131722146
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 2131722146,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2131722146"
+      }
+    },
+    "chat_dialog__en": "Me? This is the first I\\'ve heard of it...",
+    "next_cookie_chat": [
+      1732326263
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1732326263,
+    "cookie_id": 1108445079,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1108445079,
+      "rows": 1,
+      "name_en": "Black Forest Cookie",
+      "resource_key": "cookie0628"
+    },
+    "cookie_emotion": "Default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1732326263"
+      }
+    },
+    "chat_dialog__en": "Anyway... I\\'m counting on you again this time...!",
+    "next_cookie_chat": [
+      1870217278
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1870217278,
+    "cookie_id": 1848505020,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1848505020,
+      "rows": 1,
+      "name_en": "Wedding Cake Cookie",
+      "resource_key": "cookie0629"
+    },
+    "cookie_emotion": "Happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1870217278"
+      }
+    },
+    "chat_dialog__en": "Sounds great! Let\\'s make this wedding even more spectacular than the last!",
+    "next_cookie_chat": [
+      2144217521
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 2144217521,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 4,
+    "chat_dialog_type__enum": "Select_Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2144217521"
+      }
+    },
+    "chat_dialog__en": "Don\\'t I get a say in this?{next}... Is any Cookie listening to me?",
+    "next_cookie_chat": [
+      1489374516
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1489374516,
+    "cookie_id": 1848505020,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1848505020,
+      "rows": 1,
+      "name_en": "Wedding Cake Cookie",
+      "resource_key": "cookie0629"
+    },
+    "cookie_emotion": "Happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1489374516"
+      }
+    },
+    "chat_dialog__en": "I\\'m excited already! I had such a lovely time with the preparations last time!",
+    "next_cookie_chat": [
+      1886791332
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1886791332,
+    "cookie_id": 1108445079,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1108445079,
+      "rows": 1,
+      "name_en": "Black Forest Cookie",
+      "resource_key": "cookie0628"
+    },
+    "cookie_emotion": "Admire",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1886791332"
+      }
+    },
+    "chat_dialog__en": "This time... I\\'m sure it will work...!",
+    "next_cookie_chat": [
+      1692514981
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1692514981,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1692514981"
+      }
+    },
+    "chat_dialog__en": "The two of you really forget everything else when it\\'s something you love...",
+    "next_cookie_chat": [
+      1804916987
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1605769867,
+    "dialog_id": 1804916987,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1804916987"
+      }
+    },
+    "chat_dialog__en": "You really are alike in some ways...",
+    "chat_result_exp": {
+      "int": 100
+    }
+  }
+]

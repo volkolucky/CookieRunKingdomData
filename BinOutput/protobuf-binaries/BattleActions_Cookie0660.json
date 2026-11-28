@@ -1,0 +1,498 @@
+[
+  {
+    "id": "Cookie0660Init",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":9999,\"from\":\"Enemy\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isRemoveOnDie\":true,\"maxStack\":1,\"nextActionId\":[\"Cookie0660CheckMonster\"],\"type\":\"Die\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 9999,
+              "from": "Enemy",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isRemoveOnDie": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "Cookie0660CheckMonster"
+              ],
+              "type": "Die"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0660CheckMonster",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"CheckMonster\"}},{\"condition\":{\"isNot\":true,\"targetType\":\"Target\",\"type\":\"IsOverlap\",\"valueLess\":\"$Value1\"}},{\"condition\":{\"actionId\":\"Cookie0660Stun\",\"tag\":\"RibbonStun\",\"targetType\":\"Target\",\"type\":\"Ability\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0660StunMonsterDie\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0660MonsterDie\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "CheckMonster"
+              }
+            },
+            {
+              "condition": {
+                "isNot": true,
+                "targetType": "Target",
+                "type": "IsOverlap",
+                "valueLess": "$Value1"
+              }
+            },
+            {
+              "condition": {
+                "actionId": "Cookie0660Stun",
+                "tag": "RibbonStun",
+                "targetType": "Target",
+                "type": "Ability",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0660StunMonsterDie"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0660MonsterDie"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "8"
+  },
+  {
+    "id": "Cookie0660StunMonsterDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"Cookie0660MobileBuff\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "Cookie0660MobileBuff",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "3"
+  },
+  {
+    "id": "Cookie0660MonsterDie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"Cookie0660MobileBuff\",\"targetType\":\"Caster\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "Cookie0660MobileBuff",
+          "targetType": "Caster",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "2"
+  },
+  {
+    "id": "Cookie0660MobileBuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"duration\":9999,\"maxStack\":\"$Value1\",\"resetOnStack\":true,\"tag\":\"Main\"},\"group\":[{\"ability\":[{\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"},{\"type\":\"DecreaseCooltime\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "duration": 9999,
+                "maxStack": "$Value1",
+                "resetOnStack": true,
+                "tag": "Main"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "type": "IncreaseAttackPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "type": "DecreaseCooltime",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.015",
+    "value3": "0.005"
+  },
+  {
+    "id": "Cookie0660Skill2Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Darkness\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Darkness",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.4884"
+  },
+  {
+    "id": "Cookie0660GiftDebuffCheck",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckBoss\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0660GiftDebuffToBoss\"]},{\"condition\":{\"targetType\":\"Target\",\"type\":\"CheckMonster\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0660GiftDebuff\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0660GiftDebuff\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckBoss"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0660GiftDebuffToBoss"
+              ]
+            },
+            {
+              "condition": {
+                "targetType": "Target",
+                "type": "CheckMonster"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0660GiftDebuff"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0660GiftDebuff"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0660GiftDebuffToBoss",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Darkness\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Darkness",
+              "type": "EnhanceDamage",
+              "value1": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "1",
+    "value3": "0.6"
+  },
+  {
+    "id": "Cookie0660GiftDebuff",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"applyValueOnResetOnStack\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value2\",\"resetOnStack\":true,\"tag\":\"EnhanceDamage\",\"targetElement\":\"Darkness\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value3\",\"value1StackId\":\"$Value4\",\"value1StackKey\":\"Cookie0660MobileBuff\",\"value1StackValue\":\"$Value5\",\"value1TargetType\":\"Caster\",\"value1Type\":\"AddStackValue\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "applyValueOnResetOnStack": true,
+              "duration": "$Value1",
+              "maxStack": "$Value2",
+              "resetOnStack": true,
+              "tag": "EnhanceDamage",
+              "targetElement": "Darkness",
+              "type": "EnhanceDamage",
+              "value1": "$Value3",
+              "value1StackId": "$Value4",
+              "value1StackKey": "Cookie0660MobileBuff",
+              "value1StackValue": "$Value5",
+              "value1TargetType": "Caster",
+              "value1Type": "AddStackValue"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "1",
+    "value3": "0.6",
+    "value4": "1",
+    "value5": "0.02"
+  },
+  {
+    "id": "Cookie0660EncroachmentOfDarkness",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value3\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"type\":\"EncroachmentOfDarkness\",\"value1\":\"$Value1\",\"value2\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value3",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "type": "EncroachmentOfDarkness",
+              "value1": "$Value1",
+              "value2": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.05",
+    "value2": "0.05",
+    "value3": "8",
+    "value4": "3"
+  },
+  {
+    "id": "Cookie0660Skill2Attack2",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Darkness\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Darkness",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "7.658"
+  },
+  {
+    "id": "Cookie0660Stun",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"addActionId\":[\"Cookie0660StunSoundDelay\"],\"duration\":\"$Value1\",\"endActionId\":[\"Cookie0660StunAttackDelay\"],\"immediate\":true,\"maxStack\":1,\"ownerEffectType\":\"None\",\"random\":1,\"resetOnStack\":true,\"tag\":\"RibbonStun\",\"type\":\"Restrain\",\"visualEffectId\":106600202}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "addActionId": [
+                "Cookie0660StunSoundDelay"
+              ],
+              "duration": "$Value1",
+              "endActionId": [
+                "Cookie0660StunAttackDelay"
+              ],
+              "immediate": true,
+              "maxStack": 1,
+              "ownerEffectType": "None",
+              "random": 1,
+              "resetOnStack": true,
+              "tag": "RibbonStun",
+              "type": "Restrain",
+              "visualEffectId": 106600202
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "4"
+  },
+  {
+    "id": "Cookie0660StunSoundDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Origin\",\"trigger\":[{\"duration\":0.5,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Origin\",\"nextActionId\":[\"Cookie0660StunSound\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Origin",
+          "trigger": [
+            {
+              "duration": 0.5,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Origin",
+              "nextActionId": [
+                "Cookie0660StunSound"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0660StunSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/pc/cookie0660/ribbon_loop\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/pc/cookie0660/ribbon_loop",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0660StunAttackDelay",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":0.4,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"nextActionId\":[\"Cookie0660StunAttack\"],\"tag\":\"Delay\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": 0.4,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "nextActionId": [
+                "Cookie0660StunAttack"
+              ],
+              "tag": "Delay",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0660StunAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"event:/se/battle/pc/cookie0660/ribbon_loop\",\"targetType\":\"Target\",\"type\":\"StopEventSound\"},{\"stringValue\":\"event:/se/battle/pc/cookie0660/ribbon_end\",\"type\":\"PlayEventSound\"},{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Darkness\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"tag\":\"Attack\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "event:/se/battle/pc/cookie0660/ribbon_loop",
+          "targetType": "Target",
+          "type": "StopEventSound"
+        },
+        {
+          "stringValue": "event:/se/battle/pc/cookie0660/ribbon_end",
+          "type": "PlayEventSound"
+        },
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Darkness",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "tag": "Attack",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "10.335"
+  }
+]

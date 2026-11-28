@@ -1,0 +1,210 @@
+[
+  {
+    "split_binary_group_id": 1392440344,
+    "id": 2003013,
+    "land_difficulty": 25,
+    "land_difficulty__enum": "Time_Story",
+    "stage_type": 39,
+    "stage_type__enum": "TimeAdventureRunMiniGame",
+    "stage_params": [
+      "MultiLane"
+    ],
+    "land_name": {
+      "tstring": {
+        "key": "Land.LandName.2003013"
+      }
+    },
+    "land_name__en": "Ride Through Crisis!",
+    "increase_level": 1,
+    "recommendation_power": 50,
+    "level_design_resource_key": "level_time003013_run",
+    "decoration_resource_key": "deco_time003013_run",
+    "require_item_id": {
+      "int": 1406991719
+    },
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 1,
+    "adventure_combat_power_weight": 1.747,
+    "bgm_event_path": "event:/music/battle/bgm_battle_time_02_run",
+    "battle_ready_background_resource_key": "map_time_ep03_ready_back_2",
+    "scenario": "TimeEpisode3RunGame",
+    "scenario_values": [
+      "3500",
+      "3"
+    ],
+    "land_rule_ids": [
+      1317825926,
+      1318601705
+    ],
+    "team_setting_background_resource_key": "map_time_ep03_ready_back_2",
+    "is_use_clockwork": true,
+    "require_clockwork": 1,
+    "adjust_spec_id": {
+      "no_int": {}
+    },
+    "fixed_team_preset_id": {
+      "int": 1506598805
+    },
+    "land_clear_requirement_types": [
+      20
+    ],
+    "land_clear_requirement_types__enum": [
+      "LandRequirement_Clear_MonsterObstacleDestruction"
+    ],
+    "land_clear_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 15
+          }
+        ]
+      }
+    ],
+    "land_fail_requirement_types": [
+      10
+    ],
+    "land_fail_requirement_types__enum": [
+      "LandRequirement_Fail_JellyLineHealthPoint"
+    ],
+    "land_fail_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 70
+          },
+          {
+            "int": 2
+          }
+        ]
+      }
+    ],
+    "episode_id": {
+      "int": 1310642582
+    },
+    "episode_id__ref": {
+      "table": "TimeEpisodes",
+      "key": "episode_id",
+      "id": 1310642582,
+      "rows": 1,
+      "name_en": "Unidentified Entity Detected!",
+      "resource_key": "tep_episode_003"
+    },
+    "land_story_id": {
+      "no_int": {}
+    },
+    "override_result_team_preset_id": {
+      "int": 1316955433
+    }
+  },
+  {
+    "split_binary_group_id": 1392440344,
+    "id": 2004014,
+    "land_difficulty": 25,
+    "land_difficulty__enum": "Time_Story",
+    "stage_type": 39,
+    "stage_type__enum": "TimeAdventureRunMiniGame",
+    "stage_params": [
+      "MultiLane"
+    ],
+    "land_name": {
+      "tstring": {
+        "key": "Land.LandName.2004014"
+      }
+    },
+    "land_name__en": "Drive Toward the Answer!",
+    "increase_level": 1,
+    "recommendation_power": 50,
+    "level_design_resource_key": "level_time004014_run",
+    "decoration_resource_key": "deco_time004014_run",
+    "require_item_id": {
+      "int": 1406991719
+    },
+    "require_item_id__ref": {
+      "table": "Items",
+      "key": "id",
+      "id": 1406991719,
+      "rows": 1,
+      "name_en": "Stamina Jellies",
+      "resource_key": "icon_bravejelly"
+    },
+    "require_item_quantity": 1,
+    "adventure_combat_power_weight": 1.844,
+    "bgm_event_path": "event:/music/battle/bgm_battle_time_02_run",
+    "battle_ready_background_resource_key": "map_time_ep03_ready_back_2",
+    "scenario": "TimeEpisode3RunGame",
+    "scenario_values": [
+      "3500",
+      "3"
+    ],
+    "land_rule_ids": [
+      1317825926,
+      1138789772
+    ],
+    "team_setting_background_resource_key": "map_time_ep03_ready_back_2",
+    "is_use_clockwork": true,
+    "require_clockwork": 1,
+    "adjust_spec_id": {
+      "no_int": {}
+    },
+    "fixed_team_preset_id": {
+      "int": 1506598805
+    },
+    "land_clear_requirement_types": [
+      20
+    ],
+    "land_clear_requirement_types__enum": [
+      "LandRequirement_Clear_MonsterObstacleDestruction"
+    ],
+    "land_clear_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 20
+          }
+        ]
+      }
+    ],
+    "land_fail_requirement_types": [
+      10
+    ],
+    "land_fail_requirement_types__enum": [
+      "LandRequirement_Fail_JellyLineHealthPoint"
+    ],
+    "land_fail_requirement_values": [
+      {
+        "values": [
+          {
+            "int": 70
+          },
+          {
+            "int": 2
+          }
+        ]
+      }
+    ],
+    "episode_id": {
+      "int": 1982715859
+    },
+    "episode_id__ref": {
+      "table": "TimeEpisodes",
+      "key": "episode_id",
+      "id": 1982715859,
+      "rows": 1,
+      "name_en": "Prognosis: Doom",
+      "resource_key": "tep_episode_004"
+    },
+    "land_story_id": {
+      "no_int": {}
+    },
+    "override_result_team_preset_id": {
+      "int": 1316955433
+    }
+  }
+]

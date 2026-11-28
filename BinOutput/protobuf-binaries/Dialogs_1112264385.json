@@ -1,0 +1,955 @@
+[
+  {
+    "dialog_id": 1426237948,
+    "order": 1,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1426237948"
+      }
+    },
+    "random_touch_dialog__en": "Oh, such sweet waves!\nSuch a fresh breeze!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_01",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "tstring": {
+        "key": "Dialog.GetDialog_Special.1426237948"
+      }
+    },
+    "get_cookie_dialog_opening__en": "My lady, the sea\ncurrents are\nso lovely today!",
+    "get_cookie_dialog_opening_sound_key": "event:/voice/ko/cookie0586/loading/loading_01",
+    "get_cookie_dialog_speech_bubble": {
+      "tstring": {
+        "key": "Dialog.GetDialog.1426237948"
+      }
+    },
+    "get_cookie_dialog_speech_bubble__en": "My jellyfish told me\na new story. Would\nyou like to hear?",
+    "get_cookie_dialog_speech_bubble_sound_key": "event:/voice/ko/cookie0586/first/first_01",
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1426237948"
+      }
+    },
+    "random_loading_dialog__en": "My lady, the sea\ncurrents are\nso lovely today!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_01",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1426237948"
+      }
+    },
+    "random_battle_dialog__en": "I\\'ll wash you clean!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0586/battle/battle_01",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1426237948"
+      }
+    },
+    "upgrade_dialog__en": "Ah, the jellyfish\nvoices sound\nclearer now!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_01",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1426237948"
+      }
+    },
+    "random_levelup_dialog__en": "Mmm! Such a refreshing sea!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_01",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1426237948"
+      }
+    },
+    "random_victory_dialog__en": "Yes! I did it for you, my lady!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0586/victory/victory_01",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1426237948"
+      }
+    },
+    "random_lose_dialog__en": "My lady... Do not be concerned with me...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0586/defeat/defeat_01",
+    "skill_sound_key": "event:/se/battle/pc/cookie0586/ko/skill_start_vox",
+    "jump_sound_key": "event:/se/battle/pc/cookie0586/ko/jump",
+    "slide_sound_key": "event:/se/battle/pc/cookie0586/ko/slide",
+    "death_sound_key": "event:/voice/ko/cookie0586/hit/hit_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleKingAssignDialog.1426237948"
+      }
+    },
+    "castle_king_assign_dialog__en": "Me... the King?! Jellyfish, hurry up and tell White Pearl Cookie!",
+    "castle_retainer_assign_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleRetainerAssignDialog.1426237948"
+      }
+    },
+    "castle_retainer_assign_dialog__en": "At your service! Let\\'s make the castle clean and bright!",
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1426237948"
+      }
+    },
+    "castle_touch_dialog__en": "My, that chandelier looks just like a swarm of jellyfish!"
+  },
+  {
+    "dialog_id": 1727004929,
+    "order": 2,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1727004929"
+      }
+    },
+    "random_touch_dialog__en": "Oh my, the coral\nbuds are in full bloom!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_02",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1727004929"
+      }
+    },
+    "random_loading_dialog__en": "Doesn\\'t the rippling\nmoonlight remind\nyou of a shiny pearl?",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_02",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1727004929"
+      }
+    },
+    "random_battle_dialog__en": "Don\\'t you dare touch my lady!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0586/battle/battle_02",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1727004929"
+      }
+    },
+    "upgrade_dialog__en": "The Sea\nspeaks to me.",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_02",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1727004929"
+      }
+    },
+    "random_levelup_dialog__en": "So the Land Cookies eat... this?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_02",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1727004929"
+      }
+    },
+    "random_victory_dialog__en": "Light as a jellyfish!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0586/victory/victory_02",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1727004929"
+      }
+    },
+    "random_lose_dialog__en": "Oops! I missed a spot!",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0586/defeat/defeat_02",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1727004929"
+      }
+    },
+    "castle_touch_dialog__en": "A throne so clean, a throne so bright! Sparkle and shine with all your might!"
+  },
+  {
+    "dialog_id": 1421273625,
+    "order": 3,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1421273625"
+      }
+    },
+    "random_touch_dialog__en": "Dear jellyfish, have\nyou got any stories\nfor White Pearl Cookie?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_03",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1421273625"
+      }
+    },
+    "random_loading_dialog__en": "I\\'ll never forget\nthe day I met\nWhite Pearl Cookie!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_03",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1421273625"
+      }
+    },
+    "random_battle_dialog__en": "What a mess! Shoo!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0586/battle/battle_03",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1421273625"
+      }
+    },
+    "upgrade_dialog__en": "Do not fight the\nwaves. Let them\nlead you!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_03",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1421273625"
+      }
+    },
+    "random_levelup_dialog__en": "I think I can serve my lady better now!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_03",
+    "random_victory_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomVictoryDialog.1421273625"
+      }
+    },
+    "random_victory_dialog__en": "Today\\'s chores are done!",
+    "random_victory_dialog_sound_key": "event:/voice/ko/cookie0586/victory/victory_03",
+    "random_lose_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoseDialog.1421273625"
+      }
+    },
+    "random_lose_dialog__en": "It will all be alright...",
+    "random_lose_dialog_sound_key": "event:/voice/ko/cookie0586/defeat/defeat_03",
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.CastleTouchDialog.1421273625"
+      }
+    },
+    "castle_touch_dialog__en": "The curtains in the banquet hall sway like gentle waves... How lovely!"
+  },
+  {
+    "dialog_id": 1989137634,
+    "order": 4,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1989137634"
+      }
+    },
+    "random_touch_dialog__en": "White Pearl Cookie \nis whom I serve!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_04",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1989137634"
+      }
+    },
+    "random_loading_dialog__en": "If it weren\\'t for\nthe current sent\nby the Sea, I\\'d...",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_04",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1989137634"
+      }
+    },
+    "random_battle_dialog__en": "Shall I remove all impurities here, yes?",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0586/battle/battle_04",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1989137634"
+      }
+    },
+    "upgrade_dialog__en": "Commune with \nthe sea!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_04",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1989137634"
+      }
+    },
+    "random_levelup_dialog__en": "My lady must take care of her delicate fins!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_04",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1931881047,
+    "order": 5,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1931881047"
+      }
+    },
+    "random_touch_dialog__en": "White Pearl Cookie\nis the most lovely Gem\nMermaid there is!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_05",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1931881047"
+      }
+    },
+    "random_loading_dialog__en": "The Sea guided me\nto my lady. T\\'was fate!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_05",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomBattleDialog.1931881047"
+      }
+    },
+    "random_battle_dialog__en": "When I\\'m done, not a spot will remain!",
+    "random_battle_dialog_sound_key": "event:/voice/ko/cookie0586/battle/battle_05",
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1931881047"
+      }
+    },
+    "upgrade_dialog__en": "My lady! \nLet me take\ncare of you!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_05",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1931881047"
+      }
+    },
+    "random_levelup_dialog__en": "Ooh, I feel like floating!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_05",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 2040917965,
+    "order": 6,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.2040917965"
+      }
+    },
+    "random_touch_dialog__en": "Yes, I can talk\nto the jellyfish!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_06",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.2040917965"
+      }
+    },
+    "random_loading_dialog__en": "Watch the coral\nreef dance to the\nsea current!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_06",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.2040917965"
+      }
+    },
+    "upgrade_dialog__en": "Oh, if only my lady\ncould see this now!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_06",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.2040917965"
+      }
+    },
+    "random_levelup_dialog__en": "I\\'ve never tasted such flavor before!",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_06",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1410912656,
+    "order": 7,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1410912656"
+      }
+    },
+    "random_touch_dialog__en": "Brush and shine!\nClean and bright!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_07",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1410912656"
+      }
+    },
+    "random_loading_dialog__en": "Some day,\nyour luster will\nshine through!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_07",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1410912656"
+      }
+    },
+    "upgrade_dialog__en": "Hmm? This place\ncould use some\ntidying up!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_07",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1410912656"
+      }
+    },
+    "random_levelup_dialog__en": "May I bring some dishes from home in return?",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_07",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1826324744,
+    "order": 8,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1826324744"
+      }
+    },
+    "random_touch_dialog__en": "The sea is calling us...!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_08",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1826324744"
+      }
+    },
+    "random_loading_dialog__en": "You must keep your\nfins and scales\nbright and clean!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_08",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1826324744"
+      }
+    },
+    "upgrade_dialog__en": "A little polishing\nwon\\'t hurt!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_08",
+    "random_levelup_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLevelupDialog.1826324744"
+      }
+    },
+    "random_levelup_dialog__en": "Do you have any more? \nI\\'d like to bring some for White Pearl Cookie...",
+    "random_levelup_dialog_sound_key": "event:/voice/ko/cookie0586/levelup/levelup_08",
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1368812068,
+    "order": 9,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1368812068"
+      }
+    },
+    "random_touch_dialog__en": "Do you know what\nit feels like floating\nacross the sea?",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_09",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1368812068"
+      }
+    },
+    "random_loading_dialog__en": "Almighty Sea\nis behind all\nfateful encounters!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_09",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1368812068"
+      }
+    },
+    "upgrade_dialog__en": "I just want to be\nof help to White\nPearl Cookie!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_09",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1280226420,
+    "order": 10,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1280226420"
+      }
+    },
+    "random_touch_dialog__en": "Just let the sea\ncarry you! It\\'s quite\nnice, you know!",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_10",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomLoadingDialog.1280226420"
+      }
+    },
+    "random_loading_dialog__en": "My job is to keep White\nPearl Cookie beautiful\nas always!",
+    "random_loading_dialog_sound_key": "event:/voice/ko/cookie0586/loading/loading_10",
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "tstring": {
+        "key": "Dialog.UpgradeDialog.1280226420"
+      }
+    },
+    "upgrade_dialog__en": "I\\'ll make these\nwaters the cleanest\nin all of Earthbread!",
+    "upgrade_dialog_sound_key": "event:/voice/ko/cookie0586/upgrade/upgrade_10",
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  },
+  {
+    "dialog_id": 1517475558,
+    "order": 11,
+    "cookie_id": 1927523849,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1927523849,
+      "rows": 1,
+      "name_en": "Frilled Jellyfish Cookie",
+      "resource_key": "cookie0586"
+    },
+    "random_touch_dialog": {
+      "tstring": {
+        "key": "Dialog.RandomTouchDialog.1517475558"
+      }
+    },
+    "random_touch_dialog__en": "If I let the waves\ntake over, it feels\nas if I\\'m one of them.",
+    "random_touch_dialog_sound_key": "event:/voice/ko/cookie0586/touch/touch_11",
+    "random_touch_dialog_type": [
+      1,
+      2
+    ],
+    "random_touch_dialog_type__enum": [
+      "Town",
+      "Island"
+    ],
+    "get_cookie_dialog_opening": {
+      "no_tstring": {}
+    },
+    "get_cookie_dialog_speech_bubble": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog": {
+      "no_tstring": {}
+    },
+    "random_loading_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "random_battle_dialog": {
+      "no_tstring": {}
+    },
+    "random_battle_dialog_skin_tier": {
+      "no_int": {}
+    },
+    "upgrade_dialog": {
+      "no_tstring": {}
+    },
+    "random_levelup_dialog": {
+      "no_tstring": {}
+    },
+    "random_victory_dialog": {
+      "no_tstring": {}
+    },
+    "random_lose_dialog": {
+      "no_tstring": {}
+    },
+    "random_transform_touch_dialog": {
+      "no_tstring": {}
+    },
+    "castle_king_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_retainer_assign_dialog": {
+      "no_tstring": {}
+    },
+    "castle_touch_dialog": {
+      "no_tstring": {}
+    }
+  }
+]

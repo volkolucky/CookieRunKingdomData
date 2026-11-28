@@ -1,0 +1,3041 @@
+[
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201011,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.3,
+    "close_duration": 0.833,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10117/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.2,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201012,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 4,
+    "skill_class_type__enum": "DashAndAttack",
+    "skill_class_parameter": [
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "attack_stiff_point": 1,
+    "find_target_radius": 6.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "run_duration": 2.0,
+    "close_duration": 0.6,
+    "time_scale": 1.0,
+    "sound_key_start": "event:/se/battle/npc/m10117/skill2",
+    "sound_key_run": "event:/se/battle/npc/m10117/skill2_loop",
+    "sound_key_close": "event:/se/battle/npc/m10117/skill2_end",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      2.0
+    ],
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      0.0
+    ],
+    "magic_stat_type3": 200014,
+    "magic_stat_type3__enum": "Skill_PushDistanceDuration",
+    "value3": [
+      3.2,
+      0.2
+    ],
+    "magic_stat_type4": 200009,
+    "magic_stat_type4__enum": "Skill_Stun",
+    "value4": [
+      1.0,
+      1.0
+    ],
+    "magic_stat_type5": 200012,
+    "magic_stat_type5__enum": "Skill_CameraShake",
+    "value5": [
+      6.0,
+      0.2
+    ],
+    "magic_stat_type6": 203002,
+    "magic_stat_type6__enum": "Skill_DashAndAttack_RangeBound",
+    "value6": [
+      3.25
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 20101201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 246,
+    "skill_class_type__enum": "Debuff_DecreaseDefencePoint",
+    "skill_class_parameter": [
+      50.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320101,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320101,
+      "rows": 1,
+      "resource_key": "m10117"
+    },
+    "parent_skill_id": 201012,
+    "animation_name": "skill2_loop",
+    "time_keys": [
+      0.5
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201021,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10116/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201031,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.3,
+    "close_duration": 0.833,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10132/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.2,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201032,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 4,
+    "skill_class_type__enum": "DashAndAttack",
+    "skill_class_parameter": [
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "attack_stiff_point": 1,
+    "find_target_radius": 6.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "run_duration": 2.0,
+    "close_duration": 0.6,
+    "time_scale": 1.0,
+    "sound_key_run": "event:/se/battle/npc/m10132/skill2_loop",
+    "sound_key_close": "event:/se/battle/npc/m10132/skill2_end",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      2.0
+    ],
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      0.0
+    ],
+    "magic_stat_type3": 200014,
+    "magic_stat_type3__enum": "Skill_PushDistanceDuration",
+    "value3": [
+      1.0,
+      0.2
+    ],
+    "magic_stat_type4": 200009,
+    "magic_stat_type4__enum": "Skill_Stun",
+    "value4": [
+      1.0,
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 20103201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 246,
+    "skill_class_type__enum": "Debuff_DecreaseDefencePoint",
+    "skill_class_parameter": [
+      50.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320103,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320103,
+      "rows": 1,
+      "name_en": "Choco Roll Hoglet",
+      "resource_key": "m10117"
+    },
+    "parent_skill_id": 201032,
+    "animation_name": "skill2_loop",
+    "time_keys": [
+      0.5
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201041,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.201041"
+      }
+    },
+    "name__en": "Ram",
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.201041"
+      }
+    },
+    "desc__en": "Rams into the target, attacking with its sharp tusks.",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.3,
+    "close_duration": 0.833,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10117/skill1",
+    "skill_resource_key": "m20104_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.2,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 201042,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.201042"
+      }
+    },
+    "name__en": "Slam",
+    "skill_class_type": 4,
+    "skill_class_type__enum": "DashAndAttack",
+    "skill_class_parameter": [
+      1.5
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.201042"
+      }
+    },
+    "desc__en": "Charges forward to deliver a body slam.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "attack_stiff_point": 1,
+    "find_target_radius": 6.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 2.0,
+    "run_duration": 2.0,
+    "close_duration": 0.6,
+    "time_scale": 1.0,
+    "sound_key_start": "event:/se/battle/npc/m10117/skill2",
+    "sound_key_run": "event:/se/battle/npc/m10117/skill2_loop",
+    "sound_key_close": "event:/se/battle/npc/m10117/skill2_end",
+    "skill_resource_key": "m20104_skill2",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      2.0
+    ],
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      0.0
+    ],
+    "magic_stat_type3": 200014,
+    "magic_stat_type3__enum": "Skill_PushDistanceDuration",
+    "value3": [
+      3.2,
+      0.2
+    ],
+    "magic_stat_type4": 200009,
+    "magic_stat_type4__enum": "Skill_Stun",
+    "value4": [
+      1.0,
+      1.0
+    ],
+    "magic_stat_type5": 200012,
+    "magic_stat_type5__enum": "Skill_CameraShake",
+    "value5": [
+      6.0,
+      0.2
+    ],
+    "magic_stat_type6": 203002,
+    "magic_stat_type6__enum": "Skill_DashAndAttack_RangeBound",
+    "value6": [
+      3.25
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 20104201,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 246,
+    "skill_class_type__enum": "Debuff_DecreaseDefencePoint",
+    "skill_class_parameter": [
+      50.0,
+      0.3
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320104,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320104,
+      "rows": 1,
+      "name_en": "Choco Roll Hog Rider",
+      "resource_key": "m10117"
+    },
+    "parent_skill_id": 201042,
+    "animation_name": "skill2_loop",
+    "time_keys": [
+      0.5
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 7,
+    "target_scope_type__enum": "Enemy",
+    "search_condition_type": 38,
+    "search_condition_type__enum": "Character_Saved"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202011,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.202011"
+      }
+    },
+    "name__en": "Summon Cake Hound",
+    "skill_class_type": 158,
+    "skill_class_type__enum": "Special202011",
+    "skill_class_parameter": [
+      0.0,
+      0.0,
+      0.5,
+      17.0,
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.202011"
+      }
+    },
+    "desc__en": "Periodically summons Cake Hounds and Cake Wolves.",
+    "data_index": 1,
+    "priority": 1,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 99.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "time_scale": 1.0,
+    "skill_resource_key": "m20201_skill1",
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202021,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10111/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202031,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.383,
+    "close_duration": 0.35,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10115/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      0.8,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202061,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10116/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202071,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10111/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202081,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.383,
+    "close_duration": 0.32,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10115/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      0.8,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202091,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.383,
+    "close_duration": 0.35,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10116/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 202101,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.6,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "sound_key_close": "event:/se/battle/npc/m10111/skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205011,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 156,
+    "skill_class_type__enum": "Special102181",
+    "skill_class_parameter": [
+      6.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 102181,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.333,
+    "close_duration": 0.5,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_scratch_normal"
+    ],
+    "sound_event_timings": [
+      0.35
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205012,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205013,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320501,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320501,
+      "rows": 1,
+      "name_en": "Black Sugar Lynx Golem",
+      "resource_key": "m10218"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205021,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 157,
+    "skill_class_type__enum": "Special102201",
+    "skill_class_parameter": [
+      0.3,
+      1.0,
+      5.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 102201,
+    "projectile_offset": {
+      "x": 0.5,
+      "z": 0.8
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.73,
+    "close_duration": 0.6,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 204000,
+    "magic_stat_type2__enum": "SkillCondition_ExclusiveRange",
+    "value2": [
+      2.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205022,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.73,
+    "close_duration": 0.6,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      0.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205023,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      0.0
+    ],
+    "magic_stat_type4": 200012,
+    "magic_stat_type4__enum": "Skill_CameraShake",
+    "value4": [
+      6.0,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205024,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320502,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320502,
+      "rows": 1,
+      "name_en": "Black Sugar Scorpion Golem",
+      "resource_key": "m10220"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205031,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 0.55,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_bumping_normal"
+    ],
+    "sound_event_timings": [
+      0.45
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205032,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 6,
+    "skill_class_type__enum": "Teleport",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 6.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.933,
+    "close_duration": 0.833,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200029,
+    "magic_stat_type2__enum": "Skill_InitialRemainCost",
+    "value2": [
+      0.0
+    ],
+    "magic_stat_type3": 200008,
+    "magic_stat_type3__enum": "Skill_AirborneWeakDistanceHeightDuration",
+    "value3": [
+      3.0,
+      3.0,
+      0.6
+    ],
+    "magic_stat_type4": 204000,
+    "magic_stat_type4__enum": "SkillCondition_ExclusiveRange",
+    "value4": [
+      2.0
+    ],
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      1.3,
+      1.0
+    ],
+    "magic_stat_type6": 203002,
+    "magic_stat_type6__enum": "Skill_DashAndAttack_RangeBound",
+    "value6": [
+      3.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_shootdown_normal",
+      "event:/se/battle/npc/npc_common/physics_shootup_normal"
+    ],
+    "sound_event_timings": [
+      0.1,
+      0.9
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205033,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      3.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205034,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320503,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320503,
+      "rows": 1,
+      "name_en": "Black Sugar Worm Golem",
+      "resource_key": "m10222"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205041,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 3,
+    "skill_class_type__enum": "StandOffAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 102031,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 5.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.433,
+    "close_duration": 0.3,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205042,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 3,
+    "skill_class_type__enum": "StandOffAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_id": 102031,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 5.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.433,
+    "close_duration": 0.3,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200021,
+    "magic_stat_type2__enum": "Skill_Restrain",
+    "value2": [
+      2.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205043,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205044,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320504,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320504,
+      "rows": 1,
+      "name_en": "Black Sugar Spider Golem",
+      "resource_key": "m10224"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205051,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.033,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      0.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m10235/attack"
+    ],
+    "sound_event_timings": [
+      0.4
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205052,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 47,
+    "skill_class_type__enum": "Monster102262",
+    "skill_class_parameter": [
+      4.0,
+      5.0,
+      19.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 0.5,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      0.0
+    ],
+    "magic_stat_type4": 200012,
+    "magic_stat_type4__enum": "Skill_CameraShake",
+    "value4": [
+      20.0,
+      1.0
+    ],
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      0.8,
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m10235/skill1"
+    ],
+    "sound_event_timings": [
+      0.2333333333
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205053,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      10.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205054,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      10.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320505,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320505,
+      "rows": 1,
+      "name_en": "Black Sugar Golem",
+      "resource_key": "m10226"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205061,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 48,
+    "skill_class_type__enum": "Monster102281",
+    "skill_class_parameter": [
+      30.0,
+      0.01,
+      0.25,
+      1.0,
+      0.1
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 7.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.533,
+    "run_duration": 0.333,
+    "close_duration": 0.6,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/electric_shoot_normal"
+    ],
+    "sound_event_timings": [
+      0.3
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205062,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      2.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205063,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      5.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320506,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320506,
+      "rows": 1,
+      "name_en": "Black Sugar Eagle Golem",
+      "resource_key": "m10228"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205071,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.033,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      3.0,
+      0.3
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      1.0,
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_hitdown_normal"
+    ],
+    "sound_event_timings": [
+      0.45
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205072,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 47,
+    "skill_class_type__enum": "Monster102262",
+    "skill_class_parameter": [
+      4.0,
+      5.0,
+      19.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 0.5,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      0.0
+    ],
+    "magic_stat_type4": 200012,
+    "magic_stat_type4__enum": "Skill_CameraShake",
+    "value4": [
+      20.0,
+      1.0
+    ],
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      0.8,
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal",
+      "event:/se/battle/npc/npc_common/physics_hitdown_normal"
+    ],
+    "sound_event_timings": [
+      0.01,
+      0.6
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205073,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      15.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205074,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      10.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320507,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320507,
+      "rows": 1,
+      "name_en": "Black Sugar Golem",
+      "resource_key": "m10226"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205081,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.205081"
+      }
+    },
+    "name__en": "Swing",
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.205081"
+      }
+    },
+    "desc__en": "Swings fists with great fury.",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.5,
+    "close_duration": 1.033,
+    "time_scale": 1.0,
+    "skill_resource_key": "m20508_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      4.0,
+      0.5
+    ],
+    "magic_stat_type3": 200009,
+    "magic_stat_type3__enum": "Skill_Stun",
+    "value3": [
+      2.0,
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_hitdown_normal"
+    ],
+    "sound_event_timings": [
+      0.45
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205082,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.205082"
+      }
+    },
+    "name__en": "Stonefall",
+    "skill_class_type": 47,
+    "skill_class_type__enum": "Monster102262",
+    "skill_class_parameter": [
+      4.0,
+      5.0,
+      19.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.205082"
+      }
+    },
+    "desc__en": "Leaps forward and strikes the ground with both arms.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 0.5,
+    "skill_resource_key": "m20508_skill2",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      0.0
+    ],
+    "magic_stat_type4": 200012,
+    "magic_stat_type4__enum": "Skill_CameraShake",
+    "value4": [
+      20.0,
+      1.0
+    ],
+    "magic_stat_type5": 200009,
+    "magic_stat_type5__enum": "Skill_Stun",
+    "value5": [
+      0.8,
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal",
+      "event:/se/battle/npc/npc_common/physics_hitdown_normal"
+    ],
+    "sound_event_timings": [
+      0.01,
+      0.6
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205083,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 159,
+    "skill_class_type__enum": "Monster205013",
+    "skill_class_parameter": [
+      20.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.633,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.5,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 205084,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 211,
+    "skill_class_type__enum": "Buff_Barrier",
+    "skill_class_parameter": [
+      99.0,
+      10.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320508,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320508,
+      "rows": 1,
+      "name_en": "Black Sugar Golem",
+      "resource_key": "m10226"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206021,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.206021"
+      }
+    },
+    "name__en": "Headshot",
+    "skill_class_type": 160,
+    "skill_class_type__enum": "Monster206021",
+    "skill_class_parameter": [
+      3.0,
+      2.0
+    ],
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.206021"
+      }
+    },
+    "desc__en": "Takes an accurate and powerful shot at certain intervals. Take cover!",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 206021,
+    "projectile_offset": {
+      "y": 2.0,
+      "z": 2.4
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 25.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.167,
+    "close_duration": 0.333,
+    "time_scale": 1.0,
+    "skill_resource_key": "m20602_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m20602/attack"
+    ],
+    "sound_event_timings": [
+      0.3
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206031,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 0.8,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.267,
+    "close_duration": 0.467,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206041,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 0.8,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.667,
+    "close_duration": 0.2,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_bat_normal"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206051,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.667,
+    "close_duration": 0.2,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_bat_normal"
+    ],
+    "sound_event_timings": [
+      0.5
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206061,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 3,
+    "skill_class_type__enum": "StandOffAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 102131,
+    "projectile_offset": {
+      "x": 0.3
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 6.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.8,
+    "close_duration": 0.233,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_shoot_normal"
+    ],
+    "sound_event_timings": [
+      0.6
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206071,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 3,
+    "skill_class_type__enum": "StandOffAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 102131,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 5.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.833,
+    "close_duration": 0.8,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal"
+    ],
+    "sound_event_timings": [
+      0.55
+    ],
+    "skill_hit_sound_event_path": "event:/se/battle/npc/npc_common/fire_explosion_normal"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206072,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 154,
+    "skill_class_type__enum": "Special102142",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 2,
+    "priority": 2,
+    "projectile_id": 102142,
+    "projectile_offset": {
+      "x": -0.2,
+      "y": 0.2,
+      "z": 0.5
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "find_target_radius": 5.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 1.033,
+    "close_duration": 0.667,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200021,
+    "magic_stat_type2__enum": "Skill_Restrain",
+    "value2": [
+      2.0
+    ],
+    "magic_stat_type3": 200029,
+    "magic_stat_type3__enum": "Skill_InitialRemainCost",
+    "value3": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/physics_throw_normal"
+    ],
+    "sound_event_timings": [
+      0.75
+    ],
+    "skill_hit_sound_event_path": "event:/se/battle/npc/npc_common/fire_airshoot_normal"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206081,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 161,
+    "skill_class_type__enum": "Monster206081",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 206021,
+    "projectile_offset": {
+      "y": 2.2,
+      "z": 0.2
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 25.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.167,
+    "close_duration": 0.333,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 206091,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 3,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "run_duration": 9999.0,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {}
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208011,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 3,
+    "skill_class_type__enum": "StandOffAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 103031,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 6.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.7,
+    "close_duration": 0.433,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/liquid_shoot_normal"
+    ],
+    "sound_event_timings": [
+      0.45
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208012,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      99.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320801,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320801,
+      "rows": 1,
+      "name_en": "Blue Pomegranate Snake",
+      "resource_key": "m10303"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208021,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 3,
+    "skill_class_type__enum": "StandOffAttack",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 103041,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 7.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.7,
+    "close_duration": 0.433,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/liquid_airshoot_normal"
+    ],
+    "sound_event_timings": [
+      0.45
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208022,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      99.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320802,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320802,
+      "rows": 1,
+      "name_en": "Red Pomegranate Snake",
+      "resource_key": "m10304"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208031,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 55,
+    "skill_class_type__enum": "Monster103051",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_id": 103051,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 8.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.467,
+    "close_duration": 0.2,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/liquid_airshoot_normal"
+    ],
+    "sound_event_timings": [
+      0.45
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208032,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      99.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320803,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320803,
+      "rows": 1,
+      "name_en": "Two-headed Pomegranate Snake",
+      "resource_key": "m10305"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208041,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 60,
+    "skill_class_type__enum": "Monster103131",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {
+      "z": 0.5
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 6.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.433,
+    "close_duration": 0.867,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/electric_laser_normal"
+    ],
+    "sound_event_timings": [
+      0.25
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208042,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      99.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320801,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320801,
+      "rows": 1,
+      "name_en": "Blue Pomegranate Snake",
+      "resource_key": "m10303"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208051,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 61,
+    "skill_class_type__enum": "Monster103141",
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {
+      "z": 0.5
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 7.0,
+    "target_type": 6,
+    "target_type__enum": "RandomCharacters",
+    "target_parameter": 3.0,
+    "start_duration": 0.367,
+    "close_duration": 0.333,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/electric_laser_normal"
+    ],
+    "sound_event_timings": [
+      0.25
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208052,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      99.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320801,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320801,
+      "rows": 1,
+      "name_en": "Blue Pomegranate Snake",
+      "resource_key": "m10303"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208061,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 62,
+    "skill_class_type__enum": "Monster103151",
+    "skill_class_parameter": [
+      30.0,
+      1.0
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {
+      "z": 0.5
+    },
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 8.0,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.633,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.0,
+      0.15
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/npc_common/electric_laser_normal"
+    ],
+    "sound_event_timings": [
+      0.4
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208062,
+    "name": {
+      "no_tstring": {}
+    },
+    "skill_class_type": 212,
+    "skill_class_type__enum": "Buff_Shield",
+    "skill_class_parameter": [
+      99.0,
+      1.5
+    ],
+    "desc": {
+      "no_tstring": {}
+    },
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "time_scale": 1.0,
+    "cookie_id": 1320801,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1320801,
+      "rows": 1,
+      "name_en": "Blue Pomegranate Snake",
+      "resource_key": "m10303"
+    },
+    "time_keys": [
+      0.0
+    ],
+    "range_offset": {},
+    "offset": {},
+    "target_scope_type": 1,
+    "target_scope_type__enum": "Me"
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208071,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.208071"
+      }
+    },
+    "name__en": "Shred",
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.208071"
+      }
+    },
+    "desc__en": "Attacks foes with its front claws.",
+    "data_index": 1,
+    "is_normal_attack": true,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.367,
+    "close_duration": 0.233,
+    "time_scale": 1.0,
+    "skill_resource_key": "m10308_skill1",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200014,
+    "magic_stat_type2__enum": "Skill_PushDistanceDuration",
+    "value2": [
+      1.0,
+      0.2
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m10308/attack"
+    ],
+    "sound_event_timings": [
+      0.3666666667
+    ]
+  },
+  {
+    "split_binary_group_id": 1436979357,
+    "id": 208072,
+    "name": {
+      "tstring": {
+        "key": "Skill.Name.208072"
+      }
+    },
+    "name__en": "Pin Down",
+    "skill_class_type": 1,
+    "skill_class_type__enum": "CommonAttack",
+    "desc": {
+      "tstring": {
+        "key": "Skill.Desc.208072"
+      }
+    },
+    "desc__en": "Charges at Cookies with its horns.",
+    "data_index": 2,
+    "priority": 2,
+    "projectile_offset": {},
+    "projectile_random_offset": {},
+    "activate_type": 1,
+    "activate_type__enum": "ActionCount",
+    "cost": 2,
+    "find_target_radius": 1.75,
+    "target_type": 1,
+    "target_type__enum": "NearestCharacters",
+    "target_parameter": 1.0,
+    "start_duration": 0.333,
+    "close_duration": 0.4,
+    "time_scale": 1.0,
+    "skill_resource_key": "m10308_skill2",
+    "magic_stat_type1": 200001,
+    "magic_stat_type1__enum": "Skill_AttackPointRate",
+    "value1": [
+      1.0
+    ],
+    "magic_stat_type2": 200008,
+    "magic_stat_type2__enum": "Skill_AirborneWeakDistanceHeightDuration",
+    "value2": [
+      2.0,
+      4.0,
+      0.6
+    ],
+    "range_offset": {},
+    "offset": {},
+    "sound_event_paths": [
+      "event:/se/battle/npc/m10308/skill1"
+    ],
+    "sound_event_timings": [
+      0.3333333333
+    ]
+  }
+]

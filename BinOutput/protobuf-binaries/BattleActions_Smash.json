@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "Bad4Member",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"tag\":\"Bad4Member\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "tag": "Bad4Member",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeasonRulePoisonCloud",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"Enemy\"}],\"stringValue\":\"SelectNonBad4Character\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"},{\"casterType\":\"Caster\",\"id\":1348508668,\"stringValue\":\"MakePoisonCloudEffect\",\"targetType\":\"Target\",\"type\":\"ScenarioMethod\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "SelectNonBad4Character",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        },
+        {
+          "casterType": "Caster",
+          "id": 1348508668,
+          "stringValue": "MakePoisonCloudEffect",
+          "targetType": "Target",
+          "type": "ScenarioMethod"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SelectNonBad4Character",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Bad4Member\",\"tag\":\"Bad4Member\",\"targetType\":\"Target\",\"type\":\"Trigger\",\"valueEquals\":0},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashApplyPoisonCloud\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Bad4Member",
+                "tag": "Bad4Member",
+                "targetType": "Target",
+                "type": "Trigger",
+                "valueEquals": 0
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashApplyPoisonCloud"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashApplyPoisonCloud",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\"}],\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"PoisonCloud\",\"tick\":\"$Value2\",\"type\":\"Poisoned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "PoisonCloud",
+              "tick": "$Value2",
+              "type": "Poisoned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "1",
+    "value3": "4"
+  },
+  {
+    "id": "SmashSeasonRuleBuffToBad4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"search\":[{\"scopeType\":\"Me\",\"targetActionTag\":\"Bad4Member\",\"targetCounterType\":\"Trigger\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "scopeType": "Me",
+              "targetActionTag": "Bad4Member",
+              "targetCounterType": "Trigger"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.15"
+  },
+  {
+    "id": "SmashSeasonRuleIncreaseFireAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":\"$Value1\",\"maxStack\":1,\"targetElement\":\"Fire\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "targetElement": "Fire",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0.1"
+  },
+  {
+    "id": "SmashSeasonRuleBurn",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Origin\",\"search\":[{\"scopeType\":\"Enemy\"}],\"stringValue\":\"SmashApplyBurn\",\"targetType\":\"Origin\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Origin",
+          "search": [
+            {
+              "scopeType": "Enemy"
+            }
+          ],
+          "stringValue": "SmashApplyBurn",
+          "targetType": "Origin",
+          "type": "InvokeAction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashApplyBurn",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value3\",\"element\":\"Fire\"}],\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tick\":\"$Value2\",\"type\":\"Burned\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "attackInfo": [
+                {
+                  "attackPointRate": "$Value3",
+                  "element": "Fire"
+                }
+              ],
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tick": "$Value2",
+              "type": "Burned"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "5",
+    "value2": "1",
+    "value3": "0.4"
+  },
+  {
+    "id": "SmashSeasonRuleTagWaterCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IsWater\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "IsWater",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeasonRuleActiveSkillTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"from\":\"AllyCookie\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Invoker\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"SmashSeason6OnActiveSkill\"],\"resetOnStack\":true,\"tag\":\"Trigger\",\"type\":\"ActiveSkill\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "from": "AllyCookie",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Invoker",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "SmashSeason6OnActiveSkill"
+              ],
+              "resetOnStack": true,
+              "tag": "Trigger",
+              "type": "ActiveSkill"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6OnActiveSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"SmashSeasonRuleTagWaterCookies\",\"tag\":\"IsWater\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"SmashSeason6ActiveSkillWaterCookie\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Target\",\"invokeTarget\":\"Caster\",\"nextActionId\":[\"SmashSeason6ActiveSkillNormal\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "SmashSeasonRuleTagWaterCookies",
+                "tag": "IsWater",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "SmashSeason6ActiveSkillWaterCookie"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Target",
+              "invokeTarget": "Caster",
+              "nextActionId": [
+                "SmashSeason6ActiveSkillNormal"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6ActiveSkillWaterCookie",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"SmashSeason6Stack\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "SmashSeason6Stack",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "25"
+  },
+  {
+    "id": "SmashSeason6ActiveSkillNormal",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"repeatCount\":\"$Value1\",\"stringValue\":\"SmashSeason6Stack\",\"targetType\":\"Target\",\"type\":\"InvokeAction\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "repeatCount": "$Value1",
+          "stringValue": "SmashSeason6Stack",
+          "targetType": "Target",
+          "type": "InvokeAction"
+        }
+      ]
+    },
+    "value1": "15"
+  },
+  {
+    "id": "SmashSeason6Stack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":\"$Value1\",\"tag\":\"Stack\",\"type\":\"Stack\"}],\"type\":\"AddTrigger\"},{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"SmashSeason6Stack\",\"tag\":\"Stack\",\"type\":\"Trigger\",\"valueEquals\":\"$Value1\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashSeason6FullStack\",\"SmashSeason6ResetStack\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": "$Value1",
+              "tag": "Stack",
+              "type": "Stack"
+            }
+          ],
+          "type": "AddTrigger"
+        },
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "SmashSeason6Stack",
+                "tag": "Stack",
+                "type": "Trigger",
+                "valueEquals": "$Value1"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashSeason6FullStack",
+                "SmashSeason6ResetStack"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    },
+    "value1": "100"
+  },
+  {
+    "id": "SmashSeason6ResetStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6Stack.Stack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6Stack.Stack",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6FullStack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"CasterMasterCharacter\",\"subSkill\":[{\"skillId\":1010003,\"skillLevel\":-1}],\"targetType\":\"None\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "CasterMasterCharacter",
+          "subSkill": [
+            {
+              "skillId": 1010003,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "None",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6CheckTarget",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Invincible\",\"targetType\":\"Target\",\"type\":\"AbilityByType\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\"},{\"condition\":{\"actionId\":\"SmashSeason6LowestHP\",\"tag\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashSeason6CheckTargetWaveShield\"]},{\"condition\":{\"actionId\":\"SmashSeason6WaveShield\",\"tag\":\"Stack\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\"},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashSeason6KnockbackAirborne\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Invincible",
+                "targetType": "Target",
+                "type": "AbilityByType",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target"
+            },
+            {
+              "condition": {
+                "actionId": "SmashSeason6LowestHP",
+                "tag": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashSeason6CheckTargetWaveShield"
+              ]
+            },
+            {
+              "condition": {
+                "actionId": "SmashSeason6WaveShield",
+                "tag": "Stack",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target"
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashSeason6KnockbackAirborne"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6CheckTargetWaveShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"SmashSeason6WaveShield\",\"tag\":\"Stack\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashSeason6RemoveWaveShield\"]},{\"condition\":{\"type\":\"None\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashSeason6RemoveLowestHP\"]}],\"targetType\":\"Target\",\"type\":\"Selector\"},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6LowestHP.Target\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "SmashSeason6WaveShield",
+                "tag": "Stack",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashSeason6RemoveWaveShield"
+              ]
+            },
+            {
+              "condition": {
+                "type": "None"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashSeason6RemoveLowestHP"
+              ]
+            }
+          ],
+          "targetType": "Target",
+          "type": "Selector"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6LowestHP.Target",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6KnockbackAirborne",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiAnchor\":true,\"antiReduceEffect\":true,\"antiResist\":true,\"duration\":\"$Value1\",\"tag\":\"Airborne\",\"type\":\"Airborne\",\"useEffect\":false,\"value1\":\"$Value2\",\"value2\":\"$Value3\",\"value3\":\"$Value4\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiAnchor": true,
+              "antiReduceEffect": true,
+              "antiResist": true,
+              "duration": "$Value1",
+              "tag": "Airborne",
+              "type": "Airborne",
+              "useEffect": false,
+              "value1": "$Value2",
+              "value2": "$Value3",
+              "value3": "$Value4"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "1",
+    "value2": "2.5",
+    "value3": "1",
+    "value4": "0.5"
+  },
+  {
+    "id": "SmashSeason6ApplyWaveShieldByTick",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"activeCount\":1,\"duration\":-1,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Owner\",\"maxStack\":1,\"nextActionId\":[\"SmashSeason6AddWaveShield\"],\"tag\":\"Tick\",\"type\":\"Tick\",\"value1\":\"$Value1\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "activeCount": 1,
+              "duration": -1,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Owner",
+              "maxStack": 1,
+              "nextActionId": [
+                "SmashSeason6AddWaveShield"
+              ],
+              "tag": "Tick",
+              "type": "Tick",
+              "value1": "$Value1"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "10"
+  },
+  {
+    "id": "SmashSeason6PrepareWaveShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_Random\",\"conditionValues\":[1],\"priorityType\":\"ExcludeNonTarget\",\"scopeType\":\"AllyCookie\"}],\"targetType\":\"Caster\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Target\",\"type\":\"None\",\"visualEffectId\":[602]}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_Random",
+              "conditionValues": [
+                1
+              ],
+              "priorityType": "ExcludeNonTarget",
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Target",
+              "type": "None",
+              "visualEffectId": [
+                602
+              ]
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6ReduceWaveShieldTick",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"singleValue\":\"$Value1\",\"stringValue\":\"SmashSeason6ApplyWaveShieldByTick.Tick\",\"targetType\":\"CasterMasterCharacter\",\"type\":\"ReduceTriggerTick\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "singleValue": "$Value1",
+          "stringValue": "SmashSeason6ApplyWaveShieldByTick.Tick",
+          "targetType": "CasterMasterCharacter",
+          "type": "ReduceTriggerTick"
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "SmashSeason6AddWaveShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"SmashSeason6PrepareWaveShield\",\"tag\":\"Target\",\"type\":\"Trigger\",\"valueGreater\":1},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"SmashSeason6WaveShield\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "SmashSeason6PrepareWaveShield",
+                "tag": "Target",
+                "type": "Trigger",
+                "valueGreater": 1
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "SmashSeason6WaveShield"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6WaveShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Stack\",\"type\":\"None\",\"visualEffectId\":[603]},{\"duration\":\"$Value1\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Victim\",\"nextActionId\":[\"SmashSeason6RemoveKnockback\"],\"tag\":\"Check\",\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Stack",
+              "type": "None",
+              "visualEffectId": [
+                603
+              ]
+            },
+            {
+              "duration": "$Value1",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Victim",
+              "nextActionId": [
+                "SmashSeason6RemoveKnockback"
+              ],
+              "tag": "Check",
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    },
+    "value1": "0.25"
+  },
+  {
+    "id": "SmashSeason6RemoveKnockback",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6KnockbackAirborne.Airborne\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6KnockbackAirborne.Airborne",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6RemoveWaveShield",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6WaveShield.Stack\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":false},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6KnockbackAirborne.Airborne\",\"targetType\":\"Target\",\"type\":\"RemoveAbility\",\"useEffect\":false},{\"casterType\":\"Caster\",\"count\":1,\"id\":60302,\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6WaveShield.Stack",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6KnockbackAirborne.Airborne",
+          "targetType": "Target",
+          "type": "RemoveAbility",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 60302,
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6LowestHP",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_HealthPointRate_Lowest\",\"conditionValues\":[1],\"scopeType\":\"AllyCookie\"}],\"targetType\":\"Target\",\"trigger\":[{\"duration\":-1,\"isPassive\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Target\",\"type\":\"None\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_HealthPointRate_Lowest",
+              "conditionValues": [
+                1
+              ],
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "targetType": "Target",
+          "trigger": [
+            {
+              "duration": -1,
+              "isPassive": true,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Target",
+              "type": "None"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6RemoveLowestHP",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6LowestHP.Target\",\"targetType\":\"Target\",\"type\":\"RemoveTrigger\",\"useEffect\":false},{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"Revive\",\"targetType\":\"Target\",\"type\":\"RemoveAbilityByType\",\"useEffect\":false},{\"casterType\":\"Caster\",\"singleValues\":[2,0,17.5,0.5],\"stringValue\":\"ExpulsionWithPush\",\"targetType\":\"Target\",\"type\":\"ScenarioMethod\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6LowestHP.Target",
+          "targetType": "Target",
+          "type": "RemoveTrigger",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "Revive",
+          "targetType": "Target",
+          "type": "RemoveAbilityByType",
+          "useEffect": false
+        },
+        {
+          "casterType": "Caster",
+          "singleValues": [
+            2,
+            0,
+            17.5,
+            0.5
+          ],
+          "stringValue": "ExpulsionWithPush",
+          "targetType": "Target",
+          "type": "ScenarioMethod"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6OnFloorEnd",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"stringValue\":\"SmashSeason6LowestHP.Target\",\"targetScopeType\":\"EnemyCookie\",\"targetType\":\"Caster\",\"type\":\"RemoveTrigger\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "stringValue": "SmashSeason6LowestHP.Target",
+          "targetScopeType": "EnemyCookie",
+          "targetType": "Caster",
+          "type": "RemoveTrigger",
+          "useEffect": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6WaveSound",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"stringValue\":\"event:/se/battle/battle_system/smashpvp6_waveeffect\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "stringValue": "event:/se/battle/battle_system/smashpvp6_waveeffect",
+          "type": "PlayEventSound"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason6RemoveWaveFloors",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"CasterMasterCharacter\",\"subSkill\":[{\"skillId\":1010004,\"skillLevel\":-1}],\"targetType\":\"CasterMasterCharacter\",\"type\":\"PlaySubSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "CasterMasterCharacter",
+          "subSkill": [
+            {
+              "skillId": 1010004,
+              "skillLevel": -1
+            }
+          ],
+          "targetType": "CasterMasterCharacter",
+          "type": "PlaySubSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeasonRuleTagMoonCookies",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Others\",\"duration\":\"$Value1\",\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Sleep\",\"targetValue\":\"Sleep\",\"type\":\"ReduceEffect\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":false,\"hideText\":false,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Ability1\",\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value4\"},{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"tag\":\"Ability2\",\"type\":\"IncreaseSkillPenetrateReduceDamage\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Others",
+              "duration": "$Value1",
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Sleep",
+              "targetValue": "Sleep",
+              "type": "ReduceEffect",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": false,
+              "hideText": false,
+              "maxStack": 1,
+              "resetOnStack": true,
+              "tag": "Ability1",
+              "type": "IncreaseHealthPoint",
+              "value1": "$Value4"
+            },
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "maxStack": 1,
+              "tag": "Ability2",
+              "type": "IncreaseSkillPenetrateReduceDamage",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "9999",
+    "value2": "0",
+    "value3": "0.3",
+    "value4": "0.5",
+    "value5": "0.3"
+  },
+  {
+    "id": "SmashSeason7MoonTime0",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ApplyLandRule\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"targetType\":\"Caster\",\"type\":\"RemoveLandRule\"},{\"singleValues\":[9999,2],\"stringValue\":\"#000000\",\"type\":\"SetScreenMood\",\"useEffect\":true},{\"stringValue\":\"event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ApplyLandRule"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "targetType": "Caster",
+          "type": "RemoveLandRule"
+        },
+        {
+          "singleValues": [
+            9999,
+            2
+          ],
+          "stringValue": "#000000",
+          "type": "SetScreenMood",
+          "useEffect": true
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1125720098",
+    "value2": "1726522430"
+  },
+  {
+    "id": "SmashSeason7MoonTime10",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ApplyLandRule\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"targetType\":\"Caster\",\"type\":\"RemoveLandRule\"},{\"singleValues\":[9999,2],\"stringValue\":\"#ACC8FF\",\"type\":\"SetScreenMood\",\"useEffect\":true},{\"stringValue\":\"event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ApplyLandRule"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "targetType": "Caster",
+          "type": "RemoveLandRule"
+        },
+        {
+          "singleValues": [
+            9999,
+            2
+          ],
+          "stringValue": "#ACC8FF",
+          "type": "SetScreenMood",
+          "useEffect": true
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1726522430",
+    "value2": "1125720098"
+  },
+  {
+    "id": "SmashSeason7MoonTime20",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ApplyLandRule\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"targetType\":\"Caster\",\"type\":\"RemoveLandRule\"},{\"singleValues\":[9999,2],\"stringValue\":\"#ACC8FF\",\"type\":\"SetScreenMood\",\"useEffect\":true},{\"stringValue\":\"event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ApplyLandRule"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "targetType": "Caster",
+          "type": "RemoveLandRule"
+        },
+        {
+          "singleValues": [
+            9999,
+            2
+          ],
+          "stringValue": "#ACC8FF",
+          "type": "SetScreenMood",
+          "useEffect": true
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1600134405",
+    "value2": "1726522430"
+  },
+  {
+    "id": "SmashSeason7MoonTime40",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":\"$Value1\",\"targetType\":\"Caster\",\"type\":\"ApplyLandRule\"},{\"casterType\":\"Caster\",\"id\":\"$Value2\",\"targetType\":\"Caster\",\"type\":\"RemoveLandRule\"},{\"singleValues\":[9999,2],\"stringValue\":\"#ACC8FF\",\"type\":\"SetScreenMood\",\"useEffect\":true},{\"stringValue\":\"event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx\",\"type\":\"PlayEventSound\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": "$Value1",
+          "targetType": "Caster",
+          "type": "ApplyLandRule"
+        },
+        {
+          "casterType": "Caster",
+          "id": "$Value2",
+          "targetType": "Caster",
+          "type": "RemoveLandRule"
+        },
+        {
+          "singleValues": [
+            9999,
+            2
+          ],
+          "stringValue": "#ACC8FF",
+          "type": "SetScreenMood",
+          "useEffect": true
+        },
+        {
+          "stringValue": "event:/se/battle/battle_system/ck_smashpvp_battle_moonphase_fx",
+          "type": "PlayEventSound"
+        }
+      ]
+    },
+    "value1": "1726522430",
+    "value2": "1600134405"
+  },
+  {
+    "id": "SmashSeason7MoonPhase",
+    "action_json": {
+      "json_text": "{\"commands\":[]}"
+    },
+    "action_json__json": {
+      "commands": []
+    }
+  },
+  {
+    "id": "SmashSeason7MoonPhaseEmpty",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"antiResist\":true,\"category\":\"Buff\",\"condition\":[{\"isNot\":true,\"type\":\"Indirect\"}],\"duration\":9999,\"from\":\"Me\",\"invokeCaster\":\"Attacker\",\"invokeTarget\":\"Victim\",\"isPassive\":true,\"maxStack\":1,\"nextActionId\":[\"SmashSeason7MoonPhaseEmptyAttack\"],\"tag\":\"EmptyMoon\",\"type\":\"Attack\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "antiResist": true,
+              "category": "Buff",
+              "condition": [
+                {
+                  "isNot": true,
+                  "type": "Indirect"
+                }
+              ],
+              "duration": 9999,
+              "from": "Me",
+              "invokeCaster": "Attacker",
+              "invokeTarget": "Victim",
+              "isPassive": true,
+              "maxStack": 1,
+              "nextActionId": [
+                "SmashSeason7MoonPhaseEmptyAttack"
+              ],
+              "tag": "EmptyMoon",
+              "type": "Attack"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SmashSeason7MoonPhaseEmptyAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"damageType\":\"FixedDamage\",\"useCritical\":false,\"useRandomDamage\":false}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AttackIndirect\",\"useEffect\":false}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "damageType": "FixedDamage",
+              "useCritical": false,
+              "useRandomDamage": false
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AttackIndirect",
+          "useEffect": false
+        }
+      ]
+    },
+    "value1": "1"
+  },
+  {
+    "id": "SmashSeason7MoonPhaseHalf",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"HalfMoon\"},\"group\":[{\"ability\":[{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"EnhanceCasterEffect\",\"targetValue\":\"Sleep\",\"type\":\"EnhanceCasterEffect\",\"value1\":0,\"value2\":\"$Value1\"},{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"DecreaseDebuff\",\"type\":\"DecreaseDebuff\",\"value1\":\"$Value2\"},{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseBuff\",\"type\":\"IncreaseBuff\",\"value1\":\"$Value3\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "category": "Buff",
+                "duration": 9999,
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "HalfMoon"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "EnhanceCasterEffect",
+                      "targetValue": "Sleep",
+                      "type": "EnhanceCasterEffect",
+                      "value1": 0,
+                      "value2": "$Value1"
+                    },
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "DecreaseDebuff",
+                      "type": "DecreaseDebuff",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "IncreaseBuff",
+                      "type": "IncreaseBuff",
+                      "value1": "$Value3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "0.2",
+    "value3": "0.1"
+  },
+  {
+    "id": "SmashSeason7MoonPhaseFull",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"abilityGroup\":[{\"ability\":{\"antiResist\":true,\"category\":\"Buff\",\"duration\":9999,\"immediate\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"FullMoon\"},\"group\":[{\"ability\":[{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseAttackPoint\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value1\"},{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseHealthPoint\",\"type\":\"IncreaseHealthPoint\",\"value1\":\"$Value2\"},{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"Resize\",\"type\":\"Resize\",\"value1\":\"$Value3\",\"value2\":\"$Value4\"},{\"hideIcon\":true,\"hideText\":true,\"maxStack\":1,\"resetOnStack\":true,\"tag\":\"IncreaseMass\",\"type\":\"IncreaseMass\",\"value1\":\"$Value5\"}]}]}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddBuffGroup\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "abilityGroup": [
+            {
+              "ability": {
+                "antiResist": true,
+                "category": "Buff",
+                "duration": 9999,
+                "immediate": true,
+                "maxStack": 1,
+                "resetOnStack": true,
+                "tag": "FullMoon"
+              },
+              "group": [
+                {
+                  "ability": [
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "IncreaseAttackPoint",
+                      "type": "IncreaseAttackPoint",
+                      "value1": "$Value1"
+                    },
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "IncreaseHealthPoint",
+                      "type": "IncreaseHealthPoint",
+                      "value1": "$Value2"
+                    },
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "Resize",
+                      "type": "Resize",
+                      "value1": "$Value3",
+                      "value2": "$Value4"
+                    },
+                    {
+                      "hideIcon": true,
+                      "hideText": true,
+                      "maxStack": 1,
+                      "resetOnStack": true,
+                      "tag": "IncreaseMass",
+                      "type": "IncreaseMass",
+                      "value1": "$Value5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddBuffGroup"
+        }
+      ]
+    },
+    "value1": "2",
+    "value2": "3.5",
+    "value3": "1.5",
+    "value4": "0.5",
+    "value5": "1"
+  },
+  {
+    "id": "SmashSeason7ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":9999,\"hideIcon\":true,\"hideText\":true,\"stateCount\":0,\"type\":\"ReduceDamage\",\"value1\":\"$Value1\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": 9999,
+              "hideIcon": true,
+              "hideText": true,
+              "stateCount": 0,
+              "type": "ReduceDamage",
+              "value1": "$Value1"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "0.5"
+  }
+]

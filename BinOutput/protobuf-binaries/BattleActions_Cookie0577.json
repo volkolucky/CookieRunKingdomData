@@ -1,0 +1,760 @@
+[
+  {
+    "id": "Cookie0577DebuffTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"targets\":[\"Debuff\"],\"type\":\"Category\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isPassive\":true,\"nextActionId\":[\"Cookie0577ReduceDamage\"],\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "targets": [
+                    "Debuff"
+                  ],
+                  "type": "Category"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0577ReduceDamage"
+              ],
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "15",
+    "value2": "0.2",
+    "value3": "2"
+  },
+  {
+    "id": "Cookie0577IncreaeseAttackSpeedOnNormalAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "8",
+    "value2": "0.1",
+    "value3": "10"
+  },
+  {
+    "id": "Cookie0577OnTransformStart",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseAttackSpeed\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackSpeed_Highest\",\"conditionValues\":[2],\"scopeType\":\"AllyCookie\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"category\":\"Buff\",\"duration\":\"$Value4\",\"maxStack\":\"$Value7\",\"resetOnStack\":true,\"tag\":\"ReduceAbilityStat\",\"targetValue\":\"DecreaseAttackSpeed\",\"type\":\"ReduceAbilityStat\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":1057701,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseAttackSpeed",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackSpeed_Highest",
+              "conditionValues": [
+                2
+              ],
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "category": "Buff",
+              "duration": "$Value4",
+              "maxStack": "$Value7",
+              "resetOnStack": true,
+              "tag": "ReduceAbilityStat",
+              "targetValue": "DecreaseAttackSpeed",
+              "type": "ReduceAbilityStat",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1057701,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "8",
+    "value2": "0.25",
+    "value3": "1",
+    "value4": "12",
+    "value5": "0.5",
+    "value6": "0.5",
+    "value7": "1"
+  },
+  {
+    "id": "Cookie0577TransformAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Light\",\"type\":\"Attacker\"},{\"attackPointRate\":\"$Value2\",\"attackPointRateCap\":\"$Value3\",\"attackPointTargetType\":\"AttackerAbilityCount\",\"attackPointTargetValue\":\"IncreaseAttackSpeed\",\"element\":\"Light\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Light",
+              "type": "Attacker"
+            },
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateCap": "$Value3",
+              "attackPointTargetType": "AttackerAbilityCount",
+              "attackPointTargetValue": "IncreaseAttackSpeed",
+              "element": "Light",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2.8428",
+    "value2": "0.75",
+    "value3": "100"
+  },
+  {
+    "id": "Cookie0577OnTransformEnd",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":1,\"id\":1057704,\"targetType\":\"Target\",\"type\":\"ReserveSkill\"},{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0577OnTransformStart.VisualEffect\",\"targetType\":\"Target\",\"type\":\"RemoveVisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1057704,
+          "targetType": "Target",
+          "type": "ReserveSkill"
+        },
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0577OnTransformStart.VisualEffect",
+          "targetType": "Target",
+          "type": "RemoveVisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577IncreaseAttackPointLight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Light\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Light",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.2",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0577M1ReserveSkill4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":11057704,\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 11057704,
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1ReserveSkill5",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"id\":11057705,\"targetType\":\"Caster\",\"type\":\"ReserveSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "id": 11057705,
+          "targetType": "Caster",
+          "type": "ReserveSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1RemoveReserveSkill",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"count\":-1,\"id\":11057704,\"targetType\":\"Target\",\"type\":\"RemoveReservedSkill\"},{\"casterType\":\"Caster\",\"count\":-1,\"id\":11057705,\"targetType\":\"Target\",\"type\":\"RemoveReservedSkill\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "id": 11057704,
+          "targetType": "Target",
+          "type": "RemoveReservedSkill"
+        },
+        {
+          "casterType": "Caster",
+          "count": -1,
+          "id": 11057705,
+          "targetType": "Target",
+          "type": "RemoveReservedSkill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1OnTransformStart",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"tag\":\"IncreaseAttackSpeed\",\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"search\":[{\"conditionType\":\"Character_AttackSpeed_Highest\",\"conditionValues\":[2],\"scopeType\":\"AllyCookie\"}],\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"ability\":[{\"category\":\"Buff\",\"duration\":\"$Value4\",\"maxStack\":\"$Value7\",\"resetOnStack\":true,\"tag\":\"ReduceAbilityStat\",\"targetValue\":\"DecreaseAttackSpeed\",\"type\":\"ReduceAbilityStat\",\"value1\":\"$Value5\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Target\",\"type\":\"AddAbility\"},{\"casterType\":\"Caster\",\"count\":1,\"id\":1057701,\"tag\":\"VisualEffect\",\"targetType\":\"Target\",\"type\":\"VisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "tag": "IncreaseAttackSpeed",
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "search": [
+            {
+              "conditionType": "Character_AttackSpeed_Highest",
+              "conditionValues": [
+                2
+              ],
+              "scopeType": "AllyCookie"
+            }
+          ],
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "ability": [
+            {
+              "category": "Buff",
+              "duration": "$Value4",
+              "maxStack": "$Value7",
+              "resetOnStack": true,
+              "tag": "ReduceAbilityStat",
+              "targetValue": "DecreaseAttackSpeed",
+              "type": "ReduceAbilityStat",
+              "value1": "$Value5"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Target",
+          "type": "AddAbility"
+        },
+        {
+          "casterType": "Caster",
+          "count": 1,
+          "id": 1057701,
+          "tag": "VisualEffect",
+          "targetType": "Target",
+          "type": "VisualEffect"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.25",
+    "value3": "1",
+    "value4": "10",
+    "value5": "0.75",
+    "value6": "0.5",
+    "value7": "1"
+  },
+  {
+    "id": "Cookie0577M1TransformAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Light\",\"type\":\"Attacker\"},{\"attackPointRate\":\"$Value2\",\"attackPointRateCap\":\"$Value3\",\"attackPointTargetType\":\"AttackerAbilityCount\",\"attackPointTargetValue\":\"IncreaseAttackSpeed\",\"element\":\"Light\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Light",
+              "type": "Attacker"
+            },
+            {
+              "attackPointRate": "$Value2",
+              "attackPointRateCap": "$Value3",
+              "attackPointTargetType": "AttackerAbilityCount",
+              "attackPointTargetValue": "IncreaseAttackSpeed",
+              "element": "Light",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "2.8428",
+    "value2": "0.75",
+    "value3": "20"
+  },
+  {
+    "id": "Cookie0577M1OnTransformEnd",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"stringValue\":\"Cookie0577M1OnTransformStart.VisualEffect\",\"targetType\":\"Target\",\"type\":\"RemoveVisualEffect\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "stringValue": "Cookie0577M1OnTransformStart.VisualEffect",
+          "targetType": "Target",
+          "type": "RemoveVisualEffect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1IncreaseAttackPointLight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Light\",\"type\":\"IncreaseAttackPoint\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Light",
+              "type": "IncreaseAttackPoint",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.25",
+    "value3": "1"
+  },
+  {
+    "id": "Cookie0577M1IncreaeseAttackSpeedOnNormalAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"IncreaseAttackSpeed\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "IncreaseAttackSpeed",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.1",
+    "value3": "10"
+  },
+  {
+    "id": "Cookie0577M1DebuffTrigger",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Target\",\"trigger\":[{\"condition\":[{\"targets\":[\"Debuff\"],\"type\":\"Category\"}],\"duration\":-1,\"from\":\"Me\",\"invokeCaster\":\"Owner\",\"invokeTarget\":\"Owner\",\"isPassive\":true,\"nextActionId\":[\"Cookie0577ReduceDamage\"],\"type\":\"InitAbility\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Target",
+          "trigger": [
+            {
+              "condition": [
+                {
+                  "targets": [
+                    "Debuff"
+                  ],
+                  "type": "Category"
+                }
+              ],
+              "duration": -1,
+              "from": "Me",
+              "invokeCaster": "Owner",
+              "invokeTarget": "Owner",
+              "isPassive": true,
+              "nextActionId": [
+                "Cookie0577ReduceDamage"
+              ],
+              "type": "InitAbility"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1ReduceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"antiResist\":true,\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"type\":\"ReduceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "antiResist": true,
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "type": "ReduceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.15",
+    "value3": "3"
+  },
+  {
+    "id": "Cookie0577M1Delayed",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"trigger\":[{\"duration\":0.01,\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Caster\",\"isRemoveOnDie\":true,\"nextActionId\":[\"Cookie0577M1CheckLight\"],\"type\":\"Delay\"}],\"type\":\"AddTrigger\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "trigger": [
+            {
+              "duration": 0.01,
+              "invokeCaster": "Caster",
+              "invokeTarget": "Caster",
+              "isRemoveOnDie": true,
+              "nextActionId": [
+                "Cookie0577M1CheckLight"
+              ],
+              "type": "Delay"
+            }
+          ],
+          "type": "AddTrigger"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1CheckLight",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"casterType\":\"Caster\",\"selector\":[{\"condition\":{\"actionId\":\"Light\",\"targetType\":\"Target\",\"type\":\"CheckSkillElement\"},\"invokeCaster\":\"Caster\",\"invokeTarget\":\"Target\",\"nextActionId\":[\"Cookie0577M1DebuffTrigger\"]}],\"targetScopeType\":\"AllyCookie\",\"targetType\":\"Caster\",\"type\":\"Selector\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "casterType": "Caster",
+          "selector": [
+            {
+              "condition": {
+                "actionId": "Light",
+                "targetType": "Target",
+                "type": "CheckSkillElement"
+              },
+              "invokeCaster": "Caster",
+              "invokeTarget": "Target",
+              "nextActionId": [
+                "Cookie0577M1DebuffTrigger"
+              ]
+            }
+          ],
+          "targetScopeType": "AllyCookie",
+          "targetType": "Caster",
+          "type": "Selector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cookie0577M1AddAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Light\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Light"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "0.798"
+  },
+  {
+    "id": "Cookie0577M1AddattackSkill4",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Light\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Light"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.35"
+  },
+  {
+    "id": "Cookie0577M1Skill4Attack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"element\":\"Light\",\"penetrateReduceDamage\":\"$Value2\"},{\"attackPointRate\":\"$Value3\",\"attackPointRateCap\":\"$Value4\",\"attackPointTargetType\":\"AttackerAbilityCount\",\"attackPointTargetValue\":\"IncreaseAttackSpeed\",\"element\":\"Light\",\"type\":\"Attacker\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "element": "Light",
+              "penetrateReduceDamage": "$Value2"
+            },
+            {
+              "attackPointRate": "$Value3",
+              "attackPointRateCap": "$Value4",
+              "attackPointTargetType": "AttackerAbilityCount",
+              "attackPointTargetValue": "IncreaseAttackSpeed",
+              "element": "Light",
+              "type": "Attacker"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.25",
+    "value2": "0.2",
+    "value3": "0.75",
+    "value4": "20"
+  },
+  {
+    "id": "Cookie0577M1Skill4AddAttack",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"attackInfo\":[{\"attackPointRate\":\"$Value1\",\"attackPointRateCap\":\"$Value3\",\"attackPointTargetType\":\"AttackerStatWithAbility\",\"attackPointTargetValue\":\"DefensePoint\",\"capType\":\"AttackerAttackPoint\",\"penetrateReduceDamage\":\"$Value2\",\"type\":\"AttackPointRate\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"Attack\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "attackInfo": [
+            {
+              "attackPointRate": "$Value1",
+              "attackPointRateCap": "$Value3",
+              "attackPointTargetType": "AttackerStatWithAbility",
+              "attackPointTargetValue": "DefensePoint",
+              "capType": "AttackerAttackPoint",
+              "penetrateReduceDamage": "$Value2",
+              "type": "AttackPointRate"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "Attack"
+        }
+      ]
+    },
+    "value1": "1.05",
+    "value2": "0.2",
+    "value3": "20"
+  },
+  {
+    "id": "Cookie0577M1EnhanceDamage",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"category\":\"Debuff\",\"duration\":\"$Value1\",\"maxStack\":\"$Value3\",\"resetOnStack\":true,\"targetElement\":\"Light\",\"type\":\"EnhanceDamage\",\"value1\":\"$Value2\"}],\"casterType\":\"Caster\",\"targetType\":\"Target\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "category": "Debuff",
+              "duration": "$Value1",
+              "maxStack": "$Value3",
+              "resetOnStack": true,
+              "targetElement": "Light",
+              "type": "EnhanceDamage",
+              "value1": "$Value2"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Target",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "20",
+    "value2": "0.15",
+    "value3": "3"
+  },
+  {
+    "id": "Cookie0577LightOfBlessing",
+    "action_json": {
+      "json_text": "{\"commands\":[{\"ability\":[{\"duration\":\"$Value1\",\"maxStack\":\"$Value4\",\"resetOnStack\":true,\"tag\":\"Main\",\"type\":\"LightOfBlessing\",\"value1\":\"$Value2\",\"value2\":\"$Value3\"}],\"casterType\":\"Caster\",\"targetType\":\"Caster\",\"type\":\"AddAbility\"}]}"
+    },
+    "action_json__json": {
+      "commands": [
+        {
+          "ability": [
+            {
+              "duration": "$Value1",
+              "maxStack": "$Value4",
+              "resetOnStack": true,
+              "tag": "Main",
+              "type": "LightOfBlessing",
+              "value1": "$Value2",
+              "value2": "$Value3"
+            }
+          ],
+          "casterType": "Caster",
+          "targetType": "Caster",
+          "type": "AddAbility"
+        }
+      ]
+    },
+    "value1": "10",
+    "value2": "0.07",
+    "value3": "0.1",
+    "value4": "3"
+  }
+]

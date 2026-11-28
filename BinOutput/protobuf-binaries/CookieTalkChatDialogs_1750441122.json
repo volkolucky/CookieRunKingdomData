@@ -1,0 +1,2971 @@
+[
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 1421392500,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1421392500"
+      }
+    },
+    "chat_dialog__en": "Now, this is unusual. Who could be calling for me?",
+    "next_cookie_chat": [
+      1140873741
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 1140873741,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1140873741"
+      }
+    },
+    "chat_dialog__en": "Hi, Nether Queen Cookie! Welcome to the Cookie Kingdom!",
+    "next_cookie_chat": [
+      1980209525
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 1980209525,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1980209525"
+      }
+    },
+    "chat_dialog__en": "Oh my, an invitation from one very special little Cookie.",
+    "next_cookie_chat": [
+      1561167440
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 1561167440,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1561167440"
+      }
+    },
+    "chat_dialog__en": "Yeah! I\\'ve been wanting to get to know you better. Let\\'s be good friends, okay?",
+    "next_cookie_chat": [
+      2123258956
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 2123258956,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2123258956"
+      }
+    },
+    "chat_dialog__en": "Ha ha. Thanks to you, I may enjoy a brief vacation on Earthbread...",
+    "next_cookie_chat": [
+      1499866827
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 1499866827,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1499866827"
+      }
+    },
+    "chat_dialog__en": "Little one, if you ever need my help, just say the word. As long as it isn\\'t naptime, I may lend you a hand.",
+    "next_cookie_chat": [
+      2063220599
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1260637940,
+    "dialog_id": 2063220599,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 2,
+    "chat_dialog_type__enum": "Emoji",
+    "chat_dialog": {
+      "no_tstring": {}
+    },
+    "emoji_grammar": "thumbsup",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 2023236451,
+    "dialog_id": 1773546360,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1773546360"
+      }
+    },
+    "chat_dialog__en": "How curious. The wraiths seem less restless today.",
+    "next_cookie_chat": [
+      1422710011
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2023236451,
+    "dialog_id": 1422710011,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1422710011"
+      }
+    },
+    "chat_dialog__en": "Perhaps it\\'s thanks to the Star Jellies you gave me, little one?",
+    "next_cookie_chat": [
+      2030630883
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2023236451,
+    "dialog_id": 2030630883,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2030630883"
+      }
+    },
+    "chat_dialog__en": "Really? I had no idea the Star Jellies could do that!",
+    "next_cookie_chat": [
+      1118883236
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2023236451,
+    "dialog_id": 1118883236,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1118883236"
+      }
+    },
+    "chat_dialog__en": "He he. After all, the stronger I become, the more the wraiths will fear me.",
+    "next_cookie_chat": [
+      2110714448
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2023236451,
+    "dialog_id": 2110714448,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2110714448"
+      }
+    },
+    "chat_dialog__en": "Ahh, this peace and quiet is perfect for a nap. Do keep the Star Jellies coming, won\\'t you?",
+    "next_cookie_chat": [
+      2063554514
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2023236451,
+    "dialog_id": 2063554514,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2063554514"
+      }
+    },
+    "chat_dialog__en": "Of course! Whatever you need—just leave it to me!",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1176586962,
+    "dialog_id": 1618731533,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1618731533"
+      }
+    },
+    "chat_dialog__en": "Using my power in Earthbread has always been such a bother, but this time, it worked like a charm.",
+    "next_cookie_chat": [
+      1360672582
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1176586962,
+    "dialog_id": 1360672582,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1360672582"
+      }
+    },
+    "chat_dialog__en": "And I have my little one to thank for this, don\\'t I?",
+    "next_cookie_chat": [
+      1991036443
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1176586962,
+    "dialog_id": 1991036443,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1991036443"
+      }
+    },
+    "chat_dialog__en": "Was that a little more comfortable? I\\'m glad. It\\'ll only get easier from here!",
+    "next_cookie_chat": [
+      1335120214
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1176586962,
+    "dialog_id": 1335120214,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1335120214"
+      }
+    },
+    "chat_dialog__en": "My, what a sweet little soul. Wherever did you come from?",
+    "next_cookie_chat": [
+      1399774382
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1176586962,
+    "dialog_id": 1399774382,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1399774382"
+      }
+    },
+    "chat_dialog__en": "Thank you, little one. I\\'ll put this power to good use—for you.",
+    "next_cookie_chat": [
+      2124148832
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1176586962,
+    "dialog_id": 2124148832,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 2,
+    "chat_dialog_type__enum": "Emoji",
+    "chat_dialog": {
+      "no_tstring": {}
+    },
+    "emoji_grammar": "heart",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 1365932781,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1365932781"
+      }
+    },
+    "chat_dialog__en": "I noticed it while we were adventuring earlier—your scent seems different, Nether Queen Cookie. Am I right?",
+    "next_cookie_chat": [
+      2110446693
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 2110446693,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2110446693"
+      }
+    },
+    "chat_dialog__en": "My, how observant. That\\'s right—I tried the Topping you gave me.",
+    "next_cookie_chat": [
+      1616848829
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 1616848829,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1616848829"
+      }
+    },
+    "chat_dialog__en": "I liked the combination you chose for me, so I\\'ve been using it just as it is.",
+    "next_cookie_chat": [
+      1949764801
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 1949764801,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1949764801"
+      }
+    },
+    "chat_dialog__en": "Well? Does my fragrance suit you, little one?",
+    "next_cookie_chat": [
+      1607054756
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 1607054756,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1607054756"
+      }
+    },
+    "chat_dialog__en": "Of course. Suits you well!",
+    "next_cookie_chat": [
+      1176245225
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 1176245225,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1176245225"
+      }
+    },
+    "chat_dialog__en": "...He he. I do have a soft spot for honest little ones.",
+    "next_cookie_chat": [
+      1366829620
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1967248784,
+    "dialog_id": 1366829620,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1366829620"
+      }
+    },
+    "chat_dialog__en": "Then I suppose I\\'ll keep using whatever Toppings you choose for me.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1974458758,
+    "dialog_id": 1244965520,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1244965520"
+      }
+    },
+    "chat_dialog__en": "Little one, I see you\\'ve sent me a crispy Beascuit.",
+    "next_cookie_chat": [
+      1250936510
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1974458758,
+    "dialog_id": 1250936510,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1250936510"
+      }
+    },
+    "chat_dialog__en": "Yeah! I thought having a Beascuit might make you feel a little safer on your adventures! So, what do you think?",
+    "next_cookie_chat": [
+      1919161617
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1974458758,
+    "dialog_id": 1919161617,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1919161617"
+      }
+    },
+    "chat_dialog__en": "He he. I can\\'t say whether I feel any stronger... but I can certainly tell how adorable you are, little one.",
+    "next_cookie_chat": [
+      2100012359
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1974458758,
+    "dialog_id": 2100012359,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2100012359"
+      }
+    },
+    "chat_dialog__en": "Nether Queen Cookieee!",
+    "next_cookie_chat": [
+      1097461489
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1974458758,
+    "dialog_id": 1097461489,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1097461489"
+      }
+    },
+    "chat_dialog__en": "Ha ha! I\\'m joking. Of course I feel stronger.",
+    "next_cookie_chat": [
+      1565944863
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1974458758,
+    "dialog_id": 1565944863,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1565944863"
+      }
+    },
+    "chat_dialog__en": "As long as I have you in my corner, worrying over me, I\\'ve nothing to fear.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 1857565954,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1857565954"
+      }
+    },
+    "chat_dialog__en": "Hmm... Retirement keeps slipping farther away. Quite the predicament.",
+    "next_cookie_chat": [
+      1994012855
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 1994012855,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1994012855"
+      }
+    },
+    "chat_dialog__en": "Retirement\\'s even farther away? How come?",
+    "next_cookie_chat": [
+      1181729124
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 1181729124,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1181729124"
+      }
+    },
+    "chat_dialog__en": "Little one, you keep making me stronger!",
+    "next_cookie_chat": [
+      2023732177
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 2023732177,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2023732177"
+      }
+    },
+    "chat_dialog__en": "Just how hard are you planning to work me, making me this powerful?",
+    "next_cookie_chat": [
+      1463052307
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 1463052307,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1463052307"
+      }
+    },
+    "chat_dialog__en": "Huh? I just thought it would be nice if you weren\\'t so tired...",
+    "next_cookie_chat": [
+      1388573305
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 1388573305,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1388573305"
+      }
+    },
+    "chat_dialog__en": "He he, I\\'m only teasing. Thank you, little soul.",
+    "next_cookie_chat": [
+      1265399762
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2131108534,
+    "dialog_id": 1265399762,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1265399762"
+      }
+    },
+    "chat_dialog__en": "I won\\'t forget your kindness... not until the waters of Oblivion run dry.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1764348506,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1764348506"
+      }
+    },
+    "chat_dialog__en": "Nether Queen Cookie, why did you keep staring at me during our adventure earlier?",
+    "next_cookie_chat": [
+      1903128404
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1903128404,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1903128404"
+      }
+    },
+    "chat_dialog__en": "I couldn\\'t stop thinking about it and nearly missed my footing!",
+    "next_cookie_chat": [
+      1952305929
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1952305929,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1952305929"
+      }
+    },
+    "chat_dialog__en": "I was merely admiring how even the smallest soul gives their all for the Cookie World.",
+    "next_cookie_chat": [
+      1750635439
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1750635439,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1750635439"
+      }
+    },
+    "chat_dialog__en": "It brought back such a rush of memories, I couldn\\'t help but keep looking.",
+    "next_cookie_chat": [
+      1316223464
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1316223464,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1316223464"
+      }
+    },
+    "chat_dialog__en": "Really...? Was that a compliment...?",
+    "next_cookie_chat": [
+      1172288989
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1172288989,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1172288989"
+      }
+    },
+    "chat_dialog__en": "Oh, it was a compliment. Make no mistake about that.",
+    "next_cookie_chat": [
+      2049921751
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 2049921751,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2049921751"
+      }
+    },
+    "chat_dialog__en": "Having me watch over your soul for all eternity is a very high compliment, you know.",
+    "next_cookie_chat": [
+      1263510926
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1988730721,
+    "dialog_id": 1263510926,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1263510926"
+      }
+    },
+    "chat_dialog__en": "Enough to surprise even me...",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1167001531,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1167001531"
+      }
+    },
+    "chat_dialog__en": "Hi, Nether Queen Cookie!",
+    "next_cookie_chat": [
+      1450133672
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1450133672,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1450133672"
+      }
+    },
+    "chat_dialog__en": "How are you finding the Cookie Kingdom?",
+    "next_cookie_chat": [
+      1564036663
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1564036663,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1564036663"
+      }
+    },
+    "chat_dialog__en": "Nether Queen Cookie?",
+    "next_cookie_chat": [
+      1192768437
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1192768437,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "silhouette",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1192768437"
+      }
+    },
+    "chat_dialog__en": "Who",
+    "next_cookie_chat": [
+      1210863460
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1210863460,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "silhouette",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1210863460"
+      }
+    },
+    "chat_dialog__en": "is messaging me",
+    "next_cookie_chat": [
+      1289480572
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1289480572,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "silhouette",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1289480572"
+      }
+    },
+    "chat_dialog__en": "at naptime?",
+    "next_cookie_chat": [
+      1626380165
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1586611298,
+    "dialog_id": 1626380165,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1626380165"
+      }
+    },
+    "chat_dialog__en": "I\\'m sorry! I\\'m sorry! I didn\\'t know you were asleep! I won\\'t message you at this hour again!",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1231860064,
+    "dialog_id": 1284298675,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1284298675"
+      }
+    },
+    "chat_dialog__en": "Thank you, little one. I\\'ve finished my nap.",
+    "next_cookie_chat": [
+      1760176936
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1231860064,
+    "dialog_id": 1760176936,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1760176936"
+      }
+    },
+    "chat_dialog__en": "Did I startle you? Sorry. The river flooded again, and it\\'s left me a little tired!",
+    "next_cookie_chat": [
+      2100283937
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1231860064,
+    "dialog_id": 2100283937,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2100283937"
+      }
+    },
+    "chat_dialog__en": "No, it\\'s okay! I just...",
+    "next_cookie_chat": [
+      1434752274
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1231860064,
+    "dialog_id": 1434752274,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1434752274"
+      }
+    },
+    "chat_dialog__en": "Note to self: never message Nether Queen Cookie when she\\'s trying to sleep...",
+    "next_cookie_chat": [
+      1587780526
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1231860064,
+    "dialog_id": 1587780526,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1587780526"
+      }
+    },
+    "chat_dialog__en": "Oh, dear. I seem to have given you quite a fright, little one.",
+    "next_cookie_chat": [
+      1316866839
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1231860064,
+    "dialog_id": 1316866839,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1316866839"
+      }
+    },
+    "chat_dialog__en": "He he. I won\\'t be cross with you for messaging me anymore. Don\\'t worry.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 2021267762,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2021267762"
+      }
+    },
+    "chat_dialog__en": "Nether Queen Cookie, is Tartrus always so quiet?",
+    "next_cookie_chat": [
+      2110854495
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 2110854495,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2110854495"
+      }
+    },
+    "chat_dialog__en": "For the most part. Scattered souls rarely make a fuss for long.",
+    "next_cookie_chat": [
+      1821544251
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 1821544251,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1821544251"
+      }
+    },
+    "chat_dialog__en": "To be precise, I don\\'t allow them to make a commotion.",
+    "next_cookie_chat": [
+      1832886629
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 1832886629,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1832886629"
+      }
+    },
+    "chat_dialog__en": "Then the Cookie Kingdom must feel awfully noisy to you.",
+    "next_cookie_chat": [
+      1903048728
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 1903048728,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1903048728"
+      }
+    },
+    "chat_dialog__en": "Noisy, indeed. But the chatter of a living soul can be rather lovely.",
+    "next_cookie_chat": [
+      1298052361
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 1298052361,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1298052361"
+      }
+    },
+    "chat_dialog__en": "So go on—you may chatter a little longer.",
+    "next_cookie_chat": [
+      1099875885
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2086427340,
+    "dialog_id": 1099875885,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1099875885"
+      }
+    },
+    "chat_dialog__en": "He he, that\\'s a relief!",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1762968445,
+    "dialog_id": 1540385544,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1540385544"
+      }
+    },
+    "chat_dialog__en": "Do you like flowers too, Nether Queen Cookie?",
+    "next_cookie_chat": [
+      1277715237
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1762968445,
+    "dialog_id": 1277715237,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1277715237"
+      }
+    },
+    "chat_dialog__en": "Flowers, you say... Yes, I am rather fond of them. Most things that bloom fade all too soon. Perhaps that is why they linger in the mind...",
+    "next_cookie_chat": [
+      1096160567
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1762968445,
+    "dialog_id": 1096160567,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1096160567"
+      }
+    },
+    "chat_dialog__en": "Then are there any flowers that stay with you for a long time?",
+    "next_cookie_chat": [
+      2019994953
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1762968445,
+    "dialog_id": 2019994953,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2019994953"
+      }
+    },
+    "chat_dialog__en": "Hmm... Lilies, marigolds—even souls that occasionally yearn to return... They all bloom like flowers.",
+    "next_cookie_chat": [
+      1214815205
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1762968445,
+    "dialog_id": 1214815205,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1214815205"
+      }
+    },
+    "chat_dialog__en": "You must tell me your favorite flower someday. I may not be able to enjoy its fragrance, but I can at least admire its form.",
+    "next_cookie_chat": [
+      1416626798
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1762968445,
+    "dialog_id": 1416626798,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1416626798"
+      }
+    },
+    "chat_dialog__en": "All right! From now on, I\\'ll keep an eye out for pretty flowers while I\\'m adventuring!",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1083855842,
+    "dialog_id": 1108305701,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1108305701"
+      }
+    },
+    "chat_dialog__en": "Whew... Today was unusually busy. Why can\\'t the wraiths simply lie still in the river?",
+    "next_cookie_chat": [
+      1316718278
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1083855842,
+    "dialog_id": 1316718278,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1316718278"
+      }
+    },
+    "chat_dialog__en": "Were you really tired? I guess you didn\\'t even get to take a nap...",
+    "next_cookie_chat": [
+      1998949444
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1083855842,
+    "dialog_id": 1998949444,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1998949444"
+      }
+    },
+    "chat_dialog__en": "The living worrying over the work of the dead... How curious.",
+    "next_cookie_chat": [
+      1400028491
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1083855842,
+    "dialog_id": 1400028491,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1400028491"
+      }
+    },
+    "chat_dialog__en": "Still... you need to get some rest too, Nether Queen Cookie!",
+    "next_cookie_chat": [
+      1288968917
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1083855842,
+    "dialog_id": 1288968917,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1288968917"
+      }
+    },
+    "chat_dialog__en": "Ha ha, quite right. Then perhaps I\\'ll spend the rest of the day indulging in a little idleness?",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1114936949,
+    "dialog_id": 1628272003,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1628272003"
+      }
+    },
+    "chat_dialog__en": "Hey, Nether Queen Cookie? What kind of soul do you consider extraordinary?",
+    "next_cookie_chat": [
+      1602552751
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1114936949,
+    "dialog_id": 1602552751,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1602552751"
+      }
+    },
+    "chat_dialog__en": "A soul that holds on to the bitter end, though it knows surrender would be easier. A soul that opens the door, though it knows it may shatter.",
+    "next_cookie_chat": [
+      1880399501
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1114936949,
+    "dialog_id": 1880399501,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1880399501"
+      }
+    },
+    "chat_dialog__en": "Do you like souls like that?",
+    "next_cookie_chat": [
+      1354911883
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1114936949,
+    "dialog_id": 1354911883,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1354911883"
+      }
+    },
+    "chat_dialog__en": "Yes, I am rather fond of them. They\\'re terribly troublesome—and terribly beautiful.",
+    "next_cookie_chat": [
+      1767828388
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1114936949,
+    "dialog_id": 1767828388,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1767828388"
+      }
+    },
+    "chat_dialog__en": "You get that look in your eyes sometimes, too. It makes you rather entertaining to watch, you know?",
+    "next_cookie_chat": [
+      1363214288
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1114936949,
+    "dialog_id": 1363214288,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 2,
+    "chat_dialog_type__enum": "Emoji",
+    "chat_dialog": {
+      "no_tstring": {}
+    },
+    "emoji_grammar": "wink",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 2090255621,
+    "dialog_id": 1440567386,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1440567386"
+      }
+    },
+    "chat_dialog__en": "Little Cookie, is there someone who will keep calling your name for a long, long time?",
+    "next_cookie_chat": [
+      1514033637
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2090255621,
+    "dialog_id": 1514033637,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1514033637"
+      }
+    },
+    "chat_dialog__en": "Yeah, I think I do when I think about my friends. How come?",
+    "next_cookie_chat": [
+      1312609065
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2090255621,
+    "dialog_id": 1312609065,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1312609065"
+      }
+    },
+    "chat_dialog__en": "A name can anchor a soul and keep it from being swept away by the river.",
+    "next_cookie_chat": [
+      1238514195
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2090255621,
+    "dialog_id": 1238514195,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1238514195"
+      }
+    },
+    "chat_dialog__en": "Oh... Then I\\'ll make sure to say your name often too, Nether Queen Cookie!",
+    "next_cookie_chat": [
+      1638676460
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 2090255621,
+    "dialog_id": 1638676460,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1638676460"
+      }
+    },
+    "chat_dialog__en": "Oh my, are you planning to keep me here? He he... How sweet of you to try.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 1532302157,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1532302157"
+      }
+    },
+    "chat_dialog__en": "Do you really want to retire, Nether Queen Cookie?",
+    "next_cookie_chat": [
+      1357489897
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 1357489897,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1357489897"
+      }
+    },
+    "chat_dialog__en": "Of course. If you had been working since the dawn of the Cookie World, you would understand, too.",
+    "next_cookie_chat": [
+      1362076672
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 1362076672,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1362076672"
+      }
+    },
+    "chat_dialog__en": "But wouldn\\'t Tartrus be in trouble without you?",
+    "next_cookie_chat": [
+      2026655510
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 2026655510,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2026655510"
+      }
+    },
+    "chat_dialog__en": "And therein lies the trouble. Necessary work is usually tiring, and tiring work is usually necessary.",
+    "next_cookie_chat": [
+      1871102525
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 1871102525,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1871102525"
+      }
+    },
+    "chat_dialog__en": "So I tried to find myself a successor, but... Hmpf.",
+    "next_cookie_chat": [
+      1233321435
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 1233321435,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1233321435"
+      }
+    },
+    "chat_dialog__en": "I suppose there aren\\'t many souls eager to take on such tiring work...",
+    "next_cookie_chat": [
+      1840408691
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1600157851,
+    "dialog_id": 1840408691,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "annoyed",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1840408691"
+      }
+    },
+    "chat_dialog__en": "Such harsh truth! Ha ha!",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 1990482575,
+    "is_first": true,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1990482575"
+      }
+    },
+    "chat_dialog__en": "Do you know something? The Cookie World is a terrarium of exquisite beauty, crafted down to the finest detail.",
+    "next_cookie_chat": [
+      1614990689
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 1614990689,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "default",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1614990689"
+      }
+    },
+    "chat_dialog__en": "Even the smallest rift takes many hands to mend.",
+    "next_cookie_chat": [
+      1815125324
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 1815125324,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1815125324"
+      }
+    },
+    "chat_dialog__en": "You really do love that world, don\\'t you, Nether Queen Cookie?",
+    "next_cookie_chat": [
+      1105061374
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 1105061374,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "happy",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1105061374"
+      }
+    },
+    "chat_dialog__en": "I could hardly have tended to it for this long if I didn\\'t enjoy it, could I? Mind you, that doesn\\'t make it any less of a bother!",
+    "next_cookie_chat": [
+      1544813763
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 1544813763,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1544813763"
+      }
+    },
+    "chat_dialog__en": "Looking after someone even when it\\'s a bother. That\\'s pretty amazing.",
+    "next_cookie_chat": [
+      1323912352
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 1323912352,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "relieved",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1323912352"
+      }
+    },
+    "chat_dialog__en": "......",
+    "next_cookie_chat": [
+      2005919414
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1369693624,
+    "dialog_id": 2005919414,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2005919414"
+      }
+    },
+    "chat_dialog__en": "That\\'s really, truly incredible. You\\'re amazing, Nether Queen Cookie.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  },
+  {
+    "cookie_chat_id": 1387895252,
+    "dialog_id": 1345608394,
+    "is_first": true,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1345608394"
+      }
+    },
+    "chat_dialog__en": "Nether Queen Cookie, I heard the waters of Oblivion sometimes spill into the Cookie World.",
+    "next_cookie_chat": [
+      1974247399
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1387895252,
+    "dialog_id": 1974247399,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1974247399"
+      }
+    },
+    "chat_dialog__en": "Then what if, someday... the waters of Oblivion make me forget something I shouldn\\'t?",
+    "next_cookie_chat": [
+      1863853631
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1387895252,
+    "dialog_id": 1863853631,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1863853631"
+      }
+    },
+    "chat_dialog__en": "Worried about Oblivion already? That rarely happens... and while you are still alive, it is far too early to fret over such things.",
+    "next_cookie_chat": [
+      2085821239
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1387895252,
+    "dialog_id": 2085821239,
+    "cookie_id": 2000248880,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 2000248880,
+      "rows": 1,
+      "name_en": "MyCookie",
+      "resource_key": "customcookie"
+    },
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.2085821239"
+      }
+    },
+    "chat_dialog__en": "But I still don\\'t want to forget what really matters.",
+    "next_cookie_chat": [
+      1990389069
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1387895252,
+    "dialog_id": 1990389069,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1990389069"
+      }
+    },
+    "chat_dialog__en": "Then call them often. A name, a promise, or a Cookie dear to your heart.",
+    "next_cookie_chat": [
+      1077681902
+    ],
+    "chat_result_exp": {
+      "no_int": {}
+    }
+  },
+  {
+    "cookie_chat_id": 1387895252,
+    "dialog_id": 1077681902,
+    "cookie_id": 1897174558,
+    "cookie_id__ref": {
+      "table": "CharacterLists",
+      "key": "char_id",
+      "id": 1897174558,
+      "rows": 1,
+      "name_en": "Nether Queen Cookie",
+      "resource_key": "cookie0657"
+    },
+    "cookie_emotion": "curious",
+    "chat_dialog_type": 1,
+    "chat_dialog_type__enum": "Speech",
+    "chat_dialog": {
+      "tstring": {
+        "key": "CookieTalkChatDialog.ChatDialog.1077681902"
+      }
+    },
+    "chat_dialog__en": "Cling fiercely enough to what you cannot bear to lose, and every once in a very great while, even Tartrus may show mercy.",
+    "chat_result_exp": {
+      "int": 100
+    }
+  }
+]
