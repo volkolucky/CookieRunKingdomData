@@ -1,7 +1,6 @@
 # CookieRunKingdomData
 
-Дамп данных **CookieRun: Kingdom 7.11.102** для Android: игровые таблицы,
-локализация, структуры protobuf, метаданные IL2CPP и материалы для анализа кода.
+Дамп данных **CookieRun: Kingdom 7.11.102** для Android
 
 ## Скачать
 
